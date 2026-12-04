@@ -15,7 +15,7 @@ const NAMES = [
   'Copilot Cowork', 'Agent 365', 'Power Platform', 'Power Apps', 'Power Automate',
   'Power BI', 'Microsoft Teams', 'Microsoft Fabric', 'Business Central',
   'Contact Center', 'Customer Service', 'Supply Chain Management', 'Field Service',
-  'Telecom & Media', 'Telecommunications & Media',
+  'Telecom & Media', 'Telecommunications & Media', 'Microsoft Foundry',
 ];
 
 let failures = 0;
