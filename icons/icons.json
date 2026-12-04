@@ -295,6 +295,16 @@
       "status": "in library"
     },
     {
+      "product": "Industry icon: AEC (Architecture, Engineering & Construction)",
+      "file": "icons/Industry-AEC-Wrench.svg",
+      "svg": "icons/Industry-AEC-Wrench.svg",
+      "source": "https://github.com/microsoft/fluentui-system-icons/blob/main/assets/Wrench/SVG/ic_fluent_wrench_24_regular.svg",
+      "pack": "Fluent System Icons, Regular, 24px (MIT licence)",
+      "terms": "MIT licence. Not recolored or redrawn; tinted via CSS currentColor only. No dedicated Building/construction icon was unclaimed in the library (building_bank, building_factory and building_government are already assigned to Financial Services, Manufacturing and State, Local & Edu); Wrench was chosen as the closest construction/tools-adjacent substitute per the prompt's own fallback instruction.",
+      "last_checked": "2026-12-04",
+      "status": "in library"
+    },
+    {
       "product": "Industry icon: Federal (Brief only)",
       "file": "icons/Industry-Federal-Flag.svg",
       "svg": "icons/Industry-Federal-Flag.svg",
