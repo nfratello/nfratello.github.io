@@ -1,0 +1,119 @@
+1
+00:00:00,100 --> 00:00:02,793
+Contoso Consulting,
+opportunity to project setup.
+
+2
+00:00:02,843 --> 00:00:05,537
+One statement of work for
+Woodgrove Bank, priced,
+
+3
+00:00:05,587 --> 00:00:08,392
+approved and turned into
+a project in a single day.
+
+4
+00:00:08,792 --> 00:00:10,872
+Today, estimates live in spreadsheets.
+
+5
+00:00:10,922 --> 00:00:14,795
+Margin is checked after the price
+goes out, approvals wait in inboxes,
+
+6
+00:00:14,845 --> 00:00:16,700
+and won deals are retyped by hand.
+
+7
+00:00:17,100 --> 00:00:19,397
+The statement of work lands late at night.
+
+8
+00:00:19,447 --> 00:00:21,912
+By 7:40, an agent built
+in Copilot Studio has
+
+9
+00:00:21,962 --> 00:00:24,650
+drafted the quote and
+flagged one scope question.
+
+10
+00:00:25,050 --> 00:00:27,883
+Kofi asks Copilot for a task
+plan and adds six roles.
+
+11
+00:00:27,933 --> 00:00:31,636
+The estimate flows into the quote,
+but the margin is under the floor.
+
+12
+00:00:32,036 --> 00:00:33,718
+Ingrid asks Cowork for options.
+
+13
+00:00:33,768 --> 00:00:38,298
+Moving 1,200 build hours to the nearshore
+center lifts the margin above the floor,
+
+14
+00:00:38,348 --> 00:00:39,304
+at the same price.
+
+15
+00:00:39,704 --> 00:00:41,388
+Simone, the practice director,
+
+16
+00:00:41,438 --> 00:00:44,567
+reads one summary in Cowork
+and signs off before lunch.
+
+17
+00:00:44,967 --> 00:00:46,557
+Woodgrove signs that afternoon.
+
+18
+00:00:46,607 --> 00:00:49,045
+The won quote becomes a
+contract and a project,
+
+19
+00:00:49,095 --> 00:00:51,479
+and six role requests
+go to resource managers.
+
+20
+00:00:51,879 --> 00:00:54,246
+Next morning, Cowork
+builds the kickoff pack,
+
+21
+00:00:54,296 --> 00:00:56,878
+and Mateo sends the client
+invite after one read.
+
+22
+00:00:57,278 --> 00:00:59,344
+Dynamics 365 runs the transaction.
+
+23
+00:00:59,394 --> 00:01:01,583
+Agents do the work around the clock.
+
+24
+00:01:01,633 --> 00:01:03,699
+And Cowork is where people decide.
+
+25
+00:01:04,099 --> 00:01:07,938
+Contoso Consulting is a fictional
+company, and the figures are illustrative.
+
+26
+00:01:07,988 --> 00:01:10,240
+Start with one process,
+and your own numbers.

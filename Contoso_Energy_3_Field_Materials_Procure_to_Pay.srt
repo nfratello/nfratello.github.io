@@ -1,0 +1,111 @@
+1
+00:00:00,100 --> 00:00:02,740
+Contoso Energy, field
+materials procure to pay.
+
+2
+00:00:02,790 --> 00:00:06,574
+After a storm, a line crew needs
+poles, transformers and conductor,
+
+3
+00:00:06,624 --> 00:00:07,776
+and needs them today.
+
+4
+00:00:08,176 --> 00:00:11,425
+Today, requests arrive by text,
+supplier replies sit in inboxes,
+
+5
+00:00:11,475 --> 00:00:12,816
+yard receipts are on paper,
+
+6
+00:00:12,866 --> 00:00:15,754
+and capital and maintenance
+costs get sorted weeks later.
+
+7
+00:00:16,154 --> 00:00:18,413
+At 6:45, Jordan asks
+Cowork from the truck,
+
+8
+00:00:18,463 --> 00:00:22,656
+and gets a requisition with every line
+already coded to capital or maintenance.
+
+9
+00:00:23,056 --> 00:00:26,290
+By 7:30, the requisition is
+approved by the right people,
+
+10
+00:00:26,340 --> 00:00:29,344
+and the purchase order is
+on its way to the supplier.
+
+11
+00:00:29,744 --> 00:00:32,048
+The Procurement Agent
+reads the supplier's reply,
+
+12
+00:00:32,098 --> 00:00:35,458
+and proposes a new date for the
+transformers, which the buyer approves.
+
+13
+00:00:35,858 --> 00:00:38,873
+At the laydown yard, Brian scans
+the delivery on a handheld,
+
+14
+00:00:38,923 --> 00:00:40,150
+and holds one split pole.
+
+15
+00:00:40,550 --> 00:00:42,578
+The invoice bills for all 40 poles.
+
+16
+00:00:42,628 --> 00:00:46,200
+Invoice automation matches it
+to what arrived, holds the gap,
+
+17
+00:00:46,250 --> 00:00:47,803
+and Erin requests a credit.
+
+18
+00:00:48,203 --> 00:00:51,290
+At month end, the controller
+sees every dollar paid on terms,
+
+19
+00:00:51,340 --> 00:00:53,965
+and split correctly between
+capital and maintenance.
+
+20
+00:00:54,365 --> 00:00:56,458
+Dynamics 365 runs the transaction.
+
+21
+00:00:56,508 --> 00:00:58,727
+Agents do the work around the clock.
+
+22
+00:00:58,777 --> 00:01:00,870
+And Cowork is where people decide.
+
+23
+00:01:01,270 --> 00:01:04,937
+Contoso Energy is a fictional company,
+and the figures are illustrative.
+
+24
+00:01:04,987 --> 00:01:07,260
+Start with one process,
+and your own numbers.
