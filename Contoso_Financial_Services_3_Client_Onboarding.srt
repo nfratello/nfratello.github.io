@@ -1,0 +1,48 @@
+1
+00:00:00,050 --> 00:00:05,543
+Contoso Financial Group. Client onboarding, with Copilot Cowork and Dynamics 365.
+
+2
+00:00:05,693 --> 00:00:09,754
+Day one, nine a.m. A bakery chooses Contoso for its business accounts.
+
+3
+00:00:09,754 --> 00:00:15,961
+The banker marks the deal won in Dynamics 365 Sales, and an onboarding case opens with the right checklist.
+
+4
+00:00:16,111 --> 00:00:18,417
+The owner gets one list and uploads once.
+
+5
+00:00:18,417 --> 00:00:23,366
+An onboarding agent checks each document, and asks right away for the second owner's ID.
+
+6
+00:00:23,516 --> 00:00:27,354
+Onboarding specialist Elena Vargas asks Cowork if the file is ready.
+
+7
+00:00:27,354 --> 00:00:30,853
+Every document is in, the names match, and screening is clear.
+
+8
+00:00:31,003 --> 00:00:35,092
+On day two, a compliance officer reviews the complete file and approves.
+
+9
+00:00:35,092 --> 00:00:37,591
+The decision and his notes stay on the case.
+
+10
+00:00:37,741 --> 00:00:42,229
+That afternoon the accounts are open, and the owner is banking on day two, not day fourteen.
+
+11
+00:00:42,379 --> 00:00:43,578
+Onboarding in two days.
+
+12
+00:00:43,578 --> 00:00:49,940
+Dynamics holds the client and the case, agents chase the documents, and Cowork helps the team get it right the first time.
+

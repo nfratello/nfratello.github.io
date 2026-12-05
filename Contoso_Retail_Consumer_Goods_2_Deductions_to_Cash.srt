@@ -1,0 +1,52 @@
+1
+00:00:00,050 --> 00:00:05,594
+Contoso Brands. Deductions to cash, with Copilot Cowork and Dynamics 365.
+
+2
+00:00:05,744 --> 00:00:06,368
+Eight a.m.
+
+3
+00:00:06,368 --> 00:00:12,917
+A retailer pays its invoices, one hundred eighty-six thousand dollars short, across forty-one deductions.
+
+4
+00:00:12,917 --> 00:00:17,969
+An agent reads the remittance and creates each deduction in Dynamics 365 Finance.
+
+5
+00:00:18,119 --> 00:00:21,557
+Deductions analyst Kofi Mensah asks Cowork to explain them.
+
+6
+00:00:21,557 --> 00:00:25,694
+Thirty-three match promotions and damage claims. Eight have no support.
+
+7
+00:00:25,844 --> 00:00:28,110
+Kofi reviews the eight with trade marketing.
+
+8
+00:00:28,110 --> 00:00:30,633
+The valid ones are cleared, and six are disputed.
+
+9
+00:00:30,783 --> 00:00:36,955
+Cowork drafts the dispute with the agreements and proof of delivery, and the account manager sends it the same morning.
+
+10
+00:00:37,105 --> 00:00:39,762
+Eighteen days later, five of six are repaid.
+
+11
+00:00:39,762 --> 00:00:43,083
+The CFO sees recovered cash and the root causes to fix.
+
+12
+00:00:43,233 --> 00:00:45,517
+Deductions resolved in days, not months.
+
+13
+00:00:45,517 --> 00:00:50,540
+Dynamics holds the money, agents read the remittances, and Cowork helps the team decide.
+
