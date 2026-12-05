@@ -1,0 +1,101 @@
+1
+00:00:00,100 --> 00:00:03,189
+Contoso Mobility, warranty
+claim to supplier recovery.
+
+2
+00:00:03,239 --> 00:00:05,572
+Dealers file warranty claims every night,
+
+3
+00:00:05,622 --> 00:00:08,130
+and some of that cost
+belongs to a supplier.
+
+4
+00:00:08,530 --> 00:00:11,099
+Today claims are checked by
+hand, failed parts pile up,
+
+5
+00:00:11,149 --> 00:00:14,290
+and the link to a supplier is found
+at quarter end, often too late.
+
+6
+00:00:14,690 --> 00:00:18,387
+At 6:40, an agent has
+checked 212 overnight claims,
+
+7
+00:00:18,437 --> 00:00:20,811
+and flags 37 on one coolant pump.
+
+8
+00:00:21,211 --> 00:00:23,391
+Freya asks Cowork what the supplier owes.
+
+9
+00:00:23,441 --> 00:00:27,797
+It traces each van to the pump batch and
+finds 34 claims the supplier must cover.
+
+10
+00:00:28,197 --> 00:00:30,199
+At 10:30 the last failed pumps arrive,
+
+11
+00:00:30,249 --> 00:00:32,900
+and each one is scanned
+and held for the supplier.
+
+12
+00:00:33,300 --> 00:00:36,350
+By 11:30 all 14 dealers are
+credited for parts and labor,
+
+13
+00:00:36,400 --> 00:00:38,580
+so they are paid while the recovery runs.
+
+14
+00:00:38,980 --> 00:00:43,028
+At two, Cowork drafts the
+recovery claim with the evidence.
+
+15
+00:00:43,078 --> 00:00:47,474
+Freya approves the return and
+sends it, for 24,000, 820 dollars.
+
+16
+00:00:47,874 --> 00:00:51,883
+16 days later the supplier has accepted,
+the credit offsets its next payment,
+
+17
+00:00:51,933 --> 00:00:54,730
+and the controller sees
+warranty cost net of recovery.
+
+18
+00:00:55,130 --> 00:00:57,275
+Dynamics 365 runs the transaction.
+
+19
+00:00:57,325 --> 00:00:59,599
+Agents do the work around the clock.
+
+20
+00:00:59,649 --> 00:01:01,794
+And Cowork is where people decide.
+
+21
+00:01:02,194 --> 00:01:05,848
+Contoso Mobility is a fictional company,
+and the figures are illustrative.
+
+22
+00:01:05,898 --> 00:01:08,100
+Start with one process,
+and your own numbers.

@@ -1,0 +1,108 @@
+1
+00:00:00,100 --> 00:00:01,772
+Contoso County, grant to payment.
+
+2
+00:00:01,822 --> 00:00:04,226
+A federal lighting grant,
+one month of charges,
+
+3
+00:00:04,276 --> 00:00:06,783
+and a drawdown checked
+line by line before lunch.
+
+4
+00:00:07,183 --> 00:00:11,411
+Today, the county pays first and claims
+later, staff check charges in spreadsheets,
+
+5
+00:00:11,461 --> 00:00:14,246
+and an unallowable cost
+surfaces a year later at audit.
+
+6
+00:00:14,646 --> 00:00:17,010
+At 7:40, the contractor's
+invoice is matched,
+
+7
+00:00:17,060 --> 00:00:20,604
+and a compliance agent holds one
+line dated before the grant began.
+
+8
+00:00:21,004 --> 00:00:24,465
+At 8:20, Cowork checks the
+month's charges against the award,
+
+9
+00:00:24,515 --> 00:00:27,343
+confirms the local match,
+and flags 4,200 dollars.
+
+10
+00:00:27,743 --> 00:00:29,855
+Thandiwe moves that
+cost to the General Fund
+
+11
+00:00:29,905 --> 00:00:32,213
+once budget control
+confirms the money is there,
+
+12
+00:00:32,263 --> 00:00:33,491
+and sends it for approval.
+
+13
+00:00:33,891 --> 00:00:39,721
+At 10:15, funding rules split every
+allowable charge, 80% federal and 20% county,
+
+14
+00:00:39,771 --> 00:00:41,609
+into one drawdown request.
+
+15
+00:00:42,009 --> 00:00:46,024
+At 11:30, the controller traces the
+request to every charge and approves it,
+
+16
+00:00:46,074 --> 00:00:48,912
+and Thandiwe submits it to
+the federal payment system.
+
+17
+00:00:49,312 --> 00:00:53,282
+Five days later, the federal cash
+arrives, the contractor is paid on terms,
+
+18
+00:00:53,332 --> 00:00:56,283
+and the finance chief sees
+the grant from award to cash.
+
+19
+00:00:56,683 --> 00:00:58,819
+Dynamics 365 runs the transaction.
+
+20
+00:00:58,869 --> 00:01:01,135
+Agents do the work around the clock.
+
+21
+00:01:01,185 --> 00:01:03,321
+And Cowork is where people decide.
+
+22
+00:01:03,721 --> 00:01:07,324
+Contoso County is a fictional county,
+and the figures are illustrative.
+
+23
+00:01:07,374 --> 00:01:09,640
+Start with one process,
+and your own numbers.
