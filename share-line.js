@@ -282,7 +282,7 @@
     { id: 'hospitality', name: 'Hospitality & Travel', live: true },
     { id: 'manufacturing', name: 'Manufacturing', live: true },
     { id: 'hightech', name: 'High Tech', live: true },
-    { id: 'tmg', name: 'Telecom, Media & Gaming', live: false },
+    { id: 'tmg', name: 'Telecom, Media & Gaming', live: true },
     { id: 'health', name: 'Health & Life Sciences', live: true },
     { id: 'fsi', name: 'Financial Services', live: true },
     { id: 'retail', name: 'Retail & Consumer Goods', live: true },
