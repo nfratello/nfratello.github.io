@@ -128,7 +128,7 @@ footer{background:var(--navy);color:#cbd5e1;font-size:13px;padding-block:28px}fo
   .gh .gnav .fw-bar{display:none}
   .gh a.cta{margin-inline-start:8px;padding-inline:10px}
 }
-.gh .lock{display:flex;align-items:center;gap:14px;text-decoration:none;color:#242424;flex-shrink:0}
+.gh .lock{display:flex;align-items:center;gap:14px;text-decoration:none;color:#242424;flex-shrink:0;margin-inline-end:40px}
 .gh .mslogo{display:inline-flex;align-items:center;gap:8px}.gh img.mslogo{display:block;height:20px;width:auto}
 .gh .msq{display:grid;grid-template-columns:10px 10px;gap:2px}.gh .msq i{display:block;width:10px;height:10px}
 .gh .mswm{font-family:"Segoe UI",system-ui,Arial,sans-serif;font-size:20px;font-weight:600;color:#737373;letter-spacing:-.01em}
@@ -261,7 +261,7 @@ footer{background:var(--navy);color:#cbd5e1;font-size:13px;padding-block:28px}fo
 <a class="shbtn shbtn-ghost" download="" href="dynamics-365-skills/sheet/dynamics-365-skills-sheet.pdf">Download PDF</a>
 <a class="shbtn shbtn-ghost" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Faka.ms%2FDynamics365Skills" rel="noopener" target="_blank">Share on LinkedIn</a>
 </div>
-<p class="sheetcap">Checked November 2026. Skill names from Microsoft Learn and Microsoft announcements.</p>
+<p class="sheetcap">Checked December 2026. Skill names from Microsoft Learn and Microsoft announcements.</p>
 </div>
 </div></div></section>
 <dialog aria-label="One-page Dynamics 365 skills sheet, full size" class="sheetdialog" id="sheetDialog">
@@ -269,7 +269,7 @@ footer{background:var(--navy);color:#cbd5e1;font-size:13px;padding-block:28px}fo
 <img alt="One-page sheet of 25 Dynamics 365 skills for Copilot Cowork, grouped into Sell (19 skills) and Serve (6 skills). The full list is on this page below." src="dynamics-365-skills/sheet/dynamics-365-skills-sheet.png"/>
 </dialog>
 <footer><div class="in"><div><a href="Frontier_Home.html">Frontier with Microsoft</a><a href="Intelligent_Business_Process_Hub.html">The Hub</a><a href="https://aka.ms/FrontierDesignStandards" rel="noopener" target="_blank">Design standards</a></div>
-<p>Skill names and descriptions come from Microsoft Learn and Microsoft blog posts, checked 2026-11-21. Microsoft says the plugins hold 57+ CRM skills; this page lists the 25 that are publicly named so far, and grows as Microsoft publishes more. Contoso, Fabrikam and the people named are fictional. Result previews are illustrations, not product screens. Prototype, phase 1.</p></div><span class="fw-bar"><span aria-hidden="true" class="fwdiv"></span><span class="fwt">Built with Copilot <img alt="" height="14" src="icons/MicrosoftCopilot.png" width="14"/></span><span aria-hidden="true">|</span><button aria-label="Copy link https://aka.ms/Dynamics365Skills" class="aka" data-url="https://aka.ms/Dynamics365Skills" title="https://aka.ms/Dynamics365Skills" type="button"><svg aria-hidden="true" class="akl-i" fill="none" focusable="false" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg><span aria-live="polite" class="akl">aka.ms/Dynamics365Skills</span></button></span></footer>
+<p>Skill names and descriptions come from Microsoft Learn and Microsoft blog posts, checked 2026-11-21. Microsoft says the plugins hold 57+ CRM skills; this page lists the 25 that are publicly named so far, and grows as Microsoft publishes more. Contoso, Fabrikam and the people named are fictional. Result previews are illustrations, not product screens. Prototype, phase 1.</p><span class="fw-bar"><span aria-hidden="true" class="fwdiv"></span><span class="fwt">Built with Copilot <img alt="" height="14" src="icons/MicrosoftCopilot.png" width="14"/></span><span aria-hidden="true">|</span><button aria-label="Copy link https://aka.ms/Dynamics365Skills" class="aka" data-url="https://aka.ms/Dynamics365Skills" title="https://aka.ms/Dynamics365Skills" type="button"><svg aria-hidden="true" class="akl-i" fill="none" focusable="false" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg><span aria-live="polite" class="akl">aka.ms/Dynamics365Skills</span></button></span></div></footer>
 <script>
 const bs=[...document.querySelectorAll('.bar2 button')],q=document.getElementById('q');let f='all';
 function ap(){const t=q.value.trim().toLowerCase();document.querySelectorAll('.sk').forEach(c=>{let ok=(f==='all'||(f==='sell'||f==='serve'||f==='finance'||f==='operate'?c.dataset.g===f:f==='nocrm'?c.dataset.c==='1':c.dataset.d==='1'))&&(!t||c.dataset.t.includes(t));c.hidden=!ok;});document.querySelectorAll('.grp').forEach(s=>{s.hidden=!s.querySelector('.sk:not([hidden])');});if(window.skSyncHidden)window.skSyncHidden();}
