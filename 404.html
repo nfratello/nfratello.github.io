@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>Page not found</title>
+<meta content="noindex" name="robots"/>
+<style>
+body{font:16px/1.5 "Segoe Sans Text","Segoe UI",Arial,sans-serif;color:#0f172a;max-width:640px;margin:15vh auto;padding:0 24px}
+a{color:#0f6cbd}
+</style>
+<script>
+(function () {
+  // GitHub Pages is case-sensitive. If the path is under a (possibly
+  // wrong-case) "intelligent_business_process_hub" segment whose next
+  // segment matches a real industry folder ignoring case, send the visitor
+  // to the correct title-case address instead of a flat 404 -- keeping any
+  // anchor, query string and trailing path.
+  var INDUSTRY_FOLDERS = [
+    'Hospitality', 'AEC', 'Manufacturing', 'Retail', 'Health', 'FinancialServices',
+    'Energy', 'HighTech', 'ProfessionalServices', 'Education', 'Government',
+    'Mobility', 'Telecom'
+  ];
+  var HUB = 'Intelligent_Business_Process_Hub';
+  var path = location.pathname;
+  var m = path.match(/^(.*\/)(intelligent_business_process_hub)(\/([^/]*))?(\/.*)?$/i);
+  if (!m) return;
+  var prefix = m[1];
+  var seg = m[4] || '';
+  var rest = m[5] || '';
+  var fixedIndustry = seg;
+  for (var i = 0; i < INDUSTRY_FOLDERS.length; i++) {
+    if (INDUSTRY_FOLDERS[i].toLowerCase() === seg.toLowerCase()) { fixedIndustry = INDUSTRY_FOLDERS[i]; break; }
+  }
+  var target = prefix + HUB + '/' + (fixedIndustry ? fixedIndustry + '/' : '') + rest.replace(/^\//, '');
+  target = target.replace(/\/+$/, '/');
+  if (target !== path) {
+    location.replace(target + location.search + location.hash);
+  }
+})();
+</script>
+</head>
+<body>
+<h1>Page not found</h1>
+<p>The page at this address doesn't exist. Start again from <a href="/Intelligent_Business_Process_Hub/">The Hub</a> or the <a href="/">Becoming Frontier home</a>.</p>
+</body>
+</html>

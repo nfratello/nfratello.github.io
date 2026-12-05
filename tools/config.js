@@ -9,10 +9,10 @@ module.exports = {
   pages: [
     'Frontier_Home.html',
     'index.html',
-    'Intelligent_Business_Process_Hub.html',
+    'Intelligent_Business_Process_Hub/index.html',
     'Dynamics_365_Skills.html',
     'Frontier_Style_Guide.html',
-    'Contoso_Hospitality_Cowork_Dynamics365_Storyboard.html',
+    'Intelligent_Business_Process_Hub/Hospitality/index.html',
   ],
   widths: [1920, 1440, 1024, 768, 390],
 };

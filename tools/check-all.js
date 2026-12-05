@@ -13,6 +13,7 @@ const CHECKS = [
   ['contrast', 'contrast-check.js'],
   ['orphan (rendered)', 'orphan-check.js'],
   ['overlap (rendered)', 'overlap-check.js'],
+  ['contoso-url', 'contoso-url-check.js'],
 ];
 
 const results = [];

@@ -2,7 +2,7 @@
 
 Internal: Microsoft employees only. Latest copy lives in Frontier Hub > Design Standards.
 
-Version 3.12, updated December 5, 2026. Applies to the front door, The Brief, The Hub, The Coach, storyboards and the App Library.
+Version 3.13, updated December 8, 2026. Applies to the front door, The Brief, The Hub, The Coach, storyboards and the App Library.
 
 ## Which file to read
 - Building for the Becoming Frontier sites (The Brief, The Hub and its outcomes, The Coach, the front door): read this file only.
@@ -44,7 +44,7 @@ Follow the Frontier with Microsoft Design Standards v1.3 for everything you buil
   | Page(s) | Link |
   |---|---|
   | Front door (Frontier_Home.html, index.html) | aka.ms/TheFrontierHub |
-  | The Hub (Intelligent_Business_Process_Hub.html, the storyboard) | aka.ms/BusinessProcessHub |
+  | The Hub (Intelligent_Business_Process_Hub/, the storyboard) | aka.ms/BusinessProcessHub |
   | Dynamics 365 skills page | aka.ms/Dynamics365Skills |
   | Design standards and icon library pages | aka.ms/TheFrontierHub |
   | The Brief (all Brief pages except below) | aka.ms/MicrosoftBrief |
@@ -140,6 +140,7 @@ Industry colors (accents only, always with the industry name):
 33. Outcome cards: person using the technology on the photo; navy fade with the industry callout and process pill; Copilot + Dynamics 365 pill under the photo; persona circles level across each row and framed the same.
 34. No internal status labels (LIVE, Coming soon, In build, placeholder cards) anywhere on a public page; menus, filter pills and tiles show counts instead.
 35. Industry sections: with "All" selected, the Outcomes grid is grouped by industry, each group starting with its section header (icon circle, name, count, fading rule, storyboard link, description), sticky while scrolling, one shared pattern for every industry including AEC.
+36. No Contoso in addresses: the word "Contoso" never appears in a URL, folder, file name, video or image file name, aka.ms alias, share link or download name. Contoso may still appear inside a story's body text, always with the "Illustrative scenario. Contoso &lt;Industry&gt; is a fictional company." label. Industry addresses are `/Intelligent_Business_Process_Hub/<Industry>/`; `tools/contoso-url-check.js` (run by `tools/check-all.js`) fails the build if "contoso" (case-insensitive) appears in any href, src, `og:url`, canonical, file or folder name — pre-existing legacy redirect stubs at old Contoso-named `.html` paths are the one allowed exception, since old inbound links must keep working.
 
 ## Header (v1.7, every page)
 One shared header on the front door, The Brief, The Hub, The Coach, the storyboards and Design standards. Copy it exactly from the published pages; do not restyle it.
