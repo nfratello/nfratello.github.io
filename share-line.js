@@ -295,6 +295,20 @@
     { id: 'legal', name: 'Legal', live: false }
   ];
 
+  var DEPARTMENTS = [
+    { id: 'dept-sales', name: 'Sales', live: true },
+    { id: 'dept-marketing', name: 'Marketing', live: true },
+    { id: 'dept-service', name: 'Customer&nbsp;Service', live: true },
+    { id: 'dept-fieldservice', name: 'Field&nbsp;Service', live: true },
+    { id: 'dept-finance', name: 'Finance', live: true },
+    { id: 'dept-supplychain', name: 'Supply&nbsp;Chain&nbsp;&amp;&nbsp;Operations', live: true },
+    { id: 'dept-projects', name: 'Projects', live: true },
+    { id: 'dept-legal', name: 'Legal', live: true },
+    { id: 'dept-hr', name: 'HR', live: false },
+    { id: 'dept-it', name: 'IT', live: false },
+    { id: 'dept-security', name: 'Security', live: false }
+  ];
+
   function css() {
     return '.gh .gdd{position:relative;display:inline-flex;align-items:center}' +
       '.gh .gdd>summary{list-style:none;cursor:pointer;font-size:15px;color:#616161;font-weight:600;padding-block:19px 16px;padding-inline:12px;white-space:nowrap}' +
@@ -308,14 +322,14 @@
       '@media (max-width:760px){.gh .gmenu .gdd{display:block}.gh .gmenu .gdd>summary{padding-block:10px;border-block-end:1px solid #e5e7eb}.gh .gmenu .gdd .gddp{position:static;border:0;box-shadow:none;padding:0 0 0 12px;min-inline-size:0}}';
   }
 
-  function linkHtml(ind, currentIsHub) {
-    var href = currentIsHub ? ('#' + ind.id) : (HUB + '#' + ind.id);
-    var tag = ind.live ? '<span class="live">LIVE</span>' : '<span class="soon">Coming soon</span>';
-    return '<a href="' + href + '">' + ind.name + tag + '</a>';
+  function linkHtml(item, currentIsHub) {
+    var href = currentIsHub ? ('#' + item.id) : (HUB + '#' + item.id);
+    var tag = item.live ? '<span class="live">LIVE</span>' : '<span class="soon">Coming soon</span>';
+    return '<a href="' + href + '">' + item.name + tag + '</a>';
   }
 
-  function buildPanel(currentIsHub) {
-    return '<div class="gddp" role="menu">' + INDUSTRIES.map(function (i) { return linkHtml(i, currentIsHub); }).join('') + '</div>';
+  function buildPanel(list, currentIsHub) {
+    return '<div class="gddp" role="menu">' + list.map(function (i) { return linkHtml(i, currentIsHub); }).join('') + '</div>';
   }
 
   function wireCloseBehavior(details) {
@@ -327,9 +341,16 @@
     });
   }
 
+  function buildMenu(label, list, currentIsHub) {
+    var d = document.createElement('details');
+    d.className = 'gdd';
+    d.innerHTML = '<summary>' + label + '</summary>' + buildPanel(list, currentIsHub);
+    return d;
+  }
+
   function init() {
     var lb = document.querySelector('.gh .lb');
-    if (!lb) return; // Industries menu only ships on The Hub and storyboard pages.
+    if (!lb) return; // Industries/Departments menus only ship on The Hub and storyboard pages.
     var currentIsHub = !!document.querySelector('.filters [data-f="ind"]');
 
     var style = document.createElement('style');
@@ -339,20 +360,21 @@
     var gnav = document.querySelector('.gh .gnav');
     var hubLinkDesktop = gnav ? gnav.querySelector('a[href="' + HUB + '"]') : null;
     if (gnav && hubLinkDesktop) {
-      var desktopMenu = document.createElement('details');
-      desktopMenu.className = 'gdd';
-      desktopMenu.innerHTML = '<summary>Industries</summary>' + buildPanel(currentIsHub);
-      hubLinkDesktop.insertAdjacentElement('afterend', desktopMenu);
-      wireCloseBehavior(desktopMenu);
+      var industriesDesktop = buildMenu('Industries', INDUSTRIES, currentIsHub);
+      hubLinkDesktop.insertAdjacentElement('afterend', industriesDesktop);
+      wireCloseBehavior(industriesDesktop);
+      var departmentsDesktop = buildMenu('Departments', DEPARTMENTS, currentIsHub);
+      industriesDesktop.insertAdjacentElement('afterend', departmentsDesktop);
+      wireCloseBehavior(departmentsDesktop);
     }
 
     var gmenuNav = document.querySelector('.gh .gmenu nav');
     var hubLinkMobile = gmenuNav ? gmenuNav.querySelector('a[href="' + HUB + '"]') : null;
     if (gmenuNav && hubLinkMobile) {
-      var mobileMenu = document.createElement('details');
-      mobileMenu.className = 'gdd';
-      mobileMenu.innerHTML = '<summary>Industries</summary>' + buildPanel(currentIsHub);
-      hubLinkMobile.insertAdjacentElement('afterend', mobileMenu);
+      var industriesMobile = buildMenu('Industries', INDUSTRIES, currentIsHub);
+      hubLinkMobile.insertAdjacentElement('afterend', industriesMobile);
+      var departmentsMobile = buildMenu('Departments', DEPARTMENTS, currentIsHub);
+      industriesMobile.insertAdjacentElement('afterend', departmentsMobile);
     }
   }
 
