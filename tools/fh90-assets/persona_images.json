@@ -1,0 +1,112 @@
+{
+ "a1": {
+  "persona": "Hannah Brooks",
+  "card_image": "Contoso_AEC_1_Client_Change_Governance_Card.jpg",
+  "persona_image": "Contoso_AEC_1_Client_Change_Governance_Persona.png"
+ },
+ "e1": {
+  "persona": "Arjun Mehta",
+  "card_image": "Contoso_AEC_2_RFIs_and_Submittals_Card.jpg",
+  "persona_image": "Contoso_AEC_2_RFIs_and_Submittals_Persona.png"
+ },
+ "c1": {
+  "persona": "Nadia Petrova",
+  "card_image": "Contoso_AEC_3_Progress_to_Cash_Card.jpg",
+  "persona_image": "Contoso_AEC_3_Progress_to_Cash_Persona.png"
+ },
+ "m1": {
+  "persona": "Luis Ortega",
+  "card_image": "Contoso_Manufacturing_1_Order_to_Cash_With_Promise_Dates_Card.jpg",
+  "persona_image": "Contoso_Manufacturing_1_Order_to_Cash_With_Promise_Dates_Persona.png"
+ },
+ "m2": {
+  "persona": "Rachel Kim",
+  "card_image": "Contoso_Manufacturing_2_Order_to_Delivery_Exceptions_Card.jpg",
+  "persona_image": "Contoso_Manufacturing_2_Order_to_Delivery_Exceptions_Persona.png"
+ },
+ "m3": {
+  "persona": "Marcus Bell",
+  "card_image": "Contoso_Manufacturing_3_Predictive_Maintenance_Card.jpg",
+  "persona_image": "Contoso_Manufacturing_3_Predictive_Maintenance_Persona.png"
+ },
+ "m4": {
+  "persona": "Priya Raman",
+  "card_image": "Contoso_Manufacturing_4_Quality_to_Supplier_Corrective_Action_Card.jpg",
+  "persona_image": "Contoso_Manufacturing_4_Quality_to_Supplier_Corrective_Action_Persona.png"
+ },
+ "m5": {
+  "persona": "Morgan Reed",
+  "card_image": "Contoso_Manufacturing_5_Installed_Equipment_Service_Card.jpg",
+  "persona_image": "Contoso_Manufacturing_5_Installed_Equipment_Service_Persona.png"
+ },
+ "r1": {
+  "persona": "Maya Thompson",
+  "card_image": "Contoso_Retail_Consumer_Goods_1_Stockout_to_Shelf_Card.jpg",
+  "persona_image": "Contoso_Retail_Consumer_Goods_1_Stockout_to_Shelf_Persona.png"
+ },
+ "r2": {
+  "persona": "Kofi Mensah",
+  "card_image": "Contoso_Retail_Consumer_Goods_2_Deductions_to_Cash_Card.jpg",
+  "persona_image": "Contoso_Retail_Consumer_Goods_2_Deductions_to_Cash_Persona.png"
+ },
+ "r3": {
+  "persona": "Jasmine Brooks",
+  "card_image": "Contoso_Retail_Consumer_Goods_3_Order_Issue_to_Resolution_Card.jpg",
+  "persona_image": "Contoso_Retail_Consumer_Goods_3_Order_Issue_to_Resolution_Persona.png"
+ },
+ "h1": {
+  "persona": "Angela Ruiz",
+  "card_image": "Contoso_Health_Life_Sciences_1_Medical_Supply_Recall_Card.jpg",
+  "persona_image": "Contoso_Health_Life_Sciences_1_Medical_Supply_Recall_Persona.png"
+ },
+ "h2": {
+  "persona": "Lauren Mitchell",
+  "card_image": "Contoso_Health_Life_Sciences_2_Referral_to_Appointment_Card.jpg",
+  "persona_image": "Contoso_Health_Life_Sciences_2_Referral_to_Appointment_Persona.png"
+ },
+ "h3": {
+  "persona": "Michael Grant",
+  "card_image": "Contoso_Health_Life_Sciences_3_Clinical_Trial_Billing_Card.jpg",
+  "persona_image": "Contoso_Health_Life_Sciences_3_Clinical_Trial_Billing_Persona.png"
+ },
+ "f1": {
+  "persona": "James Whitfield",
+  "card_image": "Contoso_Financial_Services_1_Commercial_Lending_Card.jpg",
+  "persona_image": "Contoso_Financial_Services_1_Commercial_Lending_Persona.png"
+ },
+ "f2": {
+  "persona": "Natalie Cruz",
+  "card_image": "Contoso_Financial_Services_2_Insurance_Claims_Card.jpg",
+  "persona_image": "Contoso_Financial_Services_2_Insurance_Claims_Persona.png"
+ },
+ "f3": {
+  "persona": "Elena Vargas",
+  "card_image": "Contoso_Financial_Services_3_Client_Onboarding_Card.jpg",
+  "persona_image": "Contoso_Financial_Services_3_Client_Onboarding_Persona.png"
+ },
+ "t1": {
+  "persona": "Rhea Banerjee",
+  "card_image": "Contoso_Telecommunications_Media_1_Order_Fallout_to_Activation_Card.jpg",
+  "persona_image": "Contoso_Telecommunications_Media_1_Order_Fallout_to_Activation_Persona.png"
+ },
+ "t2": {
+  "persona": "Tobias Lund",
+  "card_image": "Contoso_Telecommunications_Media_2_Bill_Shock_to_Resolution_Card.jpg",
+  "persona_image": "Contoso_Telecommunications_Media_2_Bill_Shock_to_Resolution_Persona.png"
+ },
+ "t3": {
+  "persona": "Simone Achterberg",
+  "card_image": "Contoso_Telecommunications_Media_3_Outage_to_Proactive_Credit_Card.jpg",
+  "persona_image": "Contoso_Telecommunications_Media_3_Outage_to_Proactive_Credit_Persona.png"
+ },
+ "t4": {
+  "persona": "Hannah Kowalski",
+  "card_image": "Contoso_Telecommunications_Media_4_Business_Quote_to_Order_Card.jpg",
+  "persona_image": "Contoso_Telecommunications_Media_4_Business_Quote_to_Order_Persona.png"
+ },
+ "t5": {
+  "persona": "Zoe Calloway",
+  "card_image": "Contoso_Telecommunications_Media_5_Failed_Payment_to_Kept_Subscriber_Card.jpg",
+  "persona_image": "Contoso_Telecommunications_Media_5_Failed_Payment_to_Kept_Subscriber_Persona.png"
+ }
+}
