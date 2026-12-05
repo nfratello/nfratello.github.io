@@ -1,0 +1,56 @@
+1
+00:00:00,050 --> 00:00:05,868
+Contoso Manufacturing. Installed equipment service, with Copilot Cowork and Dynamics 365.
+
+2
+00:00:06,018 --> 00:00:10,068
+Five forty a.m. A compressor at Tailspin Foods starts to vibrate.
+
+3
+00:00:10,068 --> 00:00:15,614
+Connected Field Service turns the signal into a work order in Dynamics 365 Field Service.
+
+4
+00:00:15,764 --> 00:00:19,338
+Service operations manager Morgan Reed asks Cowork what it means.
+
+5
+00:00:19,338 --> 00:00:24,123
+Bearing wear, labor covered by the agreement, and one bearing kit in the Denver branch.
+
+6
+00:00:24,273 --> 00:00:29,120
+The Scheduling Operations Agent proposes a certified technician who picks up the part on the way.
+
+7
+00:00:29,120 --> 00:00:29,919
+Morgan approves.
+
+8
+00:00:30,069 --> 00:00:34,077
+At ten thirty, technician Sara Whitaker arrives with the part and the history.
+
+9
+00:00:34,077 --> 00:00:36,647
+The bearing is replaced, and the line never stops.
+
+10
+00:00:36,797 --> 00:00:40,880
+The invoice is built from the work order, and Cowork checks it against the agreement.
+
+11
+00:00:40,880 --> 00:00:42,178
+It is right the first time.
+
+12
+00:00:42,328 --> 00:00:47,444
+The next morning, the account manager sees Tailspin at the top of the renewal list, with the story of the save.
+
+13
+00:00:47,594 --> 00:00:50,221
+Fixed on the first visit, before the line stopped.
+
+14
+00:00:50,221 --> 00:00:54,740
+Dynamics runs the service, agents do the scheduling, and Cowork helps the team decide.
+
