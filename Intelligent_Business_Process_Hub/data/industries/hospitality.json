@@ -1,0 +1,146 @@
+{
+  "industry": "Hospitality",
+  "label": "Hospitality & Travel",
+  "accent": "#0e7490",
+  "hubAnchor": "hospitality",
+  "outcomesPath": "Outcomes/",
+  "hero": {
+    "eyebrow": "THE HUB \u00b7 INDUSTRY",
+    "h1": "Hospitality &amp; Travel",
+    "lede": "How hotels, airlines and cruise lines run guest recovery, group sales and procure-to-pay with Copilot, agents and Dynamics&nbsp;365, and the peers already doing it.",
+    "photo": "Outcomes/Hospitality_1_Disruption_Recovery_Card.jpg"
+  },
+  "together": {
+    "eyebrow": "COPILOT + DYNAMICS 365",
+    "h2": "Better together, for hotels and travel",
+    "lede": "People direct the work in Copilot, agents handle the volume, and Dynamics&nbsp;365 keeps every booking, case and invoice in one system of record.",
+    "layers": [
+      { "label": "Copilot", "pi": "pi-copilot", "color": "#0e7490", "body": "Where duty managers, sales and finance direct the work. With Cowork, Copilot plans and carries out the multi-step work: briefings, plans, approvals." },
+      { "label": "Agents", "pi": "pi-agent365", "color": "#6d28d9", "body": "Rebook guests, answer RFPs and match invoices around the clock, and hand people only the exceptions." },
+      { "label": "Dynamics&nbsp;365", "pi": "pi-d365", "color": "#002050", "body": "Guests, bookings, groups, cases, orders and invoices in Contact&nbsp;Center, Customer&nbsp;Service, Sales, Supply&nbsp;Chain&nbsp;Management and Finance." }
+    ]
+  },
+  "film": {
+    "eyebrow": "THE 90-SECOND STORY",
+    "h2": "When the night goes wrong",
+    "lede": "A winter storm closes the airport and 212 guests need a room tonight. Watch one hotel group run the whole night as one: Copilot drafts the plan, an agent reaches every guest, and the front desk takes only the nine who need a person.",
+    "facts": [
+      "<b>1:36</b> with captions, sound optional",
+      "<b>3 layers</b> Copilot, agents and Dynamics&nbsp;365",
+      "<b>Share it</b> aka.ms/BusinessProcessHub/Hospitality"
+    ],
+    "disclaimer": "Illustrative scenario. Contoso Hospitality is a fictional company. Mockups are illustrative.",
+    "video": "Hospitality_Industry_Film_v1.1.mp4",
+    "poster": "Hospitality_Industry_Film_poster.jpg",
+    "vtt": "Hospitality_Industry_Film_v1.1.vtt",
+    "duration": "1:36"
+  },
+  "outcomes": {
+    "eyebrow": "OUTCOMES",
+    "h2": "Three outcomes, end to end",
+    "lede": "Each opens a storyboard with the persona, the day in the life and a one-minute video.",
+    "cards": [
+      {
+        "anchor": "s1",
+        "process": "Disruption recovery",
+        "cardPhoto": "Outcomes/Hospitality_1_Disruption_Recovery_Card.jpg",
+        "persona": "Outcomes/Hospitality_1_Disruption_Recovery_Persona.png",
+        "h3": "Disruption recovery: one storm, one night",
+        "cardHeadline": "212 stranded guests rehoused in minutes, not hours",
+        "intro": "A storm strands 212 arriving guests. Recovered in minutes, not hours.",
+        "personaName": "Amara Okafor",
+        "personaRole": "Duty Manager, Contoso Airport Hotel",
+        "kpis": [
+          { "b": "Minutes", "span": "to a recovery plan, not hours" },
+          { "b": "203 of 212", "span": "guests served by the agent" }
+        ]
+      },
+      {
+        "anchor": "s2",
+        "process": "Group and events sales",
+        "cardPhoto": "Outcomes/Hospitality_2_Group_and_Events_Sales_Card.jpg",
+        "persona": "Outcomes/Hospitality_2_Group_and_Events_Sales_Persona.png",
+        "h3": "Group and events sales: from RFP to the master bill",
+        "cardHeadline": "RFP to proposal in one morning, a clean master bill",
+        "intro": "From RFP to proposal to a clean master bill, without weeks of back and forth.",
+        "personaName": "Kevin Tran",
+        "personaRole": "Group Sales Manager, Contoso Downtown",
+        "kpis": [
+          { "b": "Same day", "span": "RFP response" },
+          { "b": "Minutes", "span": "to a proposal draft" }
+        ]
+      },
+      {
+        "anchor": "s3",
+        "process": "Procure to pay and prime cost",
+        "cardPhoto": "Outcomes/Hospitality_3_Procure_to_Pay_Card.jpg",
+        "persona": "Outcomes/Hospitality_3_Procure_to_Pay_Persona.png",
+        "h3": "Procure-to-pay and prime cost: from the dock to the GM's Monday",
+        "cardHeadline": "Short shipments caught at the dock, prime cost ready Monday",
+        "intro": "From the receiving dock to a Monday food and labor cost view for the GM.",
+        "personaName": "Sofia Bianchi",
+        "personaRole": "Director of Food and Beverage, Contoso Downtown",
+        "kpis": [
+          { "b": "136 of 142", "span": "invoices matched by the agent" },
+          { "b": "Same morning", "span": "supplier issues resolved" }
+        ]
+      }
+    ]
+  },
+  "stories": {
+    "eyebrow": "CUSTOMER STORIES",
+    "h2": "Your peers, already doing it",
+    "lede": "Public Microsoft customer stories. Logos and figures exactly as published on each story page.",
+    "seeMoreUrl": "https://www.microsoft.com/en/customers",
+    "cards": [
+      {
+        "company": "Air India",
+        "logo": "assets/logos/air-india.png",
+        "stat": "97%",
+        "who": "AIR INDIA \u00b7 TRAVEL",
+        "h4": "success rate across 13M+ customer conversations",
+        "body": "The airline's AI assistant handles about 40,000 queries a day, so human agents focus on the hard cases.",
+        "products": ["Azure OpenAI"],
+        "url": "https://www.microsoft.com/en/customers/story/19768-air-india-azure-open-ai-service"
+      },
+      {
+        "company": "SN\u00d6 Hotels",
+        "logo": "assets/logos/sno-hotels.png",
+        "stat": "30%+",
+        "who": "SN\u00d6 HOTELS \u00b7 SPAIN",
+        "h4": "faster check-in, 10% more upsell revenue",
+        "body": "A Copilot&nbsp;Studio agent connected to Dynamics&nbsp;365 Business&nbsp;Central lets guests check in remotely and suggests ski passes and spa services.",
+        "products": ["Copilot&nbsp;Studio", "Dynamics&nbsp;365 Business&nbsp;Central"],
+        "url": "https://www.microsoft.com/en/customers/story/25861-sno-hotels-dynamics-365-business-central/"
+      },
+      {
+        "company": "Whitbread (Premier Inn)",
+        "logo": null,
+        "stat": "24 min",
+        "who": "WHITBREAD \u00b7 PREMIER INN",
+        "h4": "saved per colleague, per day",
+        "body": "A Microsoft&nbsp;365 Copilot pilot with 270 support-centre colleagues, now extending to 1,650 people and hotel managers.",
+        "products": ["Microsoft&nbsp;365 Copilot"],
+        "url": "https://ukstories.microsoft.com/features/premier-inn-owner-whitbread-gives-microsoft-ai-a-hospitable-welcome/"
+      }
+    ]
+  },
+  "why": {
+    "eyebrow": "WHY MICROSOFT FOR TRAVEL",
+    "h2": "Three moves leading travel companies are making",
+    "lede": "People first, agents on the busywork, one secure platform underneath.",
+    "moves": [
+      { "title": "Copilot for every agent and manager", "body": "Faster answers for reservations, front desk and operations teams.", "linkText": "Explore Microsoft&nbsp;365 Copilot", "url": "https://www.microsoft.com/en-us/microsoft-365/copilot" },
+      { "title": "Agents in the reservations center", "body": "Self-service and quality agents on top of the contact center you already run.", "linkText": "Explore Dynamics&nbsp;365", "url": "https://www.microsoft.com/en-us/dynamics-365" },
+      { "title": "Guest data you can trust", "body": "Know which agents can reach guest and payment data, and control it.", "linkText": "Explore Microsoft Security", "url": "https://www.microsoft.com/en-us/security" }
+    ],
+    "picCaption": "A day at Contoso Hospitality",
+    "picLink": "Outcomes/"
+  },
+  "brief": {
+    "eyebrow": "GET THE BRIEF",
+    "h3": "The Microsoft Brief, Hospitality &amp; Travel edition",
+    "body": "Every Monday: the Microsoft news that matters for travel, in five minutes, with a peer story and one move to make this week.",
+    "subscribersFile": "../../../microsoft-brief/assets/data/subscribers.json"
+  }
+}

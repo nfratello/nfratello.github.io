@@ -1,0 +1,27 @@
+{
+  "updated": "2026-12-06",
+  "logos": [
+    {
+      "company": "Air India",
+      "sourcePage": "https://www.microsoft.com/en/customers/story/19768-air-india-azure-open-ai-service",
+      "fileUrl": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/19768_Air%20India%20Logo?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=250&hei=125&qlt=100&fit=crop",
+      "localFile": "air-india.png",
+      "dateDownloaded": "2026-12-06"
+    },
+    {
+      "company": "SN\u00d6 Hotels",
+      "sourcePage": "https://www.microsoft.com/en/customers/story/25861-sno-hotels-dynamics-365-business-central/",
+      "fileUrl": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/25861_SNO%20Hotels%20Logo?resMode=sharp2&op_usm=1.5,0.65,15,0&qlt=85",
+      "localFile": "sno-hotels.png",
+      "dateDownloaded": "2026-12-06"
+    },
+    {
+      "company": "Whitbread (Premier Inn)",
+      "sourcePage": "https://ukstories.microsoft.com/features/premier-inn-owner-whitbread-gives-microsoft-ai-a-hospitable-welcome/",
+      "fileUrl": null,
+      "localFile": null,
+      "dateDownloaded": null,
+      "note": "No logo image found on the source story page (photos only). Shown as text in the logo slot per the FH95 fallback rule. Needs Nick: please supply or approve an official Whitbread/Premier Inn logo file if one should replace the text treatment."
+    }
+  ]
+}
