@@ -1,7 +1,7 @@
 {
   "library": "Frontier icon library",
-  "version": "1.3",
-  "updated": "2026-11-22",
+  "version": "1.5",
+  "updated": "2026-12-06",
   "rule": "Only these icons. Name beside every icon. Never change or redraw. No icon: use the name as text.",
   "icons": [
     {
@@ -116,33 +116,47 @@
     },
     {
       "product": "Power Platform",
-      "file": null,
-      "svg": null,
+      "file": "icons/PowerPlatform_scalable.png",
+      "svg": "icons/PowerPlatform_scalable.svg",
       "source": "https://learn.microsoft.com/en-us/power-platform/guidance/icons",
+      "fileUrl": "https://download.microsoft.com/download/498606aa-6d27-4f13-aa5c-1401078c153b/Power-Platform-icons-scalable.zip",
       "pack": "Power Platform icons, Microsoft Learn (December 2025 update)",
-      "terms": "Architecture diagrams, training materials and documentation. Name close to the icon. No crop, flip, rotate or distortion.",
-      "last_checked": "2026-11-20",
-      "status": "to download"
+      "terms": "Microsoft permits the use of these icons in architectural diagrams, training materials, or documentation. You may copy, distribute, and display the icons only for the permitted use unless granted explicit permission by Microsoft. Microsoft reserves all other rights.",
+      "last_checked": "2026-12-06",
+      "status": "in library"
     },
     {
       "product": "Power Apps",
-      "file": null,
-      "svg": null,
+      "file": "icons/PowerApps_scalable.png",
+      "svg": "icons/PowerApps_scalable.svg",
       "source": "https://learn.microsoft.com/en-us/power-platform/guidance/icons",
+      "fileUrl": "https://download.microsoft.com/download/498606aa-6d27-4f13-aa5c-1401078c153b/Power-Platform-icons-scalable.zip",
       "pack": "Power Platform icons, Microsoft Learn (December 2025 update)",
-      "terms": "Architecture diagrams, training materials and documentation. Name close to the icon. No crop, flip, rotate or distortion.",
-      "last_checked": "2026-11-20",
-      "status": "to download"
+      "terms": "Microsoft permits the use of these icons in architectural diagrams, training materials, or documentation. You may copy, distribute, and display the icons only for the permitted use unless granted explicit permission by Microsoft. Microsoft reserves all other rights.",
+      "last_checked": "2026-12-06",
+      "status": "in library"
     },
     {
       "product": "Power Automate",
-      "file": null,
-      "svg": null,
+      "file": "icons/PowerAutomate_scalable.png",
+      "svg": "icons/PowerAutomate_scalable.svg",
       "source": "https://learn.microsoft.com/en-us/power-platform/guidance/icons",
+      "fileUrl": "https://download.microsoft.com/download/498606aa-6d27-4f13-aa5c-1401078c153b/Power-Platform-icons-scalable.zip",
       "pack": "Power Platform icons, Microsoft Learn (December 2025 update)",
-      "terms": "Architecture diagrams, training materials and documentation. Name close to the icon. No crop, flip, rotate or distortion.",
-      "last_checked": "2026-11-20",
-      "status": "to download"
+      "terms": "Microsoft permits the use of these icons in architectural diagrams, training materials, or documentation. You may copy, distribute, and display the icons only for the permitted use unless granted explicit permission by Microsoft. Microsoft reserves all other rights.",
+      "last_checked": "2026-12-06",
+      "status": "in library"
+    },
+    {
+      "product": "Power Pages",
+      "file": "icons/PowerPages_scalable.png",
+      "svg": "icons/PowerPages_scalable.svg",
+      "source": "https://learn.microsoft.com/en-us/power-platform/guidance/icons",
+      "fileUrl": "https://download.microsoft.com/download/498606aa-6d27-4f13-aa5c-1401078c153b/Power-Platform-icons-scalable.zip",
+      "pack": "Power Platform icons, Microsoft Learn (December 2025 update)",
+      "terms": "Microsoft permits the use of these icons in architectural diagrams, training materials, or documentation. You may copy, distribute, and display the icons only for the permitted use unless granted explicit permission by Microsoft. Microsoft reserves all other rights.",
+      "last_checked": "2026-12-06",
+      "status": "in library"
     },
     {
       "product": "Power BI",
@@ -151,18 +165,41 @@
       "source": "https://learn.microsoft.com/en-us/power-platform/guidance/icons",
       "pack": "Power Platform icons, Microsoft Learn (December 2025 update)",
       "terms": "Architecture diagrams, training materials and documentation. Name close to the icon. No crop, flip, rotate or distortion.",
-      "last_checked": "2026-11-20",
-      "status": "to download"
+      "last_checked": "2026-12-06",
+      "status": "not in current official pack; FH98 checked the live Power Platform icons download (Dec 2025 update, re-verified 2026-12-06) and it does not include a standalone Power BI icon. No window on any Hub page currently shows a Power BI title bar. Needs Nick: confirm whether Power BI should use the Fluent-icon text-only fallback or a different official source."
     },
     {
       "product": "Dataverse",
-      "file": null,
-      "svg": null,
+      "file": "icons/Dataverse_scalable.png",
+      "svg": "icons/Dataverse_scalable.svg",
       "source": "https://learn.microsoft.com/en-us/power-platform/guidance/icons",
+      "fileUrl": "https://download.microsoft.com/download/498606aa-6d27-4f13-aa5c-1401078c153b/Power-Platform-icons-scalable.zip",
       "pack": "Power Platform icons, Microsoft Learn (December 2025 update)",
-      "terms": "Architecture diagrams, training materials and documentation. Name close to the icon. No crop, flip, rotate or distortion.",
-      "last_checked": "2026-11-20",
-      "status": "to download"
+      "terms": "Microsoft permits the use of these icons in architectural diagrams, training materials, or documentation. You may copy, distribute, and display the icons only for the permitted use unless granted explicit permission by Microsoft. Microsoft reserves all other rights.",
+      "last_checked": "2026-12-06",
+      "status": "in library"
+    },
+    {
+      "product": "Dynamics 365 Commerce",
+      "file": "icons/Commerce_scalable.png",
+      "svg": "icons/Commerce_scalable.svg",
+      "source": "https://learn.microsoft.com/en-us/dynamics365/get-started/icons",
+      "fileUrl": "https://download.microsoft.com/download/498606aa-6d27-4f13-aa5c-1401078c153b/Dynamics-365-icons-scalable.zip",
+      "pack": "Dynamics 365 icons, Microsoft Learn (February 2026 pack)",
+      "terms": "Architecture diagrams, training materials and documentation. Name beside the icon. No crop, flip, rotate or distortion. Never to represent our own product.",
+      "last_checked": "2026-12-06",
+      "status": "in library"
+    },
+    {
+      "product": "Dynamics 365 Customer Insights",
+      "file": "icons/CustomerInsights_scalable.png",
+      "svg": "icons/CustomerInsights_scalable.svg",
+      "source": "https://learn.microsoft.com/en-us/dynamics365/get-started/icons",
+      "fileUrl": "https://download.microsoft.com/download/498606aa-6d27-4f13-aa5c-1401078c153b/Dynamics-365-icons-scalable.zip",
+      "pack": "Dynamics 365 icons, Microsoft Learn (February 2026 pack)",
+      "terms": "Architecture diagrams, training materials and documentation. Name beside the icon. No crop, flip, rotate or distortion. Never to represent our own product.",
+      "last_checked": "2026-12-06",
+      "status": "in library"
     },
     {
       "product": "Microsoft Copilot",
@@ -295,16 +332,6 @@
       "status": "in library"
     },
     {
-      "product": "Industry icon: AEC (Architecture, Engineering & Construction)",
-      "file": "icons/Industry-AEC-Wrench.svg",
-      "svg": "icons/Industry-AEC-Wrench.svg",
-      "source": "https://github.com/microsoft/fluentui-system-icons/blob/main/assets/Wrench/SVG/ic_fluent_wrench_24_regular.svg",
-      "pack": "Fluent System Icons, Regular, 24px (MIT licence)",
-      "terms": "MIT licence. Not recolored or redrawn; tinted via CSS currentColor only. No dedicated Building/construction icon was unclaimed in the library (building_bank, building_factory and building_government are already assigned to Financial Services, Manufacturing and State, Local & Edu); Wrench was chosen as the closest construction/tools-adjacent substitute per the prompt's own fallback instruction.",
-      "last_checked": "2026-12-04",
-      "status": "in library"
-    },
-    {
       "product": "Industry icon: Federal (Brief only)",
       "file": "icons/Industry-Federal-Flag.svg",
       "svg": "icons/Industry-Federal-Flag.svg",
@@ -331,6 +358,16 @@
       "source": "https://github.com/microsoft/fluentui-system-icons/blob/main/assets/Globe/SVG/ic_fluent_globe_24_regular.svg",
       "pack": "Fluent System Icons, Regular, 24px (MIT licence)",
       "terms": "MIT licence. Not recolored or redrawn; tinted via CSS currentColor only.",
+      "last_checked": "2026-11-22",
+      "status": "in library"
+    },
+    {
+      "product": "UI icon set (P37 icon-centralization): every other Fluent System Icon referenced anywhere on the site via data-fi, local-only",
+      "file": "industry-sprite.svg",
+      "svg": "industry-sprite.svg",
+      "source": "https://github.com/microsoft/fluentui-system-icons (Regular and Filled styles, 24px), one symbol per icon plus a matching standalone <name>_24_regular.svg / <name>_24_filled.svg file for each: arrow_right, book, calendar_add, calendar_ltr, cart, chat, chat_help, compass_northwest, copy, document, document_text, eye, gavel, globe_location, grid, handshake, hat_graduation, headphones, headset, lightbulb, link, location, mail, megaphone, money, my_location, news, people, people_community, people_team, person_heart, person_support, server, settings, share, shield_checkmark, shield_lock, shopping_bag, sparkle, target, trophy, wrench (plus filled variants of airplane, briefcase, building_bank, building_factory, building_government, cart, database, flag, flash, heart_pulse, shield, sparkle, tv used by the Brief edition picker selected state)",
+      "pack": "Fluent System Icons, Regular and Filled, 24px (MIT licence)",
+      "terms": "MIT licence. Not recolored or redrawn; tinted via CSS currentColor only. Published in both repos icons/ folders; every page that previously fetched these from the jsDelivr CDN at runtime now reads them locally (no external icon requests).",
       "last_checked": "2026-11-22",
       "status": "in library"
     }

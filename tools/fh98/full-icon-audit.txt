@@ -1,0 +1,250 @@
+page | window title | icon | status
+-----|--------------|------|-------
+AEC | Cowork | CopilotCowork.png | ok
+AEC | Cowork | CopilotCowork.png | ok
+AEC | Cowork | CopilotCowork.png | ok
+AEC | Cowork | CopilotCowork.png | ok
+AEC | Cowork | CopilotCowork.png | ok
+AEC | Cowork | CopilotCowork.png | ok
+AEC | Cowork | CopilotCowork.png | ok
+AEC | Cowork | CopilotCowork.png | ok
+AEC | Dynamics 365 Finance | Finance_scalable.png | ok
+AEC | Dynamics 365 Project Operations | ProjectOperations_scalable.png | ok
+AEC | Dynamics 365 Project Operations | ProjectOperations_scalable.png | ok
+AEC | Dynamics 365 Project Operations | ProjectOperations_scalable.png | ok
+AEC | Dynamics 365 Project Operations | ProjectOperations_scalable.png | ok
+AEC | Dynamics 365 Project Operations | ProjectOperations_scalable.png | ok
+AEC | Dynamics 365 Project Operations | ProjectOperations_scalable.png | ok
+Education | Dynamics 365 Contact Center | ContactCenter_scalable.png | ok
+Education | Dynamics 365 Customer Service | CustomerService_scalable.png | ok
+Education | Dynamics 365 Customer Service | CustomerService_scalable.png | ok
+Education | Dynamics 365 Customer Service | CustomerService_scalable.png | ok
+Education | Dynamics 365 Field Service | FieldService_scalable.png | ok
+Education | Dynamics 365 Field Service mobile | FieldService_scalable.png | ok
+Education | Dynamics 365 Finance | Finance_scalable.png | ok
+Education | Dynamics 365 Finance | Finance_scalable.png | ok
+Education | Dynamics 365 Finance | Finance_scalable.png | ok
+Energy | Dynamics 365 Contact Center | ContactCenter_scalable.png | ok
+Energy | Dynamics 365 Contact Center | ContactCenter_scalable.png | ok
+Energy | Dynamics 365 Field Service | FieldService_scalable.png | ok
+Energy | Dynamics 365 Field Service | FieldService_scalable.png | ok
+Energy | Dynamics 365 Field Service mobile | FieldService_scalable.png | ok
+Energy | Dynamics 365 Finance | Finance_scalable.png | ok
+Energy | Dynamics 365 Supply Chain Management | SupplyChainManagement_scalable.png | ok
+Energy | Dynamics 365 Supply Chain Management | SupplyChainManagement_scalable.png | ok
+Energy | Dynamics 365 Supply Chain Management | SupplyChainManagement_scalable.png | ok
+Energy | Dynamics 365 Supply Chain Management | SupplyChainManagement_scalable.png | ok
+Energy | Warehouse Management mobile app | none | Needs Nick
+FinancialServices | Cowork | CopilotCowork.png | ok
+FinancialServices | Cowork | CopilotCowork.png | ok
+FinancialServices | Cowork | CopilotCowork.png | ok
+FinancialServices | Cowork | CopilotCowork.png | ok
+FinancialServices | Cowork | CopilotCowork.png | ok
+FinancialServices | Cowork | CopilotCowork.png | ok
+FinancialServices | Dynamics 365 Contact Center | ContactCenter_scalable.png | ok
+FinancialServices | Dynamics 365 Customer Service | CustomerService_scalable.png | ok
+FinancialServices | Dynamics 365 Customer Service | CustomerService_scalable.png | ok
+FinancialServices | Dynamics 365 Customer Service | CustomerService_scalable.png | ok
+FinancialServices | Dynamics 365 Customer Service | CustomerService_scalable.png | ok
+FinancialServices | Dynamics 365 Finance | Finance_scalable.png | ok
+FinancialServices | Dynamics 365 Sales | Sales_scalable.png | ok
+FinancialServices | Dynamics 365 Sales | Sales_scalable.png | ok
+FinancialServices | Dynamics 365 Sales | Sales_scalable.png | ok
+Government | Dynamics 365 Customer Service | CustomerService_scalable.png | ok
+Government | Dynamics 365 Field Service | FieldService_scalable.png | ok
+Government | Dynamics 365 Field Service mobile | FieldService_scalable.png | ok
+Government | Dynamics 365 Finance | Finance_scalable.png | ok
+Government | Dynamics 365 Finance | Finance_scalable.png | ok
+Government | Dynamics 365 Finance | Finance_scalable.png | ok
+Government | Dynamics 365 Supply Chain Management | SupplyChainManagement_scalable.png | ok
+Government | Dynamics 365 Supply Chain Management | SupplyChainManagement_scalable.png | ok
+Government | Dynamics 365 Supply Chain Management | SupplyChainManagement_scalable.png | ok
+Government | Dynamics 365 Supply Chain Management | SupplyChainManagement_scalable.png | ok
+Health | Cowork | CopilotCowork.png | ok
+Health | Cowork | CopilotCowork.png | ok
+Health | Cowork | CopilotCowork.png | ok
+Health | Cowork | CopilotCowork.png | ok
+Health | Cowork | CopilotCowork.png | ok
+Health | Cowork | CopilotCowork.png | ok
+Health | Cowork | CopilotCowork.png | ok
+Health | Dynamics 365 Contact Center | ContactCenter_scalable.png | ok
+Health | Dynamics 365 Contact Center | ContactCenter_scalable.png | ok
+Health | Dynamics 365 Customer Service | CustomerService_scalable.png | ok
+Health | Dynamics 365 Finance | Finance_scalable.png | ok
+Health | Dynamics 365 Project Operations | ProjectOperations_scalable.png | ok
+Health | Dynamics 365 Supply Chain Management | SupplyChainManagement_scalable.png | ok
+Health | Dynamics 365 Supply Chain Management | SupplyChainManagement_scalable.png | ok
+Health | Dynamics 365 Supply Chain Management | SupplyChainManagement_scalable.png | ok
+HighTech | Dynamics 365 Customer Service | CustomerService_scalable.png | ok
+HighTech | Dynamics 365 Customer Service | CustomerService_scalable.png | ok
+HighTech | Dynamics 365 Finance | Finance_scalable.png | ok
+HighTech | Dynamics 365 Finance | Finance_scalable.png | ok
+HighTech | Dynamics 365 Sales | Sales_scalable.png | ok
+HighTech | Dynamics 365 Sales | Sales_scalable.png | ok
+HighTech | Dynamics 365 Sales | Sales_scalable.png | ok
+HighTech | Dynamics 365 Supply Chain Management | SupplyChainManagement_scalable.png | ok
+HighTech | Dynamics 365 Supply Chain Management | SupplyChainManagement_scalable.png | ok
+Hospitality/Outcomes | Cowork | CopilotCowork.png | ok
+Hospitality/Outcomes | Cowork | CopilotCowork.png | ok
+Hospitality/Outcomes | Cowork | CopilotCowork.png | ok
+Hospitality/Outcomes | Cowork | CopilotCowork.png | ok
+Hospitality/Outcomes | Cowork | CopilotCowork.png | ok
+Hospitality/Outcomes | Cowork | CopilotCowork.png | ok
+Hospitality/Outcomes | Cowork | CopilotCowork.png | ok
+Hospitality/Outcomes | Cowork | CopilotCowork.png | ok
+Hospitality/Outcomes | Cowork | CopilotCowork.png | ok
+Hospitality/Outcomes | Dynamics 365 Contact Center | ContactCenter_scalable.png | ok
+Hospitality/Outcomes | Dynamics 365 Customer Service | CustomerService_scalable.png | ok
+Hospitality/Outcomes | Dynamics 365 Finance | Finance_scalable.png | ok
+Hospitality/Outcomes | Dynamics 365 Finance | Finance_scalable.png | ok
+Hospitality/Outcomes | Dynamics 365 Sales | Sales_scalable.png | ok
+Hospitality/Outcomes | Dynamics 365 Sales | Sales_scalable.png | ok
+Hospitality/Outcomes | Dynamics 365 Supply Chain Management | SupplyChainManagement_scalable.png | ok
+HR | Dynamics 365 Human Resources | none | Needs Nick
+HR | Dynamics 365 Human Resources | none | Needs Nick
+HR | Dynamics 365 Human Resources | none | Needs Nick
+HR | Dynamics 365 Human Resources | none | Needs Nick
+HR | Dynamics 365 Human Resources | none | Needs Nick
+HR | Dynamics 365 Human Resources | none | Needs Nick
+HR | Dynamics 365 Human Resources | none | Needs Nick
+HR | Dynamics 365 Human Resources | none | Needs Nick
+HR | Microsoft Teams mobile | none | Needs Nick
+IT_and_Developers | Azure DevOps | none | Needs Nick
+IT_and_Developers | Azure SRE Agent | none | Needs Nick
+IT_and_Developers | Copilot Studio | CopilotStudio_scalable.png | ok
+IT_and_Developers | Copilot Studio | CopilotStudio_scalable.png | ok
+IT_and_Developers | GitHub | none | Needs Nick
+IT_and_Developers | GitHub Actions | none | Needs Nick
+IT_and_Developers | Microsoft 365 admin center | none | Needs Nick
+IT_and_Developers | Power Platform admin center | PowerPlatform_scalable.png | ok
+IT_and_Developers | Power Platform admin center | PowerPlatform_scalable.png | ok
+IT_and_Developers | Visual Studio with GitHub Copilot | none | Needs Nick
+Legal | Dynamics 365 Finance | Finance_scalable.png | ok
+Legal | Dynamics 365 Finance | Finance_scalable.png | ok
+Legal | Dynamics 365 Finance | Finance_scalable.png | ok
+Legal | Dynamics 365 Finance | Finance_scalable.png | ok
+Legal | Dynamics 365 Project Operations | ProjectOperations_scalable.png | ok
+Legal | Dynamics 365 Project Operations | ProjectOperations_scalable.png | ok
+Legal | Dynamics 365 Project Operations | ProjectOperations_scalable.png | ok
+Legal | Dynamics 365 Project Operations | ProjectOperations_scalable.png | ok
+Legal | Dynamics 365 Sales | Sales_scalable.png | ok
+Manufacturing | Cowork | CopilotCowork.png | ok
+Manufacturing | Cowork | CopilotCowork.png | ok
+Manufacturing | Cowork | CopilotCowork.png | ok
+Manufacturing | Cowork | CopilotCowork.png | ok
+Manufacturing | Cowork | CopilotCowork.png | ok
+Manufacturing | Cowork | CopilotCowork.png | ok
+Manufacturing | Cowork | CopilotCowork.png | ok
+Manufacturing | Cowork | CopilotCowork.png | ok
+Manufacturing | Cowork | CopilotCowork.png | ok
+Manufacturing | Cowork | CopilotCowork.png | ok
+Manufacturing | Cowork | CopilotCowork.png | ok
+Manufacturing | Cowork | CopilotCowork.png | ok
+Manufacturing | Cowork | CopilotCowork.png | ok
+Manufacturing | Dynamics 365 Customer Service | CustomerService_scalable.png | ok
+Manufacturing | Dynamics 365 Customer Service | CustomerService_scalable.png | ok
+Manufacturing | Dynamics 365 Field Service | FieldService_scalable.png | ok
+Manufacturing | Dynamics 365 Field Service | FieldService_scalable.png | ok
+Manufacturing | Dynamics 365 Field Service | FieldService_scalable.png | ok
+Manufacturing | Dynamics 365 Finance | Finance_scalable.png | ok
+Manufacturing | Dynamics 365 Finance | Finance_scalable.png | ok
+Manufacturing | Dynamics 365 Sales | Sales_scalable.png | ok
+Manufacturing | Dynamics 365 Supply Chain Management | SupplyChainManagement_scalable.png | ok
+Manufacturing | Dynamics 365 Supply Chain Management | SupplyChainManagement_scalable.png | ok
+Manufacturing | Dynamics 365 Supply Chain Management | SupplyChainManagement_scalable.png | ok
+Manufacturing | Dynamics 365 Supply Chain Management | SupplyChainManagement_scalable.png | ok
+Manufacturing | Dynamics 365 Supply Chain Management | SupplyChainManagement_scalable.png | ok
+Manufacturing | Dynamics 365 Supply Chain Management | SupplyChainManagement_scalable.png | ok
+Manufacturing | Dynamics 365 Supply Chain Management | SupplyChainManagement_scalable.png | ok
+Marketing | Dynamics 365 Customer Insights - Journeys | CustomerInsights_scalable.png | ok
+Marketing | Dynamics 365 Customer Insights - Journeys | CustomerInsights_scalable.png | ok
+Marketing | Dynamics 365 Customer Insights - Journeys | CustomerInsights_scalable.png | ok
+Marketing | Dynamics 365 Customer Insights - Journeys | CustomerInsights_scalable.png | ok
+Marketing | Dynamics 365 Customer Insights - Journeys | CustomerInsights_scalable.png | ok
+Marketing | Dynamics 365 Customer Insights - Journeys | CustomerInsights_scalable.png | ok
+Marketing | Dynamics 365 Sales | Sales_scalable.png | ok
+Marketing | Dynamics 365 Sales | Sales_scalable.png | ok
+Marketing | Dynamics 365 Sales | Sales_scalable.png | ok
+Marketing | Power Apps mobile | PowerApps_scalable.png | ok
+Mobility | Dynamics 365 Customer Service | CustomerService_scalable.png | ok
+Mobility | Dynamics 365 Customer Service | CustomerService_scalable.png | ok
+Mobility | Dynamics 365 Finance | Finance_scalable.png | ok
+Mobility | Dynamics 365 Finance | Finance_scalable.png | ok
+Mobility | Dynamics 365 Supply Chain Management | SupplyChainManagement_scalable.png | ok
+Mobility | Dynamics 365 Supply Chain Management | SupplyChainManagement_scalable.png | ok
+Mobility | Dynamics 365 Supply Chain Management | SupplyChainManagement_scalable.png | ok
+Mobility | Warehouse Management mobile app | none | Needs Nick
+Mobility | Warehouse Management mobile app | none | Needs Nick
+Office_of_the_CFO | Dynamics 365 Finance | Finance_scalable.png | ok
+Office_of_the_CFO | Dynamics 365 Finance | Finance_scalable.png | ok
+Office_of_the_CFO | Dynamics 365 Finance | Finance_scalable.png | ok
+Office_of_the_CFO | Dynamics 365 Finance | Finance_scalable.png | ok
+Office_of_the_CFO | Dynamics 365 Finance | Finance_scalable.png | ok
+Office_of_the_CFO | Dynamics 365 Finance | Finance_scalable.png | ok
+Office_of_the_CFO | Dynamics 365 Finance | Finance_scalable.png | ok
+Office_of_the_CFO | Dynamics 365 Finance | Finance_scalable.png | ok
+ProfessionalServices | Dynamics 365 Finance | Finance_scalable.png | ok
+ProfessionalServices | Dynamics 365 Finance | Finance_scalable.png | ok
+ProfessionalServices | Dynamics 365 Project Operations | ProjectOperations_scalable.png | ok
+ProfessionalServices | Dynamics 365 Project Operations | ProjectOperations_scalable.png | ok
+ProfessionalServices | Dynamics 365 Project Operations | ProjectOperations_scalable.png | ok
+ProfessionalServices | Dynamics 365 Project Operations | ProjectOperations_scalable.png | ok
+ProfessionalServices | Dynamics 365 Project Operations | ProjectOperations_scalable.png | ok
+ProfessionalServices | Dynamics 365 Project Operations | ProjectOperations_scalable.png | ok
+ProfessionalServices | Dynamics 365 Sales | Sales_scalable.png | ok
+Retail | Cowork | CopilotCowork.png | ok
+Retail | Cowork | CopilotCowork.png | ok
+Retail | Cowork | CopilotCowork.png | ok
+Retail | Cowork | CopilotCowork.png | ok
+Retail | Cowork | CopilotCowork.png | ok
+Retail | Cowork | CopilotCowork.png | ok
+Retail | Cowork | CopilotCowork.png | ok
+Retail | Cowork | CopilotCowork.png | ok
+Retail | Dynamics 365 Commerce | Commerce_scalable.png | ok
+Retail | Dynamics 365 Commerce | Commerce_scalable.png | ok
+Retail | Dynamics 365 Contact Center | ContactCenter_scalable.png | ok
+Retail | Dynamics 365 Customer Service | CustomerService_scalable.png | ok
+Retail | Dynamics 365 Finance | Finance_scalable.png | ok
+Retail | Dynamics 365 Finance | Finance_scalable.png | ok
+Retail | Dynamics 365 Supply Chain Management | SupplyChainManagement_scalable.png | ok
+Security | Dynamics 365 Finance | Finance_scalable.png | ok
+Security | Microsoft Agent 365 | Agent365_scalable.png | ok
+Security | Microsoft Agent 365 | Agent365_scalable.png | ok
+Security | Microsoft Copilot Studio | CopilotStudio_scalable.png | ok
+Security | Microsoft Entra ID Governance | none | Needs Nick
+Security | Microsoft Entra ID Governance | none | Needs Nick
+Security | Microsoft Entra ID Governance | none | Needs Nick
+Security | Microsoft Entra Privileged Identity Management | none | Needs Nick
+Security | Microsoft Purview | none | Needs Nick
+Security | Microsoft Sentinel | none | Needs Nick
+Security | Microsoft Teams | none | Needs Nick
+Telecom | Cowork | CopilotCowork.png | ok
+Telecom | Cowork | CopilotCowork.png | ok
+Telecom | Cowork | CopilotCowork.png | ok
+Telecom | Cowork | CopilotCowork.png | ok
+Telecom | Cowork | CopilotCowork.png | ok
+Telecom | Cowork | CopilotCowork.png | ok
+Telecom | Cowork | CopilotCowork.png | ok
+Telecom | Cowork | CopilotCowork.png | ok
+Telecom | Cowork | CopilotCowork.png | ok
+Telecom | Cowork | CopilotCowork.png | ok
+Telecom | Cowork | CopilotCowork.png | ok
+Telecom | Cowork | CopilotCowork.png | ok
+Telecom | Cowork | CopilotCowork.png | ok
+Telecom | Cowork | CopilotCowork.png | ok
+Telecom | Cowork | CopilotCowork.png | ok
+Telecom | Cowork | CopilotCowork.png | ok
+Telecom | Cowork | CopilotCowork.png | ok
+Telecom | Dynamics 365 Customer Insights - Journeys | CustomerInsights_scalable.png | ok
+Telecom | Dynamics 365 Customer Service | CustomerService_scalable.png | ok
+Telecom | Dynamics 365 Customer Service | CustomerService_scalable.png | ok
+Telecom | Dynamics 365 Customer Service | CustomerService_scalable.png | ok
+Telecom | Dynamics 365 Field Service | FieldService_scalable.png | ok
+Telecom | Dynamics 365 Field Service | FieldService_scalable.png | ok
+Telecom | Dynamics 365 Sales | Sales_scalable.png | ok
+Telecom | Dynamics 365 Sales | Sales_scalable.png | ok
+
+Total windows: 243
+ok: 218
+Needs Nick: 25
+REVIEW (unexpected): 0

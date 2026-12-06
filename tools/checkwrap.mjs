@@ -11,6 +11,8 @@ const WIDTHS=[390,768,1024,1440,1920];
 const exe=process.env.CHROME;
 const b=await chromium.launch(exe?{executablePath:exe}:{channel:'msedge'});
 const SELLER=[/seller kit/i,/discovery questions/i,/talk track/i,/objection handling/i,/\benablement\b/i,/\bpitch\b/i,/built for sellers/i,/for account teams/i,/questions to start the conversation/i,/rooms? of the house/i];
+// Design Standards: public pages use "<Industry> Hub", never the word "storyboard" (FH98).
+const PUBLIC_WORDING=[/storyboard/i];
 let fails=0;
 for (const f of process.argv.slice(2)){
  for (const w of WIDTHS){
@@ -33,6 +35,7 @@ for (const f of process.argv.slice(2)){
     const nl=lines(rs); if(nl>1&&words===1)out.push(['orphan',el.tagName+'.'+el.className,txt.slice(-50)]);}
    return out;},PRODUCTS);
   for(const x of r){fails++;console.log(f.split('/').pop(),w+'px',...x)}
-  if(w===1440){const t=await p.evaluate(()=>document.body.innerText);for(const re of SELLER){const m=t.match(re);if(m){fails++;console.log(f.split('/').pop(),'seller-only term:',m[0])}}}
+  if(w===1440){const t=await p.evaluate(()=>document.body.innerText);for(const re of SELLER){const m=t.match(re);if(m){fails++;console.log(f.split('/').pop(),'seller-only term:',m[0])}}
+   for(const re of PUBLIC_WORDING){const m=t.match(re);if(m){fails++;console.log(f.split('/').pop(),'public-wording violation:',m[0])}}}
   await p.close();}}
 await b.close(); console.log(fails?`FAIL ${fails} line-break problems`:'WRAP CHECK OK'); process.exit(fails?1:0);
