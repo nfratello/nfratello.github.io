@@ -1,0 +1,99 @@
+1
+00:00:00,100 --> 00:00:02,635
+Contoso Legal, new matter
+intake to engagement.
+
+2
+00:00:02,685 --> 00:00:06,871
+One new dispute for Fabrikam, cleared,
+signed and open for time the same day.
+
+3
+00:00:07,271 --> 00:00:11,088
+Today, conflict searches are run by
+hand, every hit is read one by one,
+
+4
+00:00:11,138 --> 00:00:14,193
+and new matters wait days
+before anyone can bill an hour.
+
+5
+00:00:14,593 --> 00:00:16,368
+At 8:10, Benedikt logs the request,
+
+6
+00:00:16,418 --> 00:00:20,384
+and the firm's conflict check agent
+starts searching every client and matter.
+
+7
+00:00:20,784 --> 00:00:22,852
+At 8:40, Cowork shows Rashida two hits.
+
+8
+00:00:22,902 --> 00:00:24,210
+One is a name match only.
+
+9
+00:00:24,260 --> 00:00:27,577
+The other is a former client,
+so it goes to conflicts counsel.
+
+10
+00:00:27,977 --> 00:00:30,221
+At 10:20, Cordelia reviews the old matter.
+
+11
+00:00:30,271 --> 00:00:34,700
+She clears the new one with an ethical
+screen, and Cowork drafts the memo for her.
+
+12
+00:00:35,100 --> 00:00:38,968
+At 11:30, Cowork drafts the engagement
+letter from the firm's template.
+
+13
+00:00:39,018 --> 00:00:40,678
+Benedikt approves and signs it.
+
+14
+00:00:41,078 --> 00:00:42,931
+At 3:40, Fabrikam countersigns.
+
+15
+00:00:42,981 --> 00:00:44,896
+Rashida closes the quote as won,
+
+16
+00:00:44,946 --> 00:00:48,702
+and the matter opens in Project
+Operations with its rate card.
+
+17
+00:00:49,102 --> 00:00:53,169
+At 4:30, Benedikt checks the matter is
+ready, and the team starts recording time.
+
+18
+00:00:53,569 --> 00:00:55,763
+Dynamics 365 runs the transaction.
+
+19
+00:00:55,813 --> 00:00:58,138
+Agents do the work around the clock.
+
+20
+00:00:58,188 --> 00:01:00,382
+And Cowork is where people decide.
+
+21
+00:01:00,782 --> 00:01:04,497
+Contoso Legal is a fictional law firm,
+and the figures are illustrative.
+
+22
+00:01:04,547 --> 00:01:06,850
+Start with one process,
+and your own numbers.

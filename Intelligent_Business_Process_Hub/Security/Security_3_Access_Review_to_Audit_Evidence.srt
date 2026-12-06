@@ -1,0 +1,105 @@
+1
+00:00:00,100 --> 00:00:02,748
+Contoso Worldwide, access
+review to audit evidence.
+
+2
+00:00:02,798 --> 00:00:04,864
+In the electricity distribution company,
+
+3
+00:00:04,914 --> 00:00:07,721
+the quarterly review of
+privileged and key app access.
+
+4
+00:00:08,121 --> 00:00:11,841
+Today, the review means six weeks
+of spreadsheets for 41 reviewers,
+
+5
+00:00:11,891 --> 00:00:14,710
+removals done by hand, and
+screenshots as evidence.
+
+6
+00:00:15,110 --> 00:00:18,919
+On day one, Microsoft Entra
+starts the review: 1,286
+
+7
+00:00:18,969 --> 00:00:22,406
+decisions across privileged
+roles and key apps.
+
+8
+00:00:22,806 --> 00:00:27,072
+In Teams, the Access Review Assistant
+suggests keep or remove, with a reason.
+
+9
+00:00:27,122 --> 00:00:30,099
+Annika decides, and keeps
+one engineer on storm cover.
+
+10
+00:00:30,499 --> 00:00:33,494
+On day eight, Esperanza asks
+Cowork where the review stands,
+
+11
+00:00:33,544 --> 00:00:36,488
+and sends reminders to three
+reviewers who haven't started.
+
+12
+00:00:36,888 --> 00:00:40,449
+When the review closes, 101
+removals are applied automatically,
+
+13
+00:00:40,499 --> 00:00:42,283
+including four privileged roles.
+
+14
+00:00:42,683 --> 00:00:45,309
+Bram checks the Sentinel
+data lake and Purview Audit.
+
+15
+00:00:45,359 --> 00:00:47,582
+No one used removed
+access after the cut-off.
+
+16
+00:00:47,982 --> 00:00:51,551
+On day 18, Cowork maps the evidence
+to the five access controls,
+
+17
+00:00:51,601 --> 00:00:54,153
+and Esperanza signs it
+off for internal audit.
+
+18
+00:00:54,553 --> 00:00:58,771
+Microsoft Entra, Defender, Purview
+and Sentinel enforce the controls.
+
+19
+00:00:58,821 --> 00:01:00,442
+Agents check and recommend.
+
+20
+00:01:00,492 --> 00:01:02,545
+And Cowork is where people decide.
+
+21
+00:01:02,945 --> 00:01:06,854
+Contoso Worldwide is a fictional company,
+and the figures are illustrative.
+
+22
+00:01:06,904 --> 00:01:09,230
+Start with one process,
+and your own numbers.

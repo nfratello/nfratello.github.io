@@ -1,0 +1,85 @@
+WEBVTT
+
+00:00:00.100 --> 00:00:03.193
+Contoso Industries, service
+update to tested release.
+
+00:00:03.243 --> 00:00:06.634
+A Dynamics 365 update for the
+equipment business, checked,
+
+00:00:06.684 --> 00:00:09.006
+tested and signed off before production.
+
+00:00:09.406 --> 00:00:12.729
+Today, release notes are read by
+hand, code problems show up late,
+
+00:00:12.779 --> 00:00:15.898
+testing eats a weekend, and
+sign-off arrives the night before.
+
+00:00:16.298 --> 00:00:19.541
+In early January, Katalin asks
+Cowork what the update changes.
+
+00:00:19.591 --> 00:00:23.790
+One new default touches dealer orders,
+and a compiler change affects their code.
+
+00:00:24.190 --> 00:00:28.332
+She applies the update to a sandbox
+first, in the Power Platform admin center.
+
+00:00:28.383 --> 00:00:29.730
+Production stays as it is.
+
+00:00:30.130 --> 00:00:31.894
+Emeric finds six compile errors.
+
+00:00:31.944 --> 00:00:34.616
+GitHub Copilot explains
+them and proposes edits,
+
+00:00:34.666 --> 00:00:36.714
+and he checks each one before review.
+
+00:00:37.114 --> 00:00:39.656
+Overnight, 148 business
+tasks are retested.
+
+00:00:39.706 --> 00:00:43.091
+Two fail, both because a field
+is now filled in for them.
+
+00:00:43.491 --> 00:00:47.230
+Leopold sees what changes for dealer
+sales in Cowork, keeps the new default,
+
+00:00:47.280 --> 00:00:47.928
+and signs off.
+
+00:00:48.328 --> 00:00:51.438
+On a Saturday night Katalin
+approved, production is updated,
+
+00:00:51.488 --> 00:00:53.440
+ahead of Microsoft's automatic window.
+
+00:00:53.840 --> 00:00:56.632
+Power Platform, Azure and
+GitHub run the systems.
+
+00:00:56.682 --> 00:00:58.721
+Agents do the work around the clock.
+
+00:00:58.771 --> 00:01:00.693
+And Cowork is where people decide.
+
+00:01:01.093 --> 00:01:04.860
+Contoso Industries is a fictional
+company, and the figures are illustrative.
+
+00:01:04.910 --> 00:01:07.120
+Start with one process,
+and your own numbers.
