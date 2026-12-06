@@ -269,3 +269,117 @@
     init();
   }
 })();
+
+/* FH94 — measured sticky-header height, site-wide.
+   Every Becoming Frontier page shares one sticky `header.gh` (logo row, and
+   on pages that have one, the section row inside the same sticky block).
+   Measure its real rendered height — never guess a px number — and publish
+   it as --stick-top so any page's CSS can set
+   scroll-margin-top:calc(var(--stick-top) + 16px) and get a correct gap at
+   every width, including the Hub's own hamburger-menu breakpoint. Re-measures
+   on load, resize and whenever the header's own size changes (menu open/close,
+   font swap). */
+(function () {
+  function measure() {
+    var gh = document.querySelector('header.gh');
+    var h = gh ? Math.ceil(gh.getBoundingClientRect().height) : 68;
+    document.documentElement.style.setProperty('--stick-top', h + 'px');
+    return h;
+  }
+  measure();
+  window.addEventListener('resize', measure);
+  window.addEventListener('load', measure);
+  if (window.ResizeObserver) {
+    var gh = document.querySelector('header.gh');
+    if (gh) new ResizeObserver(measure).observe(gh);
+  }
+  window.__fhMeasureStickTop = measure;
+})();
+
+/* FH94 — landing position on every click.
+   Images above the fold (and in storyboards) can still shift layout slightly
+   as late assets settle, so after the browser's own hash jump, re-run the
+   landing once more with a freshly *measured* header height (not just the
+   CSS scroll-margin-top, which can lag a frame behind on first paint) once
+   fonts and the load event have both finished. Runs on initial load with a
+   hash and on every hashchange; keeps the address bar as
+   location-without-hash + hash (callers that already do pushState are
+   unaffected — this only re-aims the viewport). */
+(function () {
+  function landTarget() {
+    var id = location.hash ? decodeURIComponent(location.hash.slice(1)) : '';
+    if (!id) return;
+    var el;
+    try { el = document.getElementById(id); } catch (e) { el = null; }
+    if (!el) return;
+    if (window.__fhMeasureStickTop) window.__fhMeasureStickTop();
+    // scrollIntoView honors the element's own (possibly per-element, as on
+    // the Hub grid) CSS scroll-margin-top, so it lands correctly whether the
+    // target uses the generic calc(var(--stick-top) + 16px) rule or a more
+    // specific inline override.
+    el.scrollIntoView({ block: 'start' });
+  }
+
+  function settleAndLand() {
+    var fontsReady = (document.fonts && document.fonts.ready) ? document.fonts.ready : Promise.resolve();
+    var loaded = new Promise(function (resolve) {
+      if (document.readyState === 'complete') resolve();
+      else window.addEventListener('load', resolve, { once: true });
+    });
+    Promise.all([fontsReady, loaded]).then(function () {
+      // One more frame so any late image reflow has applied before we land.
+      requestAnimationFrame(function () { requestAnimationFrame(landTarget); });
+    });
+  }
+
+  if (location.hash) settleAndLand();
+  window.addEventListener('hashchange', settleAndLand);
+})();
+
+/* FH94 — compact outcome-card share menu (Hub grid only).
+   Each card has one round "Share" button (.shbtn) that opens a small menu
+   (.shmenu) with Copy link / Copy text / Share on LinkedIn. The Copy link and
+   Copy text items are plain .copybtn buttons, so the page's own copybtn
+   handler (document.querySelectorAll('.copybtn')) still wires them — this
+   script only owns open/close. */
+(function () {
+  function closeAll(except) {
+    document.querySelectorAll('.shmenu').forEach(function (m) {
+      if (m === except) return;
+      m.hidden = true;
+      var btn = m.parentElement && m.parentElement.querySelector('.shbtn');
+      if (btn) btn.setAttribute('aria-expanded', 'false');
+    });
+  }
+
+  document.addEventListener('click', function (e) {
+    var btn = e.target.closest ? e.target.closest('.shbtn') : null;
+    if (btn) {
+      var wrap = btn.parentElement;
+      var menu = wrap && wrap.querySelector('.shmenu');
+      if (!menu) return;
+      var willOpen = menu.hidden;
+      closeAll(willOpen ? menu : null);
+      menu.hidden = !willOpen;
+      btn.setAttribute('aria-expanded', willOpen ? 'true' : 'false');
+      e.stopPropagation();
+      return;
+    }
+    if (!(e.target.closest && e.target.closest('.shmenu'))) closeAll(null);
+  });
+
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') closeAll(null);
+  });
+
+  // A click inside the menu (Copy link/text or Share on LinkedIn) closes it
+  // after the action runs, without letting the click bubble to the card's
+  // own stretched link.
+  document.addEventListener('click', function (e) {
+    var item = e.target.closest ? e.target.closest('.shmenu button,.shmenu a') : null;
+    if (item) {
+      e.stopPropagation();
+      setTimeout(function () { closeAll(null); }, 1200);
+    }
+  });
+})();
