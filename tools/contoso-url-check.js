@@ -82,19 +82,47 @@ const allNames = [];
   }
 })(REPO_ROOT);
 
-// Check 1: href/src/content/url()/download attribute values.
-const ATTR_RE = /\b(?:href|src|content|download)\s*=\s*"([^"]*)"|url\((['"]?)([^'")]*)\2\)/gi;
+// Check 1: href/src/content/url()/download attribute values. The `content`
+// attribute is only an address when it belongs to a URL-bearing <meta> tag
+// (og:url, og:image, canonical-style refresh, etc.) — descriptive meta tags
+// (description, og:description, og:title, twitter:*) are narrative copy and
+// may legitimately carry the fictional-company name per rule 36, so their
+// `content` value is excluded from this address scan.
+const DESCRIPTIVE_META = new Set(['description', 'og:description', 'og:title', 'twitter:description', 'twitter:title', 'author', 'keywords']);
+const META_TAG_RE = /<meta\b[^>]*>/gi;
+const ATTR_RE = /\b(href|src|content|download)\s*=\s*"([^"]*)"|url\((['"]?)([^'")]*)\3\)/gi;
 for (const file of attrFiles) {
   const text = fs.readFileSync(file, 'utf8');
+
+  // Find [start, end) ranges of `content="..."` values on descriptive meta
+  // tags, to exclude from the address scan below.
+  const excludedRanges = [];
+  let mt;
+  META_TAG_RE.lastIndex = 0;
+  while ((mt = META_TAG_RE.exec(text))) {
+    const tag = mt[0];
+    const nameMatch = /\b(?:name|property)\s*=\s*"([^"]*)"/i.exec(tag);
+    const metaKey = nameMatch ? nameMatch[1].toLowerCase() : '';
+    if (!DESCRIPTIVE_META.has(metaKey)) continue;
+    const contentMatch = /\bcontent\s*=\s*"([^"]*)"/i.exec(tag);
+    if (!contentMatch) continue;
+    const start = mt.index + contentMatch.index + contentMatch[0].indexOf('"') + 1;
+    excludedRanges.push([start, start + contentMatch[1].length]);
+  }
+
   let m;
   ATTR_RE.lastIndex = 0;
   while ((m = ATTR_RE.exec(text))) {
-    const value = m[1] !== undefined ? m[1] : m[3];
-    if (value && /contoso/i.test(value)) {
-      const line = text.slice(0, m.index).split('\n').length;
-      console.log(`${path.relative(REPO_ROOT, file)}:${line}: "contoso" in attribute value: ${value}`);
-      failures++;
+    const attrName = m[1];
+    const value = m[2] !== undefined ? m[2] : m[4];
+    if (!value || !/contoso/i.test(value)) continue;
+    if (attrName === 'content') {
+      const valueStart = m.index + m[0].indexOf('"') + 1;
+      if (excludedRanges.some(([s, e]) => valueStart >= s && valueStart < e)) continue;
     }
+    const line = text.slice(0, m.index).split('\n').length;
+    console.log(`${path.relative(REPO_ROOT, file)}:${line}: "contoso" in attribute value: ${value}`);
+    failures++;
   }
 }
 

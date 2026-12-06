@@ -26,7 +26,7 @@ for (const f of process.argv.slice(2)){
     for(const p of PRODUCTS){let i=t.indexOf(p);while(i>=0){const rg=document.createRange();rg.setStart(n,i);rg.setEnd(n,i+p.length);
      if(lines(rg.getClientRects())>1)out.push(['split',p,n.parentElement.tagName+'.'+n.parentElement.className,t.slice(0,60)]);i=t.indexOf(p,i+1)}}}
    for(const el of document.querySelectorAll('h1,h2,h3,h4,p,li,figcaption,button,b,.lede,.go,.tagline')){
-    if(!vis(el)||el.closest('nav,footer,.rs,.chips'))continue; const txt=el.innerText.trim(); if(txt.split(/\s+/).length<3)continue;
+    if(!vis(el)||el.closest('nav,footer,.rs,.chips,.dch'))continue; const txt=el.innerText.trim(); if(txt.split(/\s+/).length<3)continue;
     const rg=document.createRange();rg.selectNodeContents(el);const rs=[...rg.getClientRects()].filter(r=>r.width>1);if(!rs.length)continue;
     const lastTop=Math.max(...rs.map(r=>r.top));
     // words on the last line

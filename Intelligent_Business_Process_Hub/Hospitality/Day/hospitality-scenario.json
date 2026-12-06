@@ -1,0 +1,3228 @@
+{
+ "id": "contoso-hospitality",
+ "client": "Contoso Hospitality",
+ "label": "Concept mockup · illustrative data · Contoso Hospitality is a fictional company",
+ "source": "Contoso Hospitality storyline (Intelligent Business Process Hub, Dec 2026). Contoso Hospitality is fictional; all guests, people, hotels and numbers are illustrative.",
+ "persona": {
+  "name": "Amara Okafor",
+  "role": "Duty Manager, Contoso Airport Hotel",
+  "place": "Airport",
+  "img": "amara",
+  "org": "Contoso Hospitality"
+ },
+ "personaLead": {
+  "name": "Elena Marsh",
+  "role": "Chief Operating Officer",
+  "place": "Downtown",
+  "img": "leader",
+  "org": "Contoso Hospitality"
+ },
+ "teams": {
+  "chats": [
+   [
+    "Copilot",
+    "copilot",
+    1
+   ],
+   [
+    "Airport Hotel · duty managers",
+    "group",
+    "Storm watch from 5 PM"
+   ],
+   [
+    "Front desk · evening shift",
+    "group",
+    "2 agents short tonight"
+   ],
+   [
+    "Revenue management",
+    "group",
+    "Hold tonight’s rate"
+   ],
+   [
+    "Group sales",
+    "group",
+    "Summit RFP is in"
+   ]
+  ],
+  "q1": "What does my evening look like at the Airport Hotel?",
+  "a1lead": "Good afternoon, Amara. Here’s your shift:",
+  "items": [
+   [
+    "A winter storm is forecast to close the airport after 6 PM",
+    "212 guests arriving tonight",
+    1
+   ],
+   [
+    "148 rooms free here, 64 more at sister and partner hotels",
+    "held until 9 PM",
+    2
+   ],
+   [
+    "9 Platinum and accessibility guests on tonight’s arrivals",
+    "need a person",
+    3
+   ],
+   [
+    "Front desk is 2 agents short on the evening shift",
+    "overtime approved",
+    4
+   ]
+  ],
+  "agenda": [
+   [
+    "3:00",
+    "Shift handover"
+   ],
+   [
+    "4:30",
+    "Storm call with operations"
+   ],
+   [
+    "6:00",
+    "Front desk huddle"
+   ],
+   [
+    "9:00",
+    "Revenue check-in"
+   ]
+  ],
+  "src": [
+   "Outlook",
+   "Calendar",
+   "Teams",
+   "Dynamics 365"
+  ],
+  "q2": "What should I prepare first?",
+  "a2": "Prepare the recovery plan now, before the cancellations land: who stays, who moves to Contoso Airport North and the partner hotels, comp by loyalty tier and shuttle runs. Cowork can draft it from tonight’s arrivals in Dynamics 365 and the comp policy.",
+  "chips": [
+   "Draft the recovery plan in Cowork",
+   "Who needs a person tonight?",
+   "Show rooms across the airport hotels"
+  ]
+ },
+ "cowork": {
+  "title": "Storm recovery plan · Contoso Airport Hotel",
+  "project": "Airport Hotel · tonight",
+  "prompt": "A winter storm is closing the airport. Build a recovery plan for the 212 guests arriving tonight: who stays, who moves to Contoso Airport North or a partner hotel, comp by loyalty tier per our policy, and shuttle runs. Draft the guest messages and a Teams post for the front desk. Use Dynamics 365, the comp policy and room inventory. Pause before anything goes to guests.",
+  "reply": "On it. I’ll read tonight’s arrivals and loyalty tiers in Dynamics 365, check rooms across our airport hotels and partners, apply the comp policy and draft everything for your review. <b>Nothing goes to guests until you approve.</b>",
+  "steps": [
+   "Read 212 arrivals and loyalty tiers in Dynamics 365",
+   "Check rooms at Airport, Airport North and 2 partner hotels",
+   "Apply the comp policy by tier",
+   "Plan 3 shuttle runs from the terminal",
+   "Draft guest messages for the guest agent",
+   "Flag the 9 guests who need a person"
+  ],
+  "outputs": [
+   [
+    "i-excel",
+    "Storm_Recovery_Plan.xlsx",
+    "148 stay · 64 move · comp by tier",
+    4
+   ],
+   [
+    "i-word",
+    "Shuttle_and_Comp_Brief.docx",
+    "3 runs from 8:15 PM · policy applied",
+    4
+   ],
+   [
+    "i-teams",
+    "Posted in Front desk · Teams",
+    "Plan and the 9 exceptions",
+    5
+   ],
+   [
+    "i-outlook",
+    "212 guest messages drafted · not sent",
+    "For the guest agent to send",
+    6
+   ]
+  ],
+  "result": [
+   "Storm_Recovery_Plan.xlsx",
+   "148 guests stay, 64 move to Airport North and partners, comp by tier, 3 shuttle runs, 9 guests flagged for a person"
+  ],
+  "slide": {
+   "title": "Contoso Airport Hotel",
+   "sub": "Storm recovery · rooms · comp · shuttles",
+   "bars": [
+    18,
+    34,
+    61,
+    92,
+    128,
+    164,
+    191,
+    212
+   ],
+   "cap": "Cancelled-flight guests · last 2 hours · illustrative"
+  },
+  "check": [
+   "Checkpoint · ready for your review",
+   "Messages drafted, not sent. 9 guests are flagged for the front desk."
+  ],
+  "done": "Done in 1 min 48 s",
+  "recent": [
+   "Storm recovery plan",
+   "Tonight’s VIP arrivals",
+   "Weekend group blocks",
+   "Monday prime cost brief",
+   "Shift handover notes"
+  ]
+ },
+ "studio": {
+  "env": "Guest Operations",
+  "agent": "Guest Recovery agent",
+  "status": "Published",
+  "updated": "Built by Contoso Guest Services · version 4",
+  "desc": "Reaches every affected guest on their preferred channel, rebooks rooms within the approved plan, applies the comp policy by loyalty tier and books the shuttle, handing guests who need a person to the front desk with the full story.",
+  "instructions": "When the duty manager approves a recovery plan, contact each affected guest by text, app or email in their language. Offer the room in the plan, apply the comp for their loyalty tier and book a shuttle seat. Update the reservation and case in Dynamics 365. Hand any accessibility, medical, family or Platinum request to the front desk queue. Never change a rate or comp outside the approved plan.",
+  "knowledge": [
+   [
+    "sharepoint",
+    "Comp and recovery policy",
+    "SharePoint"
+   ],
+   [
+    "sharepoint",
+    "Accessibility and medical guidelines",
+    "SharePoint"
+   ],
+   [
+    "dv",
+    "Guests, reservations, loyalty tiers",
+    "Dataverse"
+   ],
+   [
+    "fabric",
+    "Room inventory across hotels",
+    "Microsoft Fabric"
+   ],
+   [
+    "csvc",
+    "Guest cases and history",
+    "Dynamics 365 Customer Service"
+   ]
+  ],
+  "tools": [
+   [
+    "csvc",
+    "Update reservation and case",
+    "Dynamics 365"
+   ],
+   [
+    "pau",
+    "Book shuttle seat",
+    "Power Automate"
+   ],
+   [
+    "plug",
+    "Partner hotel availability",
+    "Custom connector"
+   ],
+   [
+    "teams",
+    "Hand off to the front desk in Teams",
+    "Agent flow"
+   ]
+  ],
+  "triggers": [
+   [
+    "chat",
+    "Guest app · SMS · web",
+    "Channel"
+   ],
+   [
+    "mail",
+    "When a recovery plan is approved",
+    "Autonomous trigger"
+   ],
+   [
+    "task",
+    "When a flight is cancelled",
+    "Autonomous trigger"
+   ]
+  ],
+  "model": [
+   "Primary model",
+   "Chosen per agent · choice of models through Azure AI Foundry"
+  ],
+  "test": {
+   "q": "Daniel Reyes’s flight to Denver is cancelled. What do we offer him?",
+   "who": "AO",
+   "a": "Daniel is Gold tier and arriving tonight. Per the plan he stays here: room 1412 is held, tonight’s rate is waived for Gold, and a seat is booked on the 8:15 PM shuttle. Send him the offer by text?",
+   "act": [
+    "Dynamics 365 · read reservation and loyalty tier",
+    "Fabric · check rooms across hotels",
+    "Power Automate · book the shuttle seat"
+   ],
+   "time": "Completed in 3.9 s"
+  },
+  "prompts": [
+   "Who still needs a room tonight?",
+   "Which guests need a person?",
+   "Show comp applied by tier"
+  ]
+ },
+ "mobile": {
+  "time": "7:10",
+  "app": "Contoso",
+  "org": "Guest app",
+  "inv": [
+   "RES-882104",
+   "Tonight · Contoso Airport Hotel",
+   "Daniel Reyes · Gold member"
+  ],
+  "status": [
+   [
+    "Signed in · Daniel Reyes",
+    "Gold member",
+    1
+   ],
+   [
+    "Flight DL 1182",
+    "Cancelled",
+    0
+   ],
+   [
+    "Room tonight",
+    "Held",
+    1
+   ]
+  ],
+  "q": "My flight just got cancelled. Do you still have a room for me tonight?",
+  "agent": [
+   "C",
+   "Contoso Stay agent"
+  ],
+  "a": "Yes, Daniel. Room 1412 is held for you, and as a Gold member tonight’s rate is on us. I’ve saved you a seat on the 8:15 PM shuttle from Door 4. Shall I confirm?",
+  "btn": [
+   "See the details",
+   "Confirm"
+  ],
+  "ok": "Confirmed · reservation updated in Dynamics 365 · shuttle seat booked",
+  "card": {
+   "img": "guest",
+   "name": "Daniel Reyes",
+   "role": "Gold member since 2018",
+   "tag": "Flies every week for work",
+   "quote": "Tell me I have a bed tonight, and how to get there.",
+   "chips": [
+    "Guest",
+    "Cancelled flight",
+    "On his phone"
+   ],
+   "rel": {
+    "img": "amara",
+    "txt": "Plan approved by Amara Okafor, Duty Manager"
+   }
+  },
+  "kicker": "7:10 PM · at the terminal",
+  "head": "A guest asks once. Contoso answers, with a room.",
+  "steps": [
+   "Daniel asks in the Contoso guest app as his flight is cancelled.",
+   "The Contoso Stay agent reads his reservation and Gold tier.",
+   "It offers the held room, applies the comp and books the shuttle.",
+   "The reservation and case update in Dynamics 365. No queue at the desk."
+  ],
+  "pills": [
+   "Answered in 20 seconds",
+   "Comp by policy",
+   "Front desk only for exceptions"
+  ],
+  "powered": "Agent built in Copilot Studio · in the Contoso guest app"
+ },
+ "mobileAdvisor": {
+  "time": "7:20",
+  "app": "Dynamics 365",
+  "org": "Member care",
+  "inv": [
+   "WC-30417",
+   "E-bike motor warranty claim",
+   "Jess Rivera · opened by Repair Triage"
+  ],
+  "status": [
+   [
+    "Warranty checked",
+    "Covered to 2028",
+    1
+   ],
+   [
+    "Part",
+    "Held · Boulder",
+    1
+   ],
+   [
+    "Your approval",
+    "Now",
+    0
+   ]
+  ],
+  "q": "Summarize the warranty claim Repair Triage opened, and Jess’s last survey.",
+  "agent": [
+   "C",
+   "Copilot"
+  ],
+  "a": "Repair Triage matched a torque-sensor fault on Jess Rivera’s e-bike motor, covered until 2028. The part is held in Boulder. Her last member survey scored 9 out of 10. Approve the claim?",
+  "btn": [
+   "Open claim",
+   "Approve claim"
+  ],
+  "ok": "Claim approved · Jess notified in the app · case CAS-20914 opened",
+  "card": {
+   "img": "ana2",
+   "name": "Andre Wallace",
+   "role": "Member Care Lead",
+   "tag": "Runs warranty claims for 212 stores",
+   "quote": "Let me approve from anywhere, and see what the member told us last time.",
+   "chips": [
+    "Member care",
+    "Before the shift",
+    "On his phone"
+   ],
+   "rel": {
+    "img": "member",
+    "txt": "Member: Jess Rivera · last survey 9/10"
+   }
+  },
+  "kicker": "7:20 AM · before the shift",
+  "head": "A warranty claim, approved from his phone.",
+  "steps": [
+   "Repair Triage opened Jess’s warranty claim from her chat.",
+   "Andre opens Dynamics 365 on his phone; Copilot summarizes the claim.",
+   "Her last member survey, 9 out of 10, sits on the same record.",
+   "Andre approves; the Boulder bench and Jess see it right away."
+  ],
+  "pills": [
+   "Approved in 1 min",
+   "Warranty checked",
+   "Survey on the same record"
+  ],
+  "powered": "Dynamics 365 Customer Service mobile · member surveys on the same record"
+ },
+ "mobilePartner": {
+  "time": "4:00",
+  "app": "Microsoft Teams",
+  "org": "Stock approvals",
+  "inv": [
+   "TR-7731",
+   "Spring e-bike parts · Front Range",
+   "120 motor sensors · 3 approvers"
+  ],
+  "status": [
+   [
+    "Merchandising",
+    "Approved",
+    1
+   ],
+   [
+    "Daniel Okafor",
+    "Now",
+    0
+   ],
+   [
+    "Finance",
+    "Next",
+    0
+   ]
+  ],
+  "q": "Summarize the parts transfer before I approve.",
+  "agent": [
+   "P",
+   "Parts & Inventory agent"
+  ],
+  "a": "Move 120 e-bike motor sensors and 300 brake-pad sets from the Salt Lake distribution center to 9 Front Range stores before Saturday. Demand is up 38% on last spring and Denver would sell out by Sunday. Merchandising approved; Finance is next.",
+  "btn": [
+   "See full plan",
+   "Approve"
+  ],
+  "ok": "Approved · comment saved · Finance notified",
+  "card": {
+   "img": "elena2",
+   "name": "Daniel Okafor",
+   "role": "VP, Store Operations · Contoso",
+   "tag": "Second of three approvers",
+   "quote": "I approve with the full picture, from wherever I am, in minutes.",
+   "chips": [
+    "Store leader",
+    "Between visits",
+    "In Teams"
+   ]
+  },
+  "kicker": "4:00 PM · between store visits",
+  "head": "A stock decision in minutes, not weeks.",
+  "steps": [
+   "The Parts & Inventory agent spots spring demand running ahead of stock.",
+   "Daniel reads the plan on his phone: demand, stock and the stores at risk.",
+   "He approves with a comment; it lands on the transfer in Dynamics 365.",
+   "Finance is next; then the parts ship overnight."
+  ],
+  "pills": [
+   "Approved in 3 min",
+   "Comment on the record",
+   "Every step audited in Agent 365"
+  ],
+  "powered": "Parts & Inventory agent · Copilot Studio and Power Automate"
+ },
+ "ppf": {
+  "app": "Member Growth Hub",
+  "product": "Customer Insights",
+  "search": "Search segments, journeys, members",
+  "nav": [
+   [
+    "home",
+    "Home"
+   ],
+   [
+    "clock",
+    "Recent",
+    1
+   ],
+   [
+    "pin",
+    "Pinned",
+    1
+   ],
+   [
+    "Audience"
+   ],
+   [
+    "dash",
+    "Member dashboard"
+   ],
+   [
+    "people",
+    "Segments"
+   ],
+   [
+    "route",
+    "Journeys"
+   ],
+   [
+    "bldg",
+    "Stores"
+   ],
+   [
+    "Automation"
+   ],
+   [
+    "flow",
+    "Flow runs"
+   ],
+   [
+    "Analytics"
+   ],
+   [
+    "chart",
+    "Attribution"
+   ]
+  ],
+  "navOn": "Member dashboard",
+  "area": [
+   "MM",
+   "Member Marketing"
+  ],
+  "title": "E-bike owners · spring tune-up",
+  "sub": "Member segment · Customer Insights – Data + Journeys · results live from Microsoft Fabric",
+  "kpis": [
+   [
+    "Members in segment",
+    "182K",
+    "e-bike owners · consented",
+    "#107c10"
+   ],
+   [
+    "Tune-ups booked",
+    "24.6K",
+    "in 3 weeks · 13.5%",
+    "#1C3F86"
+   ],
+   [
+    "Service revenue",
+    "$4.1M",
+    "attributed · multi-touch",
+    "#107c10"
+   ],
+   [
+    "Lapsed members back",
+    "3,900",
+    "90+ days inactive",
+    "#5b3fb5"
+   ]
+  ],
+  "trend": [
+   22,
+   26,
+   31,
+   35,
+   41,
+   46,
+   52,
+   58
+  ],
+  "trendLabel": "Weekly tune-up bookings · thousands · last 8 weeks",
+  "typesLabel": "Top channels in the journey",
+  "types": [
+   [
+    "Member app",
+    41
+   ],
+   [
+    "Email",
+    28
+   ],
+   [
+    "In-store Guide",
+    19
+   ],
+   [
+    "Web",
+    12
+   ]
+  ],
+  "gridTitle": "Members in the journey",
+  "cols": [
+   "Journey",
+   "Member",
+   "Stage",
+   "Next step"
+  ],
+  "rows": [
+   [
+    "EB-TUNE-SPR",
+    "Jess Rivera",
+    "Booked · today",
+    "Repair in Boulder",
+    "0 d",
+    "Maya Torres",
+    "Booked",
+    "#dff6dd",
+    "#0e700e"
+   ],
+   [
+    "EB-TUNE-SPR",
+    "Adventure tier · Denver",
+    "Opened 2 emails",
+    "Offer a Saturday slot",
+    "1 d",
+    "Member Insight agent",
+    "Agent working",
+    "#f1ecff",
+    "#5b3fb5"
+   ],
+   [
+    "EB-WINBACK",
+    "Lapsed 90 days · Fort Collins",
+    "Clicked",
+    "Guide follow-up",
+    "2 d",
+    "Priya Shah",
+    "In journey",
+    "#EAF1FD",
+    "#1C3F86"
+   ],
+   [
+    "EB-NEWOWNER",
+    "New e-bike · Golden",
+    "Welcome sent",
+    "First check at 30 days",
+    "3 d",
+    "Member team",
+    "In journey",
+    "#EAF1FD",
+    "#1C3F86"
+   ],
+   [
+    "EB-TUNE-SPR",
+    "Commuters · Amsterdam",
+    "Consent pending",
+    "Wait for consent",
+    "5 d",
+    "Unassigned",
+    "Queued",
+    "#f5f5f5",
+    "#424242"
+   ]
+  ],
+  "flow": {
+   "name": "Journey to service revenue",
+   "when": "Succeeded · 10:58 AM · 6 s",
+   "steps": [
+    "When member profiles refresh in Customer Insights – Data",
+    "Apply consent and suppression rules",
+    "Write journey touches to OneLake",
+    "Match touches to bookings and service revenue",
+    "Refresh results · post to Priya in Teams"
+   ]
+  }
+ },
+ "case": {
+  "app": "Guest Services",
+  "product": "Dynamics 365 Customer Service",
+  "search": "Search guests, reservations, cases",
+  "owner": {
+   "name": "Mei Chen",
+   "img": "desk"
+  },
+  "tabs": [
+   {
+    "t": "CAS-40318 · Accessible room swap",
+    "ic": "task"
+   },
+   {
+    "t": "Rosa Alvarez",
+    "ic": "person"
+   }
+  ],
+  "tabOn": 0,
+  "nav": [
+   [
+    "home",
+    "Home"
+   ],
+   [
+    "clock",
+    "Recent",
+    1
+   ],
+   [
+    "pin",
+    "Pinned",
+    1
+   ],
+   [
+    "My Work"
+   ],
+   [
+    "dash",
+    "Dashboards"
+   ],
+   [
+    "note",
+    "Activities"
+   ],
+   [
+    "Guests"
+   ],
+   [
+    "person",
+    "Guests"
+   ],
+   [
+    "bldg",
+    "Hotels"
+   ],
+   [
+    "Service"
+   ],
+   [
+    "task",
+    "Cases"
+   ],
+   [
+    "queue",
+    "Queues"
+   ],
+   [
+    "book",
+    "Knowledge articles"
+   ]
+  ],
+  "navOn": "Cases",
+  "area": [
+   "GS",
+   "Guest Services"
+  ],
+  "title": "Accessible room swap · storm recovery",
+  "formName": "Case",
+  "chips": [
+   [
+    "Needs a person",
+    "#fde7e9",
+    "#a4262c"
+   ],
+   [
+    "Handed over by Guest Recovery agent",
+    "#E6F6FA",
+    "#0B3A53"
+   ],
+   [
+    "Platinum",
+    "#f1ecff",
+    "#5b3fb5"
+   ]
+  ],
+  "hdr": [
+   [
+    "High",
+    "Priority"
+   ],
+   [
+    "In progress",
+    "Status reason"
+   ],
+   [
+    "CAS-40318",
+    "Case number"
+   ]
+  ],
+  "bpf": {
+   "name": "Guest recovery",
+   "active": "Active for 22 minutes",
+   "stages": [
+    [
+     "Reach",
+     "done"
+    ],
+    [
+     "Rehouse",
+     "act",
+     "Active · 0 d"
+    ],
+    [
+     "Follow up",
+     ""
+    ]
+   ]
+  },
+  "ftabs": [
+   "Summary",
+   "Details",
+   "Reservation",
+   "Loyalty",
+   "SLA",
+   "Related"
+  ],
+  "details": [
+   [
+    "Case title",
+    "Accessible room swap · storm recovery",
+    1
+   ],
+   [
+    "Guest",
+    {
+     "lk": "Rosa Alvarez",
+     "img": "guest"
+    },
+    1
+   ],
+   [
+    "Hotel",
+    {
+     "lk": "Contoso Airport Hotel",
+     "ic": "bldg"
+    }
+   ],
+   [
+    "Party",
+    "Rosa and her mother · wheelchair user"
+   ],
+   [
+    "Need",
+    "Roll-in shower, connecting room"
+   ],
+   [
+    "Case type",
+    "Recovery exception"
+   ],
+   [
+    "Origin",
+    "Guest app · Contoso Stay agent"
+   ],
+   [
+    "Desk",
+    "Mei Chen · front desk"
+   ],
+   [
+    "Loyalty",
+    "Platinum since 2015"
+   ]
+  ],
+  "related": {
+   "title": "RES-881977 · tonight",
+   "ic": "card",
+   "fields": [
+    [
+     "Room offered",
+     "1108 · accessible · roll-in shower"
+    ],
+    [
+     "Connecting",
+     "1110 held"
+    ],
+    [
+     "Comp",
+     "Platinum · rate waived"
+    ],
+    [
+     "Shuttle",
+     "Accessible van · 8:30 PM"
+    ]
+   ],
+   "status": [
+    "Waiting on guest confirmation",
+    "#fff4ce",
+    "#8a5a00"
+   ]
+  },
+  "summary": {
+   "title": "Case summary",
+   "rows": [
+    [
+     "Issue",
+     "Rosa Alvarez’s flight was cancelled; she travels with her mother, a wheelchair user, and needs an accessible room and connecting room tonight."
+    ],
+    [
+     "What the agent did",
+     "The Contoso Stay agent confirmed the cancellation, held accessible room 1108 and connecting 1110, and handed the case to the desk because of the accessibility need."
+    ],
+    [
+     "Next step",
+     "Confirm the rooms with Rosa and book the accessible van at 8:30 PM."
+    ],
+    [
+     "Sentiment",
+     "Anxious · grateful for a call back"
+    ],
+    [
+     "Loyalty",
+     "Platinum · comp applied by policy"
+    ]
+   ]
+  },
+  "timeline": [
+   {
+    "agent": 1,
+    "t": "Handed to the front desk",
+    "by": "Guest Recovery agent",
+    "d": "Accessibility need detected; rooms 1108 and 1110 held, full story attached.",
+    "time": "7:24 PM",
+    "bg": "#f1ecff",
+    "fg": "#5b3fb5"
+   },
+   {
+    "ic": "chat",
+    "t": "App · We need an accessible room",
+    "by": "Rosa Alvarez",
+    "d": "“My mother uses a wheelchair. Can we be next to each other?”",
+    "time": "7:21 PM",
+    "tags": [
+     [
+      "Guest",
+      "#E6F6FA",
+      "#0B3A53"
+     ]
+    ]
+   },
+   {
+    "agent": 1,
+    "t": "Cancellation confirmed · offer sent",
+    "by": "Contoso Stay agent",
+    "d": "Flight cancelled; room offer and comp sent per the approved plan.",
+    "time": "7:12 PM",
+    "bg": "#f1ecff",
+    "fg": "#5b3fb5"
+   }
+  ],
+  "copilot": {
+   "q1": "What happened on this case, and what did the agents already do?",
+   "a1lead": "Here’s <u>CAS-40318</u> so far:",
+   "a1": [
+    "<b>Contoso Stay agent</b> confirmed Rosa’s cancelled flight at 7:12 PM.",
+    "It held accessible room <b>1108</b> and connecting room <b>1110</b>.",
+    "<b>Guest Recovery agent</b> handed the case to the desk at 7:24 PM because of the accessibility need.",
+    "Comp is applied for <b>Platinum</b> per the approved plan."
+   ],
+   "src": [
+    "App chat",
+    "Reservation",
+    "Loyalty"
+   ],
+   "q2": "Draft a reply to Rosa.",
+   "draft": {
+    "subject": "Your rooms tonight · Contoso Airport Hotel",
+    "to": "Rosa Alvarez",
+    "body": [
+     "Hi Rosa, we have an accessible room with a roll-in shower for your mother (1108) and the connecting room next door (1110). Tonight is on us.",
+     "An accessible van will collect you at Door 4 at 8:30 PM. Mei Chen, Front Desk"
+    ],
+    "cta": "Insert into message"
+   },
+   "ask": "Ask a question about this case"
+  },
+  "toast": [
+   "Reply sent to Rosa Alvarez.",
+   " Rooms confirmed · accessible van booked"
+  ],
+  "toastAt": 7200
+ },
+ "run": {
+  "env": "Store Operations",
+  "agent": "Member Insight agent",
+  "updated": "Dynamics 365 · set up by Member Care",
+  "window": "Last 24 hours",
+  "runs": [
+   [
+    "Adventure members · Boulder",
+    "3:12 PM · 3 members quiet 90 days",
+    "Waiting for approval",
+    "wait"
+   ],
+   [
+    "New e-bike owners · Golden",
+    "1:40 PM · first service due",
+    "Waiting for approval",
+    "wait"
+   ],
+   [
+    "Ride club · Denver",
+    "11:20 AM · new ride leader added",
+    "Resolved",
+    "done"
+   ],
+   [
+    "Renewals · Fort Collins",
+    "9:05 AM · weekly renewal check",
+    "No action needed",
+    "done"
+   ],
+   [
+    "Members · Amsterdam",
+    "2:30 AM · overnight check",
+    "No action needed",
+    "done"
+   ]
+  ],
+  "trigger": [
+   "Members at risk",
+   "Boulder flagship · 3 Adventure-tier members · no visit in 90 days · renewals due this month",
+   "3:12 PM"
+  ],
+  "steps": [
+   [
+    "chart",
+    "Read visits, purchases and app activity",
+    "Dynamics 365 · last 12 months",
+    "3:12 PM"
+   ],
+   [
+    "people",
+    "Checked ride clubs and service history",
+    "Customer Insights · one member profile",
+    "3:13 PM"
+   ],
+   [
+    "sparkle",
+    "Drafted personal notes",
+    "Against each member’s gear and rides",
+    "3:13 PM"
+   ],
+   [
+    "chat",
+    "Asked the store lead to approve",
+    "Adaptive card to Maya Torres in Teams",
+    "3:14 PM"
+   ]
+  ],
+  "outTitle": "Three member notes, drafted for approval",
+  "optCols": [
+   "Note",
+   "To",
+   "Channel",
+   "Why"
+  ],
+  "options": [
+   [
+    "A · Free spring tune-up",
+    "E-bike owner",
+    "App",
+    "Bike due for service"
+   ],
+   [
+    "B · Saturday ride invite",
+    "Trail rider",
+    "Email",
+    "Rode with us last fall"
+   ],
+   [
+    "C · Re-Gear trade-in",
+    "Family plan",
+    "Email",
+    "Kids outgrew bikes"
+   ]
+  ],
+  "approval": [
+   "Maya Torres · Store Lead",
+   "Nothing goes to members until she approves",
+   "Waiting for approval"
+  ]
+ },
+ "cc": {
+  "app": "Contoso Duty Manager Command Center",
+  "product": "Dynamics 365",
+  "search": "Search guests, reservations, cases",
+  "nav": [
+   [
+    "home",
+    "Home"
+   ],
+   [
+    "clock",
+    "Recent",
+    1
+   ],
+   [
+    "pin",
+    "Pinned",
+    1
+   ],
+   [
+    "My Work"
+   ],
+   [
+    "bolt",
+    "Command Center"
+   ],
+   [
+    "dash",
+    "Dashboards"
+   ],
+   [
+    "cal",
+    "Activities"
+   ],
+   [
+    "task",
+    "Cases"
+   ],
+   [
+    "Guests"
+   ],
+   [
+    "person",
+    "Guests"
+   ],
+   [
+    "people",
+    "Groups"
+   ],
+   [
+    "bldg",
+    "Hotels"
+   ],
+   [
+    "Operations"
+   ],
+   [
+    "doc",
+    "Arrivals"
+   ],
+   [
+    "card",
+    "Rooms"
+   ],
+   [
+    "money",
+    "Approvals"
+   ],
+   [
+    "Performance"
+   ],
+   [
+    "chart",
+    "Hotel performance"
+   ]
+  ],
+  "navOn": "Command Center",
+  "area": [
+   "DM",
+   "Duty Manager"
+  ],
+  "cmd": [
+   [
+    "plus",
+    "New case"
+   ],
+   [
+    "flow",
+    "Start recovery"
+   ],
+   [
+    "refresh",
+    "Refresh all"
+   ],
+   [
+    "teams",
+    "Share in Teams"
+   ],
+   [
+    "share",
+    "Export to Excel"
+   ]
+  ],
+  "title": "Contoso Duty Manager Command Center",
+  "sub": "Duty Manager, Contoso Airport Hotel · Amara Okafor · Tuesday, January 12",
+  "filters": [
+   "Role: Duty manager",
+   "Time frame: Tonight",
+   "Hotel: Contoso Airport Hotel"
+  ],
+  "toast": [
+   "Recovery plan approved: 4 tasks started in parallel.",
+   "Nothing changes a rate or comp outside the approved plan."
+  ],
+  "kpis": [
+   [
+    "Arrivals tonight",
+    "212",
+    "storm risk · after 6 PM",
+    "acc",
+    ""
+   ],
+   [
+    "Rooms free",
+    "148",
+    "64 more at sister and partners",
+    "#0f6cbd",
+    ""
+   ],
+   [
+    "Need a person",
+    "9",
+    "Platinum · accessibility",
+    "#c50f1f",
+    "warn"
+   ],
+   [
+    "Desk staffing",
+    "6 of 8",
+    "2 short · overtime approved",
+    "#ca5010",
+    "card"
+   ],
+   [
+    "Guest score",
+    "74",
+    "↑ from 52 last winter",
+    "#107c10",
+    "check"
+   ],
+   [
+    "Shuttle seats",
+    "96",
+    "3 runs from 8:15 PM",
+    "#5c2e91",
+    ""
+   ]
+  ],
+  "deal": {
+   "title": "Winter storm · airport closing after 6 PM",
+   "chips": [
+    [
+     "Storm recovery",
+     "#E6F6FA",
+     "#0B3A53"
+    ],
+    [
+     "212 guests",
+     "#dff6dd",
+     "#0e700e"
+    ],
+    [
+     "Comp by tier",
+     "#f6e8f8",
+     "#7a1f86"
+    ]
+   ],
+   "meta": "Plan drafted in Cowork 6:52 PM · approved by Amara Okafor 6:58 PM"
+  },
+  "stages": [
+   [
+    "Alert",
+    "6:45 PM",
+    "done"
+   ],
+   [
+    "Plan",
+    "Approved",
+    "done"
+   ],
+   [
+    "Reach",
+    "Active · 0 d",
+    "act"
+   ],
+   [
+    "Rehouse",
+    "",
+    ""
+   ],
+   [
+    "Shuttle",
+    "",
+    ""
+   ],
+   [
+    "Morning",
+    "",
+    ""
+   ]
+  ],
+  "par": [
+   [
+    "Duty manager",
+    "Amara Okafor",
+    "AO",
+    "#0B3A53",
+    "Approve the plan · own the 9 exceptions",
+    "6:58 PM",
+    100,
+    "Approved",
+    "amara"
+   ],
+   [
+    "Front desk",
+    "Mei Chen",
+    "MC",
+    "#107c10",
+    "Accessible and Platinum guests",
+    "Tonight",
+    40,
+    "In progress",
+    "desk"
+   ],
+   [
+    "Guest Recovery",
+    "Agent",
+    "GR",
+    "#ca5010",
+    "Reach 212 guests · rebook · comp",
+    "Live",
+    70,
+    "203 served"
+   ],
+   [
+    "Shuttle",
+    "Agent",
+    "SH",
+    "#0f6cbd",
+    "Book 3 runs from Door 4",
+    "8:15 PM",
+    60,
+    "Booked"
+   ]
+  ],
+  "runLbl": "Live",
+  "work": [
+   [
+    "Rosa Alvarez",
+    "Accessible room · connecting · Platinum",
+    "Exception",
+    "#fde7e9",
+    "#a4262c",
+    "7:24 PM",
+    "warn"
+   ],
+   [
+    "Family of five",
+    "Connecting rooms · Gold",
+    "Exception",
+    "#fff4ce",
+    "#8a5a00",
+    "7:31 PM",
+    "people"
+   ],
+   [
+    "Medical supplies",
+    "Left at the airport · Member",
+    "Exception",
+    "#fde7e9",
+    "#a4262c",
+    "7:40 PM",
+    "shield"
+   ],
+   [
+    "Airport North",
+    "64 guests moving · 2 shuttle runs",
+    "Move",
+    "#E6F6FA",
+    "#0B3A53",
+    "8:15 PM",
+    "cal"
+   ],
+   [
+    "Revenue",
+    "Hold tonight’s rate · 18 walk-ins",
+    "Rate",
+    "#dff6dd",
+    "#0e700e",
+    "9:00 PM",
+    "chart"
+   ],
+   [
+    "Morning brief",
+    "Leadership view at 7 AM",
+    "Brief",
+    "#ebf3fc",
+    "#0f548c",
+    "7:00 AM",
+    "mail"
+   ]
+  ],
+  "workCount": 9,
+  "bars": {
+   "title": "Rooms needed vs. available",
+   "sub": "Airport hotels · tonight",
+   "unit": "%",
+   "rows": [
+    [
+     "Airport Hotel",
+     22,
+     "#c50f1f"
+    ],
+    [
+     "Airport North",
+     -18,
+     "#107c10"
+    ],
+    [
+     "Partner · Lakeside",
+     -9,
+     "#107c10"
+    ],
+    [
+     "Partner · Gateway",
+     4,
+     "#e3a21a"
+    ],
+    [
+     "Downtown",
+     -31,
+     "#107c10"
+    ]
+   ],
+   "legend": [
+    [
+     "Over capacity",
+     "#c50f1f"
+    ],
+    [
+     "Watch",
+     "#e3a21a"
+    ],
+    [
+     "Room to spare",
+     "#107c10"
+    ]
+   ]
+  },
+  "donut": {
+   "title": "Tonight’s arrivals by tier",
+   "sub": "Contoso Airport Hotel · 212 guests",
+   "center": [
+    "212",
+    "guests"
+   ],
+   "parts": [
+    [
+     "Member",
+     52,
+     "#0B3A53"
+    ],
+    [
+     "Gold",
+     31,
+     "#0e7490"
+    ],
+    [
+     "Platinum",
+     17,
+     "#8CC63F"
+    ]
+   ]
+  },
+  "fwd": {
+   "title": "Guests by hotel tonight",
+   "sub": "Next 4 hours",
+   "colors": [
+    "#0B3A53",
+    "#0e7490",
+    "#8CC63F",
+    "#5c2e91"
+   ],
+   "legend": [
+    "Stay",
+    "Move",
+    "Shuttle",
+    "Exception"
+   ],
+   "days": [
+    [
+     "7 PM",
+     [
+      60,
+      10,
+      0,
+      3
+     ]
+    ],
+    [
+     "8 PM",
+     [
+      48,
+      30,
+      40,
+      4
+     ]
+    ],
+    [
+     "9 PM",
+     [
+      30,
+      18,
+      36,
+      2
+     ]
+    ],
+    [
+     "10 PM",
+     [
+      10,
+      6,
+      20,
+      0
+     ]
+    ]
+   ]
+  },
+  "copilot": {
+   "ask": "Ask about guests, rooms or tonight",
+   "msgs": [
+    {
+     "t": 1000,
+     "ic": "signal",
+     "icc": "#0B3A53",
+     "title": "Copilot · storm recovery",
+     "lead": "Here’s where tonight stands:",
+     "items": [
+      "<b>Reached</b>: 212 of 212 guests; 203 served by the agent.",
+      "<b>Rooms</b>: 148 here, 64 moving to Airport North and partners.",
+      "<b>Exceptions</b>: 9 guests with the front desk, 3 still open.",
+      "<b>Comp</b>: applied by tier, within policy."
+     ],
+     "src": [
+      "Reservations",
+      "Cases",
+      "Loyalty",
+      "Room inventory"
+     ],
+     "acts": [
+      "Open the exceptions",
+      "Share with operations"
+     ],
+     "ai": 1
+    },
+    {
+     "t": 3000,
+     "reply": "Yes. The accessible van is booked for 8:30 PM and Mei has Rosa’s rooms confirmed.",
+     "ic": "teams",
+     "title": "Teams · Mei (Front desk)",
+     "q": "“Can the accessible van take Rosa and her mother at 8:30?”",
+     "ok": "Sent in chat · no ticket needed"
+    },
+    {
+     "t": 4400,
+     "ic": "warn",
+     "icc": "#c50f1f",
+     "title": "Revenue management",
+     "lead": "<b>18 walk-ins</b> are asking at the desk. Hold tonight’s rate for Members; Gold and Platinum stay comped by policy.",
+     "acts": [
+      "Review rates",
+      "Message revenue"
+     ]
+    }
+   ]
+  }
+ },
+ "rec": {
+  "app": "Contoso Guide Command Center",
+  "product": "Dynamics 365",
+  "search": "Search members, bikes, service orders",
+  "nav": [
+   [
+    "home",
+    "Home"
+   ],
+   [
+    "clock",
+    "Recent",
+    1
+   ],
+   [
+    "pin",
+    "Pinned",
+    1
+   ],
+   [
+    "My Work"
+   ],
+   [
+    "bolt",
+    "Command Center"
+   ],
+   [
+    "dash",
+    "Dashboards"
+   ],
+   [
+    "cal",
+    "Activities"
+   ],
+   [
+    "task",
+    "Service orders"
+   ],
+   [
+    "Members"
+   ],
+   [
+    "person",
+    "Members"
+   ],
+   [
+    "people",
+    "Ride clubs"
+   ],
+   [
+    "bldg",
+    "Stores"
+   ],
+   [
+    "Store"
+   ],
+   [
+    "doc",
+    "Bench schedule"
+   ],
+   [
+    "card",
+    "Inventory"
+   ],
+   [
+    "money",
+    "Approvals"
+   ],
+   [
+    "Performance"
+   ],
+   [
+    "chart",
+    "Store performance"
+   ]
+  ],
+  "navOn": "Members",
+  "area": [
+   "GC",
+   "Guide Command Center"
+  ],
+  "cmd": [
+   [
+    "save",
+    "Save"
+   ],
+   [
+    "plus",
+    "New"
+   ],
+   [
+    "teams",
+    "Collaborate"
+   ],
+   [
+    "flow",
+    "Start repair"
+   ],
+   [
+    "doc",
+    "Service history"
+   ],
+   [
+    "person",
+    "Assign"
+   ],
+   [
+    "refresh",
+    "Sequences"
+   ],
+   [
+    "mail",
+    "Word Templates"
+   ]
+  ],
+  "av": "JR",
+  "title": "Jess Rivera",
+  "form": "Member · Contoso Adventure Works",
+  "chips": [
+   [
+    "Adventure tier",
+    "#EAF1FD",
+    "#1C3F86"
+   ],
+   [
+    "Member since 2019",
+    "#dff6dd",
+    "#0e700e"
+   ],
+   [
+    "E-bike owner",
+    "#f6e8f8",
+    "#7a1f86"
+   ]
+  ],
+  "hdr": [
+   [
+    "Warranty repair",
+    "Service order",
+    1
+   ],
+   [
+    "$2,840",
+    "Spend this year"
+   ],
+   [
+    "46",
+    "Rides logged"
+   ]
+  ],
+  "ownerLbl": "Home store · Boulder flagship",
+  "bpf": {
+   "name": "E-bike repair · SO-48213",
+   "active": "Active for 3 hours",
+   "stages": [
+    [
+     "Booked",
+     "done",
+     ""
+    ],
+    [
+     "Triage",
+     "done",
+     ""
+    ],
+    [
+     "Parts",
+     "done",
+     ""
+    ],
+    [
+     "Repair",
+     "act",
+     "1 H"
+    ],
+    [
+     "Ready",
+     "",
+     ""
+    ],
+    [
+     "Survey",
+     "",
+     ""
+    ]
+   ]
+  },
+  "tabs": [
+   "Summary",
+   "Bikes & gear",
+   "Service history (6)",
+   "Rides & clubs",
+   "Surveys",
+   "Related"
+  ],
+  "details": [
+   [
+    "Member",
+    "Jess Rivera",
+    1
+   ],
+   [
+    "Tier",
+    "Adventure · since 2019"
+   ],
+   [
+    "Home store",
+    {
+     "lk": "Boulder flagship"
+    }
+   ],
+   [
+    "Ride club",
+    {
+     "lk": "Saturday Foothills Ride"
+    }
+   ],
+   [
+    "Bike",
+    "Trail e-bike · 2024"
+   ],
+   [
+    "Last visit",
+    "Tune-up · 5 months ago"
+   ],
+   [
+    "Preferred contact",
+    "Member app"
+   ],
+   [
+    "Warranty",
+    {
+     "lk": "E-bike motor · to 2028",
+     "ic": "doc"
+    }
+   ]
+  ],
+  "moreLbl": "Current situation",
+  "more": "Adventure member since 2019 who commutes by e-bike and rides with the Saturday group. Booked a repair this morning in the member app: the motor cuts out on hills. Repair Triage matched a torque-sensor fault covered by warranty. She wants it back before Saturday.",
+  "seq": "Member care · repair and follow-up",
+  "steps": [
+   [
+    "phone",
+    "Welcome Jess at drop-off",
+    "Step 1 · Today 9:30 AM",
+    "Confirm the fault and Saturday’s ride.",
+    1
+   ],
+   [
+    "people",
+    "Replace torque sensor",
+    "Step 2 · Kai Nakamura · 10:00",
+    "90 minutes with a test ride.",
+    0
+   ],
+   [
+    "check",
+    "Warranty claim filed",
+    "Step 3 · Warranty agent · 7:22 AM",
+    "",
+    2
+   ],
+   [
+    "check",
+    "Part held in store",
+    "Step 4 · Parts & Inventory · 6:47 AM",
+    "",
+    2
+   ],
+   [
+    "cal",
+    "Ready for pickup",
+    "Step 5 · Today 2:00 PM",
+    "",
+    0
+   ],
+   [
+    "chart",
+    "Member survey",
+    "Step 6 · On pickup",
+    "",
+    0
+   ]
+  ],
+  "health": {
+   "title": "Member health",
+   "score": "86",
+   "grade": "Grade A",
+   "trend": "↗ Growing",
+   "rows": [
+    [
+     "check",
+     "#107c10",
+     "Rides with a Contoso club every month"
+    ],
+    [
+     "check",
+     "#107c10",
+     "Last member survey 9 out of 10"
+    ],
+    [
+     "warn",
+     "#e3a21a",
+     "Second motor issue in a year"
+    ],
+    [
+     "signal",
+     "#1C3F86",
+     "Saturday ride on Sunday’s forecast"
+    ]
+   ],
+   "note": "Scored by the Member Insight agent · today 8:38 AM"
+  },
+  "chart": {
+   "title": "Visits and spend · last 12 months",
+   "kpis": [
+    [
+     "$2,840",
+     "Spend"
+    ],
+    [
+     "11",
+     "Visits"
+    ],
+    [
+     "46",
+     "Rides",
+     "#107c10"
+    ]
+   ],
+   "pts": [
+    40,
+    48,
+    55,
+    61,
+    66,
+    70,
+    76,
+    80,
+    84,
+    88,
+    92,
+    96
+   ],
+   "max": 120,
+   "goal": 70,
+   "note": "Cumulative spend vs. tier average · dashed line = tier average · illustrative"
+  },
+  "copilot": {
+   "q": "What changed since Jess was last in the store?",
+   "lead": "Since <u>Jess Rivera</u>’s last visit (November 3):",
+   "items": [
+    "She booked an <b>e-bike repair</b> in the app this morning (<u>SO-48213</u>).",
+    "<b>Repair Triage</b> matched a torque-sensor fault, covered by warranty.",
+    "She joined the <b>Saturday Foothills Ride</b> and logged 46 rides.",
+    "Her last member survey scored <b>9 out of 10</b>."
+   ],
+   "src": [
+    "Member",
+    "Service order",
+    "Ride club",
+    "App",
+    "Survey"
+   ],
+   "filesLead": "Files related to <u>Jess Rivera</u>:",
+   "files": [
+    [
+     "#c43e1c",
+     "P",
+     "Saturday ride · route brief.pptx",
+     "Modified Apr 6"
+    ],
+    [
+     "#107c41",
+     "X",
+     "Boulder bench schedule.xlsx",
+     "Modified today"
+    ],
+    [
+     "#185abd",
+     "W",
+     "E-bike warranty terms.docx",
+     "Modified Mar 4"
+    ]
+   ],
+   "acts": [
+    "Draft pickup note",
+    "Show all in SharePoint"
+   ],
+   "ask": "Ask a question about this member"
+  }
+ },
+ "lead": {
+  "app": "Contoso Hospitality Operations",
+  "product": "Dynamics 365",
+  "search": "Search hotels, guests, groups",
+  "me": "leader",
+  "meName": "Elena Marsh",
+  "nav": [
+   [
+    "home",
+    "Home"
+   ],
+   [
+    "clock",
+    "Recent",
+    1
+   ],
+   [
+    "pin",
+    "Pinned",
+    1
+   ],
+   [
+    "My Work"
+   ],
+   [
+    "bolt",
+    "Command Center"
+   ],
+   [
+    "dash",
+    "Dashboards"
+   ],
+   [
+    "cal",
+    "Activities"
+   ],
+   [
+    "task",
+    "Cases"
+   ],
+   [
+    "Guests"
+   ],
+   [
+    "person",
+    "Guests"
+   ],
+   [
+    "people",
+    "Groups"
+   ],
+   [
+    "bldg",
+    "Hotels"
+   ],
+   [
+    "Operations"
+   ],
+   [
+    "doc",
+    "Arrivals"
+   ],
+   [
+    "card",
+    "Rooms"
+   ],
+   [
+    "money",
+    "Approvals"
+   ],
+   [
+    "Performance"
+   ],
+   [
+    "chart",
+    "Hotel performance"
+   ]
+  ],
+  "navOn": "Dashboards",
+  "area": [
+   "HO",
+   "Hotel Operations"
+  ],
+  "cmd": [
+   [
+    "chart",
+    "Forecast"
+   ],
+   [
+    "refresh",
+    "Refresh all"
+   ],
+   [
+    "people",
+    "Member health"
+   ],
+   [
+    "teams",
+    "Share in Teams"
+   ],
+   [
+    "share",
+    "Export to Excel"
+   ]
+  ],
+  "title": "Hotel Operations · the night in one view",
+  "sub": "Chief Operating Officer · Elena Marsh · Wednesday, January 13 · 7:00 AM",
+  "filters": [
+   "Role: Operations leader",
+   "Time frame: Last night",
+   "Hotels: Airport (4)"
+  ],
+  "toast": [
+   "Morning brief ready.",
+   "2 decisions are waiting for you."
+  ],
+  "kpis": [
+   [
+    "Guests helped",
+    "212",
+    "of 212 · by 11:40 PM",
+    "acc",
+    ""
+   ],
+   [
+    "By the agent",
+    "203",
+    "9 with the front desk",
+    "#107c10",
+    "check"
+   ],
+   [
+    "Comp cost",
+    "Within policy",
+    "by loyalty tier",
+    "#0f6cbd",
+    ""
+   ],
+   [
+    "Rooms placed",
+    "64",
+    "sister and partner hotels",
+    "#5c2e91",
+    ""
+   ],
+   [
+    "Guest score",
+    "81",
+    "overnight surveys",
+    "#107c10",
+    "check"
+   ],
+   [
+    "Rate held",
+    "$184",
+    "ADR · walk-ins",
+    "#ca5010",
+    ""
+   ]
+  ],
+  "deal": {
+   "title": "Storm recovery · Contoso Airport Hotel",
+   "chips": [
+    [
+     "Recovered",
+     "#dff6dd",
+     "#0e700e"
+    ],
+    [
+     "212 guests",
+     "#E6F6FA",
+     "#0B3A53"
+    ],
+    [
+     "Within policy",
+     "#f6e8f8",
+     "#7a1f86"
+    ]
+   ],
+   "meta": "Closed 11:40 PM · 3 follow-ups this morning"
+  },
+  "stages": [
+   [
+    "Alert",
+    "6:45 PM",
+    "done"
+   ],
+   [
+    "Plan",
+    "6:58 PM",
+    "done"
+   ],
+   [
+    "Reach",
+    "7:30 PM",
+    "done"
+   ],
+   [
+    "Rehouse",
+    "9:10 PM",
+    "done"
+   ],
+   [
+    "Shuttle",
+    "10:20 PM",
+    "done"
+   ],
+   [
+    "Morning",
+    "Now",
+    "act"
+   ]
+  ],
+  "par": [
+   [
+    "Duty manager",
+    "Amara Okafor",
+    "AO",
+    "#0B3A53",
+    "Night closed · handover sent",
+    "11:40 PM",
+    100,
+    "Done",
+    "amara"
+   ],
+   [
+    "Front desk",
+    "Mei Chen",
+    "MC",
+    "#107c10",
+    "9 exceptions resolved",
+    "11:05 PM",
+    100,
+    "Done",
+    "desk"
+   ],
+   [
+    "Group sales",
+    "Kevin Tran",
+    "KT",
+    "#ca5010",
+    "Summit RFP · proposal by 11:40 AM",
+    "Today",
+    30,
+    "In progress",
+    "kevin"
+   ],
+   [
+    "Food and beverage",
+    "Sofia Bianchi",
+    "SB",
+    "#0f6cbd",
+    "Breakfast for 64 extra guests",
+    "6:30 AM",
+    100,
+    "Done",
+    "sofia"
+   ]
+  ],
+  "runLbl": "On track",
+  "work": [
+   [
+    "Comp review",
+    "Total within policy · 3 over-tier exceptions",
+    "Approve",
+    "#E6F6FA",
+    "#0B3A53",
+    "Today",
+    "task"
+   ],
+   [
+    "Partner invoices",
+    "2 partner hotels · 64 rooms",
+    "Finance",
+    "#fff4ce",
+    "#8a5a00",
+    "Today",
+    "card"
+   ],
+   [
+    "Guest follow-up",
+    "Survey to 212 guests",
+    "Guests",
+    "#dff6dd",
+    "#0e700e",
+    "Today",
+    "mail"
+   ],
+   [
+    "Summit RFP",
+    "120 rooms · proposal due",
+    "Sales",
+    "#f6e8f8",
+    "#7a1f86",
+    "11:40 AM",
+    "chart"
+   ]
+  ],
+  "workTitle": "Needs my attention",
+  "workCount": 4,
+  "bars": {
+   "title": "Recovery cost vs. policy by hotel",
+   "sub": "Last night",
+   "unit": "%",
+   "rows": [
+    [
+     "Airport Hotel",
+     -6,
+     "#107c10"
+    ],
+    [
+     "Airport North",
+     -11,
+     "#107c10"
+    ],
+    [
+     "Partner · Lakeside",
+     3,
+     "#e3a21a"
+    ],
+    [
+     "Partner · Gateway",
+     -4,
+     "#107c10"
+    ]
+   ],
+   "legend": [
+    [
+     "Over policy",
+     "#c50f1f"
+    ],
+    [
+     "Watch",
+     "#e3a21a"
+    ],
+    [
+     "Under policy",
+     "#107c10"
+    ]
+   ]
+  },
+  "donut": {
+   "title": "How guests were helped",
+   "sub": "Last night · 212 guests",
+   "center": [
+    "96%",
+    "by the agent"
+   ],
+   "parts": [
+    [
+     "Agent, no wait",
+     96,
+     "#107c10"
+    ],
+    [
+     "Front desk",
+     4,
+     "#0e7490"
+    ]
+   ]
+  },
+  "fwd": {
+   "title": "Forward look · decisions",
+   "sub": "Next 5 days",
+   "colors": [
+    "#0B3A53",
+    "#0e7490",
+    "#8CC63F",
+    "#5c2e91"
+   ],
+   "legend": [
+    "Groups",
+    "Staffing",
+    "Events",
+    "Recovery"
+   ],
+   "days": [
+    [
+     "Wed",
+     [
+      3,
+      2,
+      1,
+      1
+     ]
+    ],
+    [
+     "Thu",
+     [
+      2,
+      2,
+      2,
+      0
+     ]
+    ],
+    [
+     "Fri",
+     [
+      4,
+      1,
+      3,
+      0
+     ]
+    ],
+    [
+     "Sat",
+     [
+      1,
+      3,
+      2,
+      0
+     ]
+    ],
+    [
+     "Sun",
+     [
+      1,
+      1,
+      1,
+      0
+     ]
+    ]
+   ]
+  },
+  "copilot": {
+   "ask": "Ask about hotels, guests or groups",
+   "msgs": [
+    {
+     "t": 1000,
+     "ic": "chart",
+     "icc": "#0B3A53",
+     "title": "Copilot · morning brief",
+     "lead": "Last night at the airport hotels:",
+     "items": [
+      "<b>Guests</b>: 212 of 212 helped by 11:40 PM; 203 by the agent.",
+      "<b>Cost</b>: comp by tier, within policy; 3 over-tier exceptions to approve.",
+      "<b>Revenue</b>: rate held at $184 for 18 walk-ins.",
+      "<b>Today</b>: the Summit RFP proposal goes out by 11:40 AM."
+     ],
+     "src": [
+      "Contact Center",
+      "Customer Service",
+      "Finance"
+     ],
+     "acts": [
+      "Approve exceptions",
+      "Share with leadership"
+     ],
+     "ai": 1
+    },
+    {
+     "t": 3000,
+     "reply": "Great work last night. Please thank the front desk for me.",
+     "ic": "teams",
+     "title": "Teams · Amara (Airport Hotel)",
+     "q": "“Night is closed. Handover is in your inbox.”",
+     "ok": "Sent in chat"
+    },
+    {
+     "t": 4400,
+     "ic": "warn",
+     "icc": "#ca5010",
+     "title": "Partner invoices",
+     "lead": "Two partner hotels will invoice <b>64 rooms</b>. The invoice agent will match them to the plan as they arrive.",
+     "acts": [
+      "See the plan"
+     ]
+    }
+   ]
+  }
+ },
+ "a365": {
+  "search": "Search",
+  "title": "Agents",
+  "tabs": [
+   "Overview",
+   "All agents",
+   "Requests",
+   "Settings"
+  ],
+  "tabOn": 1,
+  "subtabs": [
+   "Registry",
+   "Agents without owners",
+   "Agent risks"
+  ],
+  "sum": [
+   [
+    "Total agents",
+    "14"
+   ],
+   [
+    "Published by your org",
+    "5"
+   ],
+   [
+    "Agents without owners",
+    "0"
+   ],
+   [
+    "Agent risks",
+    "1"
+   ]
+  ],
+  "rows": [
+   [
+    "Guest Recovery agent",
+    "Published by your org",
+    "Copilot Studio",
+    "Guest app · SMS · web",
+    "Guest Operations",
+    "Active",
+    1
+   ],
+   [
+    "Contoso Stay agent",
+    "Published by your org",
+    "Copilot Studio",
+    "Guest app · web",
+    "Guest Services",
+    "Active"
+   ],
+   [
+    "RFP Intake agent",
+    "Published by your org",
+    "Copilot Studio",
+    "Outlook · Dynamics 365 Sales",
+    "Group Sales",
+    "Active"
+   ],
+   [
+    "Invoice Match agent",
+    "Published by your org",
+    "Copilot Studio",
+    "Dynamics 365 Finance",
+    "Finance",
+    "Active"
+   ],
+   [
+    "Shuttle agent",
+    "Published by your org",
+    "Copilot Studio",
+    "Teams · Power Apps",
+    "Hotel Operations",
+    "Active"
+   ],
+   [
+    "Researcher",
+    "Microsoft agents",
+    "Microsoft",
+    "Copilot",
+    "Microsoft",
+    "Active"
+   ],
+   [
+    "Analyst",
+    "Microsoft agents",
+    "Microsoft",
+    "Copilot",
+    "Microsoft",
+    "Active"
+   ]
+  ],
+  "detail": {
+   "name": "Guest Recovery agent",
+   "pub": "Published by your org · Copilot Studio",
+   "tabs": [
+    "Details",
+    "Users",
+    "Data & Tools",
+    "Security",
+    "Permissions",
+    "Activity"
+   ],
+   "entra": [
+    [
+     "Agent ID",
+     "ag-3c91…7d"
+    ],
+    [
+     "Owner",
+     "Guest Operations"
+    ],
+    [
+     "Sponsor",
+     "Elena Marsh"
+    ]
+   ],
+   "purview": [
+    "Sensitivity label",
+    "Confidential · Guest data"
+   ],
+   "purviewNote": "Guest payment details kept out of AI answers · DLP policy applied",
+   "defender": "a prompt-injection attempt hidden in a guest’s message",
+   "defenderTime": "Tonight 8:12 PM",
+   "audit": [
+    "18:58 Recovery plan approved by Amara Okafor",
+    "19:12 212 guest offers sent",
+    "19:24 Accessibility case handed to the front desk",
+    "20:15 Shuttle runs booked",
+    "23:40 Recovery closed · 203 served by the agent"
+   ]
+  }
+ },
+ "canvas": {
+  "persona": {
+   "name": "Amara Okafor",
+   "img": "amara"
+  },
+  "app": "Storm Recovery Planner",
+  "builtWith": "Built with the authoring agent in canvas studio",
+  "title": "Storm Recovery Planner",
+  "sub": "Airport hotels · tonight · Amara Okafor",
+  "tabs": [
+   "Tonight",
+   "Rooms",
+   "Shuttles",
+   "Exceptions",
+   "Staff"
+  ],
+  "search": "Search guests, rooms, hotels",
+  "alert": [
+   "Winter storm: airport closing after 6 PM",
+   "212 guests arriving · 148 rooms here · 64 needed at sister and partner hotels",
+   "T−0 h"
+  ],
+  "wx": [
+   [
+    "Tonight",
+    "cal",
+    "Storm"
+   ],
+   [
+    "Arrivals",
+    "doc",
+    "212"
+   ],
+   [
+    "Gold +",
+    "bolt",
+    "48%"
+   ],
+   [
+    "Shuttles",
+    "chart",
+    "3 runs"
+   ]
+  ],
+  "mapTitle": "Airport hotels · rooms and shuttle routes",
+  "layers": [
+   [
+    "Hotels",
+    1
+   ],
+   [
+    "Guests",
+    1
+   ],
+   [
+    "Shuttles",
+    1
+   ],
+   [
+    "Partners",
+    0
+   ]
+  ],
+  "legend": [
+   [
+    "Room to spare",
+    "#2e9e5b"
+   ],
+   [
+    "Busy 85–100%",
+    "#e8a317"
+   ],
+   [
+    "Over 100%",
+    "#d13438"
+   ]
+  ],
+  "map": {
+   "ridges": [
+    "M0,40 C40,20 90,30 120,70 S110,150 60,170 S10,150 0,120 Z",
+    "M0,190 C50,170 110,182 130,230 S100,300 40,320 S0,300 0,280 Z",
+    "M20,0 L150,0 C150,20 120,30 90,26 S40,12 20,0 Z"
+   ],
+   "water": [
+    "M330,86 C350,96 362,110 360,126"
+   ],
+   "roads": [
+    [
+     "M420,0 C424,60 430,120 440,170 S452,260 456,340",
+     470,
+     30,
+     "I-90"
+    ],
+    [
+     "M256,118 C300,150 350,176 420,196",
+     300,
+     150,
+     "Airport Blvd"
+    ],
+    [
+     "M120,236 C200,232 300,226 440,214 S600,206 720,204",
+     180,
+     250,
+     "Route 2"
+    ],
+    [
+     "M440,214 C470,240 520,270 560,300",
+     540,
+     268,
+     "Ring Rd"
+    ]
+   ],
+   "track": "M262,110 C240,80 214,62 180,50 S150,40 132,52",
+   "trackCol": "#8CC63F",
+   "trackPts": [
+    [
+     176,
+     52,
+     "Shuttle route"
+    ]
+   ],
+   "cities": [
+    [
+     640,
+     186,
+     "to Downtown →"
+    ],
+    [
+     462,
+     330,
+     "↓ Lakeside"
+    ]
+   ],
+   "move": [
+    "M436,206 C380,190 320,160 270,126",
+    360,
+    150,
+    "64 guests · agent"
+   ],
+   "alert": [
+    440,
+    240,
+    "Airport Hotel · 122%"
+   ]
+  },
+  "sites": [
+   {
+    "n": "Terminal",
+    "x": 262,
+    "y": 112,
+    "crews": 0,
+    "cap": 0,
+    "t": 600
+   },
+   {
+    "n": "Airport Hotel",
+    "x": 444,
+    "y": 212,
+    "crews": 212,
+    "cap": 122,
+    "t": 650
+   },
+   {
+    "n": "Airport North",
+    "x": 300,
+    "y": 222,
+    "crews": 40,
+    "cap": 82,
+    "t": 700
+   },
+   {
+    "n": "Lakeside",
+    "x": 380,
+    "y": 244,
+    "crews": 14,
+    "cap": 91,
+    "t": 750
+   },
+   {
+    "n": "Gateway",
+    "x": 436,
+    "y": 34,
+    "crews": 10,
+    "cap": 96,
+    "t": 800
+   },
+   {
+    "n": "Downtown",
+    "x": 360,
+    "y": 70,
+    "crews": 0,
+    "cap": 69,
+    "t": 850
+   }
+  ],
+  "galTitle": "Rooms by hotel",
+  "galSub": "Occupancy, front desk, shuttles and next free room",
+  "matLbl": "Rooms",
+  "statLbl": [
+   "Desk",
+   "Shuttles",
+   "Next room"
+  ],
+  "moreSites": 2,
+  "moreLbl": "more hotels",
+  "cards": [
+   {
+    "n": "Airport Hotel",
+    "col": "#0B3A53",
+    "cap": 122,
+    "crews": "6",
+    "trucks": "3 of 3",
+    "lodge": "None",
+    "mat": 0,
+    "st": "122% tonight",
+    "flag": "Agent plan",
+    "was": "Over · 122%",
+    "now": "Full · 100%"
+   },
+   {
+    "n": "Airport North",
+    "col": "#0e7490",
+    "cap": 82,
+    "crews": "4",
+    "trucks": "2 of 2",
+    "lodge": "Now",
+    "mat": 40,
+    "st": "Room"
+   },
+   {
+    "n": "Lakeside",
+    "col": "#8CC63F",
+    "cap": 91,
+    "crews": "3",
+    "trucks": "1 of 1",
+    "lodge": "Now",
+    "mat": 14,
+    "st": "Watch"
+   },
+   {
+    "n": "Gateway",
+    "col": "#e8a317",
+    "cap": 96,
+    "crews": "3",
+    "trucks": "1 of 1",
+    "lodge": "10 PM",
+    "mat": 10,
+    "st": "Watch"
+   }
+  ],
+  "kpis": [
+   {
+    "l": "Guests arriving",
+    "v": "212",
+    "s": "48% Gold and Platinum",
+    "ic": "doc",
+    "bg": "#E6F6FA",
+    "fg": "#0B3A53",
+    "pct": 100
+   },
+   {
+    "l": "Reached",
+    "v": "212",
+    "s": "203 served by the agent",
+    "ic": "check",
+    "bg": "#e8f5da",
+    "fg": "#2F7A1F",
+    "spark": [
+     12,
+     48,
+     96,
+     140,
+     180,
+     204,
+     212
+    ]
+   },
+   {
+    "l": "Need a person",
+    "v": "9",
+    "s": "3 still open",
+    "ic": "bolt",
+    "bg": "#fff4ce",
+    "fg": "#8a5a00",
+    "pct": 33
+   },
+   {
+    "l": "Shuttle seats",
+    "v": "96",
+    "s": "3 runs from Door 4",
+    "ic": "people",
+    "bg": "#f1ecff",
+    "fg": "#5b3fb5",
+    "pct": 70
+   }
+  ],
+  "days": [
+   "7 PM",
+   "8 PM",
+   "9 PM",
+   "10 PM"
+  ],
+  "nowAt": 0.06,
+  "arrTitle": "Tonight · 4 hours",
+  "arrSub": "Guests · shuttles · rooms",
+  "arrivals": [
+   {
+    "n": "Daniel Reyes",
+    "from": "Gold · stays · 1412",
+    "ab": "DR",
+    "col": "#0B3A53",
+    "bars": [
+     [
+      0.1,
+      0.4,
+      "Offer",
+      "tr"
+     ],
+     [
+      0.4,
+      1.2,
+      "Shuttle 8:15",
+      "hd"
+     ],
+     [
+      1.2,
+      3.8,
+      "Room 1412",
+      "ob"
+     ]
+    ]
+   },
+   {
+    "n": "Airport North move",
+    "from": "64 guests → North, partners",
+    "ab": "AN",
+    "col": "#0e7490",
+    "bars": [
+     [
+      0.3,
+      1.2,
+      "Offers",
+      "wk"
+     ],
+     [
+      1.2,
+      2.4,
+      "Shuttles",
+      "ob"
+     ]
+    ]
+   },
+   {
+    "n": "Rosa Alvarez",
+    "from": "Accessible · Platinum",
+    "ab": "RA",
+    "col": "#c50f1f",
+    "bars": [
+     [
+      0.4,
+      1.0,
+      "Front desk",
+      "wk"
+     ],
+     [
+      1.5,
+      1.9,
+      "Van 8:30",
+      "ob"
+     ]
+    ]
+   },
+   {
+    "n": "Walk-ins",
+    "from": "18 at the desk",
+    "ab": "WI",
+    "col": "#5b3fb5",
+    "bars": [
+     [
+      0.6,
+      2.6,
+      "Rate held",
+      "wk"
+     ]
+    ]
+   }
+  ],
+  "rosTitle": "Front desk · on shift",
+  "rosFilter": "Storm night",
+  "roster": [
+   {
+    "n": "Amara Okafor",
+    "role": "Duty Manager",
+    "site": "Airport Hotel",
+    "img": "amara",
+    "on": 1
+   },
+   {
+    "n": "Mei Chen",
+    "role": "Front Desk Lead",
+    "site": "Airport Hotel",
+    "img": "desk",
+    "on": 1
+   },
+   {
+    "n": "Desk · Airport North",
+    "role": "4 agents · ready",
+    "site": "North",
+    "col": "#0e7490",
+    "on": 1
+   },
+   {
+    "n": "Overtime · 2 agents",
+    "role": "approved 6:40 PM",
+    "site": "→ Airport Hotel",
+    "col": "#0B3A53",
+    "on": 0
+   }
+  ],
+  "agent": {
+   "name": "Room Balancing agent",
+   "by": "Copilot Studio · runs inside this app",
+   "q": "We are 64 rooms short tonight. Place guests at Airport North and our partner hotels, keep loyalty guests close and every family together.",
+   "steps": [
+    "Read 212 arrivals, tiers and party sizes",
+    "Checked rooms at Airport North, Lakeside and Gateway",
+    "Matched 64 guests to rooms near the terminal shuttle"
+   ],
+   "a": "Plan ready: <b>64 guests</b> move to <b>Airport North, Lakeside and Gateway</b>, every family together and Gold and Platinum kept here; 2 extra shuttle runs from Door 4. The Airport Hotel falls to <b>100%</b>.",
+   "propTitle": "Contoso Airport Hotel · tonight",
+   "prop": [
+    [
+     "Rooms needed",
+     122,
+     100
+    ],
+    [
+     "Guests reached",
+     41,
+     100
+    ]
+   ],
+   "btn": [
+    "Approve the moves",
+    "Show on map"
+   ],
+   "ok": "Handed to the Guest Recovery agent and the shuttle team · every family kept together",
+   "ask": "Ask the Room Balancing agent"
+  },
+  "footer": "Canvas app · modern controls and responsive containers · Dataverse · hotel map, galleries and charts · Room Balancing agent from Copilot Studio"
+ },
+ "cost": {
+  "view": "overview",
+  "period": "Nov 1–17, 2026 (month to date)",
+  "month": "Nov",
+  "daysInMonth": 30,
+  "creditPrice": 0.01,
+  "updatedOverview": "4 hours ago",
+  "updatedConsumption": "2 hours ago",
+  "admin": "Priya Shah",
+  "prepaidDaily": [
+   69124,
+   66218,
+   78120,
+   66293,
+   77389,
+   33545,
+   30903,
+   79463,
+   70024,
+   79640,
+   72536,
+   73895,
+   36962,
+   41350,
+   77323,
+   80411,
+   90203
+  ],
+  "paygDaily": [
+   103169,
+   92798,
+   89083,
+   111968,
+   82030,
+   56523,
+   47868,
+   93248,
+   94922,
+   104196,
+   124564,
+   104925,
+   60778,
+   63080,
+   119433,
+   128171,
+   113797
+  ],
+  "prepaidCapacity": 1500000,
+  "activeUsers": 1286,
+  "groups": 9,
+  "pendingRequests": 6,
+  "actions": [
+   [
+    "warn",
+    "Store Operations · Cowork is at 92% of its monthly limit",
+    "814,185 of 885,000 credits · 13 days left in the month"
+   ],
+   [
+    "warn",
+    "14 users are near their monthly limit",
+    "Mostly Guides in the Front Range spring-rush pilot"
+   ],
+   [
+    "people",
+    "6 credit requests waiting",
+    "4 first-time Cowork requests · 2 limit increases"
+   ]
+  ],
+  "services": [
+   [
+    "Cowork",
+    612,
+    1248417,
+    5180,
+    "i-cowork"
+   ],
+   [
+    "Copilot Studio agents (Repair Routing, Warranty)",
+    1048,
+    841325,
+    18420,
+    "i-cs"
+   ],
+   [
+    "Work IQ API for custom apps and agents",
+    86,
+    352813,
+    3210,
+    null
+   ],
+   [
+    "Copilot Managed Runtime (apps)",
+    934,
+    271395,
+    9640,
+    "i-pa"
+   ]
+  ],
+  "policies": [
+   [
+    "Store Operations · Cowork",
+    "SG-Store-Leads (212 people)",
+    188,
+    814185,
+    885000,
+    "Pay-as-you-go"
+   ],
+   [
+    "Service Guides · agents",
+    "Repair Routing and Warranty agents (resource)",
+    1048,
+    841325,
+    1200000,
+    "Prepaid capacity"
+   ],
+   [
+    "Merchandising · Cowork",
+    "SG-Merchandising (64 people)",
+    57,
+    325674,
+    400000,
+    "Pay-as-you-go"
+   ],
+   [
+    "Default policy",
+    "All users",
+    312,
+    732767,
+    1000000,
+    "Pay-as-you-go"
+   ]
+  ],
+  "users": [
+   [
+    "Maya Torres",
+    "Store Operations · Cowork",
+    2532,
+    5000,
+    "maya.torres@contoso.com",
+    "#2B62C4",
+    [
+     39,
+     104,
+     139,
+     250,
+     191,
+     164,
+     39,
+     39,
+     228,
+     197,
+     161,
+     276,
+     254,
+     39,
+     39,
+     148,
+     225
+    ],
+    [
+     [
+      "Store Operations · Cowork",
+      "Cowork, Copilot Managed Runtime",
+      5000,
+      2532
+     ]
+    ],
+    [
+     "Nov 3: added to Store Operations · Cowork (SG-Store-Leads)",
+     "Nov 1: covered by Default policy"
+    ]
+   ],
+   [
+    "Kai Nakamura",
+    "Store Operations · Cowork",
+    4620,
+    5000,
+    "",
+    "#0b7a66",
+    [],
+    [],
+    []
+   ],
+   [
+    "Andre Okafor",
+    "Service Guides · agents",
+    3910,
+    5000,
+    "",
+    "#8764b8",
+    [],
+    [],
+    []
+   ],
+   [
+    "Elena Ruiz",
+    "Merchandising · Cowork",
+    3480,
+    4000,
+    "",
+    "#c4570a",
+    [],
+    [],
+    []
+   ],
+   [
+    "Jess Rivera",
+    "Default policy",
+    1120,
+    2000,
+    "",
+    "#5b5fc7",
+    [],
+    [],
+    []
+   ],
+   [
+    "Luis Medina",
+    "Store Operations · Cowork",
+    2210,
+    5000,
+    "",
+    "#038387",
+    [],
+    [],
+    []
+   ]
+  ],
+  "selUser": 0,
+  "label": "Illustrative data · Contoso Adventure Works"
+ }
+}
