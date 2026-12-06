@@ -1,0 +1,85 @@
+WEBVTT
+
+00:00:00.100 --> 00:00:02.309
+7 AM. 47 fiber orders fell out overnight,
+
+00:00:02.359 --> 00:00:06.190
+and by noon a fiber cut will take
+thousands of customers offline.
+
+00:00:07.800 --> 00:00:11.195
+At most operators, a day like this
+runs on queues and spreadsheets.
+
+00:00:11.245 --> 00:00:14.742
+Stuck orders surface when customers call,
+outages are mapped by hand,
+
+00:00:14.792 --> 00:00:17.150
+and failed cards become lost subscribers.
+
+00:00:18.760 --> 00:00:22.107
+At Contoso Telecom, Rhea asks
+Copilot what happened overnight.
+
+00:00:22.157 --> 00:00:24.957
+The order fallout agent has
+already fixed 31 orders,
+
+00:00:25.007 --> 00:00:27.120
+and grouped the other 16 by cause.
+
+00:00:28.730 --> 00:00:33.169
+All 16 share one cause: a missing unit
+number. Rhea approves one batch fix,
+
+00:00:33.219 --> 00:00:37.120
+and every order is active by 9:40,
+with installs on schedule.
+
+00:00:38.730 --> 00:00:43.749
+At noon, a fiber cut takes 3,412 customers
+offline. An agent maps every account,
+
+00:00:43.799 --> 00:00:48.040
+a crew is sent, and Simone approves
+one message to all of them.
+
+00:00:49.650 --> 00:00:54.739
+Service is back by 4:40. The agent
+works out credits by policy, $38,900,
+
+00:00:54.789 --> 00:00:57.680
+and Simone approves them in one step.
+
+00:00:59.290 --> 00:01:02.620
+On the streaming side,
+2,180 payments failed this week.
+
+00:01:02.670 --> 00:01:06.736
+Copilot gives Zoe a plan:
+retries timed to payday, a card reminder,
+
+00:01:06.786 --> 00:01:09.310
+and save offers only where they help.
+
+00:01:10.920 --> 00:01:15.445
+By morning, leadership sees the whole
+day in one view: every order active,
+
+00:01:15.495 --> 00:01:18.960
+every credit applied,
+and 812 cards already updated.
+
+00:01:20.570 --> 00:01:24.566
+Copilot is where people direct the work.
+Agents handle the volume.
+
+00:01:24.616 --> 00:01:27.754
+Dynamics 365 keeps every order,
+case and subscriber.
+
+00:01:27.804 --> 00:01:32.100
+See every Telecom outcome on the
+Intelligent Business Process Hub.
+

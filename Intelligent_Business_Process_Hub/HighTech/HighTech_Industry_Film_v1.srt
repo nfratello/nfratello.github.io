@@ -1,0 +1,109 @@
+1
+00:00:00,000 --> 00:00:01,549
+One day at Contoso Software:
+
+2
+00:00:01,549 --> 00:00:04,205
+a gateway failing at dawn,
+a 400-seat expansion,
+
+3
+00:00:04,205 --> 00:00:06,780
+and a partner deal
+registered at midnight.
+
+4
+00:00:08,230 --> 00:00:11,967
+Today, cases, quotes and partner deals
+live in different systems,
+
+5
+00:00:11,967 --> 00:00:15,667
+approvals wait in email,
+and billing runs from spreadsheets.
+
+6
+00:00:17,117 --> 00:00:19,822
+At 7, a gateway at Alpine Ski House
+keeps rebooting.
+
+7
+00:00:19,822 --> 00:00:23,412
+Copilot Cowork shows Keisha the warranty
+and the stock in one answer,
+
+8
+00:00:23,412 --> 00:00:26,419
+and a replacement ships
+before the old unit is boxed.
+
+9
+00:00:27,869 --> 00:00:31,065
+Overnight, an agent checked Proseware's
+deal for Coho Winery
+
+10
+00:00:31,065 --> 00:00:33,355
+and found an older claim,
+idle for 63 days.
+
+11
+00:00:33,355 --> 00:00:36,641
+Tara settles it with the program rule,
+not a phone fight.
+
+12
+00:00:38,091 --> 00:00:41,530
+Lucia's expansion for Northwind Traders
+asks for 22% off.
+
+13
+00:00:41,530 --> 00:00:46,426
+An approval flow sends it to the deal desk,
+and Omar approves 18% in minutes.
+
+14
+00:00:47,876 --> 00:00:51,804
+Cowork finds 23 cases like Alpine's,
+all with the same power module lot.
+
+15
+00:00:51,804 --> 00:00:55,109
+Arjun raises an engineering change request
+that morning.
+
+16
+00:00:56,559 --> 00:01:01,090
+At 2:00, Cowork checks Northwind's
+November usage against the tiers,
+
+17
+00:01:01,090 --> 00:01:04,206
+and Wei posts an overage invoice
+of $6,520.
+
+18
+00:01:05,656 --> 00:01:09,319
+By 3:40, the Coho deal is an order
+in Dynamics 365,
+
+19
+00:01:09,319 --> 00:01:13,878
+with ship dates and Proseware's
+3% rebate already estimated.
+
+20
+00:01:15,328 --> 00:01:19,191
+Copilot is where people direct the work.
+Agents handle the volume.
+
+21
+00:01:19,191 --> 00:01:23,288
+Dynamics 365 keeps every quote, case,
+order and invoice in one record.
+
+22
+00:01:23,288 --> 00:01:27,519
+See every High Tech outcome on the
+Intelligent Business Process Hub.
+
