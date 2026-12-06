@@ -7,6 +7,8 @@
 <meta name="description" content="How high-tech companies quote, support, resolve and register partner deals in one record, with Copilot, agents and Dynamics&nbsp;365, and the peers already doing it.">
 <style>
 :root{--page-max:1240px;--page-pad:28px;--navy:#081628;--teal:#0e7490;--teal-l:#67e8f9;--ink:#242424;--muted:#6b7280;--off:#f8fafc}
+html{max-width:100vw;overflow-x:hidden}
+main{width:100%;max-width:100%;overflow-x:hidden}
 *{box-sizing:border-box}
 body{margin:0;font-family:"Segoe UI",Carlito,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.5}
 h1,h2,h3,h4{font-family:"Segoe UI Semibold","Segoe UI",Carlito,Arial,sans-serif;margin:0}
@@ -105,7 +107,7 @@ footer .fw-bar{display:flex;margin-block-start:14px}@media (max-width:600px){foo
 
 /* Hero — photo scoped to img.ph only so pill icons above are never stretched
    by a generic ".hero img" rule (FH95 known-bug fix). */
-.hero{position:relative;min-height:540px;background:var(--navy);color:#fff;overflow:hidden}
+.hero{position:relative;width:100%;min-height:540px;background:var(--navy);color:#fff;overflow:hidden}
 .hero .phwrap{position:absolute;inset-block:0;inset-inline-start:calc(max(0px,(100% - var(--page-max)) / 2) + var(--page-pad) + 560px + 40px);inset-inline-end:0;width:auto;max-width:none;height:100%;overflow:hidden}
 .hero img.ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:100% 30%}
 .hero .fade{position:absolute;inset:0;background:linear-gradient(90deg,#081628 0%,rgba(8,22,40,.85) 6%,rgba(8,22,40,0) 14%)}
@@ -205,8 +207,8 @@ footer .fw-bar{display:flex;margin-block-start:14px}@media (max-width:600px){foo
 .dopen:hover{background:#0b1f3f}
 .dstart{background:#fff;color:var(--navy,#081628);border:1px solid #cbd5e1}
 .dstart:hover{border-color:var(--navy,#081628)}
-.dpv{position:relative;margin-block-start:24px;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#06101f;border:1px solid rgba(15,23,42,.12);box-shadow:0 18px 40px rgba(8,22,40,.22);cursor:pointer}
-.dpv iframe{position:absolute;inset:0;width:1600px;height:900px;transform-origin:0 0;border:0;pointer-events:none}
+.dpv{position:relative;margin-block-start:24px;min-width:0;max-width:100%;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#06101f;border:1px solid rgba(15,23,42,.12);box-shadow:0 18px 40px rgba(8,22,40,.22);cursor:pointer}
+.dpv iframe{position:absolute;inset:0;width:1600px;height:900px;max-width:100%;transform-origin:0 0;border:0;pointer-events:none}
 .dposter{position:absolute;inset:0}
 .dposter img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .dposebtn{position:absolute;inset:0;width:100%;height:100%;background:rgba(6,16,31,.28);border:0;color:#fff;font:inherit;font-weight:600;font-size:15px;cursor:pointer;display:flex;align-items:center;justify-content:center}
