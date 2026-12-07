@@ -1,10 +1,10 @@
 # Scout chapter audit (FH106, rule 46 "One chapter, one screen")
 
-Generated 2026-12-07T11:17:45.787Z. 16 pages checked at 1440x900 and 1366x768.
+Generated 2026-12-07T17:36:03.314Z. 16 pages checked at 1440x900 and 1366x768.
 
 Usable height = viewport height minus the live sticky header/section-row chrome (measured per page, not assumed).
 
-**24 chapter/viewport combinations overflow usable height** out of 216 measured.
+**21 chapter/viewport combinations overflow usable height** out of 216 measured.
 
 ## Top 20 tallest overflows
 
@@ -28,8 +28,8 @@ Usable height = viewport height minus the live sticky header/section-row chrome 
 | Intelligent_Business_Process_Hub/Education/index.html | outcomes | 1366x768 | 744px | 659px | +85px |
 | Intelligent_Business_Process_Hub/Government/index.html | outcomes | 1366x768 | 744px | 659px | +85px |
 | Intelligent_Business_Process_Hub/LegalServices/index.html | outcomes | 1366x768 | 744px | 659px | +85px |
-| Intelligent_Business_Process_Hub/Energy/index.html | stories | 1366x768 | 672px | 659px | +13px |
 | Intelligent_Business_Process_Hub/AEC/index.html | outcomes | 1440x900 | 802px | 791px | +11px |
+| Intelligent_Business_Process_Hub/FinancialServices/index.html | outcomes | 1440x900 | 802px | 791px | +11px |
 
 ## All overflowing chapters
 
@@ -53,9 +53,6 @@ Usable height = viewport height minus the live sticky header/section-row chrome 
 | Intelligent_Business_Process_Hub/Education/index.html | outcomes | 1366x768 | 744px | 659px | +85px |
 | Intelligent_Business_Process_Hub/Government/index.html | outcomes | 1366x768 | 744px | 659px | +85px |
 | Intelligent_Business_Process_Hub/LegalServices/index.html | outcomes | 1366x768 | 744px | 659px | +85px |
-| Intelligent_Business_Process_Hub/Energy/index.html | stories | 1366x768 | 672px | 659px | +13px |
 | Intelligent_Business_Process_Hub/AEC/index.html | outcomes | 1440x900 | 802px | 791px | +11px |
 | Intelligent_Business_Process_Hub/FinancialServices/index.html | outcomes | 1440x900 | 802px | 791px | +11px |
 | Intelligent_Business_Process_Hub/HighTech/index.html | outcomes | 1440x900 | 802px | 791px | +11px |
-| Intelligent_Business_Process_Hub/HighTech/index.html | stories | 1366x768 | 664px | 659px | +5px |
-| Intelligent_Business_Process_Hub/ProfessionalServices/index.html | stories | 1366x768 | 664px | 659px | +5px |
