@@ -207,34 +207,46 @@ footer .fw-bar{display:flex;margin-block-start:14px}@media (max-width:600px){foo
 .more a:hover{text-decoration:underline}
 .more a::after{content:" \2197";font-size:13px}
 
-/* FH99: A day in the life (live preview + full-screen link) */
-.daysec .dhead{display:flex;align-items:flex-end;justify-content:space-between;gap:32px;flex-wrap:wrap}
-.daysec .dhead .lede{margin-top:10px;flex:1;min-width:280px}
-.dactions{display:flex;flex-direction:column;align-items:flex-end;gap:10px;flex:none}
-.dlive{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:#107c10;background:#dff6dd;border-radius:999px;padding:5px 12px 5px 10px}
+/* FH105: Demo section compacted — one-row header block, preview sized to
+   the screen so eyebrow-through-moment-buttons fits one laptop window with
+   no scroll once a visitor lands on #demo. */
+.daysec{padding-block:20px 16px}
+.daysec .dtop{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.daysec h2{font-size:30px;margin-block:4px 4px}
+.daysec .lede{font-size:15.5px;margin-block-start:0;max-width:none}
+.daysec .dhead{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-block-end:14px}
+.daysec .dcol{flex:1;min-width:280px}
+.dactions{display:flex;align-items:center;gap:12px;flex:none;flex-wrap:wrap}
+.dlive{display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#107c10;background:#dff6dd;border-radius:999px;padding:4px 10px 4px 8px}
 .dlive i{width:7px;height:7px;border-radius:50%;background:#107c10;display:inline-block}
-.dopen,.dstart{font:inherit;font-size:14px;font-weight:600;border-radius:8px;padding:10px 18px;cursor:pointer;white-space:nowrap}
+.dopen,.dstart{font:inherit;font-size:14px;font-weight:600;border-radius:999px;padding:10px 18px;cursor:pointer;white-space:nowrap}
 .dopen{background:var(--navy,#081628);color:#fff;border:1px solid var(--navy,#081628)}
 .dopen:hover{background:#0b1f3f}
 .dstart{background:#fff;color:var(--navy,#081628);border:1px solid #cbd5e1}
 .dstart:hover{border-color:var(--navy,#081628)}
-.dpv{position:relative;margin-block-start:24px;min-width:0;max-width:100%;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#06101f;border:1px solid rgba(15,23,42,.12);box-shadow:0 18px 40px rgba(8,22,40,.22);cursor:pointer}
-.dpv iframe{position:absolute;inset:0;width:1600px;height:900px;max-width:100%;transform-origin:0 0;border:0;pointer-events:none}
+.dall{font-size:13px;font-weight:600;color:#0f6cbd;text-decoration:none;white-space:nowrap}
+.dall:hover{text-decoration:underline}
+.dpv{position:relative;margin-block-start:0;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#06101f;border:1px solid rgba(15,23,42,.12);box-shadow:0 18px 40px rgba(8,22,40,.22);cursor:pointer}
+.dpv iframe{position:absolute;inset:0;width:1600px;height:900px;transform-origin:0 0;border:0;pointer-events:none}
 .dposter{position:absolute;inset:0}
 .dposter img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .dposebtn{position:absolute;inset:0;width:100%;height:100%;background:rgba(6,16,31,.28);border:0;color:#fff;font:inherit;font-weight:600;font-size:15px;cursor:pointer;display:flex;align-items:center;justify-content:center}
 .dex{position:absolute;right:14px;bottom:14px;z-index:2;background:#fff;color:#0b1f3f;border:0;border-radius:999px;font:inherit;font-size:13px;font-weight:700;padding:9px 16px;cursor:pointer;box-shadow:0 6px 18px rgba(8,22,40,.3)}
 .dex:hover{background:#eef2f7}
-.dch{display:grid;grid-template-columns:repeat(9,1fr);gap:8px;margin-block-start:18px}
+.dch{display:grid;grid-template-columns:repeat(9,1fr);gap:8px;margin-block-start:10px}
 .dch button{font:inherit;font-size:12px;line-height:1.3;text-align:center;border-radius:10px;border:1px solid #e2e8f0;background:#fff;color:var(--navy,#081628);padding:8px 4px;cursor:pointer}
 .dch button b,.dch button br{display:inline}
-.dch button.on{background:var(--navy,#081628);color:#fff;border-color:var(--navy,#081628);font-weight:700}
-.dnt{margin:14px 0 0;font-size:12px;color:var(--muted)}
+.dch button.on{background:#ecfeff;color:#0e7490;border-color:#0e7490;font-weight:700}
+@media (min-width:761px){
+  .dpv,.dch{width:min(100%,1240px,calc((100svh - var(--stick-top,104px) - var(--dchrome,230px)) * 1.77778));max-width:100%;margin-inline:auto}
+  .dpv{min-width:560px}
+}
 @media (max-width:900px){.dch{grid-template-columns:repeat(5,1fr)}}
 @media (max-width:760px){
   .daysec .dhead{flex-direction:column;align-items:flex-start}
   .dactions{align-items:flex-start;width:100%}
   .dopen,.dstart{width:100%}
+  .dall{width:100%}
   .dex{display:none}
   .dch{display:flex;overflow-x:auto;gap:8px;padding-bottom:4px;scrollbar-width:thin}
   .dch button{flex:none;min-width:84px}
@@ -336,11 +348,7 @@ footer .flinks a:hover{text-decoration:underline}
 
 <span class="secsentinel" aria-hidden="true" data-sec="stories"></span></section><section id="stories" class="sec"><span class="eyebrow">SUCCESS STORIES</span><h2>Your peers, already doing it</h2><p class="lede">Public Microsoft customer stories. Logos and figures exactly as published on each story page.</p><div class="cs"><div class="st"><div class="lg"><img src="assets/logos/lenovo.png" alt="Lenovo logo"></div><div class="bd"><div class="n">15%</div><div class="w">LENOVO &middot; DEVICES</div><h4>higher support agent productivity, 20% less handling time</h4><p>Lenovo Premier Support uses Dynamics&nbsp;365 Contact&nbsp;Center and Customer&nbsp;Service with Copilot to deliver AI-assisted support around the clock in nine languages.</p><div class="pr"><span>Dynamics&nbsp;365 Contact&nbsp;Center</span><span>Dynamics&nbsp;365 Customer&nbsp;Service</span><span>Copilot</span></div><a href="https://www.microsoft.com/en/customers/story/19784-lenovo-dynamics-365-customer-service" rel="noopener" target="_blank">Read the story</a></div></div><div class="st"><div class="lg"><img src="assets/logos/microsoft.png" alt="Microsoft logo"></div><div class="bd"><div class="n">85%</div><div class="w">MICROSOFT &middot; DEVICES</div><h4>of demand for discontinued spare parts met from recovered hardware</h4><p>Microsoft connects Copilot&nbsp;Cowork to Dynamics&nbsp;365 ERP to speed sourcing decisions and put recovered datacenter hardware back to work, with 92% of decommissioned hardware reused or recycled.</p><div class="pr"><span>Copilot&nbsp;Cowork</span><span>Microsoft&nbsp;365 Copilot</span><span>Dynamics&nbsp;365 ERP</span></div><a href="https://www.microsoft.com/en/customers/story/27804-microsoft-dynamics-erp" rel="noopener" target="_blank">Read the story</a></div></div><div class="st"><div class="lg"><img src="assets/logos/ltm.png" alt="LTM logo"></div><div class="bd"><div class="n">15%</div><div class="w">LTM &middot; TECHNOLOGY CONSULTING</div><h4>productivity increase in key areas</h4><p>The technology consulting company built governed Copilot&nbsp;Studio agents for HR, sales, customer feedback and revenue operations, reached through Microsoft&nbsp;365 Copilot and Teams.</p><div class="pr"><span>Copilot&nbsp;Studio</span><span>Microsoft&nbsp;365 Copilot</span><span>Power&nbsp;Platform</span></div><a href="https://www.microsoft.com/en/customers/story/27781-ltm-microsoft-copilot-studio" rel="noopener" target="_blank">Read the story</a></div></div></div><p class="more"><a href="https://www.microsoft.com/en/customers" rel="noopener" target="_blank">See more customer stories on Microsoft.com</a></p></section>
 
-<span class="secsentinel" aria-hidden="true" data-sec="day"></span><span id="day"></span><section id="demo" class="sec daysec"><span class="eyebrow">DEMO &middot; A DAY IN THE LIFE</span><h2>Walk a day at Contoso Software with Lucia Ferreira</h2>
-<div class="dhead">
-<p class="lede">Nine moments in one Wednesday: Lucia’s 400-seat expansion for Northwind Traders, a failed gateway at Alpine Ski House and Proseware’s partner deal, through to Claire’s view of it all the next morning.</p>
-<div class="dactions"><span class="dlive"><i aria-hidden="true"></i>Live preview</span><button class="dopen" id="dOpen" type="button">Open the demo</button><button class="dstart" id="dStart" type="button">Start from 7:40 AM</button></div>
-</div>
+<span class="secsentinel" aria-hidden="true" data-sec="day"></span><span id="day"></span><section id="demo" class="sec daysec"><div class="dhead"><div class="dcol"><div class="dtop"><span class="eyebrow">DEMO &middot; A DAY IN THE LIFE</span><span class="dlive"><i aria-hidden="true"></i>LIVE PREVIEW</span></div><h2>Walk a day at Contoso Software with Lucia Ferreira</h2><p class="lede">One account executive, one sales day, nine moments from the 7:40&nbsp;AM brief to the morning view.</p></div><div class="dactions"><button class="dstart" id="dStart" type="button">Start from 7:40 AM</button><button class="dopen" id="dOpen" type="button">Open the demo</button><a class="dall" href="https://nfratello.github.io/Intelligent_Business_Process_Hub/Demo/">See all ten demos</a></div></div>
 <div class="dpv" id="dPv" aria-label="Preview of the day in the life experience, click to open full screen">
 <div class="dposter" id="dPoster"><img src="Day/poster.jpg" alt="" loading="lazy"><button class="dposebtn" id="dPosterBtn" type="button">Open the demo</button></div>
 <button class="dex" id="dEx" type="button">Full screen</button>
@@ -356,7 +364,6 @@ footer .flinks a:hover{text-decoration:underline}
 <button type="button" data-id="govern">5:00 PM<br>Govern</button>
 <button type="button" data-id="morning">7:30 AM<br>Morning</button>
 </div>
-<p class="dnt">The demo opens at the moment you are watching. Switch industries from the demo bar, or <a href="https://nfratello.github.io/Intelligent_Business_Process_Hub/Demo/">see all ten demos</a>. Close brings you back to this Hub.</p>
 </section>
 
 
@@ -483,6 +490,20 @@ footer .flinks a:hover{text-decoration:underline}
   }
 
   window.addEventListener('resize', fit);
+
+  // FH105: measure the real header-block + moment-button height so the
+  // live preview's width (--dchrome, used by the .dpv/.dch CSS calc) is
+  // sized from the actual page, not a guessed constant.
+  function fitChrome() {
+    var hd = sec.querySelector('.dhead');
+    var ch = document.getElementById('dCh');
+    if (!hd || !ch) return;
+    var total = hd.getBoundingClientRect().height + ch.getBoundingClientRect().height + 76;
+    document.documentElement.style.setProperty('--dchrome', Math.ceil(total) + 'px');
+  }
+  fitChrome();
+  setTimeout(fitChrome, 60);
+  window.addEventListener('resize', function () { fitChrome(); setTimeout(fitChrome, 60); });
 
   window.addEventListener('message', function (e) {
     if (e.origin !== location.origin) return;
