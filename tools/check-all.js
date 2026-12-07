@@ -15,6 +15,8 @@ const CHECKS = [
   ['overlap (rendered)', 'overlap-check.js'],
   ['contoso-url', 'contoso-url-check.js'],
   ['empty-element', 'empty-element-check.js'],
+  ['broken-image', 'broken-image-check.js'],
+  ['layer-card-border', 'layer-card-check.js'],
 ];
 
 const results = [];
