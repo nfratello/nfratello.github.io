@@ -17,6 +17,7 @@ const CHECKS = [
   ['empty-element', 'empty-element-check.js'],
   ['broken-image', 'broken-image-check.js'],
   ['layer-card-border', 'layer-card-check.js'],
+  ['chapter-fit (advisory)', 'chapter-audit.js'],
 ];
 
 const results = [];
@@ -35,6 +36,6 @@ console.log('------------------------|--------|-------');
 for (const r of results) {
   console.log(`${r.label.padEnd(23)} | ${(r.pass ? 'PASS' : 'FAIL').padEnd(6)} | ${r.tail}`);
 }
-const hardFailures = results.filter((r) => !r.pass && r.label !== 'numbers (advisory)');
+const hardFailures = results.filter((r) => !r.pass && !r.label.includes('(advisory)'));
 console.log(`\n${hardFailures.length === 0 ? 'ALL CHECKS PASS' : hardFailures.length + ' CHECK(S) FAILED'}`);
 process.exit(hardFailures.length ? 1 : 0);

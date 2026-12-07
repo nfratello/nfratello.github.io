@@ -157,6 +157,15 @@ Industry colors (accents only, always with the industry name):
 
 45. Success story logo band (FH103): every success-story card's logo sits in a full-width white band across the top of the card, 84px tall, no inner border, with a 1px #eef0f2 line under it; the card body (figure, label, headline, summary, products, "Read the story") sits below it in its own padded block. Each logo file is trimmed of empty margins before saving (crop to the visible logo, keep transparency), saved in the site (never hotlinked), and centred in the band scaled to fit a box 50% of the card width by 32px tall, whichever it reaches first (`object-fit:contain`), never stretched and never upscaled past the file's own resolution. Full-colour logo on the white band; a logo that only exists in white gets that card's band in dark `#0b1f3a` instead. No card ever shows a company name as plain text in place of a logo.
 
+46. One chapter, one screen (FH106): every chapter (a section's own eyebrow down to its last button or card row) is sized to read in one laptop view and screen-snip cleanly.
+    a. Usable height = the laptop window minus the sticky site header and section row. Target 1440x900 (~690px usable); long-form pages are exempt (see 46g).
+    b. The chapter header is compact: eyebrow, title (30-36px), an intro of at most two lines where the page's own wording allows it, and any buttons sit on the same row as the intro — never a stacked button column.
+    c. Media (film, demo preview, large images) is sized to the screen's height, not the page width: `width = min(content width, (100svh minus the header/section row minus the chapter's other parts) × aspect ratio)`, matching the Demo-section pattern set in FH105.
+    d. At most one row of cards per chapter on desktop; more than three items scroll sideways in a single row (arrows or "See all") instead of wrapping to a second row.
+    e. Card text is sized so one long card cannot stretch the row (headline and summary capped to a sensible number of lines).
+    f. Chapter padding is 48px top, 40px bottom, and each section's anchor `scroll-margin-top` matches the sticky bars so a jump lands with the eyebrow at the top.
+    g. Exempt: long-reading pages (Brief issues, Archive, Design standards, Prototype notes) and any chapter whose own content cannot be shortened without changing its wording — those are marked PASS (intent) in the chapter audit instead of forced to fit.
+
 ## Header (v1.7, every page)
 One shared header on the front door, The Brief, The Hub, The Coach, the storyboards and Design standards. Copy it exactly from the published pages; do not restyle it.
 1. White bar, 60 px tall (56 px on phones), thin bottom border #e0e0e0, sticky at the top.
