@@ -1,7 +1,7 @@
 {
   "library": "Frontier icon library",
-  "version": "1.5",
-  "updated": "2026-12-06",
+  "version": "1.6",
+  "updated": "2026-12-07",
   "rule": "Only these icons. Name beside every icon. Never change or redraw. No icon: use the name as text.",
   "icons": [
     {
@@ -209,6 +209,16 @@
       "pack": "2026 logos for Scout, standardized PNG, transparent background, 512x512 canvas",
       "terms": "Microsoft permits use of these icons in architectural diagrams, training materials, or documentation. Do not crop, flip, rotate or distort, and do not use to represent a non-Microsoft product or service.",
       "last_checked": "2026-11-21",
+      "status": "in library"
+    },
+    {
+      "product": "Microsoft Security",
+      "file": "icons/MicrosoftSecurity.png",
+      "svg": null,
+      "source": "Microsoft Brief industry editions (microsoft-brief repo, assets/icons/defender.png) — same official icon already approved and in production use for this exact \"Why Microsoft\" security move in the Frontier family",
+      "pack": "Reused from The Brief's approved icon set, added to the Hub's library 2026-12-07 for FH107 Part 2 (no Security/Defender icon previously existed in this library)",
+      "terms": "Microsoft permits use of these icons in architectural diagrams, training materials, or documentation. Do not crop, flip, rotate or distort, and do not use to represent a non-Microsoft product or service.",
+      "last_checked": "2026-12-07",
       "status": "in library"
     },
     {
