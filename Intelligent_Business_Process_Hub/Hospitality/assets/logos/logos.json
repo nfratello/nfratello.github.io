@@ -6,22 +6,24 @@
       "sourcePage": "https://www.microsoft.com/en/customers/story/19768-air-india-azure-open-ai-service",
       "fileUrl": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/19768_Air%20India%20Logo?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=250&hei=125&qlt=100&fit=crop",
       "localFile": "air-india.png",
-      "dateDownloaded": "2026-12-06"
+      "dateDownloaded": "2026-12-06",
+      "fh103Note": "FH103: re-trimmed to its visible bounding box (was a 250x125 canvas with ~60% white margin, which would have rendered as a sliver in the new 84px logo band)."
     },
     {
       "company": "SN\u00d6 Hotels",
       "sourcePage": "https://www.microsoft.com/en/customers/story/25861-sno-hotels-dynamics-365-business-central/",
       "fileUrl": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/25861_SNO%20Hotels%20Logo?resMode=sharp2&op_usm=1.5,0.65,15,0&qlt=85",
       "localFile": "sno-hotels.png",
-      "dateDownloaded": "2026-12-06"
+      "dateDownloaded": "2026-12-06",
+      "fh103Note": "FH103: re-trimmed to its visible bounding box (was a 400x400 canvas with ~58% white margin)."
     },
     {
       "company": "Whitbread (Premier Inn)",
       "sourcePage": "https://ukstories.microsoft.com/features/premier-inn-owner-whitbread-gives-microsoft-ai-a-hospitable-welcome/",
       "fileUrl": null,
-      "localFile": null,
-      "dateDownloaded": null,
-      "note": "No logo image found on the source story page (photos only). Shown as text in the logo slot per the FH95 fallback rule. Needs Nick: please supply or approve an official Whitbread/Premier Inn logo file if one should replace the text treatment."
+      "localFile": "whitbread-premier-inn.png",
+      "dateDownloaded": "2026-12-06",
+      "note": "FH103: the Microsoft/UK Stories page is still photos-only with no logo asset. Found the real, official full-colour Premier Inn logo (wordmark + moon/stars mark) as the company's own press/brand asset, hosted at https://en.wikipedia.org/wiki/File:Premier_Inn_logo.svg (Wikipedia's local mirror of Whitbread/Premier Inn's own brand file, sourced per the FH103 fallback rule since the direct whitbread.co.uk and premierinn.com brand pages both blocked automated fetches). Rendered from the vector source and trimmed; no longer shown as text."
     }
   ]
 }

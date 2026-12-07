@@ -2,7 +2,7 @@
 
 Internal: Microsoft employees only. Latest copy lives in Frontier Hub > Design Standards.
 
-Version 3.20, updated December 7, 2026. Applies to the front door, The Brief, The Hub, The Coach, Demo, storyboards and the App Library.
+Version 3.21, updated December 7, 2026. Applies to the front door, The Brief, The Hub, The Coach, Demo, storyboards and the App Library.
 
 ## Which file to read
 - Building for the Becoming Frontier sites (The Brief, The Hub and its outcomes, The Coach, the front door): read this file only.
@@ -154,6 +154,8 @@ Industry colors (accents only, always with the industry name):
 42. Demo (FH101): one central home at `/Intelligent_Business_Process_Hub/Demo/` for all industry demos; every demo screen carries the industry switcher (colour dot, short name, person, one-line story) so visitors can move between all ten without leaving the demo; Close always returns to wherever the visitor came from (the industry page section, or the Demo home when there is no `from`); old `/<Industry>/Day/` addresses redirect to `/Demo/<Industry>/` keeping the query string and the hash (the moment).
 43. Demo app header system (FH101 Update 3): every app screen inside a demo moment uses one 48 px header, in the app's own scale and colors — browser apps (Dynamics 365, Power Apps, Copilot Studio, Microsoft 365 admin center) open with a 48 px launcher square (20 px glyph) and the product name at 16 px semibold; Dynamics 365 screens read Dynamics 365, a divider, the Contoso wordmark (20 px), then the app name at 16 px semibold, with no extra product tag; Teams has no launcher, matching the real client; search boxes are 520 x 32 px at 14 px, right-hand icons are 20 px, the avatar is 32 px, and every Dynamics 365 screen carries the same white Copilot button; Power Apps keeps its own full 48 px bar with the Contoso app header as app content beneath it; the phone moment has no header.
 44. Reader count (FH102): every place The Brief's LinkedIn subscriber count is shown ("Join N+ readers" on the Brief home, every industry edition page's Get The Brief section, the Hub's industry pages, the footer and any other Subscribe call-out) rounds the live count down to the nearest 500 and shows it as "N+" (e.g. 3,606 shows "3,500+"; it only advances to "4,000+" once the count reaches 4,000). Never hardcode the rounded text — compute it at build/read time from the shared `subscribers.json` so a later refresh of the raw count updates every page automatically.
+
+45. Success story logo band (FH103): every success-story card's logo sits in a full-width white band across the top of the card, 84px tall, no inner border, with a 1px #eef0f2 line under it; the card body (figure, label, headline, summary, products, "Read the story") sits below it in its own padded block. Each logo file is trimmed of empty margins before saving (crop to the visible logo, keep transparency), saved in the site (never hotlinked), and centred in the band scaled to fit a box 50% of the card width by 32px tall, whichever it reaches first (`object-fit:contain`), never stretched and never upscaled past the file's own resolution. Full-colour logo on the white band; a logo that only exists in white gets that card's band in dark `#0b1f3a` instead. No card ever shows a company name as plain text in place of a logo.
 
 ## Header (v1.7, every page)
 One shared header on the front door, The Brief, The Hub, The Coach, the storyboards and Design standards. Copy it exactly from the published pages; do not restyle it.
