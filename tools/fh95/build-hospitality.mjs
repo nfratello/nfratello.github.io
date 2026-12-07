@@ -17,9 +17,10 @@ const icons = readFileSync(path.join(root, 'tools/fh95/icons.css'), 'utf8');
 
 // Subscriber count is read live from the Brief repo's own data file at build
 // time (per spec: "don't hardcode") — never typed in by hand.
+// FH102 design-standards.md rule 44: round down to the nearest 500, shown as "N+".
 const subsPath = path.resolve(root, '..', 'microsoft-brief', 'assets', 'data', 'subscribers.json');
 const subs = JSON.parse(readFileSync(subsPath, 'utf8'));
-const subsRounded = Math.floor(subs.linkedin_subscribers / 100) * 100;
+const subsRounded = Math.floor(subs.linkedin_subscribers / 500) * 500;
 const subsText = subsRounded.toLocaleString('en-US') + '+';
 
 function esc(s) {
