@@ -2,7 +2,7 @@
 
 Internal: Microsoft employees only. Latest copy lives in Frontier Hub > Design Standards.
 
-Version 3.21, updated December 7, 2026. Applies to the front door, The Brief, The Hub, The Coach, Demo, storyboards and the App Library.
+Version 3.22, updated December 7, 2026. Applies to the front door, The Brief, The Hub, The Coach, Demo, storyboards and the App Library.
 
 ## Which file to read
 - Building for the Becoming Frontier sites (The Brief, The Hub and its outcomes, The Coach, the front door): read this file only.
@@ -165,6 +165,8 @@ Industry colors (accents only, always with the industry name):
     e. Card text is sized so one long card cannot stretch the row (headline and summary capped to a sensible number of lines).
     f. Chapter padding is 48px top, 40px bottom, and each section's anchor `scroll-margin-top` matches the sticky bars so a jump lands with the eyebrow at the top.
     g. Exempt: long-reading pages (Brief issues, Archive, Design standards, Prototype notes) and any chapter whose own content cannot be shortened without changing its wording — those are marked PASS (intent) in the chapter audit instead of forced to fit.
+
+47. Page analytics (FH111): every page of every Becoming Frontier site (the front door, The Hub, Demo, The Brief, The Coach) loads Microsoft Clarity from one shared `assets/js/analytics.js` (same file, same `CLARITY_ID`, copied byte-identical into the microsoft-brief repo for The Brief and The Coach) — never a per-page copy of the tag. The tag is never loaded inside a `?mini=1` preview iframe, so one visit is never double-counted. Every page sends three tags: `site` (hub, demo, brief, coach, home), `industry` (the industry folder name, or "none"), `page_type` (home, industry, outcomes, demo, edition, issue, other). The only custom events, fired once per action, are: `demo_open` (+ `set demo_industry`), `demo_switch_industry`, `demo_moment` (+ `set moment`), `demo_close`, `film_play`, `film_complete` (at 90% watched), `outcome_open` (+ `set outcome`), `outcomes_menu_open`, `story_click` (+ `set story_company`), `why_explore_click`, `brief_subscribe_click`, `share_link_copy`, `aka_link_click` — event names are fixed vocabulary and are never renamed or extended without updating this rule. No personal data (names, emails or free text) is ever sent in a tag or event value; masking stays at Clarity's Balanced default. Every page's footer privacy area carries the line "This site uses Microsoft Clarity to understand how pages are used." linking to https://privacy.microsoft.com/privacystatement.
 
 ## Header (v1.7, every page)
 One shared header on the front door, The Brief, The Hub, The Coach, the storyboards and Design standards. Copy it exactly from the published pages; do not restyle it.
