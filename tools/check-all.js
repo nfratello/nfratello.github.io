@@ -18,6 +18,7 @@ const CHECKS = [
   ['broken-image', 'broken-image-check.js'],
   ['layer-card-border', 'layer-card-check.js'],
   ['chapter-fit (advisory)', 'chapter-audit.js'],
+  ['video-endcard', 'video-endcard-check.js'],
 ];
 
 const results = [];
