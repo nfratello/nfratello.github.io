@@ -25,7 +25,12 @@ function listMp4s(dir) {
     for (const entry of fs.readdirSync(d, { withFileTypes: true })) {
       const full = path.join(d, entry.name);
       if (entry.isDirectory()) walk(full);
-      else if (entry.isFile() && entry.name.toLowerCase().endsWith('.mp4')) out.push(full);
+      // FH115: *_Vision_Preview.mp4 files are short muted loops cut from a
+      // real-scene window of the full film (not the full film itself), so
+      // by design they do not end on the official end card. Exclude them
+      // from this check, which targets the full `_Industry_Film_v*.mp4`s.
+      else if (entry.isFile() && entry.name.toLowerCase().endsWith('.mp4') &&
+        !entry.name.toLowerCase().endsWith('_vision_preview.mp4')) out.push(full);
     }
   })(dir);
   return out;

@@ -169,7 +169,7 @@
     }
 
     // Why Microsoft "Explore ___" click.
-    if (closest(t, '.why .mv a, #vision .mv a')) {
+    if (closest(t, '.why .mv a, #why .mv a')) {
       track('why_explore_click');
     }
 

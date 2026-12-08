@@ -19,6 +19,9 @@ const CHECKS = [
   ['layer-card-border', 'layer-card-check.js'],
   ['chapter-fit (advisory)', 'chapter-audit.js'],
   ['video-endcard', 'video-endcard-check.js'],
+  ['section-order (FH115)', 'fh115-section-order-check.js'],
+  ['outcomes-menu-count (FH115)', 'fh115-outcomes-menu-check.js'],
+  ['vision-card (FH115)', 'fh115-vision-card-check.js'],
 ];
 
 const results = [];
@@ -32,10 +35,10 @@ for (const [label, script] of CHECKS) {
   }
 }
 
-console.log('\nCheck                  | Result | Detail');
-console.log('------------------------|--------|-------');
+console.log('\nCheck                           | Result | Detail');
+console.log('---------------------------------|--------|-------');
 for (const r of results) {
-  console.log(`${r.label.padEnd(23)} | ${(r.pass ? 'PASS' : 'FAIL').padEnd(6)} | ${r.tail}`);
+  console.log(`${r.label.padEnd(32)} | ${(r.pass ? 'PASS' : 'FAIL').padEnd(6)} | ${r.tail}`);
 }
 const hardFailures = results.filter((r) => !r.pass && !r.label.includes('(advisory)'));
 console.log(`\n${hardFailures.length === 0 ? 'ALL CHECKS PASS' : hardFailures.length + ' CHECK(S) FAILED'}`);
