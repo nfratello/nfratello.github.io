@@ -1,0 +1,395 @@
+/* FH120 — Demo phone "story mode" (<=700px portrait), phone landscape, and
+ * the shared day-panel / full-screen overlay. Loaded on every
+ * Demo/<Industry>/index.html (assets/js/demo-story-mode.js), after the
+ * page's own "Frontier Storyboard Kit" core script, which it drives through
+ * its already-public API (window.go/next/prev/overview) rather than
+ * duplicating any moment data — this file only ever *reads* the DOM the core
+ * engine already renders (#cap, #cnt, #list, #who, #prods, #dots, #scr .al)
+ * and *reacts* to it changing (MutationObserver), so it never gets out of
+ * sync with STEPS/the picker/hash deep-links/keyboard nav.
+ *
+ * Bypassed entirely when ?mini=1 (the industry-page iframe preview) — no
+ * story mode, no extra DOM, no extra Clarity activity (design-standards
+ * rule 52 / FH120 check 6). */
+(function () {
+  'use strict';
+
+  var QP;
+  try { QP = new URLSearchParams(location.search); } catch (e) { QP = null; }
+  var MINI = !!(QP && QP.get('mini') === '1');
+  if (MINI) return;
+
+  function $(id) { return document.getElementById(id); }
+  function track(name, props) { if (window.FHAnalytics) window.FHAnalytics.track(name, props); }
+  function setTag(key, val) { if (window.FHAnalytics && window.FHAnalytics.set) window.FHAnalytics.set(key, val); }
+  function currentMomentId() { return location.hash.replace('#', '') || 'none'; }
+  function listItems() { return Array.prototype.slice.call(document.querySelectorAll('#list li')); }
+  function currentIndex() {
+    var items = listItems();
+    for (var i = 0; i < items.length; i++) { if (items[i].classList.contains('on')) return i; }
+    return 0;
+  }
+  function industryLabel() {
+    var t = document.title || '';
+    var i = t.indexOf(' demo');
+    return i > -1 ? t.slice(0, i) : (document.documentElement.getAttribute('data-industry') || '');
+  }
+
+  var mqPhonePortrait = window.matchMedia('(max-width:700px) and (orientation:portrait)');
+  var mqPhoneLandscape = window.matchMedia('(max-width:950px) and (orientation:landscape) and (max-height:500px)');
+  var mqTablet = window.matchMedia('(min-width:701px) and (max-width:1180px)');
+
+  var state = { layout: null, phoneBuilt: false, landscapeBuilt: false, dayPanelOpen: false, fullscreenOpen: false };
+
+  function currentLayout() {
+    if (mqPhonePortrait.matches || mqPhoneLandscape.matches) return 'phone';
+    if (mqTablet.matches) return 'tablet';
+    return 'desktop';
+  }
+  function updateLayoutTag() {
+    var layout = currentLayout();
+    if (layout !== state.layout) { state.layout = layout; setTag('demo_layout', layout); }
+  }
+
+  /* ================= Phone portrait story scaffold ================= */
+
+  function buildPhoneRoot() {
+    if (state.phoneBuilt) return;
+    state.phoneBuilt = true;
+    var root = document.createElement('div');
+    root.id = 'ps-root';
+    root.innerHTML =
+      '<div class="ps-topbar"><span class="ps-brand"><b>Becoming Frontier</b><small>DEMO &middot; ' + industryLabel() + '</small></span></div>' +
+      '<div id="ps-scroll">' +
+      '<div class="ps-progress"><div class="ps-dots" id="ps-dots"></div><span class="ps-count" id="ps-count"></span></div>' +
+      '<div class="ps-caption" id="ps-caption"></div>' +
+      '<div class="ps-card"><div class="ps-card-hd"><b id="ps-card-title"></b><button type="button" class="ps-fullscreen-btn" id="ps-fullscreen-btn">&#9974; Full screen</button></div><div class="ps-card-body" id="ps-card-body"></div></div>' +
+      '<div class="ps-chips" id="ps-chips"></div>' +
+      '<button type="button" class="ps-persona" id="ps-persona" aria-haspopup="dialog"></button>' +
+      '</div>' +
+      '<div id="ps-bottombar"><a class="ps-film" id="ps-film" href="../index.html#film">Watch the film</a><button type="button" class="ps-back" id="ps-back">&#10094; Back</button><button type="button" class="ps-next" id="ps-next">Next &#10095;</button></div>';
+    document.body.appendChild(root);
+
+    var topbar = root.querySelector('.ps-topbar');
+    var logo = document.querySelector('.top .ms');
+    if (logo) { var logoClone = logo.cloneNode(true); logoClone.classList.add('ps-logo'); topbar.insertBefore(logoClone, topbar.firstChild); }
+    var dpb = document.getElementById('dpb');
+    if (dpb) topbar.appendChild(dpb);
+
+    $('ps-fullscreen-btn').addEventListener('click', openFullscreen);
+    $('ps-persona').addEventListener('click', openDayPanel);
+    $('ps-back').addEventListener('click', function () { if (window.prev) window.prev(); });
+    $('ps-next').addEventListener('click', function () {
+      if (currentIndex() >= listItems().length - 1) { location.href = '../index.html#day'; return; }
+      if (window.next) window.next();
+    });
+    $('ps-film').addEventListener('click', function () { track('demo_film_click', { moment: currentMomentId() }); });
+    wireSwipe(root);
+  }
+
+  function buildFocusPane() {
+    var body = $('ps-card-body');
+    if (!body) return;
+    body.innerHTML = '';
+    var scr = $('scr');
+    var srcAl = scr && scr.querySelector('.al');
+    if (!srcAl) return;
+    var clone = srcAl.cloneNode(true);
+    revealAll(clone);
+    var liveFocus = srcAl.querySelector('[data-focus]') || srcAl;
+    var s = parseFloat(getComputedStyle(srcAl).getPropertyValue('--s')) || 1;
+    var alRect = srcAl.getBoundingClientRect();
+    var foRect = liveFocus.getBoundingClientRect();
+    var natLeft = (foRect.left - alRect.left) / s;
+    var natTop = (foRect.top - alRect.top) / s;
+    var natW = Math.max(1, foRect.width / s);
+    var natH = Math.max(1, foRect.height / s);
+    var cardW = body.clientWidth || 320;
+    var zoom = cardW / natW;
+    clone.style.position = 'absolute';
+    clone.style.left = '0'; clone.style.top = '0';
+    clone.style.transformOrigin = '0 0';
+    clone.style.transform = 'scale(' + zoom + ') translate(' + (-natLeft) + 'px,' + (-natTop) + 'px)';
+    var h = Math.max(120, Math.min(natH * zoom, Math.round(window.innerHeight * 0.62)));
+    body.style.height = h + 'px';
+    body.appendChild(clone);
+  }
+
+  function revealAll(clone) {
+    /* The phone screen card shows the finished state of a moment, not a
+       timed replay — strip the staged reveal so nothing looks half-built. */
+    clone.querySelectorAll('[data-t]').forEach(function (e) { e.classList.add('on'); });
+    clone.querySelectorAll('[data-done]').forEach(function (e) { e.classList.add('on'); });
+  }
+
+  function renderPhone() {
+    if (!state.phoneBuilt) return;
+    var items = listItems();
+    var idx = currentIndex();
+    var total = items.length || 1;
+    var dotsHtml = '';
+    for (var i = 0; i < total; i++) dotsHtml += '<i class="' + (i === idx ? 'on' : (i < idx ? 'done' : '')) + '"></i>';
+    $('ps-dots').innerHTML = dotsHtml;
+    var chapBtn = document.querySelectorAll('#chaps button')[idx];
+    var chapLabel = chapBtn ? chapBtn.textContent : '';
+    $('ps-count').textContent = (idx + 1) + ' of ' + total + (chapLabel ? (' \u00b7 ' + chapLabel) : '');
+    var cap = $('cap');
+    $('ps-caption').innerHTML = cap ? cap.innerHTML : '';
+    $('ps-card-title').textContent = chapLabel || 'This moment';
+    var prods = $('prods');
+    $('ps-chips').innerHTML = prods ? prods.innerHTML : '';
+    var who = $('who');
+    if (who) {
+      var img = who.querySelector('img'), name = who.querySelector('.nm2'), role = who.querySelector('.r');
+      $('ps-persona').innerHTML =
+        (img ? '<img src="' + img.src + '" alt="">' : '') +
+        '<span class="ps-p-txt"><b>' + (name ? name.textContent : '') + '</b><small>' + (role ? role.textContent : '') + '</small></span>' +
+        '<span class="ps-p-day">The day &#9654;</span>';
+    }
+    $('ps-back').disabled = idx <= 0;
+    $('ps-next').textContent = (idx >= total - 1) ? ('Explore ' + industryLabel()) : 'Next \u2192';
+    buildFocusPane();
+    if (state.dayPanelOpen) renderDayPanel();
+  }
+
+  /* ================= Full screen overlay (desktop screen, pinch-zoom) ================= */
+
+  function buildFullscreenOnce() {
+    if ($('ps-fullscreen')) return;
+    var ov = document.createElement('div');
+    ov.id = 'ps-fullscreen';
+    ov.innerHTML = '<div class="ps-fs-bar"><span class="ps-fs-hint">Pinch to zoom &middot; tap Close to go back</span><button type="button" class="ps-fs-close" id="ps-fs-close" aria-label="Close full screen">&#10005;</button></div><div class="ps-fs-body" id="ps-fs-body"></div>';
+    document.body.appendChild(ov);
+    $('ps-fs-close').addEventListener('click', closeFullscreen);
+  }
+  function relaxViewportZoom(allow) {
+    var vp = document.querySelector('meta[name="viewport"]');
+    if (!vp) return;
+    if (allow) {
+      if (!vp.dataset.psOrig) vp.dataset.psOrig = vp.getAttribute('content');
+      vp.setAttribute('content', 'width=device-width,initial-scale=1,maximum-scale=5,user-scalable=yes');
+    } else if (vp.dataset.psOrig) {
+      vp.setAttribute('content', vp.dataset.psOrig);
+    }
+  }
+  function openFullscreen() {
+    buildFullscreenOnce();
+    var body = $('ps-fs-body'); body.innerHTML = '';
+    var scr = $('scr'); var srcAl = scr && scr.querySelector('.al');
+    if (srcAl) {
+      var clone = srcAl.cloneNode(true);
+      revealAll(clone);
+      clone.style.transform = ''; clone.style.position = 'relative'; clone.style.left = ''; clone.style.top = '';
+      body.appendChild(clone);
+    }
+    relaxViewportZoom(true);
+    $('ps-fullscreen').classList.add('on');
+    state.fullscreenOpen = true;
+    document.body.style.overflow = 'hidden';
+    track('demo_fullscreen_open', { moment: currentMomentId() });
+  }
+  function closeFullscreen() {
+    var ov = $('ps-fullscreen'); if (ov) ov.classList.remove('on');
+    relaxViewportZoom(false);
+    state.fullscreenOpen = false;
+    document.body.style.overflow = '';
+  }
+
+  /* ================= Day panel (pull-up dialog, focus-trapped) ================= */
+
+  var lastFocused = null, trapHandler = null;
+
+  function buildDayPanelOnce() {
+    if ($('ps-daypanel')) return;
+    var dlg = document.createElement('div');
+    dlg.id = 'ps-daypanel';
+    dlg.innerHTML = '<div class="ps-dp-scrim" id="ps-dp-scrim"></div>' +
+      '<div class="ps-dp-sheet" role="dialog" aria-modal="true" aria-label="The day, every moment"><div class="ps-dp-handle"></div>' +
+      '<div class="ps-dp-hd"><img id="ps-dp-img" alt=""><div style="min-width:0;flex:1"><div class="ps-dp-eyebrow">THE DAY</div><h4 id="ps-dp-name"></h4><div class="ps-dp-role" id="ps-dp-role"></div></div><button type="button" class="ps-dp-x" id="ps-dp-x" aria-label="Close">&#10005;</button></div>' +
+      '<div class="ps-dp-body" id="ps-dp-body"></div></div>';
+    document.body.appendChild(dlg);
+    $('ps-dp-scrim').addEventListener('click', closeDayPanel);
+    $('ps-dp-x').addEventListener('click', closeDayPanel);
+    wireSwipeDown(dlg.querySelector('.ps-dp-sheet'));
+  }
+
+  function renderDayPanel() {
+    var who = $('who');
+    if (who) {
+      var img = who.querySelector('img'), name = who.querySelector('.nm2'), role = who.querySelector('.r');
+      $('ps-dp-img').src = img ? img.src : '';
+      $('ps-dp-name').textContent = name ? name.textContent : '';
+      $('ps-dp-role').textContent = role ? role.textContent : '';
+    }
+    var idx = currentIndex(); var items = listItems();
+    var rows = items.map(function (li, i) {
+      var time = li.querySelector('b') ? li.querySelector('b').textContent : '';
+      var title = li.querySelector('span') ? li.querySelector('span').textContent : '';
+      return '<li class="' + (i === idx ? 'on' : '') + '" data-i="' + i + '"><b>' + time + '</b><span>' + title + '</span>' + (i === idx ? '<em class="ps-now">Now</em>' : '') + '</li>';
+    }).join('');
+    var prods = $('prods');
+    var prodsHtml = prods ? '<div class="ps-dp-h5">Products in this moment</div>' + prods.innerHTML.replace(/class="prod"/g, 'class="ps-dp-prod"') : '';
+    $('ps-dp-body').innerHTML = prodsHtml + '<div class="ps-dp-h5">THE DAY &middot; ' + items.length + ' MOMENTS</div><ul class="ps-dp-list">' + rows + '</ul>';
+    $('ps-dp-body').querySelectorAll('li[data-i]').forEach(function (li) {
+      li.addEventListener('click', function () {
+        var i = +li.dataset.i;
+        closeDayPanel();
+        if (window.go) window.go(i);
+      });
+    });
+  }
+
+  function trapFocus(container) {
+    var focusables = container.querySelectorAll('button, a[href], [tabindex]:not([tabindex="-1"])');
+    if (!focusables.length) return;
+    var first = focusables[0], last = focusables[focusables.length - 1];
+    trapHandler = function (e) {
+      if (e.key !== 'Tab') return;
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    };
+    container.addEventListener('keydown', trapHandler);
+  }
+  function releaseFocusTrap() {
+    var dlg = $('ps-daypanel');
+    if (dlg && trapHandler) dlg.removeEventListener('keydown', trapHandler);
+    trapHandler = null;
+  }
+
+  function openDayPanel() {
+    buildDayPanelOnce();
+    renderDayPanel();
+    var dlg = $('ps-daypanel');
+    dlg.classList.remove('ps-closing');
+    dlg.classList.add('on');
+    state.dayPanelOpen = true;
+    lastFocused = document.activeElement;
+    trapFocus(dlg.querySelector('.ps-dp-sheet'));
+    var x = $('ps-dp-x'); if (x) x.focus();
+    track('demo_day_panel_open', { moment: currentMomentId() });
+  }
+  function closeDayPanel() {
+    var dlg = $('ps-daypanel'); if (!dlg) return;
+    dlg.classList.add('ps-closing');
+    state.dayPanelOpen = false;
+    releaseFocusTrap();
+    setTimeout(function () { dlg.classList.remove('on', 'ps-closing'); }, 220);
+    if (lastFocused && lastFocused.focus) lastFocused.focus();
+  }
+
+  /* ================= Swipe (next/prev, swipe-down to close the day panel) ================= */
+
+  function wireSwipe(el) {
+    if (!el) return;
+    var sx = 0, sy = 0, tracking = false;
+    el.addEventListener('touchstart', function (e) {
+      if (e.touches.length !== 1 || state.dayPanelOpen || state.fullscreenOpen) { tracking = false; return; }
+      sx = e.touches[0].clientX; sy = e.touches[0].clientY; tracking = true;
+    }, { passive: true });
+    el.addEventListener('touchend', function (e) {
+      if (!tracking) return; tracking = false;
+      var t = e.changedTouches[0]; var dx = t.clientX - sx, dy = t.clientY - sy;
+      if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.5) {
+        track('demo_swipe', { moment: currentMomentId(), direction: dx < 0 ? 'next' : 'prev' });
+        if (dx < 0) { if (window.next) window.next(); } else if (window.prev) window.prev();
+      }
+    }, { passive: true });
+  }
+  function wireSwipeDown(el) {
+    if (!el) return;
+    var sy = 0, tracking = false;
+    el.addEventListener('touchstart', function (e) { if (e.touches.length !== 1) return; sy = e.touches[0].clientY; tracking = true; }, { passive: true });
+    el.addEventListener('touchend', function (e) {
+      if (!tracking) return; tracking = false;
+      var dy = e.changedTouches[0].clientY - sy;
+      if (dy > 60) closeDayPanel();
+    }, { passive: true });
+  }
+
+  /* ================= Phone landscape: scaled desktop screen + caption + Back/Next ================= */
+
+  function buildLandscapeRoot() {
+    if (state.landscapeBuilt) return;
+    state.landscapeBuilt = true;
+    var root = document.createElement('div');
+    root.id = 'ps-landscape';
+    root.innerHTML = '<div class="ps-ls-stage" id="ps-ls-stage"></div><div class="ps-ls-bottom"><button type="button" class="ps-back" id="ps-ls-back">&#10094;</button><div class="ps-ls-cap" id="ps-ls-cap"></div><button type="button" class="ps-next" id="ps-ls-next">&#10095;</button></div>';
+    document.body.appendChild(root);
+    $('ps-ls-back').addEventListener('click', function () { if (window.prev) window.prev(); });
+    $('ps-ls-next').addEventListener('click', function () {
+      if (currentIndex() >= listItems().length - 1) { location.href = '../index.html#day'; return; }
+      if (window.next) window.next();
+    });
+  }
+  function renderLandscape() {
+    if (!state.landscapeBuilt) return;
+    var stage = $('ps-ls-stage'); stage.innerHTML = '';
+    var scr = $('scr'); var srcAl = scr && scr.querySelector('.al');
+    if (srcAl) {
+      var clone = srcAl.cloneNode(true);
+      revealAll(clone);
+      var boxW = srcAl.offsetWidth || 1, boxH = srcAl.offsetHeight || 1;
+      var sw = stage.clientWidth, sh = stage.clientHeight;
+      var sc = Math.min(sh / boxH, sw / boxW) || 1;
+      clone.style.position = 'absolute';
+      clone.style.transformOrigin = '0 0';
+      clone.style.transform = 'scale(' + sc + ')';
+      clone.style.left = Math.max(0, (sw - boxW * sc) / 2) + 'px';
+      clone.style.top = Math.max(0, (sh - boxH * sc) / 2) + 'px';
+      stage.appendChild(clone);
+    }
+    var cap = $('cap'); var idx = currentIndex(); var items = listItems();
+    var chapBtn = document.querySelectorAll('#chaps button')[idx];
+    var chapLabel = chapBtn ? chapBtn.textContent : '';
+    var h3 = cap ? cap.querySelector('h3') : null;
+    $('ps-ls-cap').innerHTML = '<b>' + (h3 ? h3.textContent : '') + '</b><small>' + (idx + 1) + ' of ' + items.length + (chapLabel ? (' \u00b7 ' + chapLabel) : '') + '</small>';
+    $('ps-ls-back').disabled = idx <= 0;
+  }
+
+  /* ================= Layout switch + reactive re-render ================= */
+
+  function applyLayout() {
+    updateLayoutTag();
+    var phonePortrait = mqPhonePortrait.matches;
+    var phoneLandscape = mqPhoneLandscape.matches;
+    document.body.classList.toggle('story-phone', phonePortrait);
+    document.body.classList.toggle('story-landscape', phoneLandscape);
+    if (phonePortrait) { buildPhoneRoot(); renderPhone(); }
+    if (phoneLandscape) { buildLandscapeRoot(); renderLandscape(); }
+    if (!phonePortrait) {
+      if (state.fullscreenOpen) closeFullscreen();
+      if (state.dayPanelOpen) closeDayPanel();
+    }
+  }
+
+  function phoneKeyHandler(e) {
+    if (e.key !== 'Escape') return;
+    if (state.fullscreenOpen) { e.stopPropagation(); e.preventDefault(); closeFullscreen(); return; }
+    if (state.dayPanelOpen) { e.stopPropagation(); e.preventDefault(); closeDayPanel(); return; }
+  }
+
+  function init() {
+    document.addEventListener('keydown', phoneKeyHandler, true);
+    var onChange = function () { applyLayout(); };
+    [mqPhonePortrait, mqPhoneLandscape].forEach(function (mq) {
+      if (mq.addEventListener) mq.addEventListener('change', onChange); else if (mq.addListener) mq.addListener(onChange);
+    });
+    if (mqTablet.addEventListener) mqTablet.addEventListener('change', updateLayoutTag); else if (mqTablet.addListener) mqTablet.addListener(updateLayoutTag);
+    window.addEventListener('resize', function () {
+      if (document.body.classList.contains('story-phone')) buildFocusPane();
+      if (document.body.classList.contains('story-landscape')) renderLandscape();
+    });
+    var mo = new MutationObserver(function () {
+      if (document.body.classList.contains('story-phone')) renderPhone();
+      if (document.body.classList.contains('story-landscape')) renderLandscape();
+    });
+    ['cap', 'cnt', 'who', 'prods'].forEach(function (id) {
+      var el = $(id);
+      if (el) mo.observe(el, { childList: true, subtree: true, characterData: true });
+    });
+    applyLayout();
+  }
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+  else init();
+})();
