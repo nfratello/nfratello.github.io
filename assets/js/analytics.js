@@ -177,6 +177,15 @@
     if (closest(t, '.copybtn, .sh2')) {
       track('share_link_copy');
     }
+
+    // Brief subscribe click: the Hub's hardcoded Brief CTA block on industry
+    // pages (FH121 — Follow on LinkedIn, no email sign-up). Same event name
+    // and brief_cta tag as the microsoft-brief repo's copy of this file, for
+    // cross-site consistency.
+    if (closest(t, 'a.li-cta, a[href*="aka.ms/MicrosoftBriefNewsletter"]')) {
+      track('brief_subscribe_click');
+      setTag('brief_cta', 'linkedin');
+    }
   }, true);
 
   /* Film 90%-watched: attach once per <video> found on the page. */
