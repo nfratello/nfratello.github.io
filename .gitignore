@@ -1,2 +1,4 @@
 node_modules/
 tools/screenshots/
+tools/_tmp_*
+tools/*-check-output.txt

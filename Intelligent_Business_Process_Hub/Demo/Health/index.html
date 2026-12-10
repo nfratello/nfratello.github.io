@@ -1,4 +1,4 @@
-<!doctype html><html lang="en" data-site="demo" data-industry="Health" data-page-type="demo"><head><script src="/assets/js/analytics.js" async></script><meta charset="utf-8"><meta name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure" content="Made with AI"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!doctype html><html lang="en" data-site="demo" data-industry="Health" data-page-type="demo"><head><link rel="stylesheet" href="/assets/css/demo-story-mode.css"><script src="/assets/js/analytics.js" async></script><meta charset="utf-8"><meta name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure" content="Made with AI"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>A day in the life · Health & Life Sciences | Intelligent Business Process Hub</title>
 <style>
 /* Dynamics 365 Sales look (Fluent 2) */
@@ -1040,7 +1040,7 @@ AL.screens.teamsCopilot=function(S,T){
  const items=C.items.map((x,i)=>`<li data-t="${1900+i*450}"><b>${esc(x[0])}</b> · ${esc(x[1])}<sup>${x[2]}</sup></li>`).join('');
  const agenda=`<div class="tq-ag" data-t="3800"><div class="tq-agh">${ic('cal',15,'#5b5fc7')}<b>Today</b><small>from Outlook and Dynamics 365</small></div>${C.agenda.map(a=>`<div class="tq-agr"><b>${esc(a[0])}</b><span>${esc(a[1])}</span></div>`).join('')}</div>`;
  const src=`<div class="tq-src" data-t="4200"><span>${C.src.length} references</span>${C.src.map((s,i)=>`<em>${i+1} ${esc(s)}</em>`).join('')}</div>`;
- const main=`<main class="tq-m"><header class="tq-mh">${img('i-copilot',28,0)}<b>Copilot</b><span class="tq-seg"><i class="on">Work</i><i>Web</i></span><span class="tq-mhr">${ic('more',16)}</span></header>
+ const main=`<main class="tq-m" data-focus="chat"><header class="tq-mh">${img('i-copilot',28,0)}<b>Copilot</b><span class="tq-seg"><i class="on">Work</i><i>Web</i></span><span class="tq-mhr">${ic('more',16)}</span></header>
   <section class="tq-conv">
    <div class="tq-u" data-t="300"><div class="tq-ub">${esc(C.q1)}</div></div>
    <div class="tq-r" data-t="1200">${img('i-copilot',28,0)}<div class="tq-rb"><p>${esc(C.a1lead)}</p><div class="tq-two"><ol>${items}</ol>${agenda}</div>${src}<div class="tq-fb">${ic('copy',14)}${ic('thumbu',14)}${ic('thumbd',14)}<span>AI-generated content may be incorrect</span></div></div></div>
@@ -1080,7 +1080,7 @@ AL.screens.salesCC=function(S,T,key){
  <div class="dmain"><div class="dcmd"><span>${ic('back',16)}</span><span class="sep"></span>${D.cmd.map(c=>`<span>${ic(c[0],15,c[0]==='teams'?'':acc)}${esc(c[1])}</span>`).join('')}<span class="dcm">${ic('more',16)}</span></div>
  <div class="dttl"><div><h2>${esc(D.title)} ${ic('chev',16)}</h2><small>${esc(D.sub)}</small></div><div class="dfl">${D.filters.map(f=>`<span class="dfp">${esc(f)} ${ic('chev',11)}</span>`).join('')}</div></div>
  <div class="dbar" data-t="5900">${ic('check',14,'#107c10')}<b>${esc(D.toast[0])}</b> ${esc(D.toast[1])}</div>
- <div class="dgrid"><div class="dkr">${kH}</div>
+ <div class="dgrid" data-focus="command-center"><div class="dkr">${kH}</div>
  <div class="drow"><section class="dcard dcw"><header><b>${esc(D.deal.title)}</b>${D.deal.chips.map(c=>`<span class="dch" style="background:${c[1]};color:${c[2]}">${esc(c[0])}</span>`).join('')}<span class="dhm2">${esc(D.deal.meta)}</span></header><div class="dbpf">${bpf}</div><div class="dpg">${parH}</div></section>
  <section class="dcard dcn2"><header><b>${esc(D.workTitle||'My work today')}</b><span class="dcount">${esc(D.workCount||D.work.length)}</span><span class="dhm2">Sorted by priority ${ic('chev',11)}</span></header><div class="dwl">${workH}</div></section></div>
  <div class="drow"><section class="dcard"><header><b>${esc(B.title)}</b><span class="dhm2">${esc(B.sub)}</span></header><div class="dcl">${cplH}</div><div class="dleg">${B.legend.map(l=>`<span><i style="background:${l[1]}"></i>${esc(l[0])}</span>`).join('')}</div></section>
@@ -1100,7 +1100,7 @@ AL.screens.salesRec=function(S,T,key){
  <div class="rhf">${D.hdr.map(h=>`<div>${h[2]?`<u>${esc(h[0])}</u>`:`<b>${esc(h[0])}</b>`}<small>${esc(h[1])}</small></div>`).join('')}<div class="rown"><img data-a="${Pp.img}" alt=""><div><u>${esc(Pp.name)}</u><small>${esc(D.ownerLbl||'Owner')}</small></div>${ic('chev',12)}</div></div></div>
  ${bpf}
  <div class="rtabs">${D.tabs.map((t,i)=>`<span class="${i?'':'on'}">${esc(t)}${i===D.tabs.length-1?' '+ic('chev',11):''}</span>`).join('')}</div>
- <div class="rcols"><div class="rcol">
+ <div class="rcols" data-focus="record"><div class="rcol">
  <section class="rcard" data-t="300"><h4>Key details</h4>${D.details.map(d=>fld(d[0],d[1],d[2])).join('')}</section>
  <section class="rcard" data-t="500"><h4>More info</h4><label class="rl2">${esc(D.moreLbl||'Current situation')}</label><div class="rta">${esc(D.more)}</div></section></div>
  <div class="rcol"><section class="rcard rup" data-t="400"><h4>Up next ${ic('help',13,'#616161')}<span class="rref">${ic('refresh',14,'#616161')}</span></h4><div class="rseq">${ic('flow',14,acc)}<u>${esc(D.seq)}</u>${ic('chev',12)}</div>${stH}<div class="rprev">${ic('chev',12)} Previous steps</div></section></div>
@@ -1131,7 +1131,7 @@ AL.screens.cowork=function(S,T){
  const end=t0+N*dt+600;
  const ws=`<aside class="ck-ws"><div class="ck-wh"><b>Workspace</b>${ic('close',15)}</div><div class="ck-sh"><b>Steps</b><span class="ck-cnt">${N} / ${N}</span></div><div class="ck-sts">${steps}</div><div class="ck-sh"><b>Output</b>${ic('filter',14)}</div><div class="ck-outs">${outs}</div></aside>`;
  const sl=C.slide;const thumb=`<div class="ck-thumb" style="--hdr:${T.header};--acc:${T.accent}"><div class="ck-sl"><div class="ck-slh">${T.wordmark?`<img data-a="${T.wordmark}" alt="${esc(T.name)}">`:''}<span>${esc(sl.sub)}</span></div><b>${esc(sl.title)}</b><div class="ck-slb">${sl.bars.map((v,i)=>`<i style="block-size:${v}%;${i>=sl.bars.length-2?'background:var(--acc)':''}"></i>`).join('')}</div><small>${esc(sl.cap||'Trend · last 8 months · illustrative')}</small></div><div class="ck-sl2">${[1,2,3].map(()=>'<i></i>').join('')}</div></div>`;
- const main=`<main class="ck-m"><header><div><b>${esc(C.title)}</b><small>Cowork · project: ${esc(C.project)}</small></div><span class="ck-stt"><em class="w">${ic('refresh',13)}Working · ${N} steps</em><em class="d" data-done="${end}">${ic('checkc',14,'#107c10')}Completed · waiting for your review</em></span><span class="ck-ha">${ic('shield',16,'#c19c00')}${ic('more',18)}</span></header>
+ const main=`<main class="ck-m" data-focus="plan"><header><div><b>${esc(C.title)}</b><small>Cowork · project: ${esc(C.project)}</small></div><span class="ck-stt"><em class="w">${ic('refresh',13)}Working · ${N} steps</em><em class="d" data-done="${end}">${ic('checkc',14,'#107c10')}Completed · waiting for your review</em></span><span class="ck-ha">${ic('shield',16,'#c19c00')}${ic('more',18)}</span></header>
   <section class="ck-conv"><div class="ck-u" data-t="200"><div class="ck-ub"><span class="ck-typ">${esc(C.prompt)}</span></div>${pav(P.img,30,P.name)}</div>
   <div class="ck-r" data-t="1700">${img('i-cowork',26,0)}<div class="ck-rb"><p>${C.reply}</p>
    <div class="ck-res" data-t="${end-200}"><div class="ck-rh">${img(C.outputs[0][0],24,3)}<div><b>${esc(C.result[0])}</b><small>${esc(C.result[1])}</small></div></div>${thumb}<div class="ck-ob"><span class="pri">${ic('play',13,'#fff')}Open</span><span>${ic('edit',14)}Request changes</span><span>${ic('share',14)}Share</span></div></div></div></div>
@@ -1213,7 +1213,7 @@ AL.screens.canvasOps=function(S,T){
  <div class="ca-al" data-t="120">${ic('warn',16,'#fff')}<b>${esc(C.alert[0])}</b><span>${esc(C.alert[1])}</span><div class="ca-wx">${C.wx.map(w=>`<span><small>${esc(w[0])}</small>${ic(w[1],15,'#fff')}<b>${esc(w[2])}</b></span>`).join('')}</div><span class="ca-cd">${esc(C.alert[2])}</span></div>
  <div class="ca-b">
   <div class="ca-l">
-   <section class="ca-map" data-t="200"><div class="ca-mh"><b>${ic('globe',15,'var(--acct)')}${esc(C.mapTitle)}</b><div class="ca-lys">${layers}</div><span class="ca-zm"><i>+</i><i>−</i></span></div><div class="ca-mv">${map}<div class="ca-leg">${C.legend.map(l=>`<span><i style="background:${l[1]}"></i>${esc(l[0])}</span>`).join('')}</div></div></section>
+   <section class="ca-map" data-focus="map" data-t="200"><div class="ca-mh"><b>${ic('globe',15,'var(--acct)')}${esc(C.mapTitle)}</b><div class="ca-lys">${layers}</div><span class="ca-zm"><i>+</i><i>−</i></span></div><div class="ca-mv">${map}<div class="ca-leg">${C.legend.map(l=>`<span><i style="background:${l[1]}"></i>${esc(l[0])}</span>`).join('')}</div></div></section>
    <div class="ca-gal"><div class="ca-galh"><b>${esc(C.galTitle)}</b><span>${esc(C.galSub)}</span></div><div class="ca-scs-row">${C.cards.map(siteCard).join('')}<div class="ca-more" data-t="1300"><b>+${C.moreSites}</b><span>${esc(C.moreLbl||'more sites')}</span></div></div></div>
   </div>
   <div class="ca-mid">
@@ -1242,7 +1242,7 @@ AL.screens.mobileAgent=function(S,T){
   <div class="mq-pb">${K.tag?`<div class="mq-tag">${esc(K.tag)}</div>`:''}<div class="mq-q">“${esc(K.quote)}”</div><div class="mq-ch">${K.chips.map(c=>`<span>${esc(c)}</span>`).join('')}</div>
   ${K.rel?`<div class="mq-rel"><img data-a="${K.rel.img}" alt=""><span>${esc(K.rel.txt)}</span>${T.mark?`<img class="mq-rl" data-a="${T.mark}" alt="">`:''}</div>`:''}</div></div>`;
  const st=C.status.map((s,i)=>`<div class="mq-s" data-t="${300+i*350}"><i style="background:${s[2]?'#107c10':a2};box-shadow:${s[2]?'none':`0 0 0 3px ${a2}40`}"></i><span>${esc(s[0])}</span><em>${esc(s[1])}</em></div>`).join('');
- const phone=`<div class="mq-fr"><div class="mq-scr"><div class="mq-sb"><span>${esc(C.time)}</span><span class="mq-isl"></span><span class="mq-sbr">${ic('signal',13,'#fff')}${ic('wifi',13,'#fff')}<i class="mq-bat"></i></span></div>
+ const phone=`<div class="mq-fr" data-focus="phone"><div class="mq-scr"><div class="mq-sb"><span>${esc(C.time)}</span><span class="mq-isl"></span><span class="mq-sbr">${ic('signal',13,'#fff')}${ic('wifi',13,'#fff')}<i class="mq-bat"></i></span></div>
   <div class="mq-ab">${T.mark?img(T.mark,30,7):''}<div><b>${esc(C.app)}</b><small>${esc(C.org)}</small></div><span>${ic('bell',18,'#fff')}</span></div>
   <div class="mq-body"><div class="mq-inv"><div class="mq-ih"><b>${esc(C.inv[0])}</b><span>${esc(C.inv[1])}</span></div><small>${esc(C.inv[2])}</small><div class="mq-sts">${st}</div></div>
    <div class="mq-u" data-t="1500"><div>${esc(C.q)}</div></div>
@@ -1266,7 +1266,7 @@ AL.screens.copilotStudio=function(S,T){
  const tst=C.test;
  return AL.root('sq',T,`<div class="sq-tb">${ic('waffle',18,'#424242')}${img('i-cs',22,0)}<b>Copilot Studio</b><span class="sq-env">${ic('globe',14)}Environment<b>${esc(C.env)}</b>${ic('chev',12)}</span><span class="sq-tr">${ic('gear',18)}${ic('help',18)}${pav(P.img,30,P.name)}</span></div>
  <div class="sq-b"><nav class="sq-rail">${rail.map(r=>`<div class="${r[2]?'on':''}">${ic(r[0],20)}<small>${r[1]}</small></div>`).join('')}</nav>
- <div class="sq-m"><div class="sq-ah"><span class="sq-ai">${ic('bot',24,'#fff')}</span><div><b>${esc(C.agent)}</b><small>${esc(C.updated)}</small></div>${AL.pill(esc(C.status),'#dff6dd','#0e700e')}<span class="sq-btn">${ic('more',16)}</span><span class="sq-btn">${ic('gear',15)}Settings</span><span class="sq-btn">${ic('play',13)}Test</span><span class="sq-btn pri">${ic('send',14,'#fff')}Publish</span></div>
+ <div class="sq-m" data-focus="builder"><div class="sq-ah"><span class="sq-ai">${ic('bot',24,'#fff')}</span><div><b>${esc(C.agent)}</b><small>${esc(C.updated)}</small></div>${AL.pill(esc(C.status),'#dff6dd','#0e700e')}<span class="sq-btn">${ic('more',16)}</span><span class="sq-btn">${ic('gear',15)}Settings</span><span class="sq-btn">${ic('play',13)}Test</span><span class="sq-btn pri">${ic('send',14,'#fff')}Publish</span></div>
   <div class="sq-tabs">${['Overview','Knowledge','Tools','Agents','Topics','Activity','Analytics','Channels'].map((t,i)=>`<span class="${i?'':'on'}">${t}</span>`).join('')}</div>
   <div class="sq-g"><div class="sq-col">
    ${card('Details',ic('bot',16,'#0b556a'),`<div class="sq-d"><span class="sq-ai sm">${ic('bot',18,'#fff')}</span><div><b>${esc(C.agent)}</b><small>${esc(C.desc)}</small></div></div>`,200)}
@@ -1310,7 +1310,7 @@ AL.screens.cswCase=function(S,T){
  return AL.root('cq',T,`${mda.hd(T,{product:'Dynamics 365',app:C.app,tag:C.product,search:C.search,me:P.img,meName:P.name})}${mda.tabs(C.tabs,C.tabOn==null?0:C.tabOn,T.label)}
  <div class="m-body">${mda.nav(nav,C.navOn||'Cases',C.area||['S','Service'])}<div class="m-main">${mda.cmd(C.cmd||[['back',''],'|',['save','Save'],['','Save & close'],['plus','New'],['checkc','Resolve case'],['close','Cancel case'],['person','Assign'],['queue','Add to queue'],['teams','Collaborate'],['more','']])}
  ${hdr}${bpf}<div class="m-ftabs">${C.ftabs.map((t,i)=>`<span class="${i?'':'on'}">${esc(t)}${i===C.ftabs.length-1?ic('chev',11):''}</span>`).join('')}</div>
- <div class="cq-cols"><div class="cq-ca">${det}${pay}</div><div class="cq-cb">${sum}${tl}</div></div>
+ <div class="cq-cols" data-focus="case"><div class="cq-ca">${det}${pay}</div><div class="cq-cb">${sum}${tl}</div></div>
  ${C.toast?`<div class="m-toast" data-t="${C.toastAt||7200}">${ic('checkc',16,'#107c10')}<b>${esc(C.toast[0])}</b>${esc(C.toast[1]||'')}</div>`:''}
  </div>${cop}${rail}</div>`);};
 
@@ -1325,7 +1325,7 @@ AL.screens.agent365=function(S,T){
  const nh=nav.map(n=>`<div class="aq-ni ${n[3]===2?'on':''} ${n[0]?'':'sub'}">${n[0]?ic(n[0],16):''}<span>${esc(n[1])}</span>${n[2]?ic(n[3]===1?'chev':'chev',12):''}</div>`).join('');
  const sum=C.sum.map((s,i)=>`<div class="aq-s" data-t="${200+i*120}"><small>${esc(s[0])}</small><b style="${i===3?'color:#c50f1f':''}">${esc(s[1])}</b></div>`).join('');
  const rows=C.rows.map((r,i)=>`<tr class="${r[6]?'sel':''}" data-t="${600+i*180}"><td><span class="m-chk"></span></td><td><span class="aq-an">${r[1].startsWith('Microsoft')?img(r[0]==='Researcher'?'i-copilot':'i-copilot',20,4):`<span class="aq-ai">${ic('bot',13,'#fff')}</span>`}<b>${esc(r[0])}</b></span></td><td>${esc(r[1])}</td><td>${r[2]==='Copilot Studio'?img('i-cs',15,3):r[2]==='Azure AI Foundry'?img('i-foundry',15,3):''} ${esc(r[2])}</td><td>${esc(r[3])}</td><td>${esc(r[4])}</td><td>${pill(esc(r[5]),'#dff6dd','#0e700e')}</td></tr>`).join('');
- const fly=`<aside class="aq-fly" data-t="1800"><div class="aq-fh"><span class="aq-ai lg">${ic('bot',22,'#fff')}</span><div><b>${esc(D.name)}</b><small>${esc(D.pub)}</small></div><span class="aq-fx">${ic('close',16)}</span></div>
+ const fly=`<aside class="aq-fly" data-focus="registry" data-t="1800"><div class="aq-fh"><span class="aq-ai lg">${ic('bot',22,'#fff')}</span><div><b>${esc(D.name)}</b><small>${esc(D.pub)}</small></div><span class="aq-fx">${ic('close',16)}</span></div>
   <div class="aq-fa"><span>${ic('block',14)}Block</span><span>${ic('pin',14)}Pin for users</span><span>${ic('more',14)}</span></div>
   <div class="aq-ft">${D.tabs.map((t,i)=>`<span class="${t==='Data & Tools'?'on':''}">${esc(t)}</span>`).join('')}</div>
   <div class="aq-fb">
@@ -4658,8 +4658,8 @@ $('bN').onclick=next;$('bP').onclick=prev;$('bPl').onclick=toggle;$('bOv').oncli
 $('bX').onclick=()=>{if(window.FHAnalytics)window.FHAnalytics.track('demo_close');if(window.top!==window){window.top.postMessage({dil:'open',id:STEPS[Math.max(cur,0)].id},'*');return;}location.href=BACK;};
 document.addEventListener('keydown',e=>{if(e.key==='ArrowRight')next();if(e.key==='ArrowLeft')prev();if(e.key===' '){e.preventDefault();toggle();}if(e.key==='Escape'){if(window.top===window)location.href=BACK;}});
 window.addEventListener('resize',()=>{document.querySelectorAll('.thumb').forEach(fitIn);fitIn($('scr'));});
-window.addEventListener('hashchange',()=>{const k=STEPS.findIndex(s=>s.id===location.hash.slice(1));if(k>=0&&k!==cur)go(k);});
-build();const h=location.hash.slice(1);const k=STEPS.findIndex(s=>s.id===h);if(h==='all')overview();else go(k>=0?k:0);
+window.addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(h[0]==='@'){const ix=+h.slice(1);if(ix>=0&&ix<STEPS.length&&ix!==cur)go(ix);return;}const k=STEPS.findIndex(s=>s.id===h);if(k>=0&&k!==cur)go(k);});
+build();const h=location.hash.slice(1);const k=STEPS.findIndex(s=>s.id===h);if(h==='all')overview();else if(h[0]==='@'){const ix=+h.slice(1);go(ix>=0&&ix<STEPS.length?ix:0);}else go(k>=0?k:0);
 if(MINI){document.body.classList.add('mini');playing=false;toggle();}else if(window.FHAnalytics){window.FHAnalytics.track('demo_open',{demo_industry:document.documentElement.getAttribute('data-industry')||'none'});}
 window.addEventListener('message',e=>{if(e.data&&e.data.dil==='go'){const k=STEPS.findIndex(s=>s.id===e.data.id);if(k>=0)go(k);}});
 setInterval(()=>{if(window.top!==window)window.top.postMessage({dil:'at',id:STEPS[Math.max(cur,0)].id},'*');},500);
@@ -4696,11 +4696,12 @@ function tog(o){o=o===undefined?!m.classList.contains('on'):o;pos();m.classList.
 b.onclick=e=>{e.stopPropagation();tog();};document.addEventListener('click',e=>{if(!m.contains(e.target))tog(false);});
 document.addEventListener('keydown',e=>{if(e.key==='Escape')tog(false);},true);
 const q=FROM?'?from='+encodeURIComponent(FROM):'';
-m.querySelectorAll('.dpi').forEach(a=>a.onclick=()=>{location.href='../'+a.dataset.f+'/index.html'+q;});
+m.querySelectorAll('.dpi').forEach(a=>a.onclick=()=>{const ci=Array.prototype.findIndex.call(document.querySelectorAll('#chaps button'),b=>b.classList.contains('on'));location.href='../'+a.dataset.f+'/index.html'+q+'#@'+Math.max(ci,0);});
 document.getElementById('dpAll').onclick=()=>{location.href='../index.html';};
 document.getElementById('dpShare').onclick=()=>{const u='https://nfratello.github.io/Intelligent_Business_Process_Hub/Demo/'+ME+'/'+location.hash;try{navigator.clipboard.writeText(u);}catch(e){}t.style.display='block';setTimeout(()=>t.style.display='none',1600);};
 const x=document.getElementById('bX');x.title=FROM?'Close the demo and go back':'Close the demo';x.onclick=()=>{location.href=FROM||'../index.html';};
 document.title=cur.s+' demo &#183; A day in the life &#183; The Hub';
 window.__demoOpen=()=>tog(true);
 })();</script>
+<script src="/assets/js/demo-story-mode.js" defer></script>
 </body></html>
