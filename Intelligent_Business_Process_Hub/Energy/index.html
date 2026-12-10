@@ -508,7 +508,7 @@ footer .flinks a:hover{text-decoration:underline}
    keep working. Industry-page anchors (hero/together/film/outcomes/stories/
    why/brief) are this page's own sections and are left alone. */
 (function () {
-  var ownAnchors = ['hero', 'vision', 'together', 'film', 'outcomes', 'stories', 'demo', 'day', 'brief', 'why'];
+  var ownAnchors = ['hero', 'vision', 'together', 'film', 'outcomes', 'stories', 'demo', 'story', 'day', 'brief', 'why'];
   var hash = location.hash ? location.hash.slice(1) : '';
   if (hash && ownAnchors.indexOf(hash) === -1) {
     location.replace('Outcomes/' + location.hash);
