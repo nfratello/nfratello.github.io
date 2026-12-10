@@ -186,6 +186,15 @@
       track('brief_subscribe_click');
       setTag('brief_cta', 'linkedin');
     }
+
+    // Full story (storyboard) open — FH123: button and linked still image on
+    // the Energy page's #story section both open the same Storyboard/ page,
+    // so tag which one was used.
+    if (closest(t, '.story .go')) {
+      track('full_story_open', { source: 'button' });
+    } else if (closest(t, '.story .sc')) {
+      track('full_story_open', { source: 'image' });
+    }
   }, true);
 
   /* Film 90%-watched: attach once per <video> found on the page. */
