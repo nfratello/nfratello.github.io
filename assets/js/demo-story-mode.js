@@ -34,12 +34,39 @@
     var i = t.indexOf(' demo');
     return i > -1 ? t.slice(0, i) : (document.documentElement.getAttribute('data-industry') || '');
   }
+  function industrySlug() { return document.documentElement.getAttribute('data-industry') || ''; }
+  /* Preserves ?src=convergence (or any other ?src=) across every link back
+     to the industry page, so Clarity attribution survives the hop (spec
+     part 2). */
+  function srcQuery() {
+    try {
+      var v = QP && QP.get('src');
+      return v ? ('?src=' + encodeURIComponent(v)) : '';
+    } catch (e) { return ''; }
+  }
+  function hubUrl() { return '/Intelligent_Business_Process_Hub/' + industrySlug() + '/' + srcQuery(); }
+  function goToHub(exitFrom) {
+    track('demo_to_hub_click', { demo_exit_from: exitFrom });
+    location.href = hubUrl();
+  }
+  /* The Vision film: same file + poster the industry page already uses
+     (FH113/FH115). File names are "<Industry>_Industry_Film_v<N>.mp4" for
+     every industry except Hospitality, which shipped as v1.1 — kept as a
+     tiny exception map rather than editing all 10 industry pages. */
+  var FILM_VERSION = { Hospitality: '1.1' };
+  function filmAssets() {
+    var ind = industrySlug();
+    var v = FILM_VERSION[ind] || '1';
+    var dir = '/Intelligent_Business_Process_Hub/' + ind + '/';
+    return { src: dir + ind + '_Industry_Film_v' + v + '.mp4', poster: dir + ind + '_Industry_Film_poster.jpg' };
+  }
 
   var mqPhonePortrait = window.matchMedia('(max-width:700px) and (orientation:portrait)');
   var mqPhoneLandscape = window.matchMedia('(max-width:950px) and (orientation:landscape) and (max-height:500px)');
   var mqTablet = window.matchMedia('(min-width:701px) and (max-width:1180px)');
 
-  var state = { layout: null, phoneBuilt: false, landscapeBuilt: false, dayPanelOpen: false, fullscreenOpen: false };
+  var state = { layout: null, phoneBuilt: false, landscapeBuilt: false, dayPanelOpen: false, fullscreenOpen: false, visionOpen: false };
+  var visionHistoryActive = false;
 
   function currentLayout() {
     if (mqPhonePortrait.matches || mqPhoneLandscape.matches) return 'phone';
@@ -59,7 +86,8 @@
     var root = document.createElement('div');
     root.id = 'ps-root';
     root.innerHTML =
-      '<div class="ps-topbar"><span class="ps-brand"><b>Becoming Frontier</b><small>DEMO &middot; ' + industryLabel() + '</small></span></div>' +
+      '<div class="ps-topbar"><span class="ps-brand"><b>Becoming Frontier</b><small>DEMO &middot; ' + industryLabel() + '</small></span>' +
+      '<a class="ps-hub-link" id="ps-topbar-hub" href="' + hubUrl() + '"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path fill="currentColor" d="M12 3.2 3 11h2.4v9H10v-6h4v6h4.6v-9H21z"/></svg><span>Hub</span></a></div>' +
       '<div id="ps-scroll">' +
       '<div class="ps-progress"><div class="ps-dots" id="ps-dots"></div><span class="ps-count" id="ps-count"></span></div>' +
       '<div class="ps-caption" id="ps-caption"></div>' +
@@ -67,23 +95,24 @@
       '<div class="ps-chips" id="ps-chips"></div>' +
       '<button type="button" class="ps-persona" id="ps-persona" aria-haspopup="dialog"></button>' +
       '</div>' +
-      '<div id="ps-bottombar"><a class="ps-film" id="ps-film" href="../index.html#film">Watch the film</a><button type="button" class="ps-back" id="ps-back">&#10094; Back</button><button type="button" class="ps-next" id="ps-next">Next &#10095;</button></div>';
+      '<div id="ps-bottombar"><button type="button" class="ps-film" id="ps-film"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="currentColor" opacity=".2"/><path fill="currentColor" d="M9.5 7.5v9l7-4.5z"/></svg><span id="ps-film-label">Watch the Vision</span></button><button type="button" class="ps-back" id="ps-back">&#10094; Back</button><button type="button" class="ps-next" id="ps-next">Next &#10095;</button></div>';
     document.body.appendChild(root);
 
     var topbar = root.querySelector('.ps-topbar');
     var logo = document.querySelector('.top .ms');
     if (logo) { var logoClone = logo.cloneNode(true); logoClone.classList.add('ps-logo'); topbar.insertBefore(logoClone, topbar.firstChild); }
     var dpb = document.getElementById('dpb');
-    if (dpb) topbar.appendChild(dpb);
+    if (dpb) topbar.insertBefore(dpb, $('ps-topbar-hub'));
 
     $('ps-fullscreen-btn').addEventListener('click', openFullscreen);
     $('ps-persona').addEventListener('click', openDayPanel);
     $('ps-back').addEventListener('click', function () { if (window.prev) window.prev(); });
     $('ps-next').addEventListener('click', function () {
-      if (currentIndex() >= listItems().length - 1) { location.href = '../index.html#day'; return; }
+      if (currentIndex() >= listItems().length - 1) { goToHub('moment8'); return; }
       if (window.next) window.next();
     });
-    $('ps-film').addEventListener('click', function () { track('demo_film_click', { moment: currentMomentId() }); });
+    $('ps-film').addEventListener('click', openVisionFilm);
+    $('ps-topbar-hub').addEventListener('click', function () { track('demo_to_hub_click', { demo_exit_from: 'topbar' }); });
     wireSwipe(root);
   }
 
@@ -243,6 +272,13 @@
     $('ps-count').textContent = (idx + 1) + ' of ' + total + (chapLabel ? (' \u00b7 ' + chapLabel) : '');
     var cap = $('cap');
     $('ps-caption').innerHTML = cap ? cap.innerHTML : '';
+    // The desktop/tablet caption area grows its own "Explore ... on The Hub"
+    // link (ensureCaptionHubLink, part 2) which must not leak into the
+    // phone caption clone — the phone has its own Hub entry points already
+    // (top bar + persona panel + moment 8 Next).
+    var leakedHub = $('ps-caption').querySelector('#ps-cap-hub');
+    if (leakedHub) leakedHub.remove();
+    $('ps-film-label').textContent = 'Watch the ' + industryLabel() + ' Vision';
     $('ps-card-title').textContent = chapLabel || 'This moment';
     var prods = $('prods');
     // Reuse the moment's product list, but rename the desktop ".prod" class
@@ -260,7 +296,7 @@
         '<span class="ps-p-day">The day &#9654;</span>';
     }
     $('ps-back').disabled = idx <= 0;
-    $('ps-next').textContent = (idx >= total - 1) ? ('Explore ' + industryLabel()) : 'Next \u2192';
+    $('ps-next').textContent = (idx >= total - 1) ? ('Explore ' + industryLabel() + ' on The Hub') : 'Next \u2192';
     buildFocusPane();
     if (state.dayPanelOpen) renderDayPanel();
   }
@@ -308,6 +344,104 @@
     document.body.style.overflow = '';
   }
 
+  /* ================= FH122 (2nd use): Vision film overlay ================= */
+  /* Opens the industry's Vision film full-screen, inside the demo page —
+     never navigates away. Starts muted, "Tap for sound" unmutes, native
+     scrubber via video.controls, Close/Esc/the phone back-gesture (a
+     pushed history state + popstate) all close it and leave the visitor on
+     the exact same moment, since closing never touches go()/next()/prev().
+     Captions: the Vision film ships with captions burned into the picture
+     (confirmed in the industry page's own film-player script — "No default
+     captions track (burned into the video)"), so there is no separate
+     WebVTT track to toggle on; what the spec calls "captions on if the
+     film has a track" is already satisfied by the film itself. */
+  var visionCompleteFired = false;
+
+  function buildVisionOnce() {
+    if ($('ps-vision')) return;
+    var ov = document.createElement('div');
+    ov.id = 'ps-vision';
+    ov.setAttribute('role', 'dialog');
+    ov.setAttribute('aria-modal', 'true');
+    ov.innerHTML =
+      '<video id="ps-vision-video" playsinline muted preload="none"></video>' +
+      '<button type="button" class="ps-vision-sound" id="ps-vision-sound">&#128264; Tap for sound</button>' +
+      '<button type="button" class="ps-vision-close" id="ps-vision-close" aria-label="Close">&#10005;</button>' +
+      '<div id="ps-vision-end"><div class="ps-vision-end-inner">' +
+      '<a class="ps-vision-end-btn pri" id="ps-vision-end-primary"></a>' +
+      '<button type="button" class="ps-vision-end-btn sec" id="ps-vision-end-secondary">Back to the demo</button>' +
+      '</div></div>';
+    document.body.appendChild(ov);
+    var video = $('ps-vision-video');
+    $('ps-vision-close').addEventListener('click', function () { closeVisionFilm(); });
+    $('ps-vision-end-secondary').addEventListener('click', function () { closeVisionFilm(); });
+    $('ps-vision-end-primary').addEventListener('click', function () { track('demo_to_hub_click', { demo_exit_from: 'film_end' }); });
+    $('ps-vision-sound').addEventListener('click', function () {
+      video.muted = false;
+      $('ps-vision-sound').classList.add('ps-hidden');
+      track('demo_film_unmute', { moment: currentMomentId() });
+    });
+    video.addEventListener('timeupdate', function () {
+      if (visionCompleteFired || !video.duration) return;
+      if (video.currentTime / video.duration >= 0.9) {
+        visionCompleteFired = true;
+        track('demo_film_complete', { moment: currentMomentId() });
+      }
+    });
+    video.addEventListener('ended', function () {
+      $('ps-vision-end').classList.add('on');
+      $('ps-vision-sound').classList.add('ps-hidden'); // avoid overlapping the end-card buttons in short viewports
+    });
+    window.addEventListener('popstate', function () {
+      if (state.visionOpen) closeVisionFilm(true);
+    });
+  }
+
+  function openVisionFilm() {
+    buildVisionOnce();
+    var film = filmAssets();
+    var video = $('ps-vision-video');
+    visionCompleteFired = false;
+    $('ps-vision-end').classList.remove('on');
+    $('ps-vision-sound').classList.remove('ps-hidden');
+    video.poster = film.poster;
+    video.src = film.src;
+    video.muted = true;
+    video.controls = true;
+    video.currentTime = 0;
+    var primary = $('ps-vision-end-primary');
+    primary.href = hubUrl();
+    primary.textContent = 'Explore ' + industryLabel() + ' on The Hub';
+    $('ps-vision').classList.add('on');
+    state.visionOpen = true;
+    document.body.style.overflow = 'hidden';
+    track('demo_film_click', { moment: currentMomentId() });
+    var p = video.play();
+    if (p && typeof p.catch === 'function') p.catch(function () { /* autoplay may need a user gesture; the tap that opened this already was one */ });
+    if (!visionHistoryActive) {
+      visionHistoryActive = true;
+      history.pushState({ psVision: true }, '', location.href);
+    }
+  }
+
+  function closeVisionFilm(fromPopstate) {
+    var ov = $('ps-vision');
+    if (!ov || !state.visionOpen) return;
+    state.visionOpen = false;
+    ov.classList.remove('on');
+    document.body.style.overflow = '';
+    var video = $('ps-vision-video');
+    if (video) {
+      try { video.pause(); } catch (e) { /* ignore */ }
+      video.removeAttribute('src');
+      video.load(); // release the decoder/playback resources (spec)
+    }
+    if (visionHistoryActive) {
+      visionHistoryActive = false;
+      if (!fromPopstate) history.back(); // consumes the state we pushed on open; the resulting popstate is a no-op since visionOpen is already false
+    }
+  }
+
   /* ================= Day panel (pull-up dialog, focus-trapped) ================= */
 
   var lastFocused = null, trapHandler = null;
@@ -319,10 +453,11 @@
     dlg.innerHTML = '<div class="ps-dp-scrim" id="ps-dp-scrim"></div>' +
       '<div class="ps-dp-sheet" role="dialog" aria-modal="true" aria-label="The day, every moment"><div class="ps-dp-handle"></div>' +
       '<div class="ps-dp-hd"><img id="ps-dp-img" alt=""><div style="min-width:0;flex:1"><div class="ps-dp-eyebrow">THE DAY</div><h4 id="ps-dp-name"></h4><div class="ps-dp-role" id="ps-dp-role"></div></div><button type="button" class="ps-dp-x" id="ps-dp-x" aria-label="Close">&#10005;</button></div>' +
-      '<div class="ps-dp-body" id="ps-dp-body"></div></div>';
+      '<div class="ps-dp-body" id="ps-dp-body"></div><div style="padding:0 16px calc(14px + env(safe-area-inset-bottom))"><a class="ps-dp-hub" id="ps-dp-hub"></a></div></div>';
     document.body.appendChild(dlg);
     $('ps-dp-scrim').addEventListener('click', closeDayPanel);
     $('ps-dp-x').addEventListener('click', closeDayPanel);
+    $('ps-dp-hub').addEventListener('click', function () { track('demo_to_hub_click', { demo_exit_from: 'panel' }); });
     wireSwipeDown(dlg.querySelector('.ps-dp-sheet'));
   }
 
@@ -350,6 +485,8 @@
         if (window.go) window.go(i);
       });
     });
+    var hub = $('ps-dp-hub');
+    if (hub) { hub.href = hubUrl(); hub.textContent = 'Explore ' + industryLabel() + ' on The Hub'; }
   }
 
   function trapFocus(container) {
@@ -396,7 +533,7 @@
     if (!el) return;
     var sx = 0, sy = 0, tracking = false;
     el.addEventListener('touchstart', function (e) {
-      if (e.touches.length !== 1 || state.dayPanelOpen || state.fullscreenOpen) { tracking = false; return; }
+      if (e.touches.length !== 1 || state.dayPanelOpen || state.fullscreenOpen || state.visionOpen) { tracking = false; return; }
       sx = e.touches[0].clientX; sy = e.touches[0].clientY; tracking = true;
     }, { passive: true });
     el.addEventListener('touchend', function (e) {
@@ -426,11 +563,12 @@
     state.landscapeBuilt = true;
     var root = document.createElement('div');
     root.id = 'ps-landscape';
-    root.innerHTML = '<div class="ps-ls-stage" id="ps-ls-stage"></div><div class="ps-ls-bottom"><button type="button" class="ps-back" id="ps-ls-back">&#10094;</button><div class="ps-ls-cap" id="ps-ls-cap"></div><button type="button" class="ps-next" id="ps-ls-next">&#10095;</button></div>';
+    root.innerHTML = '<div class="ps-ls-stage" id="ps-ls-stage"></div><div class="ps-ls-bottom"><button type="button" class="ps-back" id="ps-ls-back">&#10094;</button><button type="button" class="ps-ls-film" id="ps-ls-film" aria-label="Watch the Vision"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="currentColor" opacity=".2"/><path fill="currentColor" d="M9.5 7.5v9l7-4.5z"/></svg></button><div class="ps-ls-cap" id="ps-ls-cap"></div><button type="button" class="ps-next" id="ps-ls-next">&#10095;</button></div>';
     document.body.appendChild(root);
     $('ps-ls-back').addEventListener('click', function () { if (window.prev) window.prev(); });
+    $('ps-ls-film').addEventListener('click', openVisionFilm);
     $('ps-ls-next').addEventListener('click', function () {
-      if (currentIndex() >= listItems().length - 1) { location.href = '../index.html#day'; return; }
+      if (currentIndex() >= listItems().length - 1) { goToHub('moment8'); return; }
       if (window.next) window.next();
     });
   }
@@ -457,6 +595,28 @@
     var h3 = cap ? cap.querySelector('h3') : null;
     $('ps-ls-cap').innerHTML = '<b>' + (h3 ? h3.textContent : '') + '</b><small>' + (idx + 1) + ' of ' + items.length + (chapLabel ? (' \u00b7 ' + chapLabel) : '') + '</small>';
     $('ps-ls-back').disabled = idx <= 0;
+    $('ps-ls-film').setAttribute('aria-label', 'Watch the ' + industryLabel() + ' Vision');
+  }
+
+  /* ================= FH122 (2nd use): desktop/tablet caption-area Hub link ================= */
+  /* #cap's innerHTML is fully replaced by the page's own core script on
+     every moment change (setBottom()/go()), so the link has to be
+     re-appended after each change rather than appended once — the
+     MutationObserver below (desktop/tablet branch) and applyLayout() both
+     call this. */
+  function ensureCaptionHubLink() {
+    var cap = $('cap');
+    if (!cap) return;
+    var link = cap.querySelector('#ps-cap-hub');
+    if (!link) {
+      link = document.createElement('a');
+      link.id = 'ps-cap-hub';
+      link.className = 'ps-cap-hub';
+      link.addEventListener('click', function () { track('demo_to_hub_click', { demo_exit_from: 'caption' }); });
+      cap.appendChild(link);
+    }
+    link.href = hubUrl();
+    link.textContent = 'Explore ' + industryLabel() + ' on The Hub \u2192';
   }
 
   /* ================= Layout switch + reactive re-render ================= */
@@ -469,14 +629,19 @@
     document.body.classList.toggle('story-landscape', phoneLandscape);
     if (phonePortrait) { buildPhoneRoot(); renderPhone(); }
     if (phoneLandscape) { buildLandscapeRoot(); renderLandscape(); }
+    if (!phonePortrait && !phoneLandscape) ensureCaptionHubLink();
     if (!phonePortrait) {
       if (state.fullscreenOpen) closeFullscreen();
       if (state.dayPanelOpen) closeDayPanel();
+      // The Vision overlay is intentionally left alone here — rotating or
+      // resizing across a layout breakpoint must never stop/restart the
+      // film (spec: "rotating mid-play keeps playing from the same time").
     }
   }
 
   function phoneKeyHandler(e) {
     if (e.key !== 'Escape') return;
+    if (state.visionOpen) { e.stopPropagation(); e.preventDefault(); closeVisionFilm(); return; }
     if (state.fullscreenOpen) { e.stopPropagation(); e.preventDefault(); closeFullscreen(); return; }
     if (state.dayPanelOpen) { e.stopPropagation(); e.preventDefault(); closeDayPanel(); return; }
   }
@@ -494,7 +659,8 @@
     });
     var mo = new MutationObserver(function () {
       if (document.body.classList.contains('story-phone')) renderPhone();
-      if (document.body.classList.contains('story-landscape')) renderLandscape();
+      else if (document.body.classList.contains('story-landscape')) renderLandscape();
+      else ensureCaptionHubLink();
     });
     ['cap', 'cnt', 'who', 'prods'].forEach(function (id) {
       var el = $(id);

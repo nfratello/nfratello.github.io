@@ -1,10 +1,10 @@
 # Scout chapter audit (FH106, rule 46 "One chapter, one screen")
 
-Generated 2026-12-10T07:04:10.402Z. 16 pages checked at 1440x900 and 1366x768.
+Generated 2026-12-10T13:46:11.236Z. 16 pages checked at 1440x900 and 1366x768.
 
 Usable height = viewport height minus the live sticky header/section-row chrome (measured per page, not assumed).
 
-**13 chapter/viewport combinations overflow usable height** out of 216 measured.
+**13 chapter/viewport combinations overflow usable height** out of 218 measured.
 
 ## Top 20 tallest overflows
 
