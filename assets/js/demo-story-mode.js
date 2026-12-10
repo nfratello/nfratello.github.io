@@ -96,23 +96,131 @@
     if (!srcAl) return;
     var clone = srcAl.cloneNode(true);
     revealAll(clone);
-    var liveFocus = srcAl.querySelector('[data-focus]') || srcAl;
-    var s = parseFloat(getComputedStyle(srcAl).getPropertyValue('--s')) || 1;
-    var alRect = srcAl.getBoundingClientRect();
-    var foRect = liveFocus.getBoundingClientRect();
-    var natLeft = (foRect.left - alRect.left) / s;
-    var natTop = (foRect.top - alRect.top) / s;
-    var natW = Math.max(1, foRect.width / s);
-    var natH = Math.max(1, foRect.height / s);
-    var cardW = body.clientWidth || 320;
-    var zoom = cardW / natW;
+    var cloneFocus = clone.querySelector('[data-focus]') || clone;
+    // Hide everything that is not on the ancestor chain down to the focus
+    // element — the app's left rail, side list, top search bar and other
+    // chrome (spec 1d). cloneNode(true) preserves the [data-focus] marker
+    // tools/fh120-apply.js already injected, so we can find the same node
+    // inside the clone directly (no need to separately record a path in
+    // the live DOM). Hiding siblings via display:none removes them from
+    // flex/grid layout, which is as close to a true "reflow" (spec 1a)
+    // as these fixed-canvas screens get: the focus element's own flex:1
+    // sizing expands into the space the chrome vacated instead of being
+    // sized alongside it.
+    (function hideChromeSiblings(node) {
+      while (node && node !== clone) {
+        var parent = node.parentElement;
+        if (!parent) break;
+        Array.prototype.forEach.call(parent.children, function (sib) {
+          if (sib !== node) sib.style.display = 'none';
+        });
+        node = parent;
+      }
+    })(cloneFocus);
+    // Lay the clone out at its native (fixed-canvas, un-scaled) size first
+    // — reset --s to 1 so the page's own scale(var(--s,1)) rule doesn't
+    // also shrink it — then measure the focus element's real rect to
+    // compute zoom/crop from real numbers, not the live page's (now
+    // chrome-reduced) layout.
     clone.style.position = 'absolute';
     clone.style.left = '0'; clone.style.top = '0';
+    clone.style.transform = 'none';
+    clone.style.setProperty('--s', '1');
+    body.appendChild(clone);
+    var cloneRect = clone.getBoundingClientRect();
+    var foRect = cloneFocus.getBoundingClientRect();
+    var natLeft = foRect.left - cloneRect.left;
+    var natTop = foRect.top - cloneRect.top;
+    var natW = Math.max(1, foRect.width);
+    var natH = Math.max(1, foRect.height);
+    var cardW = body.clientWidth || 320;
+    // "Reflow, do not shrink" (spec 1a): these screens are fixed-canvas
+    // desktop mockups (e.g. 1600x860, scaled as a whole via --s on the
+    // normal demo page) — there is no responsive reflow to fall back on,
+    // so a naive cardW/natW scale shrinks real desktop text below readable
+    // size whenever the focus element is wider than the card (which is
+    // most of the time, since these panes are authored for ~1200px+, even
+    // after hiding the rail/search chrome above). Never shrink below
+    // native size (zoom floor of 1 keeps every font-size the desktop
+    // screen already uses, satisfying the 14px/15px minimum); DO still
+    // scale UP when the focus element is naturally narrower than the card
+    // (e.g. the mobileAgent guest-phone screen), so it fills card width
+    // per spec rather than floating small, AND scale up further if the
+    // smallest still-visible font in the focus content is itself under
+    // 14px natively (several moments carry genuine body/caption text
+    // authored at 10-13.5px for a 1600px desktop canvas — that's real
+    // story content, not chrome, so the only spec-compliant fix is to
+    // enlarge it, which a uniform zoom does for free). Content wider than
+    // the card after this is cropped on the right/bottom by the card's own
+    // overflow:hidden (same crop-not-scroll pattern already used for
+    // height), not scrolled — consistent with "page never scrolls
+    // sideways" (spec 1k).
+    var minFont = minVisibleFontPx(clone);
+    var zoom = Math.max(1, cardW / natW, 14 / minFont);
     clone.style.transformOrigin = '0 0';
     clone.style.transform = 'scale(' + zoom + ') translate(' + (-natLeft) + 'px,' + (-natTop) + 'px)';
+    // Second pass: re-measure the EFFECTIVE (post-transform) min font-size
+    // on the real, now-rendered clone. minVisibleFontPx() above is a
+    // pre-transform estimate off the un-rendered clone and can miss a
+    // handful of elements whose true rendered state only resolves once
+    // attached with its final transform (e.g. state driven by the host
+    // page's own layout/reveal timing) — trust what's actually on screen
+    // and nudge zoom up once more if anything still landed under 14px.
+    var renderedMin = minVisibleFontPx(clone) * zoom;
+    if (renderedMin < 13.9) {
+      zoom *= 14 / renderedMin;
+      clone.style.transform = 'scale(' + zoom + ') translate(' + (-natLeft) + 'px,' + (-natTop) + 'px)';
+    }
     var h = Math.max(120, Math.min(natH * zoom, Math.round(window.innerHeight * 0.62)));
     body.style.height = h + 'px';
-    body.appendChild(clone);
+  }
+
+  /* Smallest EFFECTIVE (post-internal-transform) font-size among text-
+     bearing, actually-rendered elements in a subtree — skips anything
+     inside a display:none/visibility:hidden ancestor (the chrome
+     buildFocusPane() just hid), since that text isn't shown and shouldn't
+     force extra zoom. Some screens embed their own preview widgets (a
+     mini map, a canvas/diagram thumbnail, a document preview) with their
+     OWN internal `transform:scale(...)` independent of the outer zoom this
+     function feeds into, so plain getComputedStyle().fontSize alone
+     understates how small that text really renders — walk the ancestor
+     chain (stopping at `root`, which has no outer transform yet when this
+     runs) and fold in any such internal scale. Used to guarantee real
+     story content never renders under the spec's 14px floor. */
+  function minVisibleFontPx(root) {
+    function internalScale(el) {
+      var s = 1; var n = el;
+      while (n && n !== root) {
+        var t = getComputedStyle(n).transform;
+        if (t && t !== 'none') { var m = new DOMMatrix(t); s *= (Math.abs(m.a) || 1); }
+        n = n.parentElement;
+      }
+      return s;
+    }
+    function hiddenByAncestor(el) {
+      var n = el;
+      while (n && n !== root) {
+        var cs = getComputedStyle(n);
+        if (cs.display === 'none' || cs.visibility === 'hidden') return true;
+        n = n.parentElement;
+      }
+      return false;
+    }
+    var min = Infinity;
+    var all = root.querySelectorAll('*');
+    for (var i = 0; i < all.length; i++) {
+      var el = all[i];
+      var hasText = false;
+      for (var c = 0; c < el.childNodes.length; c++) {
+        if (el.childNodes[c].nodeType === 3 && el.childNodes[c].textContent.trim()) { hasText = true; break; }
+      }
+      if (!hasText || hiddenByAncestor(el)) continue;
+      var fs = parseFloat(getComputedStyle(el).fontSize);
+      if (!fs) continue;
+      var eff = fs * internalScale(el);
+      if (eff < min) min = eff;
+    }
+    return min === Infinity ? 14 : min;
   }
 
   function revealAll(clone) {
@@ -137,7 +245,12 @@
     $('ps-caption').innerHTML = cap ? cap.innerHTML : '';
     $('ps-card-title').textContent = chapLabel || 'This moment';
     var prods = $('prods');
-    $('ps-chips').innerHTML = prods ? prods.innerHTML : '';
+    // Reuse the moment's product list, but rename the desktop ".prod" class
+    // (13px, sized for the narrow desktop sidebar) to ".ps-chip" (14px,
+    // defined in demo-story-mode.css) — same technique already used for the
+    // day-panel copy below. Without this rename the chips silently inherit
+    // the page's own .prod{font-size:13px} rule and fail the 14px minimum.
+    $('ps-chips').innerHTML = prods ? prods.innerHTML.replace(/class="prod"/g, 'class="ps-chip"') : '';
     var who = $('who');
     if (who) {
       var img = who.querySelector('img'), name = who.querySelector('.nm2'), role = who.querySelector('.r');

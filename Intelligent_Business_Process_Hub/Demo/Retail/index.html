@@ -4650,8 +4650,8 @@ $('bN').onclick=next;$('bP').onclick=prev;$('bPl').onclick=toggle;$('bOv').oncli
 $('bX').onclick=()=>{if(window.FHAnalytics)window.FHAnalytics.track('demo_close');if(window.top!==window){window.top.postMessage({dil:'open',id:STEPS[Math.max(cur,0)].id},'*');return;}location.href=BACK;};
 document.addEventListener('keydown',e=>{if(e.key==='ArrowRight')next();if(e.key==='ArrowLeft')prev();if(e.key===' '){e.preventDefault();toggle();}if(e.key==='Escape'){if(window.top===window)location.href=BACK;}});
 window.addEventListener('resize',()=>{document.querySelectorAll('.thumb').forEach(fitIn);fitIn($('scr'));});
-window.addEventListener('hashchange',()=>{const k=STEPS.findIndex(s=>s.id===location.hash.slice(1));if(k>=0&&k!==cur)go(k);});
-build();const h=location.hash.slice(1);const k=STEPS.findIndex(s=>s.id===h);if(h==='all')overview();else go(k>=0?k:0);
+window.addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(h[0]==='@'){const ix=+h.slice(1);if(ix>=0&&ix<STEPS.length&&ix!==cur)go(ix);return;}const k=STEPS.findIndex(s=>s.id===h);if(k>=0&&k!==cur)go(k);});
+build();const h=location.hash.slice(1);const k=STEPS.findIndex(s=>s.id===h);if(h==='all')overview();else if(h[0]==='@'){const ix=+h.slice(1);go(ix>=0&&ix<STEPS.length?ix:0);}else go(k>=0?k:0);
 if(MINI){document.body.classList.add('mini');playing=false;toggle();}else if(window.FHAnalytics){window.FHAnalytics.track('demo_open',{demo_industry:document.documentElement.getAttribute('data-industry')||'none'});}
 window.addEventListener('message',e=>{if(e.data&&e.data.dil==='go'){const k=STEPS.findIndex(s=>s.id===e.data.id);if(k>=0)go(k);}});
 setInterval(()=>{if(window.top!==window)window.top.postMessage({dil:'at',id:STEPS[Math.max(cur,0)].id},'*');},500);
@@ -4688,7 +4688,7 @@ function tog(o){o=o===undefined?!m.classList.contains('on'):o;pos();m.classList.
 b.onclick=e=>{e.stopPropagation();tog();};document.addEventListener('click',e=>{if(!m.contains(e.target))tog(false);});
 document.addEventListener('keydown',e=>{if(e.key==='Escape')tog(false);},true);
 const q=FROM?'?from='+encodeURIComponent(FROM):'';
-m.querySelectorAll('.dpi').forEach(a=>a.onclick=()=>{location.href='../'+a.dataset.f+'/index.html'+q;});
+m.querySelectorAll('.dpi').forEach(a=>a.onclick=()=>{const ci=Array.prototype.findIndex.call(document.querySelectorAll('#chaps button'),b=>b.classList.contains('on'));location.href='../'+a.dataset.f+'/index.html'+q+'#@'+Math.max(ci,0);});
 document.getElementById('dpAll').onclick=()=>{location.href='../index.html';};
 document.getElementById('dpShare').onclick=()=>{const u='https://nfratello.github.io/Intelligent_Business_Process_Hub/Demo/'+ME+'/'+location.hash;try{navigator.clipboard.writeText(u);}catch(e){}t.style.display='block';setTimeout(()=>t.style.display='none',1600);};
 const x=document.getElementById('bX');x.title=FROM?'Close the demo and go back':'Close the demo';x.onclick=()=>{location.href=FROM||'../index.html';};

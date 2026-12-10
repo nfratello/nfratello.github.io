@@ -26,10 +26,19 @@
 /* ================= Phone story mode (<=700px, portrait) ================= */
 body.story-phone{overflow:hidden}
 body.story-phone .dl{display:block;position:fixed;inset:0;overflow:hidden;background:#081628}
-/* Hide the desktop chrome; the JS builds a parallel #ps-root scaffold instead. */
+/* Hide the desktop chrome; the JS builds a parallel #ps-root scaffold instead.
+   .body (not .top/.lbl) uses visibility:hidden rather than display:none —
+   buildFocusPane() in demo-story-mode.js measures the live #scr .al element's
+   getBoundingClientRect() to compute the phone zoom scale, and a display:none
+   ancestor makes every descendant rect report 0x0 (display:none removes the
+   box from layout entirely; visibility:hidden keeps the box, just invisible
+   and non-interactive, which is exactly what we need here since #ps-root
+   already visually covers the whole viewport on top of it). Without this,
+   natW/natH measure as ~0, the zoom falls back to Math.max(1,...) and the
+   card renders a blown-up, blank focus pane. */
 body.story-phone .dl>.top,
-body.story-phone .dl>.body,
 body.story-phone .dl>.lbl{display:none}
+body.story-phone .dl>.body{visibility:hidden;position:absolute;inset:0;pointer-events:none}
 
 #ps-root{position:fixed;inset:0;display:flex;flex-direction:column;background:#081628;color:#e2e8f0;font-family:"Segoe UI",system-ui,sans-serif;z-index:5}
 #ps-root *{box-sizing:border-box}
@@ -43,6 +52,7 @@ body.story-phone .dl>.lbl{display:none}
 .ps-topbar .ps-brand small{font-size:14px;letter-spacing:.14em;color:#94a3b8;font-weight:700}
 .ps-topbar .dpb{min-height:44px;font-size:14px;max-width:58vw}
 .ps-topbar .dpb>em{display:none}
+.ps-topbar .dpb .cv{font-size:14px}
 
 /* full-width industry picker list on phones (same .dpm element, repositioned) */
 body.story-phone .dpm{position:fixed;left:0!important;right:0;top:0!important;bottom:0;width:auto;max-width:none;border-radius:0;padding:16px 14px;display:none;overflow-y:auto}
