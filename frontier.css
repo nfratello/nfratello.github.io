@@ -130,5 +130,5 @@ footer{background:var(--navy);color:#94a3b8;font-size:13px;padding-block:28px}fo
 .gh .ghr:last-child{position:relative}
 .mstrip{display:block;block-size:4px;background:linear-gradient(90deg,#f25022 0 25%,#7fba00 25% 50%,#00a4ef 50% 75%,#ffb900 75% 100%)}
 @media (prefers-reduced-motion:reduce){.gh .hbar{transition:none}}
-@media (max-width:760px){.gh .gnav{display:none}.gh .gmenu{display:block}.ghr{padding-inline:16px;height:56px}.gh .mswm{font-size:17px}.gh .site{font-size:16px}.gh .lock{gap:10px}.gh .lb .lbw{padding-inline:16px;gap:16px}}
+@media (max-width:760px){.gh .gnav{display:none}.gh .gmenu{display:block}.ghr{padding-inline:16px;height:56px}.gh .mswm{font-size:17px}.gh .site{font-size:16px}.gh .lock{gap:10px}.gh .lb .lbw{padding-inline:16px;gap:16px}}@media (max-width:400px){.gh .lock{gap:6px;margin-inline-end:6px}.gh .site{font-size:14px}.gh .mswm{font-size:15px}.ghr{padding-inline:12px}}
 @media print{.gh{position:static}.gh .gnav,.gh .gmenu,.gh .lb,.mstrip{display:none}}

@@ -121,7 +121,7 @@
     // (e.g. href="Hospitality/index.html") and would not contain "/Demo/" as
     // literal text even though they resolve to a Demo/<Industry>/ URL.
     var demoLink = closest(t, 'a[href]');
-    if (demoLink) {
+    if (demoLink && !closest(t, '.sfs')) {
       var targetIndustry = industryFromDemoHref(demoLink.href);
       if (targetIndustry) {
         var here = document.documentElement.getAttribute('data-page-type');
@@ -194,6 +194,12 @@
       track('full_story_open', { source: 'button' });
     } else if (closest(t, '.story .sc')) {
       track('full_story_open', { source: 'image' });
+    }
+
+    // Full story open from the Demo home — FH125: the quiet "See the full
+    // story" text link under the hero's featured-industry card.
+    if (closest(t, '.sfs')) {
+      track('full_story_open', { source: 'demo_home' });
     }
   }, true);
 
