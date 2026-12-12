@@ -59,7 +59,7 @@
 footer .fw-bar button.aka:hover,footer .fw-bar button.aka:focus-visible{color:#50e6ff}
 footer .fw-bar button.aka.done{color:#6ee7a8}
 .gh .gnav .fw-bar{margin-inline-start:32px}
-@media (min-width:1960px){.gh .gnav .fw-bar{position:fixed;top:30px;right:48px;transform:translateY(-50%);margin:0;z-index:31}}
+@media (min-width:2200px){.gh .gnav .fw-bar{position:fixed;top:30px;right:48px;transform:translateY(-50%);margin:0;z-index:31}}@media (min-width:1101px) and (max-width:2199px){.gh .gnav .fw-bar{display:none}}
 .gh .gmenu nav .fw-bar{display:flex;width:100%;padding-block:10px 12px;margin-block-end:4px;border-block-end:1px solid #e5e7eb}
 footer .fw-bar{display:flex;margin-block-start:14px}@media (max-width:600px){footer .fw-bar{flex-wrap:wrap;white-space:normal;row-gap:6px}}
 @media (max-width:760px){.gh .gnav .fw-bar{display:none}}

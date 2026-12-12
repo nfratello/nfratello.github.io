@@ -47,7 +47,7 @@ footer{background:var(--navy);color:#94a3b8;font-size:13px;padding-block:28px}fo
 footer .fw-bar button.aka:hover,footer .fw-bar button.aka:focus-visible{color:#50e6ff}
 footer .fw-bar button.aka.done{color:#6ee7a8}
 .gh .gnav .fw-bar{margin-inline-start:32px}
-@media (min-width:1960px){.gh .gnav .fw-bar{position:fixed;top:30px;right:48px;transform:translateY(-50%);margin:0;z-index:31}}
+@media (min-width:2200px){.gh .gnav .fw-bar{position:fixed;top:30px;right:48px;transform:translateY(-50%);margin:0;z-index:31}}@media (min-width:1101px) and (max-width:2199px){.gh .gnav .fw-bar{display:none}}
 .gh .gmenu nav .fw-bar{display:flex;width:100%;padding-block:10px 12px;margin-block-end:4px;border-block-end:1px solid #e5e7eb}
 footer .fw-bar{display:flex;margin-block-start:16px}@media (max-width:600px){footer .fw-bar{flex-wrap:wrap;white-space:normal;row-gap:6px}}
 @media (max-width:760px){.gh .gnav .fw-bar{display:none}}
@@ -86,7 +86,7 @@ footer .fw-bar{display:flex;margin-block-start:16px}@media (max-width:600px){foo
 .gh .lb .lbt{color:#242424;font-weight:700;font-size:15px;text-decoration:none}
 .gh .lb b{color:#242424}
 .gh .gnav a.demo-tab{display:inline-flex;align-items:center;gap:5px}.gh .gnav a.demo-tab.on{text-decoration:underline}
-.new-badge{font:700 8.5px/1 "Segoe UI",system-ui,sans-serif;color:#fff;background:#0e7490;border-radius:999px;padding:2px 6px;letter-spacing:.03em}
+.new-badge{font:700 8.5px/1 "Segoe UI",system-ui,sans-serif;color:#fff;background:#0e7490;border-radius:999px;padding:2px 6px;letter-spacing:.03em;margin-inline-start:8px}
 .gh .lb .lbw>a,.gh .lb .lbm{position:relative;display:inline-flex;align-items:center;height:44px;color:#616161;text-decoration:none;font-weight:600;transition:color .2s}
 .gh .lb .lbw>a::after,.gh .lb .lbm::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;border-radius:999px 999px 0 0;background:#0f6cbd;opacity:0;transition:opacity .15s ease}
 .gh .lb .lbw>a:hover,.gh .lb .lbm:hover .lbl{color:#242424}
@@ -118,32 +118,51 @@ footer .fw-bar{display:flex;margin-block-start:16px}@media (max-width:600px){foo
 .dstats{display:flex;gap:28px;flex-wrap:wrap;margin-block:22px 24px}
 .dstats div{font-size:14px;color:#cbd5e1}.dstats b{display:block;font-size:30px;color:#fff;line-height:1.1}
 .dbtns{display:flex;gap:12px;flex-wrap:wrap}
-.wcard{align-self:start;background:#fff;color:var(--ink);border:1px solid #e1e6ef;border-radius:20px;padding:24px;box-shadow:0 8px 24px rgba(20,40,80,.18)}
-.wcard .eb{color:var(--cowork);margin-bottom:14px}
-.wcard .wrow{display:flex;gap:10px;padding-block:10px;border-top:1px solid #eef1f5}
-.wcard .wrow:first-of-type{border-top:0;padding-top:0}
-.wcard .wrow b{color:var(--ink)}
-.wcard .wrow span{font-size:15px;color:#3c4456;line-height:1.45}
-.wcard .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
-.wcard .chips span{font-size:13px;border:1px solid #d8e0ec;border-radius:14px;padding:4px 11px;color:#2c3e5c;background:#f7f9fc}
+.hwrap{display:block;text-decoration:none;color:inherit;position:relative}
+.hshot{display:block;position:relative;border-radius:20px;overflow:hidden;box-shadow:0 12px 32px rgba(10,20,40,.35);background:#0b1b33}
+.hshot img{display:block;width:100%;height:auto}
+.hplay{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:60px;height:60px;border-radius:50%;background:rgba(255,255,255,.95);display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(0,0,0,.35);transition:transform .15s ease}
+.hwrap:hover .hplay{transform:translate(-50%,-50%) scale(1.08)}
+.hplay svg{width:20px;height:20px;margin-left:3px}
+.hcallouts{display:flex;flex-direction:column;gap:10px;margin-top:14px}
+.hc{background:#fff;color:var(--ink);border-radius:12px;padding:10px 14px;font-size:13px;line-height:1.4;box-shadow:0 4px 14px rgba(10,20,40,.18)}
+.hc b{display:block;font-size:11px;letter-spacing:.06em;color:var(--cowork);margin-bottom:2px}
+.hc i{font-style:normal;font-weight:600;color:var(--ink)}
+.hc small{display:block;color:#5a6274;font-size:12.5px;margin-top:2px}
+@media (min-width:981px){
+.hcallouts{position:absolute;inset-block:16px;inset-inline-start:0;flex-direction:column;justify-content:space-between;margin:0;pointer-events:none;width:48%;max-width:230px}
+.hcallouts .hc{pointer-events:auto}
+}
+.hpill{margin-top:14px;display:inline-block;background:rgba(255,255,255,.12);color:#e2e8f0;border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:7px 15px;font-size:13px}
 .cchead{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .cchead .openall{font-size:14px;font-weight:700;color:#0f6cbd;text-decoration:none;white-space:nowrap}
 .cchead .openall:hover{text-decoration:underline}
-.agrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:8px}
-@media (max-width:980px){.agrid{grid-template-columns:repeat(2,1fr)}}
-@media (max-width:620px){.agrid{grid-template-columns:1fr}}
-.area{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px}
-.area .ah{display:flex;align-items:center;gap:12px;margin-bottom:6px}
-.area .ic{width:40px;height:40px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:19px;color:#fff;font-weight:700;flex:none}
-.area .ah b{font-size:18px}
-.area .ah .cnt{margin-left:auto;font-size:12.5px;color:#0f6cbd;font-weight:700;background:#e9f2fc;border-radius:10px;padding:2px 9px;white-space:nowrap}
-.area .who{font-size:14px;color:#5a6274;margin:2px 0 12px}
-.area .d{display:flex;align-items:center;gap:10px;padding:9px 0;border-top:1px solid #eef1f5;font-size:15px}
-.area .d .n{font-size:12px;color:#889;width:60px;font-weight:700;flex:none}
-.area .d .t{flex:1;font-weight:600;color:#1f2a40}
-.area .d .w{font-size:13px;color:#0f6cbd;font-weight:700;white-space:nowrap;text-decoration:none}
-.area .d .w:hover{text-decoration:underline}
-.area .d.ip .t{color:#7a6a40}.area .d.ip .w{color:#a06a00;font-weight:700}
+.fcats{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 6px}
+.fcats button{font:inherit;font-size:14px;font-weight:600;color:#334;background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 16px;cursor:pointer;transition:background-color .15s ease,border-color .15s ease,color .15s ease}
+.fcats button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.fcats button:hover:not(.on){border-color:#9ca3af}
+.dgroup{margin-top:30px}
+.dgroup.fhide{display:none}
+.dgroup h3{font-size:19px;margin:0 0 2px}
+.dgroup .gsub{color:var(--muted);font-size:14px;margin:0 0 14px}
+.ccgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+@media (max-width:980px){.ccgrid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:620px){.ccgrid{grid-template-columns:1fr}}
+.cc-card{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#fff;text-decoration:none;color:inherit;height:100%;transition:box-shadow .15s ease,transform .15s ease}
+.cc-card:hover{box-shadow:0 10px 28px rgba(15,23,42,.14);transform:translateY(-2px)}
+.cc-shot{position:relative;aspect-ratio:16/9;background:#e9edf3}
+.cc-shot img{display:block;width:100%;height:100%;object-fit:cover}
+.cc-play{position:absolute;left:10px;bottom:10px;width:32px;height:32px;border-radius:50%;background:rgba(15,23,42,.74);display:flex;align-items:center;justify-content:center}
+.cc-play svg{width:12px;height:12px;fill:#fff;margin-left:1px}
+.cc-dur{position:absolute;right:10px;bottom:10px;background:rgba(15,23,42,.74);color:#fff;font-size:11.5px;font-weight:600;border-radius:999px;padding:3px 9px}
+.cc-body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:5px;flex:1}
+.cc-tag{font-size:11px;font-weight:700;letter-spacing:.07em;color:var(--cowork);text-transform:uppercase}
+.cc-card h4{font-size:15.5px;margin:0;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.cc-what{font-size:13px;color:#5a6274;margin:0;line-height:1.4}
+.cc-kpis{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:8px}
+.cc-kpis span{font-size:11px;border:1px solid #d8e0ec;border-radius:999px;padding:3px 9px;color:#2c3e5c;background:#f7f9fc}
+.cc-soon{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:8px;border:1.5px dashed #c9d3e3;border-radius:16px;padding:18px;background:#fff;min-height:170px}
+.cc-soon b{font-size:15.5px}
 .irow{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:8px}
 @media (max-width:980px){.irow{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:620px){.irow{grid-template-columns:1fr}}
@@ -169,8 +188,7 @@ footer .fw-bar{display:flex;margin-block-start:16px}@media (max-width:600px){foo
 .nx{border:1.5px dashed #c9d3e3;border-radius:16px;padding:18px;background:#fff}
 .nx b{display:block;font-size:17px}
 .soon{display:inline-block;margin-top:12px;font-size:12.5px;font-weight:700;border-radius:10px;padding:4px 10px;background:#eef1f5;color:#556}
-.footcredit{text-align:right;font-size:13px;color:#94a3b8;margin-top:10px}
-@media (max-width:600px){.footcredit{text-align:left}}
+.footcredit{text-align:left;font-size:13px;color:#94a3b8;margin-top:10px}
 </style>
 </head>
 <body><script src="/assets/js/convergence-banner.js"></script>
@@ -180,69 +198,157 @@ footer .fw-bar{display:flex;margin-block-start:16px}@media (max-width:600px){foo
 <div>
 <span class="eb">DEMOS &#183; SEE COPILOT AND DYNAMICS 365 AT WORK</span>
 <h1>Watch Dynamics&nbsp;365 Contact&nbsp;Center and Copilot at work.</h1>
-<p class="lede">Voiced, clickable demos of real customer service scenarios, from the first self-service answer to the supervisor's view. Then walk a whole day in your industry.</p>
+<p class="lede">Real customer service scenarios as voiced, clickable demos: the agent that answers first, the rep Copilot helps, the supervisor who sees it all.</p>
 <div class="dstats"><div><b>18</b>Contact&nbsp;Center demos</div><div><b>10</b>industry day-in-the-life demos</div><div><b>No sign-in</b>works on your phone</div></div>
-<div class="dbtns"><a class="btn" href="#contact-center" data-collection="contact-center">Start with Contact&nbsp;Center <span class="arr">&#8594;</span></a><a class="btn o" style="background:transparent;color:#fff;border-color:rgba(255,255,255,.6)" href="#day-in-life" data-collection="day-in-life">A day in your industry</a></div>
+<div class="dbtns"><a class="btn" href="https://kevinleedemos.z20.web.core.windows.net/cc-rep-02-call-handed-to-rep/" target="_blank" rel="noopener" data-hero="voice-call-handed-to-rep">Watch the featured demo <span class="arr">&#8594;</span></a><a class="btn o" style="background:transparent;color:#fff;border-color:rgba(255,255,255,.6)" href="#contact-center" data-collection="contact-center">Browse all demos</a></div>
 </div>
-<div class="wcard">
-<span class="eb">WHAT YOU WILL SEE</span>
-<div class="wrow"><b>Your customers:</b> <span>Self-service agents answer first, in voice and chat, any hour.</span></div>
-<div class="wrow"><b>Your reps:</b> <span>Copilot beside every call, chat and email: summaries, answers, next steps.</span></div>
-<div class="wrow"><b>Your supervisors:</b> <span>The floor live, quality on every conversation, the week planned.</span></div>
-<div class="chips"><span>Dynamics&nbsp;365 Contact&nbsp;Center</span><span>Copilot&nbsp;Studio</span><span>Microsoft&nbsp;365 Copilot</span></div>
+<div>
+<a class="hwrap" href="https://kevinleedemos.z20.web.core.windows.net/cc-rep-02-call-handed-to-rep/" target="_blank" rel="noopener" data-hero="voice-call-handed-to-rep" aria-label="Watch the featured demo: A voice call handed to a rep, with Copilot (opens in a new tab)">
+<span class="hshot"><img src="img/hero-voice-handoff.jpg" width="2000" height="1048" alt="A voice call handed to a rep, with Copilot: the voice agent's chat, the Behind the scenes activity map, and the phone call, side by side."><span class="hplay" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="#081628" d="M8 5v14l11-7z"/></svg></span></span>
+<span class="hcallouts">
+<span class="hc"><b>YOUR CUSTOMER</b><i>AI agent answers first</i><small>Knows the account and the outage before a rep picks up.</small></span>
+<span class="hc"><b>BEHIND THE SCENES</b><i>Copilot&nbsp;Studio hands off</i><small>Account, site, intent and summary go with the call.</small></span>
+<span class="hc"><b>YOUR REP</b><i>Starts with the full story</i><small>No repeat questions, faster fix.</small></span>
+</span>
+</a>
+<p class="hpill">Featured: A voice call handed to a rep, with Copilot &#183; 9 min &#183; voiced</p>
 </div>
 </div></section>
 
 <section id="contact-center"><div class="in">
-<div class="cchead"><div><span class="eb">DYNAMICS 365 CONTACT CENTER</span><h2>End to end, from first answer to supervisor</h2><p class="sub">Six areas, from the first self-service answer to the supervisor's view. Each demo plays as a short, voiced walkthrough you can pause and click through.</p></div><a class="openall ext" data-collection="contact-center" href="https://kevinleedemos.z20.web.core.windows.net/contact-center-demos/" target="_blank" rel="noopener">Open all 18 demos &#8594;</a></div>
-<div class="agrid">
-
-<div class="area"><div class="ah"><div class="ic" style="background:#7c3aed">&#9673;</div><b>Self-service agents</b><span class="cnt">1 live</span></div><div class="who">Customers get answers before they reach a person.</div>
-<div class="d"><span class="n">SS 01</span><span class="t">Customer Assist Agent</span><a class="w ext" data-cc="SS 01" data-collection="contact-center" href="https://kevinleedemos.z20.web.core.windows.net/cc-ss-02-customer-assist-agent/" target="_blank" rel="noopener" aria-label="Watch the Customer Assist Agent demo (opens in a new tab)">Watch</a></div>
+<div class="cchead"><div><span class="eb">DYNAMICS 365 CONTACT CENTER</span><h2>Pick the moment that matters to you</h2><p class="sub">Every demo follows one customer through a real scenario. Choose who you want to see it through.</p></div><a class="openall ext" data-collection="contact-center" href="https://kevinleedemos.z20.web.core.windows.net/contact-center-demos/" target="_blank" rel="noopener">Open all 18 demos &#8594;</a></div>
+<div class="fcats" role="tablist" aria-label="Filter demos">
+<button type="button" class="on" data-filter="all" aria-pressed="true">All 18</button>
+<button type="button" data-filter="customers" aria-pressed="false">Your customers</button>
+<button type="button" data-filter="reps" aria-pressed="false">Your reps</button>
+<button type="button" data-filter="supervisors" aria-pressed="false">Your supervisors</button>
+<button type="button" data-filter="operations" aria-pressed="false">Your operations team</button>
 </div>
 
-<div class="area"><div class="ah"><div class="ic" style="background:#0f6cbd">&#9742;</div><b>Rep experience</b><span class="cnt">3 live</span></div><div class="who">Copilot beside the rep, on every channel.</div>
-<div class="d"><span class="n">REP 01</span><span class="t">Call handed to a rep</span><a class="w ext" data-cc="REP 01" data-collection="contact-center" href="https://kevinleedemos.z20.web.core.windows.net/cc-rep-02-call-handed-to-rep/" target="_blank" rel="noopener" aria-label="Watch the Call handed to a rep demo (opens in a new tab)">Watch</a></div>
-<div class="d"><span class="n">REP 02</span><span class="t">Live chat with live coaching</span><a class="w ext" data-cc="REP 02" data-collection="contact-center" href="https://kevinleedemos.z20.web.core.windows.net/cc-rep-03-live-chat-coaching/" target="_blank" rel="noopener" aria-label="Watch the Live chat with live coaching demo (opens in a new tab)">Watch</a></div>
-<div class="d"><span class="n">REP 03</span><span class="t">Email becomes a case</span><a class="w ext" data-cc="REP 03" data-collection="contact-center" href="https://kevinleedemos.z20.web.core.windows.net/cc-rep-04-email-becomes-a-case/" target="_blank" rel="noopener" aria-label="Watch the Email becomes a case demo (opens in a new tab)">Watch</a></div>
+<div class="dgroup" data-group="customers">
+<h3>Your customers</h3><p class="gsub">Answered first, any hour, safely</p>
+<div class="ccgrid">
+<a class="cc-card ext" href="https://kevinleedemos.z20.web.core.windows.net/cc-ss-02-customer-assist-agent/" target="_blank" rel="noopener" data-cc="answer-outage-calls-before-a-rep" data-collection="contact-center" aria-label="Watch: Answer outage calls before they reach a rep (opens in a new tab)">
+<span class="cc-shot"><img src="img/answer-outage-calls-before-a-rep.jpg" width="1200" height="675" loading="lazy" alt="">
+<span class="cc-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="#fff" d="M8 5v14l11-7z"/></svg></span><span class="cc-dur">14 min</span></span>
+<span class="cc-body"><span class="cc-tag">Self-service agent</span><h4>Answer outage calls before they reach a rep</h4><p class="cc-what">A voice agent finds the account, checks the outage and answers on the first call.</p><span class="cc-kpis"><span>Containment</span><span>First-contact resolution</span><span>Cost to serve</span></span></span>
+</a>
+<a class="cc-card ext" href="https://kevinleedemos.z20.web.core.windows.net/cc-cci-01-customer-assist-agent/" target="_blank" rel="noopener" data-cc="build-test-launch-self-service-agent" data-collection="contact-center" aria-label="Watch: Build, test and launch a governed self-service agent (opens in a new tab)">
+<span class="cc-shot"><img src="img/build-test-launch-self-service-agent.jpg" width="1200" height="675" loading="lazy" alt="">
+<span class="cc-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="#fff" d="M8 5v14l11-7z"/></svg></span><span class="cc-dur">12 min</span></span>
+<span class="cc-body"><span class="cc-tag">Self-service agent</span><h4>Build, test and launch a governed self-service agent</h4><p class="cc-what">Every answer tested before launch and measured after.</p><span class="cc-kpis"><span>Deflection</span><span>First-contact resolution</span><span>Cost to serve</span></span></span>
+</a>
+<a class="cc-card ext" href="https://kevinleedemos.z20.web.core.windows.net/cc-cci-03-voice-biometrics/" target="_blank" rel="noopener" data-cc="stop-sim-swap-fraud-voice-biometrics" data-collection="contact-center" aria-label="Watch: Stop SIM-swap fraud with voice biometrics (opens in a new tab)">
+<span class="cc-shot"><img src="img/stop-sim-swap-fraud-voice-biometrics.jpg" width="1200" height="675" loading="lazy" alt="">
+<span class="cc-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="#fff" d="M8 5v14l11-7z"/></svg></span><span class="cc-dur">8 min</span></span>
+<span class="cc-body"><span class="cc-tag">Voice biometrics</span><h4>Stop SIM-swap fraud with voice biometrics</h4><p class="cc-what">Callers are verified by who they are, not what they know.</p><span class="cc-kpis"><span>Account takeovers</span><span>Fraud losses</span></span></span>
+</a>
+<a class="cc-card ext" href="https://kevinleedemos.z20.web.core.windows.net/cc-agent-09-customer-intent-agent/" target="_blank" rel="noopener" data-cc="know-why-customers-reach-out" data-collection="contact-center" aria-label="Watch: Know why customers reach out, and resolve it the right way (opens in a new tab)">
+<span class="cc-shot"><img src="img/know-why-customers-reach-out.jpg" width="1200" height="675" loading="lazy" alt="">
+<span class="cc-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="#fff" d="M8 5v14l11-7z"/></svg></span><span class="cc-dur">8 min</span></span>
+<span class="cc-body"><span class="cc-tag">Customer intent agent</span><h4>Know why customers reach out, and resolve it the right way</h4><p class="cc-what">Routine requests resolved by agents; the rest reach a rep with the right questions.</p><span class="cc-kpis"><span>Self-service rate</span><span>First-contact resolution</span></span></span>
+</a>
+</div>
 </div>
 
-<div class="area"><div class="ah"><div class="ic" style="background:#0d9488">&#10022;</div><b>AI agents for service</b><span class="cnt">6 live</span></div><div class="who">Agents that work cases, check quality and keep knowledge current.</div>
-<div class="d"><span class="n">AGENT 01</span><span class="t">Case Management Agent</span><a class="w ext" data-cc="AGENT 01" data-collection="contact-center" href="https://kevinleedemos.z20.web.core.windows.net/cc-agent-02-case-management-agent/" target="_blank" rel="noopener" aria-label="Watch the Case Management Agent demo (opens in a new tab)">Watch</a></div>
-<div class="d"><span class="n">AGENT 02</span><span class="t">Service Operations Agent and live simulation</span><a class="w ext" data-cc="AGENT 02" data-collection="contact-center" href="https://kevinleedemos.z20.web.core.windows.net/cc-agent-04-service-operations-agent/" target="_blank" rel="noopener" aria-label="Watch the Service Operations Agent and live simulation demo (opens in a new tab)">Watch</a></div>
-<div class="d"><span class="n">AGENT 03</span><span class="t">Quality Assurance Agent</span><a class="w ext" data-cc="AGENT 03" data-collection="contact-center" href="https://kevinleedemos.z20.web.core.windows.net/cc-agent-05-quality-assurance-agent/" target="_blank" rel="noopener" aria-label="Watch the Quality Assurance Agent demo (opens in a new tab)">Watch</a></div>
-<div class="d"><span class="n">AGENT 04</span><span class="t">Quality Evaluation Agent</span><a class="w ext" data-cc="AGENT 04" data-collection="contact-center" href="https://kevinleedemos.z20.web.core.windows.net/cc-agent-06-quality-evaluation-agent/" target="_blank" rel="noopener" aria-label="Watch the Quality Evaluation Agent demo (opens in a new tab)">Watch</a></div>
-<div class="d"><span class="n">AGENT 05</span><span class="t">Customer Knowledge Management Agent</span><a class="w ext" data-cc="AGENT 05" data-collection="contact-center" href="https://kevinleedemos.z20.web.core.windows.net/cc-agent-07-knowledge-management-agent/" target="_blank" rel="noopener" aria-label="Watch the Customer Knowledge Management Agent demo (opens in a new tab)">Watch</a></div>
-<div class="d"><span class="n">AGENT 06</span><span class="t">Customer Intent Agent</span><a class="w ext" data-cc="AGENT 06" data-collection="contact-center" href="https://kevinleedemos.z20.web.core.windows.net/cc-agent-09-customer-intent-agent/" target="_blank" rel="noopener" aria-label="Watch the Customer Intent Agent demo (opens in a new tab)">Watch</a></div>
+<div class="dgroup" data-group="reps">
+<h3>Your reps</h3><p class="gsub">Copilot beside every call, chat and email</p>
+<div class="ccgrid">
+<a class="cc-card ext" href="https://kevinleedemos.z20.web.core.windows.net/cc-rep-02-call-handed-to-rep/" target="_blank" rel="noopener" data-cc="voice-call-handed-to-rep" data-collection="contact-center" aria-label="Watch: A voice call handed to a rep, with Copilot (opens in a new tab)">
+<span class="cc-shot"><img src="img/voice-call-handed-to-rep.jpg" width="1200" height="675" loading="lazy" alt="">
+<span class="cc-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="#fff" d="M8 5v14l11-7z"/></svg></span><span class="cc-dur">9 min</span></span>
+<span class="cc-body"><span class="cc-tag">Voice &#183; Copilot</span><h4>A voice call handed to a rep, with Copilot</h4><p class="cc-what">The rep starts with the full story and skips the after-call notes.</p><span class="cc-kpis"><span>Handle time</span><span>After-call work</span></span></span>
+</a>
+<a class="cc-card ext" href="https://kevinleedemos.z20.web.core.windows.net/cc-rep-03-live-chat-coaching/" target="_blank" rel="noopener" data-cc="live-chat-real-time-coaching" data-collection="contact-center" aria-label="Watch: A live chat with Copilot and real-time coaching (opens in a new tab)">
+<span class="cc-shot"><img src="img/live-chat-real-time-coaching.jpg" width="1200" height="675" loading="lazy" alt="">
+<span class="cc-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="#fff" d="M8 5v14l11-7z"/></svg></span><span class="cc-dur">9 min</span></span>
+<span class="cc-body"><span class="cc-tag">Chat &#183; Live coaching</span><h4>A live chat with Copilot and real-time coaching</h4><p class="cc-what">An empathy nudge and the right offer keep a customer who wanted to leave.</p><span class="cc-kpis"><span>Retention</span><span>CSAT</span></span></span>
+</a>
+<a class="cc-card ext" href="https://kevinleedemos.z20.web.core.windows.net/cc-rep-04-email-becomes-a-case/" target="_blank" rel="noopener" data-cc="email-becomes-a-case" data-collection="contact-center" aria-label="Watch: An email that becomes a case, with the reply already drafted (opens in a new tab)">
+<span class="cc-shot"><img src="img/email-becomes-a-case.jpg" width="1200" height="675" loading="lazy" alt="">
+<span class="cc-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="#fff" d="M8 5v14l11-7z"/></svg></span><span class="cc-dur">5 min</span></span>
+<span class="cc-body"><span class="cc-tag">Email &#183; Case</span><h4>An email that becomes a case, with the reply already drafted</h4><p class="cc-what">Customers get their answer in one exchange.</p><span class="cc-kpis"><span>Email response time</span><span>CSAT</span></span></span>
+</a>
+<a class="cc-card ext" href="https://kevinleedemos.z20.web.core.windows.net/cc-agent-02-case-management-agent/" target="_blank" rel="noopener" data-cc="one-customer-three-emails" data-collection="contact-center" aria-label="Watch: One customer, three emails, three ways to resolve them (opens in a new tab)">
+<span class="cc-shot"><img src="img/one-customer-three-emails.jpg" width="1200" height="675" loading="lazy" alt="">
+<span class="cc-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="#fff" d="M8 5v14l11-7z"/></svg></span><span class="cc-dur">10 min</span></span>
+<span class="cc-body"><span class="cc-tag">Case management agent</span><h4>One customer, three emails, three ways to resolve them</h4><p class="cc-what">Routine cases close without a rep; complex ones arrive fully prepared.</p><span class="cc-kpis"><span>Cases resolved without a rep</span><span>CSAT</span></span></span>
+</a>
+<a class="cc-card ext" href="https://kevinleedemos.z20.web.core.windows.net/cc-agent-07-knowledge-management-agent/" target="_blank" rel="noopener" data-cc="solved-cases-into-knowledge" data-collection="contact-center" aria-label="Watch: Turn solved cases into knowledge every rep can use (opens in a new tab)">
+<span class="cc-shot"><img src="img/solved-cases-into-knowledge.jpg" width="1200" height="675" loading="lazy" alt="">
+<span class="cc-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="#fff" d="M8 5v14l11-7z"/></svg></span><span class="cc-dur">7 min</span></span>
+<span class="cc-body"><span class="cc-tag">Knowledge agent</span><h4>Turn solved cases into knowledge every rep can use</h4><p class="cc-what">What one rep learns becomes an answer for everyone.</p><span class="cc-kpis"><span>Handle time</span><span>First-contact resolution</span></span></span>
+</a>
+</div>
 </div>
 
-<div class="area"><div class="ah"><div class="ic" style="background:#c2410c">&#9636;</div><b>Supervisors</b><span class="cnt">4 live</span></div><div class="who">See the floor live, plan the week, reach customers first.</div>
-<div class="d"><span class="n">SUP 01</span><span class="t">Real-time streaming analytics</span><a class="w ext" data-cc="SUP 01" data-collection="contact-center" href="https://kevinleedemos.z20.web.core.windows.net/cc-sup-01-supervisor-day/" target="_blank" rel="noopener" aria-label="Watch the Real-time streaming analytics demo (opens in a new tab)">Watch</a></div>
-<div class="d"><span class="n">SUP 02</span><span class="t">Historical dashboards</span><a class="w ext" data-cc="SUP 02" data-collection="contact-center" href="https://kevinleedemos.z20.web.core.windows.net/cc-sup-04-historical-dashboards/" target="_blank" rel="noopener" aria-label="Watch the Historical dashboards demo (opens in a new tab)">Watch</a></div>
-<div class="d"><span class="n">SUP 03</span><span class="t">Workforce Management</span><a class="w ext" data-cc="SUP 03" data-collection="contact-center" href="https://kevinleedemos.z20.web.core.windows.net/cc-sup-03-workforce-management/" target="_blank" rel="noopener" aria-label="Watch the Workforce Management demo (opens in a new tab)">Watch</a></div>
-<div class="d"><span class="n">SUP 04</span><span class="t">Proactive Engagement</span><a class="w ext" data-cc="SUP 04" data-collection="contact-center" href="https://kevinleedemos.z20.web.core.windows.net/cc-sup-05-proactive-engagement/" target="_blank" rel="noopener" aria-label="Watch the Proactive Engagement demo (opens in a new tab)">Watch</a></div>
+<div class="dgroup" data-group="supervisors">
+<h3>Your supervisors</h3><p class="gsub">See the floor, coach what matters, plan ahead</p>
+<div class="ccgrid">
+<a class="cc-card ext" href="https://kevinleedemos.z20.web.core.windows.net/cc-sup-01-supervisor-day/" target="_blank" rel="noopener" data-cc="real-time-streaming-analytics" data-collection="contact-center" aria-label="Watch: Real-time streaming analytics, with Copilot (opens in a new tab)">
+<span class="cc-shot"><img src="img/real-time-streaming-analytics.jpg" width="1200" height="675" loading="lazy" alt="">
+<span class="cc-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="#fff" d="M8 5v14l11-7z"/></svg></span><span class="cc-dur">11 min</span></span>
+<span class="cc-body"><span class="cc-tag">Real-time analytics</span><h4>Real-time streaming analytics, with Copilot</h4><p class="cc-what">From alert to action in minutes, not hours of digging.</p><span class="cc-kpis"><span>Abandon rate</span><span>Service level</span></span></span>
+</a>
+<a class="cc-card ext" href="https://kevinleedemos.z20.web.core.windows.net/cc-sup-04-historical-dashboards/" target="_blank" rel="noopener" data-cc="historical-analytics-roi" data-collection="contact-center" aria-label="Watch: Prove the AI agent paid off, with historical analytics (opens in a new tab)">
+<span class="cc-shot"><img src="img/historical-analytics-roi.jpg" width="1200" height="675" loading="lazy" alt="">
+<span class="cc-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="#fff" d="M8 5v14l11-7z"/></svg></span><span class="cc-dur">8 min</span></span>
+<span class="cc-body"><span class="cc-tag">Historical analytics</span><h4>Prove the AI agent paid off, with historical analytics</h4><p class="cc-what">Evidence, not anecdotes: one view of what changed and why.</p><span class="cc-kpis"><span>AI resolution rate</span><span>CSAT</span></span></span>
+</a>
+<a class="cc-card ext" href="https://kevinleedemos.z20.web.core.windows.net/cc-agent-05-quality-assurance-agent/" target="_blank" rel="noopener" data-cc="coach-in-the-moment-quality" data-collection="contact-center" aria-label="Watch: Coach in the moment, then track quality over time (opens in a new tab)">
+<span class="cc-shot"><img src="img/coach-in-the-moment-quality.jpg" width="1200" height="675" loading="lazy" alt="">
+<span class="cc-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="#fff" d="M8 5v14l11-7z"/></svg></span><span class="cc-dur">9 min</span></span>
+<span class="cc-body"><span class="cc-tag">Quality assurance agent</span><h4>Coach in the moment, then track quality over time</h4><p class="cc-what">Reps get corrected while the customer is still on the line.</p><span class="cc-kpis"><span>Compliance</span><span>CSAT</span></span></span>
+</a>
+<a class="cc-card ext" href="https://kevinleedemos.z20.web.core.windows.net/cc-agent-06-quality-evaluation-agent/" target="_blank" rel="noopener" data-cc="score-every-conversation" data-collection="contact-center" aria-label="Watch: Score every conversation and case, then coach what matters (opens in a new tab)">
+<span class="cc-shot"><img src="img/score-every-conversation.jpg" width="1200" height="675" loading="lazy" alt="">
+<span class="cc-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="#fff" d="M8 5v14l11-7z"/></svg></span><span class="cc-dur">8 min</span></span>
+<span class="cc-body"><span class="cc-tag">Quality evaluation</span><h4>Score every conversation and case, then coach what matters</h4><p class="cc-what">Every conversation held to the same standard, not a sample.</p><span class="cc-kpis"><span>CSAT</span><span>Compliance</span></span></span>
+</a>
+<a class="cc-card ext" href="https://kevinleedemos.z20.web.core.windows.net/cc-sup-03-workforce-management/" target="_blank" rel="noopener" data-cc="plan-launch-week" data-collection="contact-center" aria-label="Watch: Plan launch week before the phones ring (opens in a new tab)">
+<span class="cc-shot"><img src="img/plan-launch-week.jpg" width="1200" height="675" loading="lazy" alt="">
+<span class="cc-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="#fff" d="M8 5v14l11-7z"/></svg></span><span class="cc-dur">9 min</span></span>
+<span class="cc-body"><span class="cc-tag">Workforce management</span><h4>Plan launch week before the phones ring</h4><p class="cc-what">The right people on at the right time, on the same platform.</p><span class="cc-kpis"><span>Forecast accuracy</span><span>Schedule adherence</span></span></span>
+</a>
+<div class="cc-soon"><b>Quality Assurance Agent</b><span class="cc-tag">Contact&nbsp;Center Intelligence</span><span class="soon">Coming soon</span></div>
+</div>
 </div>
 
-<div class="area"><div class="ah"><div class="ic" style="background:#1d4ed8">&#8644;</div><b>Channels and routing</b><span class="cnt">2 live</span></div><div class="who">The right rep, the first time.</div>
-<div class="d"><span class="n">ROUTE 01</span><span class="t">Routing: skills, AI and preferred rep</span><a class="w ext" data-cc="ROUTE 01" data-collection="contact-center" href="https://kevinleedemos.z20.web.core.windows.net/cc-route-02-routing-capabilities/" target="_blank" rel="noopener" aria-label="Watch the Routing demo (opens in a new tab)">Watch</a></div>
-<div class="d"><span class="n">ROUTE 02</span><span class="t">Conversation orchestration and journey designer</span><a class="w ext" data-cc="ROUTE 02" data-collection="contact-center" href="https://kevinleedemos.z20.web.core.windows.net/cc-route-03-routing-orchestration/" target="_blank" rel="noopener" aria-label="Watch the Conversation orchestration and journey designer demo (opens in a new tab)">Watch</a></div>
+<div class="dgroup" data-group="operations">
+<h3>Your operations team</h3><p class="gsub">Change the contact center in minutes, not tickets</p>
+<div class="ccgrid">
+<a class="cc-card ext" href="https://kevinleedemos.z20.web.core.windows.net/cc-agent-04-service-operations-agent/" target="_blank" rel="noopener" data-cc="configure-by-asking" data-collection="contact-center" aria-label="Watch: Configure it by asking, then prove it before customers call (opens in a new tab)">
+<span class="cc-shot"><img src="img/configure-by-asking.jpg" width="1200" height="675" loading="lazy" alt="">
+<span class="cc-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="#fff" d="M8 5v14l11-7z"/></svg></span><span class="cc-dur">7 min</span></span>
+<span class="cc-body"><span class="cc-tag">Service operations agent</span><h4>Configure it by asking, then prove it before customers call</h4><p class="cc-what">Change routing in plain language and test it with simulated calls.</p><span class="cc-kpis"><span>Time to change</span><span>Customer wait time</span></span></span>
+</a>
+<a class="cc-card ext" href="https://kevinleedemos.z20.web.core.windows.net/cc-route-02-routing-capabilities/" target="_blank" rel="noopener" data-cc="outage-chats-reach-expert" data-collection="contact-center" aria-label="Watch: Outage chats that reach the expert on the first try (opens in a new tab)">
+<span class="cc-shot"><img src="img/outage-chats-reach-expert.jpg" width="1200" height="675" loading="lazy" alt="">
+<span class="cc-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="#fff" d="M8 5v14l11-7z"/></svg></span><span class="cc-dur">6 min</span></span>
+<span class="cc-body"><span class="cc-tag">Routing</span><h4>Outage chats that reach the expert on the first try</h4><p class="cc-what">Customers with a hard problem reach the rep who can fix it.</p><span class="cc-kpis"><span>Transfers</span><span>First-contact resolution</span></span></span>
+</a>
+<a class="cc-card ext" href="https://kevinleedemos.z20.web.core.windows.net/cc-route-03-routing-orchestration/" target="_blank" rel="noopener" data-cc="right-rep-queue-backs-up" data-collection="contact-center" aria-label="Watch: The right rep, even when the queue backs up (opens in a new tab)">
+<span class="cc-shot"><img src="img/right-rep-queue-backs-up.jpg" width="1200" height="675" loading="lazy" alt="">
+<span class="cc-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="#fff" d="M8 5v14l11-7z"/></svg></span><span class="cc-dur">10 min</span></span>
+<span class="cc-body"><span class="cc-tag">Journeys</span><h4>The right rep, even when the queue backs up</h4><p class="cc-what">Callers reach the team that can solve it, or get a call back.</p><span class="cc-kpis"><span>Abandon rate</span><span>Transfers</span></span></span>
+</a>
+<a class="cc-card ext" href="https://kevinleedemos.z20.web.core.windows.net/cc-sup-05-proactive-engagement/" target="_blank" rel="noopener" data-cc="proactive-collections-campaign" data-collection="contact-center" aria-label="Watch: Call first: a proactive collections campaign, built and run live (opens in a new tab)">
+<span class="cc-shot"><img src="img/proactive-collections-campaign.jpg" width="1200" height="675" loading="lazy" alt="">
+<span class="cc-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="#fff" d="M8 5v14l11-7z"/></svg></span><span class="cc-dur">13 min</span></span>
+<span class="cc-body"><span class="cc-tag">Proactive engagement</span><h4>Call first: a proactive collections campaign, built and run live</h4><p class="cc-what">Customers hear from you before an account rolls, not after.</p><span class="cc-kpis"><span>Amount recovered</span><span>Cost to collect</span></span></span>
+</a>
+</div>
 </div>
 
-<div class="area"><div class="ah"><div class="ic" style="background:#4d7c0f">&#9672;</div><b>Contact&nbsp;Center Intelligence</b><span class="cnt">2 live &#183; 1 soon</span></div><div class="who">Insight and trust on every conversation.</div>
-<div class="d"><span class="n">CCI 01</span><span class="t">Customer Assist Agent</span><a class="w ext" data-cc="CCI 01" data-collection="contact-center" href="https://kevinleedemos.z20.web.core.windows.net/cc-cci-01-customer-assist-agent/" target="_blank" rel="noopener" aria-label="Watch the Customer Assist Agent demo (opens in a new tab)">Watch</a></div>
-<div class="d ip"><span class="n">CCI 02</span><span class="t">Quality Assurance Agent</span><span class="w">In progress</span></div>
-<div class="d"><span class="n">CCI 03</span><span class="t">Voice biometrics</span><a class="w ext" data-cc="CCI 03" data-collection="contact-center" href="https://kevinleedemos.z20.web.core.windows.net/cc-cci-03-voice-biometrics/" target="_blank" rel="noopener" aria-label="Watch the Voice biometrics demo (opens in a new tab)">Watch</a></div>
-</div>
-
-</div></div></section>
+</div></section>
 
 <section class="off"><div class="in">
 <h2>See it in your industry</h2><p class="sub">Each industry outcome on The Hub links to the Contact&nbsp;Center demo that shows it live.</p>
 <div class="irow">
-<div class="ic2"><div class="tg"><span class="dot" style="background:#0e7490"></span>Hospitality &amp; Travel</div><p>Storm night: every guest reached, the 9 who need a person go to the front desk</p><a class="see ext" data-cc="REP 01" data-collection="contact-center" href="https://kevinleedemos.z20.web.core.windows.net/cc-rep-02-call-handed-to-rep/" target="_blank" rel="noopener">REP 01 Call handed to a rep</a><a class="see ext" data-cc="SS 01" data-collection="contact-center" href="https://kevinleedemos.z20.web.core.windows.net/cc-ss-02-customer-assist-agent/" target="_blank" rel="noopener">SS 01 Customer Assist</a></div>
-<div class="ic2"><div class="tg"><span class="dot" style="background:#a21caf"></span>Telecom &amp; Media</div><p>3,412 customers told and credited before they call</p><a class="see ext" data-cc="SUP 04" data-collection="contact-center" href="https://kevinleedemos.z20.web.core.windows.net/cc-sup-05-proactive-engagement/" target="_blank" rel="noopener">SUP 04 Proactive Engagement</a></div>
-<div class="ic2"><div class="tg"><span class="dot" style="background:#15803d"></span>Energy</div><p>8 in 10 storm contacts answered by the AI agent</p><a class="see ext" data-cc="AGENT 06" data-collection="contact-center" href="https://kevinleedemos.z20.web.core.windows.net/cc-agent-09-customer-intent-agent/" target="_blank" rel="noopener">AGENT 06 Customer Intent</a><a class="see ext" data-cc="ROUTE 01" data-collection="contact-center" href="https://kevinleedemos.z20.web.core.windows.net/cc-route-02-routing-capabilities/" target="_blank" rel="noopener">ROUTE 01 Routing</a></div>
-<div class="ic2"><div class="tg"><span class="dot" style="background:#475569"></span>Across every industry</div><p>Quality checked on every conversation, not a sample</p><a class="see ext" data-cc="AGENT 03" data-collection="contact-center" href="https://kevinleedemos.z20.web.core.windows.net/cc-agent-05-quality-assurance-agent/" target="_blank" rel="noopener">AGENT 03 Quality Assurance</a><a class="see ext" data-cc="AGENT 04" data-collection="contact-center" href="https://kevinleedemos.z20.web.core.windows.net/cc-agent-06-quality-evaluation-agent/" target="_blank" rel="noopener">AGENT 04 Quality Evaluation</a></div>
+<div class="ic2"><div class="tg"><span class="dot" style="background:#0e7490"></span>Hospitality &amp; Travel</div><p>Storm night: every guest reached, the 9 who need a person go to the front desk</p><a class="see ext" data-cc="voice-call-handed-to-rep" data-collection="contact-center" href="https://kevinleedemos.z20.web.core.windows.net/cc-rep-02-call-handed-to-rep/" target="_blank" rel="noopener">A voice call handed to a rep, with Copilot</a><a class="see ext" data-cc="answer-outage-calls-before-a-rep" data-collection="contact-center" href="https://kevinleedemos.z20.web.core.windows.net/cc-ss-02-customer-assist-agent/" target="_blank" rel="noopener">Answer outage calls before they reach a rep</a></div>
+<div class="ic2"><div class="tg"><span class="dot" style="background:#a21caf"></span>Telecom &amp; Media</div><p>3,412 customers told and credited before they call</p><a class="see ext" data-cc="proactive-collections-campaign" data-collection="contact-center" href="https://kevinleedemos.z20.web.core.windows.net/cc-sup-05-proactive-engagement/" target="_blank" rel="noopener">Call first: a proactive collections campaign, built and run live</a></div>
+<div class="ic2"><div class="tg"><span class="dot" style="background:#15803d"></span>Energy</div><p>8 in 10 storm contacts answered by the AI agent</p><a class="see ext" data-cc="know-why-customers-reach-out" data-collection="contact-center" href="https://kevinleedemos.z20.web.core.windows.net/cc-agent-09-customer-intent-agent/" target="_blank" rel="noopener">Know why customers reach out, and resolve it the right way</a><a class="see ext" data-cc="outage-chats-reach-expert" data-collection="contact-center" href="https://kevinleedemos.z20.web.core.windows.net/cc-route-02-routing-capabilities/" target="_blank" rel="noopener">Outage chats that reach the expert on the first try</a></div>
+<div class="ic2"><div class="tg"><span class="dot" style="background:#475569"></span>Across every industry</div><p>Quality checked on every conversation, not a sample</p><a class="see ext" data-cc="coach-in-the-moment-quality" data-collection="contact-center" href="https://kevinleedemos.z20.web.core.windows.net/cc-agent-05-quality-assurance-agent/" target="_blank" rel="noopener">Coach in the moment, then track quality over time</a><a class="see ext" data-cc="score-every-conversation" data-collection="contact-center" href="https://kevinleedemos.z20.web.core.windows.net/cc-agent-06-quality-evaluation-agent/" target="_blank" rel="noopener">Score every conversation and case, then coach what matters</a></div>
 </div>
 </div></section>
 
@@ -334,7 +440,22 @@ document.addEventListener('click', function (e) {
   if (cc && window.FHAnalytics) window.FHAnalytics.track('cc_demo_click', { cc_code: cc.getAttribute('data-cc') });
   var coll = e.target.closest ? e.target.closest('[data-collection]') : null;
   if (coll && window.FHAnalytics) window.FHAnalytics.track('demo_collection_click', { collection: coll.getAttribute('data-collection') });
+  var hero = e.target.closest ? e.target.closest('[data-hero]') : null;
+  if (hero && window.FHAnalytics) window.FHAnalytics.track('hero_featured_click', { cc_code: hero.getAttribute('data-hero') });
 }, true);
+/* Demo filter tabs (FH129): show/hide the four audience groups, All 18 shows everything. */
+(function(){
+  var tabs = document.querySelectorAll('.fcats button');
+  var groups = document.querySelectorAll('.dgroup');
+  tabs.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var f = btn.getAttribute('data-filter');
+      tabs.forEach(function(b){ b.classList.toggle('on', b === btn); b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+      groups.forEach(function(g){ g.classList.toggle('fhide', f !== 'all' && g.getAttribute('data-group') !== f); });
+      if (window.FHAnalytics) window.FHAnalytics.track('demo_filter', { filter: f });
+    });
+  });
+})();
 </script>
 </body>
 </html>
