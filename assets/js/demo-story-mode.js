@@ -608,15 +608,31 @@
     var cap = $('cap');
     if (!cap) return;
     var link = cap.querySelector('#ps-cap-hub');
-    if (!link) {
-      link = document.createElement('a');
-      link.id = 'ps-cap-hub';
-      link.className = 'ps-cap-hub';
-      link.addEventListener('click', function () { track('demo_to_hub_click', { demo_exit_from: 'caption' }); });
-      cap.appendChild(link);
+    var href = hubUrl();
+    var text = 'Explore ' + industryLabel() + ' on The Hub \u2192';
+    if (link) {
+      // Guard against the MutationObserver feedback loop (FH136): this
+      // function is itself invoked BY a MutationObserver watching #cap
+      // (among others) for childList/subtree/characterData changes. If we
+      // unconditionally rewrite href/textContent on every call — even when
+      // the values are already correct — each rewrite is itself a mutation
+      // that re-queues the observer's callback, which calls this function
+      // again, forever: an infinite microtask loop that hangs the tab with
+      // no visible error (reproduced live: page never even fires `load`).
+      // Only write when a value has actually changed (e.g. after an
+      // industry switch), so a no-op call makes zero DOM writes and the
+      // loop has nothing to feed on.
+      if (link.getAttribute('href') !== href) link.href = href;
+      if (link.textContent !== text) link.textContent = text;
+      return;
     }
-    link.href = hubUrl();
-    link.textContent = 'Explore ' + industryLabel() + ' on The Hub \u2192';
+    link = document.createElement('a');
+    link.id = 'ps-cap-hub';
+    link.className = 'ps-cap-hub';
+    link.addEventListener('click', function () { track('demo_to_hub_click', { demo_exit_from: 'caption' }); });
+    link.href = href;
+    link.textContent = text;
+    cap.appendChild(link);
   }
 
   /* ================= Layout switch + reactive re-render ================= */

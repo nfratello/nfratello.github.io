@@ -23,6 +23,7 @@ const CHECKS = [
   ['outcomes-menu-count (FH115)', 'fh115-outcomes-menu-check.js'],
   ['vision-card (FH115)', 'fh115-vision-card-check.js'],
   ['submenu-dropdown (FH135)', 'fh135-submenu-check.js'],
+  ['demo-responsive (FH136)', 'fh136-demo-responsive-check.js'],
 ];
 
 const results = [];
