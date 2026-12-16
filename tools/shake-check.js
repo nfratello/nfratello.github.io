@@ -16,6 +16,15 @@ const THRESHOLD_PX = 0.15;
 
 const VIDEOS = [
   {
+    label: 'Manufacturing m1 (Order-to-cash)',
+    file: 'Intelligent_Business_Process_Hub/Manufacturing/Outcomes/Manufacturing_1_Order_to_Cash_With_Promise_Dates.mp4',
+    windows: [
+      { start: 10, duration: 2 },
+      { start: 30, duration: 2 },
+      { start: 45, duration: 2 },
+    ],
+  },
+  {
     label: 'Manufacturing m2 (Order-to-delivery)',
     file: 'Intelligent_Business_Process_Hub/Manufacturing/Outcomes/Manufacturing_2_Order_to_Delivery_Exceptions.mp4',
     windows: [
