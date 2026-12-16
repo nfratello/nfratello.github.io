@@ -24,6 +24,7 @@ const CHECKS = [
   ['vision-card (FH115)', 'fh115-vision-card-check.js'],
   ['submenu-dropdown (FH135)', 'fh135-submenu-check.js'],
   ['demo-responsive (FH136)', 'fh136-demo-responsive-check.js'],
+  ['shake (FH139)', 'shake-check.js'],
 ];
 
 const results = [];
