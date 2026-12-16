@@ -25,6 +25,7 @@ const CHECKS = [
   ['submenu-dropdown (FH135)', 'fh135-submenu-check.js'],
   ['demo-responsive (FH136)', 'fh136-demo-responsive-check.js'],
   ['shake (FH139)', 'shake-check.js'],
+  ['device-screen (FH141)', 'fh141-device-check.js'],
 ];
 
 const results = [];
