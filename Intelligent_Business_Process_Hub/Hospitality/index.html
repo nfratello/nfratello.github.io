@@ -1,10 +1,11 @@
-<!doctype html>
-<html lang="en" data-site="hub" data-industry="Hospitality" data-page-type="industry">
-<head><script src="/assets/js/analytics.js" async></script>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Hospitality &amp; Travel — Copilot and Dynamics&nbsp;365 | The Hub</title>
-<meta name="description" content="How hotels, airlines and cruise lines run guest recovery, group sales and procure-to-pay with Copilot, agents and Dynamics&nbsp;365, and the peers already doing it.">
+<!DOCTYPE html>
+
+<html data-industry="Hospitality" data-page-type="industry" data-site="hub" lang="en">
+<head><script async="" src="/assets/js/analytics.js"></script>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Hospitality &amp; Travel — Copilot and Dynamics 365 | The Hub</title>
+<meta content="How hotels, airlines and cruise lines run guest recovery, group sales and procure-to-pay with Copilot, agents and Dynamics 365, and the peers already doing it." name="description"/>
 <style>
 :root{--page-max:1240px;--page-pad:28px;--navy:#081628;--teal:#0e7490;--teal-l:#67e8f9;--ink:#242424;--muted:#6b7280;--off:#f8fafc}
 *{box-sizing:border-box}
@@ -432,41 +433,220 @@ footer .flinks a:hover{text-decoration:underline}
   .ss-dtx .ss-kk{font-size:9.5px;margin-bottom:3px}
 }
 </style>
+<style id="fh137-css">
+/* FH137/138/140: Hospitality landing redesign — type scale, palette, new sections */
+#hero,#night,#products,.why,.brief{
+  --fs-eyebrow:13px; --fs-h1:48px; --fs-h2:36px; --fs-lead:18px;
+  --fs-title:18px; --fs-body:15px; --fs-meta:13px; --fs-chip:12px;
+  --hub-step:3s;
+  --cp-pink:#c026d3; --cp-pink-l:#e879f9; --cp-violet:#8b5cf6; --cp-blue:#3b82f6;
+  --cp-grad:linear-gradient(180deg,var(--cp-pink-l),var(--cp-violet),var(--cp-blue));
+}
+#lb .cur{all:unset}
+.crumbbtn{display:inline-flex;align-items:center;gap:4px;background:none;border:0;color:#fff;font:inherit;font-weight:700;cursor:pointer;padding:2px 4px;border-radius:6px}
+.crumbbtn:hover,.crumbbtn:focus-visible{background:rgba(255,255,255,.08)}
+.crumbbtn svg{width:11px;height:11px;transition:transform .15s}
+.crumbbtn[aria-expanded="true"] svg{transform:rotate(180deg)}
+.crumbmenu{position:absolute;top:100%;left:0;margin-top:6px;background:#0b1830;border:1px solid rgba(255,255,255,.14);border-radius:10px;box-shadow:0 18px 40px rgba(0,0,0,.45);min-width:260px;padding:6px;z-index:60;display:none}
+.crumbmenu.open{display:block}
+.crumbmenu a{display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:7px;color:#e2e8f0;text-decoration:none;font-size:14px}
+.crumbmenu a:hover,.crumbmenu a:focus-visible{background:rgba(255,255,255,.08)}
+.crumbmenu a.cur2{color:#fff;font-weight:700}
+.crumbmenu i{width:8px;height:8px;border-radius:50%;flex:none}
+@media (max-width:760px){.crumbmenu{position:fixed;left:12px;right:12px;top:auto}}
+
+/* Hero (FH137 Option A) */
+#hero .in{max-width:620px}
+#hero .eyebrow{font-size:var(--fs-eyebrow);font-weight:700;letter-spacing:.16em}
+#hero h1{font-size:var(--fs-h1);line-height:1.12;margin:10px 0 6px}
+#hero .byline{color:#cbd5e1;font-size:var(--fs-body);margin:0 0 20px}
+#hero .byline b{color:#fff}
+.hlines{position:relative;display:flex;flex-direction:column;gap:18px;margin:0 0 24px;padding-left:28px}
+.hlines .hln{position:absolute;left:6px;top:7px;bottom:7px;width:2px;background:var(--cp-grad);border-radius:2px}
+.hlines .hdot{position:absolute;left:0;width:14px;height:14px;border-radius:50%;background:#0b1830;border:3px solid #64748b;transform:translateX(-6px)}
+.hlines .hl{position:relative;display:grid;grid-template-columns:36px 1fr;align-items:center;gap:10px;min-height:36px}
+.hlines .hl .hmark{position:absolute;left:-28px;width:14px;height:14px}
+.hlines .hl .hic{display:flex;align-items:center;justify-content:center}
+.hlines .hl .hic img,.hlines .hl .hic svg{width:30px;height:30px;object-fit:contain}
+.hlines .hl span{color:#e2e8f0;font-size:var(--fs-body);font-weight:600}
+#hero .btnrow{display:flex;gap:12px;flex-wrap:wrap}
+#hero .btnrow .btn{font-size:14px}
+.hero .cwpane{position:absolute;left:24px;bottom:24px;width:330px;max-width:calc(100% - 48px);background:rgba(8,16,30,.92);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:14px 16px;color:#fff}
+.hero .cwpane .cwh{display:flex;align-items:center;gap:6px;font-size:13px;font-weight:700;color:#e2e8f0}
+.hero .cwpane .cwstate{margin-left:auto;font-size:11px;color:#93c5fd;background:rgba(59,130,246,.15);padding:2px 8px;border-radius:10px}
+.hero .cwpane .ask{font-size:12.5px;color:#cbd5e1;margin:8px 0}
+.hero .cwpane .num{font-size:22px;font-weight:800;white-space:nowrap}
+.hero .cwpane .numlbl{font-size:12px;color:#94a3b8}
+.hero .cwpane .fn{font-size:11px;color:#7d8db0;margin-top:6px}
+
+/* Amara's night */
+#night{background:#fff}
+#night .eyebrow{font-size:var(--fs-eyebrow);font-weight:700;letter-spacing:.16em}
+#night h2{font-size:var(--fs-h2);font-weight:600}
+#night .lead{font-size:var(--fs-lead)}
+#night .day{position:relative;display:flex;gap:18px;overflow-x:auto;padding:28px 2px 8px;scroll-snap-type:x proximity}
+#night .dln{position:absolute;left:0;right:0;top:46px;height:2px;background:var(--cp-grad);z-index:0}
+#night .mo{position:relative;flex:0 0 240px;scroll-snap-align:start;background:#f8fafc;border:1px solid #e5e7eb;border-radius:14px;overflow:hidden;z-index:1}
+#night .mo .momark{width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid #94a3b8;position:absolute;left:16px;top:40px;z-index:2}
+#night .mo img{width:100%;height:140px;object-fit:cover;display:block}
+#night .mo .mb{padding:14px 14px 16px}
+#night .mo .chip{display:inline-block;font-size:var(--fs-chip);font-weight:700;letter-spacing:.04em;padding:2px 8px;border-radius:10px;margin-bottom:8px;color:#fff}
+#night .mo .mnum{font-size:11px;color:#94a3b8;font-weight:700;letter-spacing:.08em}
+#night .mo .title{font-size:var(--fs-title);font-weight:700;margin:2px 0 6px;color:#0f172a}
+#night .mo p{font-size:var(--fs-body);color:#475569;margin:0}
+#night .nfoot{display:flex;align-items:center;gap:14px;margin-top:18px;flex-wrap:wrap}
+#night .fn{font-size:var(--fs-meta);color:#64748b}
+
+/* Products in Amara's story */
+#products{background:#071428;color:#e2e8f0}
+#products .eyebrow{font-size:var(--fs-eyebrow);font-weight:700;letter-spacing:.16em;color:#94a3b8}
+#products h2{font-size:var(--fs-h2);font-weight:600;color:#fff}
+#products .lead{font-size:var(--fs-lead);color:#cbd5e1}
+#products .sub{font-size:var(--fs-body);color:#94a3b8;max-width:760px}
+#products .replay{position:absolute;right:0;top:0;background:none;border:1px solid rgba(255,255,255,.2);color:#cbd5e1;font-size:12px;padding:5px 12px;border-radius:16px;cursor:pointer}
+#products .replay:hover{border-color:#fff;color:#fff}
+.pscene{display:grid;grid-template-columns:1fr 160px 1fr;gap:18px;align-items:start;margin:36px 0 18px}
+.pscene .grp{display:flex;flex-direction:column;gap:10px}
+.pscene .gh{font-size:11px;font-weight:700;letter-spacing:.1em;color:#64748b;margin-bottom:4px}
+.pitem{position:relative;display:flex;align-items:center;gap:10px;padding:10px 12px;border:1px solid rgba(255,255,255,.1);border-radius:10px;opacity:.35;transition:opacity 1.6s ease}
+.pitem.lit{opacity:1;border-color:rgba(255,255,255,.22);background:rgba(255,255,255,.04)}
+.pitem svg{width:20px;height:20px;flex:none;color:#94a3b8}
+.pitem.lit svg{color:#fff}
+.pitem b{font-size:14px;font-weight:600}
+.pitem small{display:block;font-size:12px;color:#93c5fd}
+.porb{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:6px;padding-top:30px}
+.porb .ocirc{width:88px;height:88px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#f5d0fe,#c026d3 60%,#701a75);display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 0 rgba(192,38,211,0);transition:box-shadow 1.6s ease}
+.porb.lit .ocirc{box-shadow:0 0 36px 6px rgba(192,38,211,.45)}
+.porb .ocirc svg{width:40px;height:40px;color:#fff}
+.porb b{font-size:15px;font-weight:700;color:#fff}
+.porb span{font-size:12px;color:#94a3b8}
+.pfoundation{position:relative;border-top:1px solid rgba(255,255,255,.12);margin-top:8px;padding-top:18px;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.pfoundation .pitem{flex-direction:column;align-items:flex-start;text-align:left}
+.pquiet{grid-column:1/-1;font-size:12px;color:#64748b;text-align:center;margin-top:6px}
+.pa365{display:inline-flex;align-items:center;gap:8px;margin:14px auto 0;padding:7px 16px;border-radius:18px;border:1px solid rgba(255,255,255,.18);font-size:13px;color:#e2e8f0;width:max-content}
+.pconn{position:absolute;pointer-events:none;z-index:0}
+.pmark{position:absolute;width:22px;height:22px;border-radius:50%;background:#0f1b33;border:2px solid #475569;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:800;color:#94a3b8;transition:border-color 1.6s ease,color 1.6s ease,background 1.6s ease;z-index:2}
+.pmark.lit{border-color:#fff;color:#0b1830;background:#fff}
+.pnum{position:absolute;top:-8px;right:-8px;width:20px;height:20px;border-radius:50%;background:#1e293b;border:2px solid #475569;color:#cbd5e1;font-size:10px;font-weight:800;display:flex;align-items:center;justify-content:center;transition:background .8s ease,border-color .8s ease,color .8s ease;z-index:3}
+.pitem.lit .pnum,.porb.lit .pnum,.pa365.lit .pnum{background:#fff;border-color:#fff;color:#0b1830}
+.plegend{list-style:none;margin:22px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.plegend li{display:flex;gap:10px;opacity:.4;transition:opacity 1.6s ease}
+.plegend li.lit{opacity:1}
+.plegend .n{width:22px;height:22px;border-radius:50%;background:#1e293b;color:#cbd5e1;font-size:11px;font-weight:800;display:flex;align-items:center;justify-content:center;flex:none}
+.plegend li.lit .n{background:#fff;color:#0b1830}
+.plegend b{display:block;font-size:13px;font-weight:700;color:#fff}
+.plegend p{margin:2px 0 0;font-size:12.5px;color:#94a3b8}
+
+/* Evidence pop-ups */
+.ev{border-bottom:2px dotted #94a3b8;cursor:help;position:relative}
+.evp{position:fixed;z-index:200;background:#fff;color:#0f172a;border-radius:12px;box-shadow:0 20px 48px rgba(0,0,0,.35);max-width:330px;padding:16px;display:none;font-size:13px}
+.evp.show{display:block}
+.evp .bar3{height:3px;border-radius:12px 12px 0 0;background:var(--cp-grad);margin:-16px -16px 10px}
+.evp .src{margin-top:6px;font-size:11.5px;color:#64748b}
+
+/* Demo hover glow */
+#demo .devframe,#demo .dframe,#demo .dpv{transition:box-shadow .5s ease,outline-color .5s ease}
+#demo .devframe:hover,#demo .devframe:focus-within,#demo .dframe:hover,#demo .dframe:focus-within{outline:2px solid transparent;box-shadow:0 0 0 2px #c026d3,0 0 0 4px #8b5cf6,0 0 0 6px #3b82f6,0 0 32px 4px rgba(139,92,246,.35)}
+
+/* Why Microsoft connected line */
+.why{position:relative}
+.why .sec{padding-top:20px}
+.why::before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:var(--cp-grad)}
+.mvl{position:relative;padding-left:30px}
+.mvl .wln{position:absolute;left:7px;width:2px;background:var(--cp-grad);z-index:0}
+.mv{position:relative;border-left:3px solid transparent;padding-left:14px;margin-left:-14px}
+.mv .wmark{position:absolute;left:-23px;width:16px;height:16px;border-radius:50%;border:3px solid #0b1830;z-index:2}
+.mv:nth-child(1) .wmark{background:var(--cp-pink);box-shadow:0 0 10px 2px rgba(192,38,211,.5)}
+.mv:nth-child(2) .wmark{background:var(--cp-violet);box-shadow:0 0 10px 2px rgba(139,92,246,.5)}
+.mv:nth-child(3) .wmark{background:var(--cp-blue);box-shadow:0 0 10px 2px rgba(59,130,246,.5)}
+.mv .wlbl{display:block;font-size:11px;font-weight:700;letter-spacing:.06em;margin-bottom:2px}
+.mv:nth-child(1) .wlbl{color:var(--cp-pink)}
+.mv:nth-child(2) .wlbl{color:var(--cp-violet)}
+.mv:nth-child(3) .wlbl{color:var(--cp-blue)}
+.why .phpanel{position:relative;border-radius:14px;overflow:hidden}
+.why .phpanel::before{content:"";position:absolute;inset:0;border-radius:14px;padding:2px;background:var(--cp-grad);-webkit-mask:linear-gradient(#000,#000) content-box,linear-gradient(#000,#000);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none;z-index:2}
+
+/* Get the Brief top line */
+.brief{position:relative}
+.brief::before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:var(--cp-grad)}
+
+@media (max-width:760px){
+  .hero .cwpane{position:static;margin:16px;width:auto;order:2}
+}
+@media (max-width:760px){
+  #hero .in{max-width:none}
+  #hero .phwrap{order:1}
+  .pscene{grid-template-columns:1fr}
+  .porb{order:-1}
+  .pfoundation{grid-template-columns:1fr}
+  .plegend{grid-template-columns:1fr}
+  #night .day{gap:14px}
+}
+</style>
 </head>
 <body><script src="/assets/js/convergence-banner.js"></script>
-<header class="gh"><div class="ghr"><a aria-label="Becoming Frontier home" class="lock" href="../../Frontier_Home.html"><img alt="Microsoft" class="mslogo" height="20" src="https://nfratello.github.io/icons/microsoft-logo-full.svg" style="aspect-ratio:4.6889" /><span aria-hidden="true" class="ldiv"></span><span class="site">Becoming Frontier</span></a><nav aria-label="Frontier sites" class="gnav"><a href="https://nfratello.github.io/microsoft-brief/">The Brief</a><a aria-current="page" class="on" href="../">The Hub</a><a class="demo-tab" href="https://nfratello.github.io/Intelligent_Business_Process_Hub/Demos/">Demos<span class="new-badge">NEW</span></a><a href="https://nfratello.github.io/microsoft-brief/coach/">The Coach</a><a class="cta li-cta" href="https://aka.ms/MicrosoftBriefNewsletter" target="_blank" rel="noopener">Follow on LinkedIn</a><span class="fw-bar"><span aria-hidden="true" class="fwdiv"></span><span class="fwt">Built with Copilot <img alt="" height="14" src="../../icons/MicrosoftCopilot.png" width="14"/></span><span aria-hidden="true">|</span><button aria-label="Copy link https://aka.ms/BusinessProcessHub/Hospitality" class="aka" data-url="https://aka.ms/BusinessProcessHub/Hospitality" title="https://aka.ms/BusinessProcessHub/Hospitality" type="button"><svg aria-hidden="true" class="akl-i" fill="none" focusable="false" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg><span aria-live="polite" class="akl">aka.ms/BusinessProcessHub/Hospitality</span></button></span></nav><details class="gmenu"><summary aria-label="Menu">Menu</summary><nav aria-label="Frontier sites"><span class="fw-bar"><span aria-hidden="true" class="fwdiv"></span><span class="fwt">Built with Copilot <img alt="" height="14" src="../../icons/MicrosoftCopilot.png" width="14"/></span><span aria-hidden="true">|</span><button aria-label="Copy link https://aka.ms/BusinessProcessHub/Hospitality" class="aka" data-url="https://aka.ms/BusinessProcessHub/Hospitality" title="https://aka.ms/BusinessProcessHub/Hospitality" type="button"><svg aria-hidden="true" class="akl-i" fill="none" focusable="false" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg><span aria-live="polite" class="akl">aka.ms/BusinessProcessHub/Hospitality</span></button></span><a href="https://nfratello.github.io/microsoft-brief/">The Brief</a><a aria-current="page" class="on" href="../">The Hub</a><a class="demo-tab" href="https://nfratello.github.io/Intelligent_Business_Process_Hub/Demos/">Demos<span class="new-badge">NEW</span></a><a href="https://nfratello.github.io/microsoft-brief/coach/">The Coach</a><a class="cta li-cta" href="https://aka.ms/MicrosoftBriefNewsletter" target="_blank" rel="noopener">Follow on LinkedIn</a></nav></details></div><nav aria-label="Hospitality &amp; Travel sections" class="lb secrow" id="lb"><div class="lbw"><a class="lbt" href="../#hospitality">The Hub</a><span aria-hidden="true" class="sl">/</span><b class="cur" data-short="HOSPITALITY">Hospitality &amp; Travel</b><span aria-hidden="true" class="vr"></span><a data-s="vision" href="#together">Vision</a><div class="lbmwrap"><button aria-controls="menu-outcomes" aria-expanded="false" aria-haspopup="true" class="lbm" data-s="outcomes" id="trig-outcomes" type="button"><span class="lbl">Outcomes</span><span class="n" id="oCount">0</span><svg aria-hidden="true" class="chev" focusable="false" viewBox="0 0 12 12"><path d="M2.5 4.5L6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path></svg></button></div><a data-s="stories" href="#stories">Success stories</a><a class="dm" data-s="demo" href="#demo"><svg aria-hidden="true" focusable="false" height="11" viewBox="0 0 12 12" width="11"><path d="M3 1.5v9l7.5-4.5z" fill="currentColor"></path></svg>Demo</a><span class="sp"></span><a class="cta2" href="#demo">Watch the demo</a></div><div aria-labelledby="trig-outcomes" class="ddm" id="menu-outcomes" role="menu"><div class="ddh"><span id="ddTitle">HOSPITALITY OUTCOMES</span><a href="#outcomes" id="ddAll">See them all on this page</a></div><div class="ddl" id="ddl"></div><div class="ddf"><span>Each outcome opens its own page: the persona, the before and after, a one-minute video and the moment in the demo.</span><span class="lk2"><a href="#together">How it works</a><a href="../../dynamics-365-skills/">Dynamics 365 skills</a></span></div></div></nav><span aria-hidden="true" class="mstrip"></span></header>
+<header class="gh"><div class="ghr"><a aria-label="Becoming Frontier home" class="lock" href="../../Frontier_Home.html"><img alt="Microsoft" class="mslogo" height="20" src="https://nfratello.github.io/icons/microsoft-logo-full.svg" style="aspect-ratio:4.6889"/><span aria-hidden="true" class="ldiv"></span><span class="site">Becoming Frontier</span></a><nav aria-label="Frontier sites" class="gnav"><a href="https://nfratello.github.io/microsoft-brief/">The Brief</a><a aria-current="page" class="on" href="../">The Hub</a><a class="demo-tab" href="https://nfratello.github.io/Intelligent_Business_Process_Hub/Demos/">Demos<span class="new-badge">NEW</span></a><a href="https://nfratello.github.io/microsoft-brief/coach/">The Coach</a><span class="fw-bar"><span aria-hidden="true" class="fwdiv"></span><span class="fwt">Built with Copilot <img alt="" height="14" src="../../icons/MicrosoftCopilot.png" width="14"/></span><span aria-hidden="true">|</span><button aria-label="Copy link https://aka.ms/BusinessProcessHub/Hospitality" class="aka" data-url="https://aka.ms/BusinessProcessHub/Hospitality" title="https://aka.ms/BusinessProcessHub/Hospitality" type="button"><svg aria-hidden="true" class="akl-i" fill="none" focusable="false" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg><span aria-live="polite" class="akl">aka.ms/BusinessProcessHub/Hospitality</span></button></span></nav><details class="gmenu"><summary aria-label="Menu">Menu</summary><nav aria-label="Frontier sites"><span class="fw-bar"><span aria-hidden="true" class="fwdiv"></span><span class="fwt">Built with Copilot <img alt="" height="14" src="../../icons/MicrosoftCopilot.png" width="14"/></span><span aria-hidden="true">|</span><button aria-label="Copy link https://aka.ms/BusinessProcessHub/Hospitality" class="aka" data-url="https://aka.ms/BusinessProcessHub/Hospitality" title="https://aka.ms/BusinessProcessHub/Hospitality" type="button"><svg aria-hidden="true" class="akl-i" fill="none" focusable="false" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg><span aria-live="polite" class="akl">aka.ms/BusinessProcessHub/Hospitality</span></button></span><a href="https://nfratello.github.io/microsoft-brief/">The Brief</a><a aria-current="page" class="on" href="../">The Hub</a><a class="demo-tab" href="https://nfratello.github.io/Intelligent_Business_Process_Hub/Demos/">Demos<span class="new-badge">NEW</span></a><a href="https://nfratello.github.io/microsoft-brief/coach/">The Coach</a></nav></details></div><nav aria-label="Hospitality &amp; Travel sections" class="lb secrow" id="lb"><div class="lbw"><a class="lbt" href="../#hospitality">The Hub</a><span aria-hidden="true" class="sl">/</span><div style="position:relative"><button aria-controls="crumb-menu" aria-expanded="false" aria-haspopup="true" class="crumbbtn" id="crumb-trig" type="button">Hospitality &amp; Travel<svg aria-hidden="true" focusable="false" viewbox="0 0 12 12"><path d="M2.5 4.5L6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path></svg></button><div aria-labelledby="crumb-trig" class="crumbmenu" id="crumb-menu" role="menu"><a class="cur2" href="../Hospitality/"><i style="background:#0e7490"></i>Hospitality &amp; Travel</a><a href="../Manufacturing/"><i style="background:#a16207"></i>Manufacturing</a><a href="../HighTech/"><i style="background:#6d28d9"></i>High Tech</a><a href="../Telecom/"><i style="background:#0369a1"></i>Telecom &amp; Media</a><a href="../Health/"><i style="background:#0f766e"></i>Health &amp; Life Sciences</a><a href="../FinancialServices/"><i style="background:#1d4ed8"></i>Financial Services</a><a href="../Retail/"><i style="background:#be123c"></i>Retail &amp; Consumer Goods</a><a href="../Energy/"><i style="background:#15803d"></i>Energy</a><a href="../ProfessionalServices/"><i style="background:#475569"></i>Professional Services</a><a href="../Government/"><i style="background:#0369a1"></i>State, Local and Education</a><a href="../AEC/"><i style="background:#92400e"></i>AEC</a><a href="../Mobility/"><i style="background:#0369a1"></i>Mobility</a></div></div><span aria-hidden="true" class="vr"></span><a data-s="night" href="#night">Amara's night</a><a data-s="vision" href="#film">Vision</a><div class="lbmwrap"><button aria-controls="menu-outcomes" aria-expanded="false" aria-haspopup="true" class="lbm" data-s="outcomes" id="trig-outcomes" type="button"><span class="lbl">Outcomes</span><span class="n" id="oCount">0</span><svg aria-hidden="true" class="chev" focusable="false" viewbox="0 0 12 12"><path d="M2.5 4.5L6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path></svg></button></div><a data-s="products" href="#products">Products</a><a class="dm" data-s="demo" href="#demo"><svg aria-hidden="true" focusable="false" height="11" viewbox="0 0 12 12" width="11"><path d="M3 1.5v9l7.5-4.5z" fill="currentColor"></path></svg>Demo</a><a data-s="stories" href="#stories">Success stories</a><span class="sp"></span><a class="cta2" href="#demo">Watch the demo</a></div><div aria-labelledby="trig-outcomes" class="ddm" id="menu-outcomes" role="menu"><div class="ddh"><span id="ddTitle">HOSPITALITY OUTCOMES</span><a href="#outcomes" id="ddAll">See them all on this page</a></div><div class="ddl" id="ddl"></div><div class="ddf"><span>Each outcome opens its own page: the persona, the before and after, a one-minute video and the moment in the demo.</span><span class="lk2"><a href="#products">How it works</a><a href="../../dynamics-365-skills/">Dynamics 365 skills</a></span></div></div></nav><span aria-hidden="true" class="mstrip"></span></header>
 <main>
-<section class="hero" id="hero"><div class="phwrap"><img class="ph" src="Outcomes/Hospitality_1_Disruption_Recovery_Card.jpg" alt=""></div><div class="fade"></div><div class="in"><div class="eyebrow">THE HUB · INDUSTRY</div><h1>Hospitality &amp; Travel</h1><p class="lede" style="color:#cbd5e1">How hotels, airlines and cruise lines run guest recovery, group sales and procure-to-pay with Copilot, agents and Dynamics&nbsp;365, and the peers already doing it.</p><div class="lockup pill" aria-label="Microsoft Copilot plus Dynamics 365"><span class="pi pi-copilot" aria-hidden="true"></span><b>Copilot</b><span class="plus" aria-hidden="true">+</span><span class="pi pi-d365" aria-hidden="true"></span><b>Dynamics&nbsp;365</b></div></div></section>
-
-<span class="secsentinel" aria-hidden="true" data-sec="vision"></span><section id="together" class="sec"><span class="eyebrow">COPILOT + DYNAMICS 365</span><h2>Better together, for hotels and travel</h2><p class="lede">People direct the work in Copilot, agents handle the volume, and Dynamics&nbsp;365 keeps every booking, case and invoice in one system of record.</p><div class="tri"><div class="layer" style="--c:#0e7490"><div class="lh"><span aria-hidden="true" class="pi pi-copilot"></span><b style="color:#0e7490">Copilot</b></div><p>Where duty managers, sales and finance direct the work. With Cowork, Copilot plans and carries out the multi-step work: briefings, plans, approvals.</p></div><div class="layer" style="--c:#6d28d9"><div class="lh"><span aria-hidden="true" class="pi pi-agent365"></span><b style="color:#6d28d9">Agents</b></div><p>Rebook guests, answer RFPs and match invoices around the clock, and hand people only the exceptions.</p></div><div class="layer" style="--c:#002050"><div class="lh"><span aria-hidden="true" class="pi pi-d365"></span><b style="color:#002050">Dynamics&nbsp;365</b></div><p>Guests, bookings, groups, cases, orders and invoices in Contact&nbsp;Center, Customer&nbsp;Service, Sales, Supply&nbsp;Chain&nbsp;Management and Finance.</p></div></div></section>
-
-<section id="film" class="filmpanel"><div class="sec"><div><span class="eyebrow">THE 90-SECOND STORY</span><h2>When the night goes wrong</h2><p class="lede">A winter storm closes the airport and 212 guests need a room tonight. Watch one hotel group run the whole night as one: Copilot drafts the plan, an agent reaches every guest, and the front desk takes only the nine who need a person.</p><ul class="fl"><li><b>1:36</b> with captions, sound optional</li><li><b>3 layers</b> Copilot, agents and Dynamics&nbsp;365</li><li><b>Share it</b> aka.ms/BusinessProcessHub/Hospitality</li></ul><p class="fn">Illustrative scenario. Contoso Hospitality is a fictional company. Mockups are illustrative.</p></div><div class="vwframe" data-industry="Hospitality" data-preview="Hospitality_Vision_Preview.mp4"><div class="vw"><video preload="none" playsinline poster="Hospitality_Vision_Poster.jpg"><source src="Hospitality_Industry_Film_v1.1.mp4" type="video/mp4"></video><video class="vwpreview" muted loop playsinline preload="none" aria-hidden="true"></video><button class="play" type="button" aria-label="Watch the film, 1 minute 36 seconds"><span class="pc" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path fill="#081628" d="M8 5v14l11-7z"/></svg></span>Watch the film <em>1:36</em></button></div><div class="vwchips" aria-hidden="true"><span><img src="../../icons/MicrosoftCopilot.png" alt="" width="16" height="16"></span><span><img src="../../icons/Dynamics365-ProductFamily.png" alt="" width="16" height="16"></span></div><div class="vwpill"><i aria-hidden="true"></i>Preview, no sound</div><button class="vwplaybtn" type="button" aria-label="Watch the film, 1 minute 36 seconds"><span class="vwring vwring1" aria-hidden="true"></span><span class="vwring vwring2" aria-hidden="true"></span><span class="vwcircle" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26"><path fill="#00a4ef" d="M8 5v14l11-7z"/></svg></span></button><div class="vwbottom"><div class="vwcaption"><b>Watch the vision</b><small>Tap to play the full film with sound</small></div><div class="vwdur">1:36</div></div><div class="vwprogress" aria-hidden="true"><i></i></div></div></div></section>
-
-<span class="secsentinel" aria-hidden="true" data-sec="outcomes"></span><section id="outcomes" class="sec"><span class="eyebrow">OUTCOMES</span><h2>Three outcomes, end to end</h2><p class="lede">Each opens in the Hospitality &amp; Travel Hub with the persona, the moment-by-moment walk-through and a one-minute video.</p><div class="row3"><div class="oc ocd" style="--acc:#0e7490"><a class="ocx" href="Outcomes/#s1" aria-label="Open the outcome: Disruption recovery"><div class="ph"><img class="cv" src="Outcomes/Hospitality_1_Disruption_Recovery_Card.jpg" alt=""><div class="fd"></div><div class="cg"><span class="big"><span class="ic" aria-hidden="true"><svg viewBox="0 0 20 20" width="16" height="16"><path fill="#fff" d="M3 6v9h2v-2h10v2h2v-5a2 2 0 0 0-2-2H9v3H5V6z"/></svg></span>HOSPITALITY</span><span class="ocn">Outcome 1 of 3</span></div></div><div class="bd"><h3 class="pp pn">Disruption recovery</h3><h4>212 stranded guests rehoused in minutes, not&nbsp;hours</h4><div class="who"><img class="pc" src="Outcomes/Hospitality_1_Disruption_Recovery_Persona.png" alt=""><span><b>Amara Okafor</b><span class="role">Duty Manager, Contoso Airport Hotel</span></span></div><div class="ocst"><div><b>Minutes</b><small>to a recovery plan, not hours</small></div><div><b>203 of 212</b><small>guests served by the agent</small></div></div><span class="lockup sm" aria-label="Microsoft Copilot plus Dynamics 365"><span class="pi pi-copilot" aria-hidden="true"></span><b>Copilot</b><span class="plus" aria-hidden="true">+</span><span class="pi pi-d365" aria-hidden="true"></span><b>Dynamics&nbsp;365</b></span><div class="ft"><span class="go">Open the outcome</span><button type="button" class="sh2" aria-label="Share this outcome" data-share-url="https://nfratello.github.io/Intelligent_Business_Process_Hub/Hospitality/Outcomes/#s1"><svg aria-hidden="true" viewBox="0 0 16 16" width="15" height="15"><circle cx="12" cy="3.5" r="1.8" fill="none" stroke="#333" stroke-width="1.3"/><circle cx="4" cy="8" r="1.8" fill="none" stroke="#333" stroke-width="1.3"/><circle cx="12" cy="12.5" r="1.8" fill="none" stroke="#333" stroke-width="1.3"/><path d="M5.6 7.1l4.8-2.6M5.6 8.9l4.8 2.6" stroke="#333" stroke-width="1.3"/></svg></button></div></div></a><a class="dlink" href="Day/#plan">See it in the app</a><a class="dlink" href="../Demos/#contact-center">See it live in Dynamics&nbsp;365 Contact&nbsp;Center</a></div><a class="oc" href="Outcomes/#s2" style="--acc:#7c3aed"><div class="ph"><img class="cv" src="Outcomes/Hospitality_2_Group_and_Events_Sales_Card.jpg" alt=""><div class="fd"></div><div class="cg"><span class="big"><span class="ic" aria-hidden="true"><svg viewBox="0 0 20 20" width="16" height="16"><path fill="#fff" d="M3 6v9h2v-2h10v2h2v-5a2 2 0 0 0-2-2H9v3H5V6z"/></svg></span>HOSPITALITY</span><span class="ocn">Outcome 2 of 3</span></div></div><div class="bd"><h3 class="pp pn">Group and events sales</h3><h4>RFP to proposal in one morning, a clean master&nbsp;bill</h4><div class="who"><img class="pc" src="Outcomes/Hospitality_2_Group_and_Events_Sales_Persona.png" alt=""><span><b>Kevin Tran</b><span class="role">Group Sales Manager, Contoso Downtown</span></span></div><div class="ocst"><div><b>Same day</b><small>RFP response</small></div><div><b>Minutes</b><small>to a proposal draft</small></div></div><span class="lockup sm" aria-label="Microsoft Copilot plus Dynamics 365"><span class="pi pi-copilot" aria-hidden="true"></span><b>Copilot</b><span class="plus" aria-hidden="true">+</span><span class="pi pi-d365" aria-hidden="true"></span><b>Dynamics&nbsp;365</b></span><div class="ft"><span class="go">Open the outcome</span><button type="button" class="sh2" aria-label="Share this outcome" data-share-url="https://nfratello.github.io/Intelligent_Business_Process_Hub/Hospitality/Outcomes/#s2"><svg aria-hidden="true" viewBox="0 0 16 16" width="15" height="15"><circle cx="12" cy="3.5" r="1.8" fill="none" stroke="#333" stroke-width="1.3"/><circle cx="4" cy="8" r="1.8" fill="none" stroke="#333" stroke-width="1.3"/><circle cx="12" cy="12.5" r="1.8" fill="none" stroke="#333" stroke-width="1.3"/><path d="M5.6 7.1l4.8-2.6M5.6 8.9l4.8 2.6" stroke="#333" stroke-width="1.3"/></svg></button></div></div></a><a class="oc" href="Outcomes/#s3" style="--acc:#c2410c"><div class="ph"><img class="cv" src="Outcomes/Hospitality_3_Procure_to_Pay_Card.jpg" alt=""><div class="fd"></div><div class="cg"><span class="big"><span class="ic" aria-hidden="true"><svg viewBox="0 0 20 20" width="16" height="16"><path fill="#fff" d="M3 6v9h2v-2h10v2h2v-5a2 2 0 0 0-2-2H9v3H5V6z"/></svg></span>HOSPITALITY</span><span class="ocn">Outcome 3 of 3</span></div></div><div class="bd"><h3 class="pp pn">Procure to pay and prime cost</h3><h4>Short shipments caught at the dock, prime cost ready&nbsp;Monday</h4><div class="who"><img class="pc" src="Outcomes/Hospitality_3_Procure_to_Pay_Persona.png" alt=""><span><b>Sofia Bianchi</b><span class="role">Director of Food and Beverage, Contoso Downtown</span></span></div><div class="ocst"><div><b>136 of 142</b><small>invoices matched by the agent</small></div><div><b>Same morning</b><small>supplier issues resolved</small></div></div><span class="lockup sm" aria-label="Microsoft Copilot plus Dynamics 365"><span class="pi pi-copilot" aria-hidden="true"></span><b>Copilot</b><span class="plus" aria-hidden="true">+</span><span class="pi pi-d365" aria-hidden="true"></span><b>Dynamics&nbsp;365</b></span><div class="ft"><span class="go">Open the outcome</span><button type="button" class="sh2" aria-label="Share this outcome" data-share-url="https://nfratello.github.io/Intelligent_Business_Process_Hub/Hospitality/Outcomes/#s3"><svg aria-hidden="true" viewBox="0 0 16 16" width="15" height="15"><circle cx="12" cy="3.5" r="1.8" fill="none" stroke="#333" stroke-width="1.3"/><circle cx="4" cy="8" r="1.8" fill="none" stroke="#333" stroke-width="1.3"/><circle cx="12" cy="12.5" r="1.8" fill="none" stroke="#333" stroke-width="1.3"/><path d="M5.6 7.1l4.8-2.6M5.6 8.9l4.8 2.6" stroke="#333" stroke-width="1.3"/></svg></button></div></div></a></div></section>
-
-<span class="secsentinel" aria-hidden="true" data-sec="day"></span><span id="day"></span><section id="demo" class="sec daysec"><div class="dhead"><div class="dcol"><div class="dtop"><span class="eyebrow">DEMO &middot; A DAY IN THE LIFE</span><span class="dlive"><i aria-hidden="true"></i>LIVE PREVIEW</span></div><h2>Walk the storm night with Amara</h2><p class="lede">One duty manager, one storm night, nine moments from the 3:00&nbsp;PM brief to the morning view.</p></div><div class="dactions"><button class="dstart" id="dStart" type="button">Start from 3:00 PM</button><button class="dopen" id="dOpen" type="button">Open the demo</button><a class="dall" href="https://nfratello.github.io/Intelligent_Business_Process_Hub/Demo/">See all ten demos</a></div></div>
-<div class="dpv" id="dPv" aria-label="Preview of the day in the life experience, click to open full screen">
-<div class="dposter" id="dPoster"><img src="Day/poster.jpg" alt="" loading="lazy"><button class="dposebtn" id="dPosterBtn" type="button">Open the demo</button></div>
+<section class="hero" id="hero"><div class="phwrap"><img alt="" class="ph" src="Outcomes/Hospitality_1_Disruption_Recovery_Card.jpg"/></div><div class="fade"></div><div class="in"><div class="eyebrow">HOSPITALITY &amp; TRAVEL · DISRUPTION RECOVERY</div><h1>212 stranded guests rehoused in minutes, not hours</h1><p class="byline"><b>Amara Okafor</b>, Duty Manager, Contoso Airport Hotel</p><div class="hlines"><span class="hln"></span><div class="hl"><span class="hdot hmark"></span><span class="hic"><img alt="" class="i-cp" src="../../icons/MicrosoftCopilot.png"/></span><span>Copilot plans the night</span></div><div class="hl"><span class="hdot hmark"></span><span class="hic"><img alt="" class="i-a3" src="../../icons/Agent365_scalable.png"/></span><span>An agent reaches every guest</span></div><div class="hl"><span class="hdot hmark"></span><span class="hic"><img alt="" class="i-d3" src="../../icons/Dynamics365-ProductFamily.png"/></span><span>Dynamics 365 keeps the record</span></div></div><div class="btnrow"><a class="btn pri" href="#night">Walk Amara's night</a><a class="btn" href="#outcomes">See all 3 outcomes</a></div></div><div class="cwpane"><div class="cwh"><span aria-hidden="true" class="pi pi-copilot"></span>Copilot · Cowork<span class="cwstate">Agents working</span></div><div class="ask"><b>Amara asks</b> A storm closed the airport. Build tonight's recovery plan for every stranded guest.</div><div class="num ev" data-ev="a203" tabindex="0">203 of 212</div><div class="numlbl">guests served by the agent</div><div class="fn">Illustrative · Contoso Airport Hotel</div></div></section>
+<span aria-hidden="true" class="secsentinel" data-sec="night"></span><section class="sec" id="night" style="background:#fff"><span class="eyebrow">THE HUB · HOSPITALITY &amp; TRAVEL</span><h2>Amara's night, in five moments</h2><p class="lead">One storm night, five moments. Each one shows which layer is doing the work.</p><div class="day"><span class="dln"></span>
+<div class="mo"><span class="momark"></span><img alt="" loading="lazy" src="assets/night/Hospitality_Night_1_The_Storm_Hits.jpg"/><div class="mb"><span class="chip" style="background:#002050">Dynamics 365</span><div class="mnum">MOMENT 1</div><div class="title">The storm hits</div><p>Flights cancel and 212 guests are suddenly stranded at the airport.</p></div></div>
+<div class="mo"><span class="momark"></span><img alt="" loading="lazy" src="assets/night/Hospitality_Night_2_The_Plan.jpg"/><div class="mb"><span class="chip" style="background:#c026d3">Copilot</span><div class="mnum">MOMENT 2</div><div class="title">The plan</div><p>Amara asks Cowork for a recovery plan. It is ready in minutes, not hours.</p></div></div>
+<div class="mo"><span class="momark"></span><img alt="" loading="lazy" src="assets/night/Hospitality_Night_3_The_Agent_Works.jpg"/><div class="mb"><span class="chip" style="background:#8b5cf6">Agents</span><div class="mnum">MOMENT 3</div><div class="title">The agent works</div><p>A guest agent rebooks rooms and shuttles and answers guests by text.</p></div></div>
+<div class="mo"><span class="momark"></span><img alt="" loading="lazy" src="assets/night/Hospitality_Night_4_The_Exceptions.jpg"/><div class="mb"><span class="chip" style="background:#8b5cf6">Agents</span><div class="mnum">MOMENT 4</div><div class="title">The exceptions</div><p>Only the guests who need a person reach the front desk.</p></div></div>
+<div class="mo"><span class="momark"></span><img alt="" loading="lazy" src="assets/night/Hospitality_Night_5_The_Morning_After.jpg"/><div class="mb"><span class="chip" style="background:#c026d3">Copilot</span><div class="mnum">MOMENT 5</div><div class="title">The morning after</div><p>The general manager reads one briefing: who was helped and what it cost.</p></div></div>
+</div><div class="nfoot"><a class="btn pri" href="#film">Watch the 90-second story</a><span class="fn">Narrated, with captions. Illustrative · Contoso Airport Hotel</span></div></section>
+<span aria-hidden="true" class="secsentinel" data-sec="vision"></span>
+<section class="filmpanel" id="film"><div class="sec"><div><span class="eyebrow">THE 90-SECOND STORY</span><h2>When the night goes wrong</h2><p class="lede">A winter storm closes the airport and 212 guests need a room tonight. Watch one hotel group run the whole night as one: Copilot drafts the plan, an agent reaches every guest, and the front desk takes only the nine who need a person.</p><ul class="fl"><li><b>1:36</b> with captions, sound optional</li><li><b>3 layers</b> Copilot, agents and Dynamics 365</li><li><b>Share it</b> aka.ms/BusinessProcessHub/Hospitality</li></ul><p class="fn">Illustrative scenario. Contoso Hospitality is a fictional company. Mockups are illustrative.</p></div><div class="vwframe" data-industry="Hospitality" data-preview="Hospitality_Vision_Preview.mp4"><div class="vw"><video playsinline="" poster="Hospitality_Vision_Poster.jpg" preload="none"><source src="Hospitality_Industry_Film_v1.1.mp4" type="video/mp4"/></video><video aria-hidden="true" class="vwpreview" loop="" muted="" playsinline="" preload="none"></video><button aria-label="Watch the film, 1 minute 36 seconds" class="play" type="button"><span aria-hidden="true" class="pc"><svg height="22" viewbox="0 0 24 24" width="22"><path d="M8 5v14l11-7z" fill="#081628"></path></svg></span>Watch the film <em>1:36</em></button></div><div aria-hidden="true" class="vwchips"><span><img alt="" height="16" src="../../icons/MicrosoftCopilot.png" width="16"/></span><span><img alt="" height="16" src="../../icons/Dynamics365-ProductFamily.png" width="16"/></span></div><div class="vwpill"><i aria-hidden="true"></i>Preview, no sound</div><button aria-label="Watch the film, 1 minute 36 seconds" class="vwplaybtn" type="button"><span aria-hidden="true" class="vwring vwring1"></span><span aria-hidden="true" class="vwring vwring2"></span><span aria-hidden="true" class="vwcircle"><svg height="26" viewbox="0 0 24 24" width="26"><path d="M8 5v14l11-7z" fill="#00a4ef"></path></svg></span></button><div class="vwbottom"><div class="vwcaption"><b>Watch the vision</b><small>Tap to play the full film with sound</small></div><div class="vwdur">1:36</div></div><div aria-hidden="true" class="vwprogress"><i></i></div></div></div></section>
+<span aria-hidden="true" class="secsentinel" data-sec="outcomes"></span><section class="sec" id="outcomes"><span class="eyebrow">OUTCOMES</span><h2>Three outcomes, end to end</h2><p class="lede">Each opens in the Hospitality &amp; Travel Hub with the persona, the moment-by-moment walk-through and a one-minute video.</p><div class="row3"><div class="oc ocd" style="--acc:#c026d3"><a aria-label="Open the outcome: Disruption recovery" class="ocx" href="Outcomes/#s1"><div class="ph"><img alt="" class="cv" src="Outcomes/Hospitality_1_Disruption_Recovery_Card.jpg"/><div class="fd"></div><div class="cg"><span class="big"><span aria-hidden="true" class="ic"><svg height="16" viewbox="0 0 20 20" width="16"><path d="M3 6v9h2v-2h10v2h2v-5a2 2 0 0 0-2-2H9v3H5V6z" fill="#fff"></path></svg></span>HOSPITALITY</span><span class="ocn">Outcome 1 of 3</span></div></div><div class="bd"><h3 class="pp pn">Disruption recovery</h3><h4>212 stranded guests rehoused in minutes, not hours</h4><div class="who"><img alt="" class="pc" src="Outcomes/Hospitality_1_Disruption_Recovery_Persona.png"/><span><b>Amara Okafor</b><span class="role">Duty Manager, Contoso Airport Hotel</span></span></div><div class="ocst"><div><b>Minutes</b><small>to a recovery plan, not hours</small></div><div><b>203 of 212</b><small>guests served by the agent</small></div></div><span aria-label="Microsoft Copilot plus Dynamics 365" class="lockup sm"><span aria-hidden="true" class="pi pi-copilot"></span><b>Copilot</b><span aria-hidden="true" class="plus">+</span><span aria-hidden="true" class="pi pi-d365"></span><b>Dynamics 365</b></span><div class="ft"><span class="go">Open the outcome</span><button aria-label="Share this outcome" class="sh2" data-share-url="https://nfratello.github.io/Intelligent_Business_Process_Hub/Hospitality/Outcomes/#s1" type="button"><svg aria-hidden="true" height="15" viewbox="0 0 16 16" width="15"><circle cx="12" cy="3.5" fill="none" r="1.8" stroke="#333" stroke-width="1.3"></circle><circle cx="4" cy="8" fill="none" r="1.8" stroke="#333" stroke-width="1.3"></circle><circle cx="12" cy="12.5" fill="none" r="1.8" stroke="#333" stroke-width="1.3"></circle><path d="M5.6 7.1l4.8-2.6M5.6 8.9l4.8 2.6" stroke="#333" stroke-width="1.3"></path></svg></button></div></div></a><a class="dlink" href="Day/#plan">See it in the app</a><a class="dlink" href="../Demos/#contact-center">See it live in Dynamics 365 Contact Center</a></div><a class="oc" href="Outcomes/#s2" style="--acc:#8b5cf6"><div class="ph"><img alt="" class="cv" src="Outcomes/Hospitality_2_Group_and_Events_Sales_Card.jpg"/><div class="fd"></div><div class="cg"><span class="big"><span aria-hidden="true" class="ic"><svg height="16" viewbox="0 0 20 20" width="16"><path d="M3 6v9h2v-2h10v2h2v-5a2 2 0 0 0-2-2H9v3H5V6z" fill="#fff"></path></svg></span>HOSPITALITY</span><span class="ocn">Outcome 2 of 3</span></div></div><div class="bd"><h3 class="pp pn">Group and events sales</h3><h4>RFP to proposal in one morning, a clean master bill</h4><div class="who"><img alt="" class="pc" src="Outcomes/Hospitality_2_Group_and_Events_Sales_Persona.png"/><span><b>Kevin Tran</b><span class="role">Group Sales Manager, Contoso Downtown</span></span></div><div class="ocst"><div><b>Same day</b><small>RFP response</small></div><div><b>Minutes</b><small>to a proposal draft</small></div></div><span aria-label="Microsoft Copilot plus Dynamics 365" class="lockup sm"><span aria-hidden="true" class="pi pi-copilot"></span><b>Copilot</b><span aria-hidden="true" class="plus">+</span><span aria-hidden="true" class="pi pi-d365"></span><b>Dynamics 365</b></span><div class="ft"><span class="go">Open the outcome</span><button aria-label="Share this outcome" class="sh2" data-share-url="https://nfratello.github.io/Intelligent_Business_Process_Hub/Hospitality/Outcomes/#s2" type="button"><svg aria-hidden="true" height="15" viewbox="0 0 16 16" width="15"><circle cx="12" cy="3.5" fill="none" r="1.8" stroke="#333" stroke-width="1.3"></circle><circle cx="4" cy="8" fill="none" r="1.8" stroke="#333" stroke-width="1.3"></circle><circle cx="12" cy="12.5" fill="none" r="1.8" stroke="#333" stroke-width="1.3"></circle><path d="M5.6 7.1l4.8-2.6M5.6 8.9l4.8 2.6" stroke="#333" stroke-width="1.3"></path></svg></button></div></div></a><a class="oc" href="Outcomes/#s3" style="--acc:#3b82f6"><div class="ph"><img alt="" class="cv" src="Outcomes/Hospitality_3_Procure_to_Pay_Card.jpg"/><div class="fd"></div><div class="cg"><span class="big"><span aria-hidden="true" class="ic"><svg height="16" viewbox="0 0 20 20" width="16"><path d="M3 6v9h2v-2h10v2h2v-5a2 2 0 0 0-2-2H9v3H5V6z" fill="#fff"></path></svg></span>HOSPITALITY</span><span class="ocn">Outcome 3 of 3</span></div></div><div class="bd"><h3 class="pp pn">Procure to pay and prime cost</h3><h4>Short shipments caught at the dock, prime cost ready Monday</h4><div class="who"><img alt="" class="pc" src="Outcomes/Hospitality_3_Procure_to_Pay_Persona.png"/><span><b>Sofia Bianchi</b><span class="role">Director of Food and Beverage, Contoso Downtown</span></span></div><div class="ocst"><div><b>136 of 142</b><small>invoices matched by the agent</small></div><div><b>Same morning</b><small>supplier issues resolved</small></div></div><span aria-label="Microsoft Copilot plus Dynamics 365" class="lockup sm"><span aria-hidden="true" class="pi pi-copilot"></span><b>Copilot</b><span aria-hidden="true" class="plus">+</span><span aria-hidden="true" class="pi pi-d365"></span><b>Dynamics 365</b></span><div class="ft"><span class="go">Open the outcome</span><button aria-label="Share this outcome" class="sh2" data-share-url="https://nfratello.github.io/Intelligent_Business_Process_Hub/Hospitality/Outcomes/#s3" type="button"><svg aria-hidden="true" height="15" viewbox="0 0 16 16" width="15"><circle cx="12" cy="3.5" fill="none" r="1.8" stroke="#333" stroke-width="1.3"></circle><circle cx="4" cy="8" fill="none" r="1.8" stroke="#333" stroke-width="1.3"></circle><circle cx="12" cy="12.5" fill="none" r="1.8" stroke="#333" stroke-width="1.3"></circle><path d="M5.6 7.1l4.8-2.6M5.6 8.9l4.8 2.6" stroke="#333" stroke-width="1.3"></path></svg></button></div></div></a></div></section>
+<span aria-hidden="true" class="secsentinel" data-sec="products"></span><section aria-labelledby="ph2" class="sec" id="products"><button class="replay" id="pReplay" type="button">Replay</button><span class="eyebrow">THE PRODUCTS IN AMARA'S STORY · BETTER TOGETHER</span><h2 id="ph2">Copilot is the UI for AI.</h2><p class="lead">Contoso Airport Hotel runs the storm night through it.</p><p class="sub">People work in Copilot, agents do the volume, and Dynamics 365 keeps the record. The numbers trace Amara's night.</p>
+<div class="pscene" id="pScene">
+<div class="grp"><div class="gh">HOW PEOPLE WORK · COPILOT</div>
+<div class="pitem" data-step="0"><svg fill="none" stroke="currentColor" stroke-width="1.6" viewbox="0 0 24 24"><path d="M4 5h16v11H8l-4 4z"></path></svg><b>Chat</b></div>
+<div class="pitem" data-step="1"><span class="pnum">2</span><svg fill="none" stroke="currentColor" stroke-width="1.6" viewbox="0 0 24 24"><rect height="14" rx="2" width="18" x="3" y="4"></rect><path d="M8 20h8"></path></svg><div><b>Cowork</b><small>Plans the recovery</small></div></div>
+<div class="pitem" data-step="0"><svg fill="none" stroke="currentColor" stroke-width="1.6" viewbox="0 0 24 24"><path d="M8 6 3 12l5 6M16 6l5 6-5 6"></path></svg><b>Code</b></div>
+<div class="pitem" data-step="0"><svg fill="none" stroke="currentColor" stroke-width="1.6" viewbox="0 0 24 24"><path d="M12 3v3M12 18v3M4.2 7.8l2.2 2.2M17.6 14l2.2 2.2M3 13h3M18 13h3M7.8 19.8 10 17.6M14 10l2.2-2.2"></path><circle cx="12" cy="12" r="2.4"></circle></svg><b>Autopilot</b></div>
+</div>
+<div class="porb" data-step="0"><span class="pnum">1</span><div class="ocirc"><svg fill="none" stroke="#fff" stroke-width="1.6" viewbox="0 0 24 24"><circle cx="12" cy="12" r="8"></circle><path d="M12 8v4l3 2"></path></svg></div><b>Copilot</b><span>the UI for AI</span></div>
+<div class="grp"><div class="gh">HOW WORK GETS DONE · AGENTS</div>
+<div class="pitem" data-step="2"><span class="pnum">3</span><svg fill="none" stroke="currentColor" stroke-width="1.6" viewbox="0 0 24 24"><rect height="12" rx="2" width="16" x="4" y="7"></rect><circle cx="9" cy="13" r="1.3"></circle><circle cx="15" cy="13" r="1.3"></circle><path d="M12 3v4"></path></svg><div><b>Agents</b><small>Guest Recovery agent, built in Copilot Studio</small></div></div>
+<div class="pitem" data-step="0"><svg fill="none" stroke="currentColor" stroke-width="1.6" viewbox="0 0 24 24"><rect height="16" rx="3" width="16" x="4" y="4"></rect><path d="M4 9h16"></path></svg><div><b>Custom apps</b><small>Contoso Stay guest app</small></div></div>
+</div>
+</div>
+<div class="pfoundation" id="pFoundation">
+<div class="pitem" data-step="0"><svg fill="none" stroke="currentColor" stroke-width="1.6" viewbox="0 0 24 24"><rect height="16" rx="2" width="18" x="3" y="4"></rect><path d="M3 9h18"></path></svg><div><b>Microsoft 365</b><small>the shift brief, Teams, Outlook</small></div></div>
+<div class="pitem" data-step="0"><svg fill="none" stroke="currentColor" stroke-width="1.6" viewbox="0 0 24 24"><path d="M4 12a8 8 0 0 1 16 0M4 12a8 8 0 0 0 16 0"></path></svg><div><b>Microsoft IQ</b><small>Work IQ · Fabric IQ · Foundry IQ</small></div></div>
+<div class="pitem" data-step="4"><span class="pnum">5</span><span aria-hidden="true" class="pi pi-d365"></span><div><b>Dynamics 365 Customer Service</b><small>Contact Center, cases, room blocks and credits</small></div></div>
+<div class="pquiet">Connects to the systems the hotel already runs</div>
+</div>
+<div class="pa365" data-step="3" id="pA365"><span class="pnum">4</span><span aria-hidden="true" class="pi pi-agent365"></span>Agent 365 · every agent governed, whoever built it</div>
+<ol class="plegend" id="pLegend">
+<li data-step="0"><span class="n">1</span><div><b>Amara asks Copilot</b><p>A storm closed the airport. Her briefing shows <span class="ev" data-ev="arisk" tabindex="0">212 arrivals at risk</span>.</p></div></li>
+<li data-step="1"><span class="n">2</span><div><b>Cowork plans it</b><p>Rooms, shuttles and comp, ready to approve in <span class="ev" data-ev="twomin" tabindex="0">under two minutes</span>.</p></div></li>
+<li data-step="2"><span class="n">3</span><div><b>The guest agent works</b><p>Reaches every guest on every channel. <span class="ev" data-ev="nine" tabindex="0">Only nine need a person</span>.</p></div></li>
+<li data-step="3"><span class="n">4</span><div><b>Agent 365 governs</b><p>Every agent seen and controlled, whoever built it.</p></div></li>
+<li data-step="4"><span class="n">5</span><div><b>Dynamics 365 records it</b><p>Cases, room blocks and credits land in Customer Service. <span class="ev" data-ev="placed" tabindex="0">212 of 212 placed</span>.</p></div></li>
+</ol>
+</section>
+<span aria-hidden="true" class="secsentinel" data-sec="day"></span><span id="day"></span><section class="sec daysec" id="demo"><div class="dhead"><div class="dcol"><div class="dtop"><span class="eyebrow">DEMO · A DAY IN THE LIFE</span><span class="dlive"><i aria-hidden="true"></i>LIVE PREVIEW</span></div><h2>Walk the storm night with Amara</h2><p class="lede">One duty manager, one storm night, nine moments from the 3:00 PM brief to the morning view.</p></div><div class="dactions"><button class="dstart" id="dStart" type="button">Start from 3:00 PM</button><button class="dopen" id="dOpen" type="button">Open the demo</button><a class="dall" href="https://nfratello.github.io/Intelligent_Business_Process_Hub/Demo/">See all ten demos</a></div></div>
+<div aria-label="Preview of the day in the life experience, click to open full screen" class="dpv" id="dPv">
+<div class="dposter" id="dPoster"><img alt="" loading="lazy" src="Day/poster.jpg"/><button class="dposebtn" id="dPosterBtn" type="button">Open the demo</button></div>
 <button class="dex" id="dEx" type="button">Full screen</button>
 </div>
-<div class="dch" id="dCh" role="list" aria-label="Moments">
-<button type="button" data-id="teams" class="on">3:00 PM<br>Brief</button>
-<button type="button" data-id="command">4:30 PM<br>Command</button>
-<button type="button" data-id="plan">6:52 PM<br>Plan</button>
-<button type="button" data-id="rooms">7:05 PM<br>Rooms</button>
-<button type="button" data-id="guest">7:10 PM<br>Guests</button>
-<button type="button" data-id="agent">7:15 PM<br>Agent</button>
-<button type="button" data-id="desk">7:30 PM<br>Desk</button>
-<button type="button" data-id="govern">11:45 PM<br>Govern</button>
-<button type="button" data-id="morning">7:00 AM<br>Morning</button>
+<div aria-label="Moments" class="dch" id="dCh" role="list">
+<button class="on" data-id="teams" type="button">3:00 PM<br/>Brief</button>
+<button data-id="command" type="button">4:30 PM<br/>Command</button>
+<button data-id="plan" type="button">6:52 PM<br/>Plan</button>
+<button data-id="rooms" type="button">7:05 PM<br/>Rooms</button>
+<button data-id="guest" type="button">7:10 PM<br/>Guests</button>
+<button data-id="agent" type="button">7:15 PM<br/>Agent</button>
+<button data-id="desk" type="button">7:30 PM<br/>Desk</button>
+<button data-id="govern" type="button">11:45 PM<br/>Govern</button>
+<button data-id="morning" type="button">7:00 AM<br/>Morning</button>
 </div>
 </section>
-
-<span class="secsentinel" aria-hidden="true" data-sec="stories"></span><section id="stories" class="sec"><div class="ss-hdr"><div class="ss-hdt"><span class="eyebrow">SUCCESS STORIES</span><h2>Your peers, already doing it</h2><p class="lede">Public Microsoft customer stories. Logos and figures exactly as published on each story page.</p></div><p class="more"><a href="https://www.microsoft.com/en/customers" rel="noopener" target="_blank">See more customer stories on Microsoft.com</a></p></div><div class="ss-hero"><div class="ss-him"><img src="air-india-plane.jpg" alt="" loading="lazy"><div class="ss-chip"><img src="assets/logos/air-india.png" alt=""></div></div><div class="ss-htx"><div class="ss-kk">FROM THE FIELD &middot; AIR INDIA · TRAVEL</div><div class="ss-fig">97%</div><h3>success rate across 13M+ customer conversations</h3><p>The airline's AI assistant handles about 40,000 queries a day, so human agents focus on the hard cases.</p><div class="ss-pr"><span>Azure OpenAI</span></div><a href="https://www.microsoft.com/en/customers/story/19768-air-india-azure-open-ai-service" rel="noopener" target="_blank">Read the story</a></div></div><div class="ss-two"><div class="ss-dt"><div class="ss-dim"><img src="assets/photos/sno-hotels.webp" alt="" loading="lazy"></div><div class="ss-chip"><img src="assets/logos/sno-hotels.png" alt=""></div><div class="ss-dtx"><div class="ss-kk">SNÖ HOTELS · SPAIN</div><div class="ss-fig">30%+</div><h4>faster check-in, 10% more upsell revenue</h4><p>A Copilot&nbsp;Studio agent connected to Dynamics&nbsp;365 Business&nbsp;Central lets guests check in remotely and suggests ski passes and spa services.</p><a href="https://www.microsoft.com/en/customers/story/25861-sno-hotels-dynamics-365-business-central/" rel="noopener" target="_blank">Read the story</a></div></div><div class="ss-dt"><div class="ss-dim"><img src="assets/photos/whitbread-premier-inn.jpg" alt="" loading="lazy"></div><div class="ss-chip"><img src="assets/logos/whitbread-premier-inn.png" alt=""></div><div class="ss-dtx"><div class="ss-kk">WHITBREAD · PREMIER INN</div><div class="ss-fig">24 min</div><h4>saved per colleague, per day</h4><p>A Microsoft&nbsp;365 Copilot pilot with 270 support-centre colleagues, now extending to 1,650 people and hotel managers.</p><a href="https://ukstories.microsoft.com/features/premier-inn-owner-whitbread-gives-microsoft-ai-a-hospitable-welcome/" rel="noopener" target="_blank">Read the story</a></div></div></div></section>
-
-<span class="secsentinel" aria-hidden="true" data-sec="why"></span><section id="why" class="why"><div class="sec"><div><span class="eyebrow">WHY MICROSOFT FOR TRAVEL</span><h2>Three moves leading travel companies are making</h2><p class="lede">People first, agents on the busywork, one secure platform underneath.</p><div class="mvl"><div class="mv"><span class="ic"><img src="../../icons/MicrosoftCopilot.png" alt="Microsoft 365 Copilot"></span><div><b>Copilot for every agent and manager</b><span>Faster answers for reservations, front desk and operations teams.</span><a href="https://www.microsoft.com/en-us/microsoft-365/copilot" rel="noopener" target="_blank">Explore Microsoft&nbsp;365 Copilot</a></div></div><div class="mv"><span class="ic"><img src="../../icons/Dynamics365-ProductFamily.png" alt="Dynamics 365"></span><div><b>Agents in the reservations center</b><span>Self-service and quality agents on top of the contact center you already run.</span><a href="https://www.microsoft.com/en-us/dynamics-365" rel="noopener" target="_blank">Explore Dynamics&nbsp;365</a></div></div><div class="mv"><span class="ic"><img src="../../icons/MicrosoftSecurity.png" alt="Microsoft Security"></span><div><b>Guest data you can trust</b><span>Know which agents can reach guest and payment data, and control it.</span><a href="https://www.microsoft.com/en-us/security" rel="noopener" target="_blank">Explore Microsoft Security</a></div></div></div></div><a class="phpanel" href="../Demo/Hospitality/"><img src="assets/photos/why-microsoft.jpg" alt=""><div class="ov"><span class="pill">DEMO &middot; A DAY IN THE LIFE</span><h4>See it run at Contoso Hospitality</h4><p>One duty manager, one storm night, nine moments from the 3:00&nbsp;PM brief to the morning view.</p><span class="go2">Open the demo &rarr;</span></div></a></div></section>
-
-<section id="brief" class="brief"><div class="sec"><div><span class="eyebrow">GET THE BRIEF</span><h3>The Microsoft Brief, Hospitality &amp; Travel edition</h3><p>Every Monday: the Microsoft news that matters for travel, in five minutes, with a peer story and one move to make this week.</p></div><div class="cta"><span class="jn" id="brief-count">Join <b>3,500+</b> readers</span><a class="li li-cta" href="https://aka.ms/MicrosoftBriefNewsletter" target="_blank" rel="noopener">Follow on LinkedIn</a></div></div></section>
+<span aria-hidden="true" class="secsentinel" data-sec="stories"></span><section class="sec" id="stories"><div class="ss-hdr"><div class="ss-hdt"><span class="eyebrow">SUCCESS STORIES</span><h2>Your peers, already doing it</h2><p class="lede">Public Microsoft customer stories. Logos and figures exactly as published on each story page.</p></div><p class="more"><a href="https://www.microsoft.com/en/customers" rel="noopener" target="_blank">See more customer stories on Microsoft.com</a></p></div><div class="ss-hero"><div class="ss-him"><img alt="" loading="lazy" src="air-india-plane.jpg"/><div class="ss-chip"><img alt="" src="assets/logos/air-india.png"/></div></div><div class="ss-htx"><div class="ss-kk">FROM THE FIELD · AIR INDIA · TRAVEL</div><div class="ss-fig">97%</div><h3>success rate across 13M+ customer conversations</h3><p>The airline's AI assistant handles about 40,000 queries a day, so human agents focus on the hard cases.</p><div class="ss-pr"><span>Azure OpenAI</span></div><a href="https://www.microsoft.com/en/customers/story/19768-air-india-azure-open-ai-service" rel="noopener" target="_blank">Read the story</a></div></div><div class="ss-two"><div class="ss-dt"><div class="ss-dim"><img alt="" loading="lazy" src="assets/photos/sno-hotels.webp"/></div><div class="ss-chip"><img alt="" src="assets/logos/sno-hotels.png"/></div><div class="ss-dtx"><div class="ss-kk">SNÖ HOTELS · SPAIN</div><div class="ss-fig">30%+</div><h4>faster check-in, 10% more upsell revenue</h4><p>A Copilot Studio agent connected to Dynamics 365 Business Central lets guests check in remotely and suggests ski passes and spa services.</p><a href="https://www.microsoft.com/en/customers/story/25861-sno-hotels-dynamics-365-business-central/" rel="noopener" target="_blank">Read the story</a></div></div><div class="ss-dt"><div class="ss-dim"><img alt="" loading="lazy" src="assets/photos/whitbread-premier-inn.jpg"/></div><div class="ss-chip"><img alt="" src="assets/logos/whitbread-premier-inn.png"/></div><div class="ss-dtx"><div class="ss-kk">WHITBREAD · PREMIER INN</div><div class="ss-fig">24 min</div><h4>saved per colleague, per day</h4><p>A Microsoft 365 Copilot pilot with 270 support-centre colleagues, now extending to 1,650 people and hotel managers.</p><a href="https://ukstories.microsoft.com/features/premier-inn-owner-whitbread-gives-microsoft-ai-a-hospitable-welcome/" rel="noopener" target="_blank">Read the story</a></div></div></div></section>
+<span aria-hidden="true" class="secsentinel" data-sec="why"></span><section class="why" id="why"><div class="sec"><div><span class="eyebrow">WHY MICROSOFT FOR TRAVEL</span><h2>Three moves leading travel companies are making</h2><p class="lede">People first, agents on the busywork, one secure platform underneath.</p><div class="mvl" id="whyLine"><span class="wln" id="whyLn"></span><div class="mv"><span class="wmark" id="wm0"></span><span class="wlbl">COPILOT · PEOPLE FIRST</span><span class="ic"><img alt="Microsoft 365 Copilot" src="../../icons/MicrosoftCopilot.png"/></span><div><b>Copilot for every agent and manager</b><span>Faster answers for reservations, front desk and operations teams.</span><a href="https://www.microsoft.com/en-us/microsoft-365/copilot" rel="noopener" target="_blank">Explore Microsoft 365 Copilot</a></div></div><div class="mv"><span class="wmark" id="wm1"></span><span class="wlbl">AGENTS · ON THE BUSYWORK</span><span class="ic"><img alt="Dynamics 365" src="../../icons/Dynamics365-ProductFamily.png"/></span><div><b>Agents in the reservations center</b><span>Self-service and quality agents on top of the contact center you already run.</span><a href="https://www.microsoft.com/en-us/dynamics-365" rel="noopener" target="_blank">Explore Dynamics 365</a></div></div><div class="mv"><span class="wmark" id="wm2"></span><span class="wlbl">PLATFORM · SECURE UNDERNEATH</span><span class="ic"><img alt="Microsoft Security" src="../../icons/MicrosoftSecurity.png"/></span><div><b>Guest data you can trust</b><span>Know which agents can reach guest and payment data, and control it.</span><a href="https://www.microsoft.com/en-us/security" rel="noopener" target="_blank">Explore Microsoft Security</a></div></div></div></div><a class="phpanel" href="../Demo/Hospitality/"><img alt="" src="assets/photos/why-microsoft.jpg"/><div class="ov"><span class="pill">DEMO · A DAY IN THE LIFE</span><h4>See it run at Contoso Hospitality</h4><p>One duty manager, one storm night, nine moments from the 3:00 PM brief to the morning view.</p><span class="go2">Open the demo</span></div></a></div></section>
+<section class="brief" id="brief"><div class="sec"><div><span class="eyebrow">GET THE BRIEF</span><h3>The Microsoft Brief, Hospitality &amp; Travel edition</h3><p>Every Monday: the Microsoft news that matters for travel, in five minutes, with a peer story and one move to make this week.</p></div><div class="cta"><span class="jn" id="brief-count">Join <b>3,500+</b> readers</span><a class="li li-cta" href="https://aka.ms/MicrosoftBriefNewsletter" rel="noopener" target="_blank">Follow on LinkedIn</a></div></div></section>
 </main>
 <footer><div class="flinks"><a href="https://nfratello.github.io/Frontier_Home.html">Frontier with Microsoft</a><a href="https://nfratello.github.io/design-standards.md">Design standards</a></div>Illustrative scenarios. Contoso Hospitality and all people shown are fictional. Figures in the Outcomes and film sections are examples, not customer results. Figures in Customer stories are drawn from each company's own public Microsoft customer story, linked above. Product names were checked against Microsoft Learn in December 2026.<p class="clarity-note" style="margin:10px 0 0;font-size:12px;color:#8a8f98">This site uses Microsoft Clarity to understand how pages are used. <a href="https://privacy.microsoft.com/privacystatement" rel="noopener" target="_blank">Privacy statement</a>.</p><span class="fw-bar"><span aria-hidden="true" class="fwdiv"></span><span class="fwt">Built with Copilot <img alt="" height="14" src="../../icons/MicrosoftCopilot.png" width="14"/></span><span aria-hidden="true">|</span><button aria-label="Copy link https://aka.ms/BusinessProcessHub/Hospitality" class="aka" data-url="https://aka.ms/BusinessProcessHub/Hospitality" title="https://aka.ms/BusinessProcessHub/Hospitality" type="button"><svg aria-hidden="true" class="akl-i" fill="none" focusable="false" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg><span aria-live="polite" class="akl">aka.ms/BusinessProcessHub/Hospitality</span></button><span aria-hidden="true" class="fwdiv"></span><span class="fwt">Orchestrated by <a href="https://linkedin.com/in/nickfratello" rel="noopener" target="_blank">Nick Fratello</a></span></span></footer>
 <script>
@@ -743,7 +923,169 @@ footer .flinks a:hover{text-decoration:underline}
   }, { passive: true });
 })();
 </script>
-<script defer src="../../share-line.js"></script>
-<script defer src="../../scroll-row.js"></script>
-<script>/* FH101-share-oc */document.querySelectorAll('.oc .sh2').forEach(function(btn){btn.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();var url=btn.getAttribute('data-share-url');if(navigator.clipboard&&url){navigator.clipboard.writeText(url).then(function(){var prev=btn.getAttribute('aria-label');btn.setAttribute('aria-label','Link copied');setTimeout(function(){btn.setAttribute('aria-label',prev);},1500);});}});});</script><script src="/assets/js/vision-card.js" defer></script></body>
+<script defer="" src="../../share-line.js"></script>
+<script defer="" src="../../scroll-row.js"></script>
+<script>/* FH101-share-oc */document.querySelectorAll('.oc .sh2').forEach(function(btn){btn.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();var url=btn.getAttribute('data-share-url');if(navigator.clipboard&&url){navigator.clipboard.writeText(url).then(function(){var prev=btn.getAttribute('aria-label');btn.setAttribute('aria-label','Link copied');setTimeout(function(){btn.setAttribute('aria-label',prev);},1500);});}});});</script><script defer="" src="/assets/js/vision-card.js"></script><script>
+/* FH137/138/140: Hospitality landing — breadcrumb menu, line alignment,
+   calm step animations, evidence popovers. prefers-reduced-motion aware. */
+(function(){
+'use strict';
+var REDUCE = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* ---- Breadcrumb industry dropdown (FH138 step 1) ---- */
+var trig = document.getElementById('crumb-trig');
+var menu = document.getElementById('crumb-menu');
+if (trig && menu) {
+  function closeMenu(){ menu.classList.remove('open'); trig.setAttribute('aria-expanded','false'); }
+  function openMenu(){ menu.classList.add('open'); trig.setAttribute('aria-expanded','true'); }
+  trig.addEventListener('click', function(e){
+    e.stopPropagation();
+    if (menu.classList.contains('open')) closeMenu(); else openMenu();
+  });
+  document.addEventListener('click', function(e){
+    if (!menu.contains(e.target) && e.target !== trig) closeMenu();
+  });
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape') { closeMenu(); trig.focus(); } });
+}
+
+/* ---- Connected-line alignment: position a line through the measured
+   centres of its own marker elements. Real elements, not pseudo-elements. ---- */
+function alignLine(containerSel, markerSel, lineEl, axis){
+  var container = document.querySelector(containerSel);
+  if (!container || !lineEl) return;
+  var markers = Array.prototype.slice.call(container.querySelectorAll(markerSel));
+  if (markers.length < 2) return;
+  var cRect = container.getBoundingClientRect();
+  var centres = markers.map(function(m){
+    var r = m.getBoundingClientRect();
+    return axis === 'y' ? (r.top + r.height/2 - cRect.top) : (r.left + r.width/2 - cRect.left);
+  });
+  var first = Math.min.apply(null, centres), last = Math.max.apply(null, centres);
+  if (axis === 'y') {
+    lineEl.style.top = first + 'px';
+    lineEl.style.height = (last - first) + 'px';
+    lineEl.style.bottom = 'auto';
+  } else {
+    lineEl.style.left = first + 'px';
+    lineEl.style.width = (last - first) + 'px';
+  }
+}
+
+function alignAll(){
+  alignLine('.hlines', '.hmark', document.querySelector('.hlines .hln'), 'y');
+  alignLine('#night .day', '#night .momark', document.querySelector('#night .dln'), 'x');
+  alignLine('#whyLine', '.wmark', document.getElementById('whyLn'), 'y');
+}
+alignAll();
+window.addEventListener('resize', alignAll);
+if (document.fonts && document.fonts.ready) { document.fonts.ready.then(alignAll); }
+setTimeout(alignAll, 400);
+
+/* ---- Hero reveal: lines light in turn, Copilot pane fades up ---- */
+var heroLines = document.querySelectorAll('#hero .hl');
+var heroStepMs = REDUCE ? 0 : 3000;
+if (REDUCE) {
+  heroLines.forEach(function(l){ l.classList.add('lit'); });
+  var pane = document.querySelector('.hero .cwpane');
+  if (pane) pane.style.opacity = '1';
+} else {
+  var pane0 = document.querySelector('.hero .cwpane');
+  if (pane0) { pane0.style.opacity = '0'; pane0.style.transition = 'opacity .8s ease'; }
+  heroLines.forEach(function(l, i){ setTimeout(function(){ l.classList.add('lit'); }, i * heroStepMs); });
+  setTimeout(function(){ if (pane0) pane0.style.opacity = '1'; }, 3500);
+}
+
+/* ---- Products calm animation: plays once at 45% in view ---- */
+var productsSec = document.getElementById('products');
+if (productsSec) {
+  var played = false;
+  function setStep(n, lit){
+    productsSec.querySelectorAll('[data-step="' + n + '"]').forEach(function(el){
+      el.classList.toggle('lit', lit);
+    });
+  }
+  function resetScene(){
+    productsSec.querySelectorAll('[data-step]').forEach(function(el){ el.classList.remove('lit'); });
+  }
+  function playScene(){
+    resetScene();
+    if (REDUCE) {
+      for (var n = 0; n <= 4; n++) setStep(n, true);
+      productsSec.querySelectorAll('.pitem').forEach(function(el){ el.classList.add('lit'); });
+      return;
+    }
+    for (var i = 0; i <= 4; i++) {
+      (function(step){ setTimeout(function(){ setStep(step, true); }, step * 3000); })(i);
+    }
+    setTimeout(function(){
+      productsSec.querySelectorAll('.pitem').forEach(function(el){ el.classList.add('lit'); });
+    }, 5 * 3000);
+  }
+  if (REDUCE) { playScene(); played = true; }
+  else if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if (entry.isIntersecting && entry.intersectionRatio >= 0.45 && !played) {
+          played = true; playScene();
+        }
+      });
+    }, { threshold: [0, 0.45, 1] });
+    io.observe(productsSec);
+  } else { playScene(); played = true; }
+  var replay = document.getElementById('pReplay');
+  if (replay) replay.addEventListener('click', function(){ playScene(); });
+}
+
+/* ---- Evidence pop-ups (hover/focus preview, click to pin) ---- */
+var EV_COPY = {
+  a203: { h: '203 of 212', b: 'Guests placed by the agent before Amara needed to step in.', },
+  arisk: { h: '212 arrivals at risk', b: 'Flights cancelled, 212 guests suddenly need a room tonight.' },
+  twomin: { h: 'Under two minutes', b: 'Rooms, shuttles and comp options ready for Amara to approve.' },
+  nine: { h: 'Only nine need a person', b: 'The guest agent resolves the rest on its own, across every channel.' },
+  placed: { h: '212 of 212 placed', b: 'Every guest rehoused, recorded in Dynamics 365 Customer Service.' }
+};
+var SRC = 'Source: Hub outcome 1, Disruption recovery, Contoso Airport Hotel. Illustrative scenario figures, not customer results.';
+var evpEl = null, pinned = null;
+function buildEvp(){
+  if (evpEl) return evpEl;
+  evpEl = document.createElement('div');
+  evpEl.className = 'evp';
+  evpEl.setAttribute('role', 'tooltip');
+  document.body.appendChild(evpEl);
+  return evpEl;
+}
+function showEvp(target){
+  var key = target.getAttribute('data-ev');
+  var copy = EV_COPY[key];
+  if (!copy) return;
+  var evp = buildEvp();
+  evp.innerHTML = '<div class="bar3"></div><b>' + copy.h + '</b><p style="margin:6px 0 0">' + copy.b + '</p><div class="src">' + SRC + '</div>';
+  evp.classList.add('show');
+  var r = target.getBoundingClientRect();
+  var top = r.bottom + 8, left = r.left;
+  var maxLeft = window.innerWidth - 330 - 12;
+  if (left > maxLeft) left = Math.max(12, maxLeft);
+  if (top + 160 > window.innerHeight) top = r.top - 168;
+  evp.style.top = top + 'px';
+  evp.style.left = left + 'px';
+}
+function hideEvp(){ if (evpEl) evpEl.classList.remove('show'); pinned = null; }
+document.querySelectorAll('.ev').forEach(function(el){
+  el.addEventListener('mouseenter', function(){ if (!pinned) showEvp(el); });
+  el.addEventListener('mouseleave', function(){ if (!pinned) hideEvp(); });
+  el.addEventListener('focus', function(){ showEvp(el); });
+  el.addEventListener('blur', function(){ if (pinned !== el) hideEvp(); });
+  el.addEventListener('click', function(e){
+    e.preventDefault();
+    if (pinned === el) { pinned = null; hideEvp(); } else { pinned = el; showEvp(el); }
+  });
+});
+document.addEventListener('keydown', function(e){ if (e.key === 'Escape') hideEvp(); });
+document.addEventListener('click', function(e){
+  if (pinned && evpEl && !evpEl.contains(e.target) && e.target !== pinned) hideEvp();
+});
+window.addEventListener('scroll', function(){ if (!pinned) hideEvp(); }, { passive: true });
+})();
+</script>
+<script>/* FH101-share-oc */document.querySelectorAll('.oc .sh2').forEach(function(btn){btn.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();var url=btn.getAttribute('data-share-url');if(navigator.clipboard&&url){navigator.clipboard.writeText(url).then(function(){var prev=btn.getAttribute('aria-label');btn.setAttribute('aria-label','Link copied');setTimeout(function(){btn.setAttribute('aria-label',prev);},1500);});}});});</script><script defer="" src="/assets/js/vision-card.js"></script></body>
 </html>

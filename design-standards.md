@@ -8,10 +8,12 @@ Version 3.26, updated December 9, 2026. Applies to the front door, The Brief, Th
 - Building for the Becoming Frontier sites (The Brief, The Hub and its outcomes, The Coach, the front door): read this file only.
 - Building a storyboard, app or film for the Frontier Storyboards Gallery: read this file, then gallery-standards.md in this folder. gallery-standards.md wins for Gallery work. The two main differences: the Gallery is internal, so real customers can be named with their official brand, and Gallery storyboards use the customer's colors and logo instead of the Frontier look.
 
-Human page: https://nfratello.github.io/style-guide/
-Tokens: https://nfratello.github.io/frontier-tokens.json
-Styles: https://nfratello.github.io/frontier.css
-Icon library: https://nfratello.github.io/icons/icons.json
+## Type scale (FH137, Dec 15 2026 — per-page opt-in, Hospitality is first)
+Pages that adopt this scale set these CSS custom properties once and use them everywhere, instead of hand-picking sizes per section: `--fs-eyebrow:13px` (bold, letter-spacing .16em), `--fs-h1:48px` (hero headline), `--fs-h2:36px` weight 600 (section headings), `--fs-lead:18px` (lead line under a heading), `--fs-title:18px` bold (card and step titles), `--fs-body:15px` (body text in cards and sections), `--fs-meta:13px` (meta, captions, fine print), `--fs-chip:12px` (chips and small tags). Do not copy sizes off screenshots of kept sections — build to this scale.
+
+## One palette (FH137, Dec 15 2026 — per-page opt-in, Hospitality is first)
+Pages that adopt the "Copilot is the UI for AI" story use one consistent palette instead of per-industry or per-layer ad hoc colors: Copilot pink `#c026d3` (light `#e879f9`), Agents violet `#8b5cf6`, Dynamics 365 and platform blue `#3b82f6`. The connecting line is the gradient `#e879f9, #8b5cf6, #3b82f6`. Hub teal `#0e7490` stays for links and small labels only. Brief orange stays inside Get the Brief only. Industry colors appear only as the small switcher/breadcrumb dot, never a section background.
+
 
 ## Use with your agent
 
