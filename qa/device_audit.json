@@ -3737,5 +3737,181 @@
     "screenFacesUser": true,
     "gazeOnScreen": true,
     "action": "Pass: tablet back faces camera, screen faces her."
+  },
+  {
+    "file": "next/assets/img/hubhome-80d3b09a3c121fa4.jpg",
+    "industry": "Hospitality",
+    "video": "next/ (FH145 preview, static page photo, not a video frame)",
+    "scene": "Hub Home hero",
+    "timecode": null,
+    "method": "FH145: visual review per standing rule 23 before shipping the next/ preview pages",
+    "screenFacesUser": true,
+    "gazeOnScreen": true,
+    "action": "Duty manager (fictional) holds a tablet, screen facing her, back to camera, gaze on screen."
+  },
+  {
+    "file": "next/assets/img/industry-5ecee484b04f9d71.jpg",
+    "industry": "Hospitality",
+    "video": "next/ (FH145 preview, static page photo, not a video frame)",
+    "scene": "Hospitality (Demo mockup)",
+    "timecode": null,
+    "method": "FH145: visual review per standing rule 23 before shipping the next/ preview pages",
+    "screenFacesUser": true,
+    "gazeOnScreen": true,
+    "action": "Inset photo of front desk lead Mei Chen holding a tablet, screen facing her, back to camera."
+  },
+  {
+    "file": "next/assets/img/outcome1-6bc9e224a43ffbf9.jpg",
+    "industry": "Hospitality",
+    "video": "next/ (FH145 preview, static page photo, not a video frame)",
+    "scene": "Hospitality (Vision video poster)",
+    "timecode": null,
+    "method": "FH145: visual review per standing rule 23 before shipping the next/ preview pages",
+    "screenFacesUser": true,
+    "gazeOnScreen": true,
+    "action": "Amara Okafor at her laptop, screen facing her, back of laptop to camera, gaze on screen."
+  },
+  {
+    "file": "next/assets/img/outcome1-d4a244826ce07830.jpg",
+    "industry": "Hospitality",
+    "video": "next/ (FH145 preview, static page photo, not a video frame)",
+    "scene": "Hospitality (moment 1 card)",
+    "timecode": null,
+    "method": "FH145: visual review per standing rule 23 before shipping the next/ preview pages",
+    "screenFacesUser": true,
+    "gazeOnScreen": true,
+    "action": "Role photo at a laptop, screen facing her, back to camera, gaze on screen."
+  },
+  {
+    "file": "next/assets/img/outcome1-da8cf8f33a87a7d9.jpg",
+    "industry": "Hospitality",
+    "video": "next/ (FH145 preview, static page photo, not a video frame)",
+    "scene": "Hospitality (People-first role photo)",
+    "timecode": null,
+    "method": "FH145: visual review per standing rule 23 before shipping the next/ preview pages",
+    "screenFacesUser": true,
+    "gazeOnScreen": true,
+    "action": "Operations leader holds a tablet, screen facing her, back to camera, gaze on screen."
+  },
+  {
+    "file": "next/assets/img/outcome1-fd53288bb8fefe4d.jpg",
+    "industry": "Hospitality",
+    "video": "next/ (FH145 preview, static page photo, not a video frame)",
+    "scene": "Hospitality (People-first role photo)",
+    "timecode": null,
+    "method": "FH145: visual review per standing rule 23 before shipping the next/ preview pages",
+    "screenFacesUser": true,
+    "gazeOnScreen": true,
+    "action": "Role photo holding a phone, screen facing him, back/edge to camera, gaze on screen."
+  },
+  {
+    "file": "next/assets/img/outcome1-2bf0e54fc97434b9.jpg",
+    "industry": "Hospitality",
+    "video": "next/ (FH145 preview, static page photo, not a video frame)",
+    "scene": "Hospitality (hero inset)",
+    "timecode": null,
+    "method": "FH145: visual review per standing rule 23 before shipping the next/ preview pages",
+    "screenFacesUser": true,
+    "gazeOnScreen": true,
+    "action": "No device in frame (front desk check-in scene); pass by default."
+  },
+  {
+    "file": "next/assets/img/outcome2-b616ae6781313447.jpg",
+    "industry": "Hospitality",
+    "video": "next/ (FH145 preview, static page photo, not a video frame)",
+    "scene": "Hospitality outcome 2 (moment 4 card)",
+    "timecode": null,
+    "method": "FH145: visual review per standing rule 23 before shipping the next/ preview pages",
+    "screenFacesUser": true,
+    "gazeOnScreen": true,
+    "action": "Two role photos review a tablet together, screen facing them, back to camera."
+  },
+  {
+    "file": "next/assets/img/outcome2-641d6713a8328390.jpg",
+    "industry": "Hospitality",
+    "video": "next/ (FH145 preview, static page photo, not a video frame)",
+    "scene": "Hospitality outcome 2 (moment 5 card)",
+    "timecode": null,
+    "method": "FH145: visual review per standing rule 23 before shipping the next/ preview pages",
+    "screenFacesUser": true,
+    "gazeOnScreen": true,
+    "action": "Role photo seated away from two monitors, both screens dark/off and not facing the camera with content; no screen legible to camera, so no violation."
+  },
+  {
+    "file": "next/assets/img/outcome2-cc6b7425f9d8c20a.jpg",
+    "industry": "Hospitality",
+    "video": "next/ (FH145 preview, static page photo, not a video frame)",
+    "scene": "Hospitality outcome 2 (persona photo)",
+    "timecode": null,
+    "method": "FH145: visual review per standing rule 23 before shipping the next/ preview pages",
+    "screenFacesUser": true,
+    "gazeOnScreen": true,
+    "action": "Persona photo at a laptop, screen facing him, back to camera, gaze on screen."
+  },
+  {
+    "file": "next/assets/img/outcome2-e0054278e4c0c32b.jpg",
+    "industry": "Hospitality",
+    "video": "next/ (FH145 preview, static page photo, not a video frame)",
+    "scene": "Hospitality outcome 2 (moments 1-2 card)",
+    "timecode": null,
+    "method": "FH145: visual review per standing rule 23 before shipping the next/ preview pages",
+    "screenFacesUser": true,
+    "gazeOnScreen": true,
+    "action": "Persona photo at a laptop, screen facing him, back to camera, gaze on screen."
+  },
+  {
+    "file": "next/assets/img/outcome2-1323e023dfb4be3b.jpg",
+    "industry": "Hospitality",
+    "video": "next/ (FH145 preview, static page photo, not a video frame)",
+    "scene": "Hospitality outcome 2 (moment 3 card)",
+    "timecode": null,
+    "method": "FH145: visual review per standing rule 23 before shipping the next/ preview pages",
+    "screenFacesUser": true,
+    "gazeOnScreen": true,
+    "action": "Two role photos review a tablet together, screen facing them, back to camera."
+  },
+  {
+    "file": "next/assets/img/outcome3-361a1b434d3b790b.jpg",
+    "industry": "Hospitality",
+    "video": "next/ (FH145 preview, static page photo, not a video frame)",
+    "scene": "Hospitality outcome 3 (moment 1 card / hero inset)",
+    "timecode": null,
+    "method": "FH145: visual review per standing rule 23 before shipping the next/ preview pages",
+    "screenFacesUser": true,
+    "gazeOnScreen": true,
+    "action": "Two role photos review a tablet together on the receiving dock, screen facing them, back to camera."
+  },
+  {
+    "file": "next/assets/img/outcome3-5a6e75405ef35a51.jpg",
+    "industry": "Hospitality",
+    "video": "next/ (FH145 preview, static page photo, not a video frame)",
+    "scene": "Hospitality outcome 3 (moments 2-3 card / asker photo)",
+    "timecode": null,
+    "method": "FH145: visual review per standing rule 23 before shipping the next/ preview pages",
+    "screenFacesUser": true,
+    "gazeOnScreen": true,
+    "action": "Role photo at a laptop, screen facing her, back to camera, gaze on screen."
+  },
+  {
+    "file": "next/assets/img/outcome3-97128b17914baf7a.jpg",
+    "industry": "Hospitality",
+    "video": "next/ (FH145 preview, static page photo, not a video frame)",
+    "scene": "Hospitality outcome 3 (moment 4 card)",
+    "timecode": null,
+    "method": "FH145: visual review per standing rule 23 before shipping the next/ preview pages",
+    "screenFacesUser": true,
+    "gazeOnScreen": true,
+    "action": "Two role photos review a laptop together, screen facing them, back to camera."
+  },
+  {
+    "file": "next/assets/img/outcome3-811bda4fcfa709ab.jpg",
+    "industry": "Hospitality",
+    "video": "next/ (FH145 preview, static page photo, not a video frame)",
+    "scene": "Hospitality outcome 3 (persona / moment 5 card)",
+    "timecode": null,
+    "method": "FH145: visual review per standing rule 23 before shipping the next/ preview pages",
+    "screenFacesUser": true,
+    "gazeOnScreen": true,
+    "action": "Role photo at a laptop, screen facing him, back to camera, gaze on screen."
   }
 ]
