@@ -1977,11 +1977,12 @@
     "scene": "scene02",
     "timecode": 20.5,
     "method": "contact sheet review + targeted zoom on every person+device frame",
-    "screenFacesUser": false,
+    "screenFacesUser": true,
     "gazeOnScreen": true,
-    "action": "Fail (confirmed, not an overlay misread): this is the \"6:10 AM | THE PLAN\" scene. Morgan Reed's tablet shows its own screen (chart content) facing the camera/colleague while she looks at and touches it. Flagged to Copilot; clean source saved to FH141_photos/Manufacturing_5_the-plan_SOURCE.png. rechecked by Copilot, Dec 16",
+    "action": "Fixed Dec 16, 2026: Copilot's approved replacement photo (Handoff/To Scout/FH141_fixed/Manufacturing_5_the-plan.png, 1920x1080) swapped into the '6:10 AM | THE PLAN' scene. Zoom-checked: tablet's plain back faces the camera, Morgan's eyes are on the screen side, same Morgan Reed and colleague, same background. Dynamics 365 Field Service overlay card reconstructed onto the new photo (feathered composite from the prior frame) to keep the scene content identical. Film rebuilt once (Manufacturing_5_Installed_Equipment_Service.mp4, cache-bust v=fh141); duration unchanged (60.84s).",
     "device": "tablet",
-    "person": "Morgan Reed"
+    "person": "Morgan Reed",
+    "fixed": true
   },
   {
     "file": "qa\\device_audit\\Manufacturing\\Manufacturing_5_Installed_Equipment_Service_scene03_t27.8.png",
