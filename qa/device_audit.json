@@ -39,11 +39,9 @@
     "scene": "scene03",
     "timecode": 32.0,
     "method": "contact sheet review + targeted zoom on every person+device frame",
-    "device": "phone",
-    "person": "Daniel Reyes",
-    "screenFacesUser": false,
+    "screenFacesUser": true,
     "gazeOnScreen": true,
-    "action": "Screen faced camera while he looked at and touched it (selfie-angle, legible chat UI). Flagged to Copilot; original saved to FH141_photos/Hospitality_1_the-agent.png. Same photo reused as Day/images/guestS.jpg page still."
+    "action": "Corrected: the legible content seen in this frame is the Dynamics 365 overlay card baked into the video/photo, not the device's own screen. The phone's back/lens faces the camera. Pass. rechecked by Copilot, Dec 16"
   },
   {
     "file": "qa\\device_audit\\Hospitality\\Hospitality_1_Disruption_Recovery_scene04_t42.8.png",
@@ -327,11 +325,9 @@
     "scene": "scene04",
     "timecode": 39.5,
     "method": "contact sheet review + targeted zoom on every person+device frame",
-    "device": "phone",
-    "person": "Marcus Lee",
-    "screenFacesUser": false,
+    "screenFacesUser": true,
     "gazeOnScreen": true,
-    "action": "Screen faced camera with legible content while he looked at and touched it. Flagged to Copilot; original saved to FH141_photos/AEC_1_the-approval.png."
+    "action": "Corrected: the legible content seen in this frame is the Dynamics 365 overlay card baked into the video/photo, not the device's own screen. The phone's back/lens faces the camera. Pass. rechecked by Copilot, Dec 16"
   },
   {
     "file": "qa\\device_audit\\AEC\\AEC_1_Client_Change_Governance_scene05_t46.5.png",
@@ -1970,9 +1966,9 @@
     "method": "contact sheet review + targeted zoom on every person+device frame",
     "device": "tablet",
     "person": "Morgan Reed",
-    "screenFacesUser": false,
+    "screenFacesUser": true,
     "gazeOnScreen": true,
-    "action": "Screen faced camera/colleague while she looked at and touched it. Flagged to Copilot for fix; original saved to Handoff/From Scout/FH141_photos/Manufacturing_5_the-plan.png."
+    "action": "Corrected: this is the \"5:40 AM | THE SIGNAL\" scene (different person, no tablet in frame) - it was wrongly identified as the failing scene. Pass. rechecked by Copilot, Dec 16"
   },
   {
     "file": "qa\\device_audit\\Manufacturing\\Manufacturing_5_Installed_Equipment_Service_scene02_t20.5.png",
@@ -1981,9 +1977,11 @@
     "scene": "scene02",
     "timecode": 20.5,
     "method": "contact sheet review + targeted zoom on every person+device frame",
-    "screenFacesUser": true,
+    "screenFacesUser": false,
     "gazeOnScreen": true,
-    "action": "Pass: no device, or device back/edge faces camera with screen facing the user."
+    "action": "Fail (confirmed, not an overlay misread): this is the \"6:10 AM | THE PLAN\" scene. Morgan Reed's tablet shows its own screen (chart content) facing the camera/colleague while she looks at and touches it. Flagged to Copilot; clean source saved to FH141_photos/Manufacturing_5_the-plan_SOURCE.png. rechecked by Copilot, Dec 16",
+    "device": "tablet",
+    "person": "Morgan Reed"
   },
   {
     "file": "qa\\device_audit\\Manufacturing\\Manufacturing_5_Installed_Equipment_Service_scene03_t27.8.png",
@@ -2971,11 +2969,9 @@
     "scene": "scene03",
     "timecode": 24.8,
     "method": "contact sheet review + targeted zoom on every person+device frame",
-    "device": "phone",
-    "person": "Jordan Ellis",
-    "screenFacesUser": false,
+    "screenFacesUser": true,
     "gazeOnScreen": true,
-    "action": "Screen faced camera with legible content while he looked down at it. Flagged to Copilot; original saved to FH141_photos/Telecom_5_the-reminder.png."
+    "action": "Corrected: the legible content seen in this frame is the Dynamics 365 overlay card baked into the video/photo, not the device's own screen. The phone's back/lens faces the camera. Pass. rechecked by Copilot, Dec 16"
   },
   {
     "file": "qa\\device_audit\\Telecom\\Telecommunications_Media_5_Failed_Payment_to_Kept_Subscriber_scene04_t30.5.png",
@@ -3080,9 +3076,9 @@
     "industry": "Hospitality",
     "scene": "page still",
     "method": "direct zoom review",
-    "screenFacesUser": false,
+    "screenFacesUser": true,
     "gazeOnScreen": true,
-    "action": "Fail: phone screen faces camera (selfie-angle, legible chat UI) while he looks at it. Same photo as Hospitality_1 outcome video scene03 (Daniel Reyes). Flagged to Copilot; fix covers both uses."
+    "action": "Corrected: the legible content seen in this frame is the Dynamics 365 overlay card baked into the video/photo, not the device's own screen. The phone's back/lens faces the camera. Pass. rechecked by Copilot, Dec 16"
   },
   {
     "file": "Intelligent_Business_Process_Hub/Hospitality/Day/images/leader.jpg",
@@ -3215,11 +3211,9 @@
     "industry": "AEC",
     "scene": "page still",
     "method": "direct zoom review",
-    "device": "phone",
-    "person": "unnamed construction worker",
-    "screenFacesUser": false,
+    "screenFacesUser": true,
     "gazeOnScreen": true,
-    "action": "Fail: phone screen faces camera with legible content while he looks down at it. Flagged to Copilot; original saved to FH141_photos/AEC_pagestill_why-microsoft.jpg."
+    "action": "Corrected: the legible content seen in this frame is the Dynamics 365 overlay card baked into the video/photo, not the device's own screen. The phone's back/lens faces the camera. Pass. rechecked by Copilot, Dec 16"
   },
   {
     "file": "Intelligent_Business_Process_Hub/Education/photos/why-microsoft.jpg",
@@ -3553,5 +3547,146 @@
     "screenFacesUser": true,
     "gazeOnScreen": true,
     "action": "Pass: no device, or device back/edge faces camera with screen facing the user."
+  },
+  {
+    "file": "qa\\device_audit\\LegalServices\\Legal_1_New_Matter_Intake_to_Engagement_scene00_t3.9.png",
+    "industry": "LegalServices",
+    "video": "Intelligent_Business_Process_Hub\\LegalServices\\Outcomes\\Legal_1_New_Matter_Intake_to_Engagement.mp4",
+    "scene": "scene00",
+    "timecode": 3.9,
+    "method": "direct zoom review (FH141 audit correction, PASTE 14 - missed folder found and added)",
+    "screenFacesUser": true,
+    "gazeOnScreen": true,
+    "action": "Pass: no device, or device back/edge faces camera with screen facing the user (laptops throughout; one scene is paper documents, not a device)."
+  },
+  {
+    "file": "qa\\device_audit\\LegalServices\\Legal_1_New_Matter_Intake_to_Engagement_scene01_t34.5.png",
+    "industry": "LegalServices",
+    "video": "Intelligent_Business_Process_Hub\\LegalServices\\Outcomes\\Legal_1_New_Matter_Intake_to_Engagement.mp4",
+    "scene": "scene01",
+    "timecode": 34.5,
+    "method": "direct zoom review (FH141 audit correction, PASTE 14 - missed folder found and added)",
+    "screenFacesUser": true,
+    "gazeOnScreen": true,
+    "action": "Pass: no device, or device back/edge faces camera with screen facing the user (laptops throughout; one scene is paper documents, not a device)."
+  },
+  {
+    "file": "qa\\device_audit\\LegalServices\\Legal_1_New_Matter_Intake_to_Engagement_scene02_t64.4.png",
+    "industry": "LegalServices",
+    "video": "Intelligent_Business_Process_Hub\\LegalServices\\Outcomes\\Legal_1_New_Matter_Intake_to_Engagement.mp4",
+    "scene": "scene02",
+    "timecode": 64.4,
+    "method": "direct zoom review (FH141 audit correction, PASTE 14 - missed folder found and added)",
+    "screenFacesUser": true,
+    "gazeOnScreen": true,
+    "action": "Pass: no device, or device back/edge faces camera with screen facing the user (laptops throughout; one scene is paper documents, not a device)."
+  },
+  {
+    "file": "qa\\device_audit\\LegalServices\\Legal_1_New_Matter_Intake_to_Engagement_scene03_t70.3.png",
+    "industry": "LegalServices",
+    "video": "Intelligent_Business_Process_Hub\\LegalServices\\Outcomes\\Legal_1_New_Matter_Intake_to_Engagement.mp4",
+    "scene": "scene03",
+    "timecode": 70.3,
+    "method": "direct zoom review (FH141 audit correction, PASTE 14 - missed folder found and added)",
+    "screenFacesUser": true,
+    "gazeOnScreen": true,
+    "action": "Pass: no device, or device back/edge faces camera with screen facing the user (laptops throughout; one scene is paper documents, not a device)."
+  },
+  {
+    "file": "qa\\device_audit\\LegalServices\\Legal_2_Pre_Bill_Review_to_Paid_Invoice_scene00_t4.1.png",
+    "industry": "LegalServices",
+    "video": "Intelligent_Business_Process_Hub\\LegalServices\\Outcomes\\Legal_2_Pre_Bill_Review_to_Paid_Invoice.mp4",
+    "scene": "scene00",
+    "timecode": 4.1,
+    "method": "direct zoom review (FH141 audit correction, PASTE 14 - missed folder found and added)",
+    "screenFacesUser": true,
+    "gazeOnScreen": true,
+    "action": "Pass: no device, or device back/edge faces camera with screen facing the user (laptops throughout; one scene is paper documents, not a device)."
+  },
+  {
+    "file": "qa\\device_audit\\LegalServices\\Legal_2_Pre_Bill_Review_to_Paid_Invoice_scene01_t35.8.png",
+    "industry": "LegalServices",
+    "video": "Intelligent_Business_Process_Hub\\LegalServices\\Outcomes\\Legal_2_Pre_Bill_Review_to_Paid_Invoice.mp4",
+    "scene": "scene01",
+    "timecode": 35.8,
+    "method": "direct zoom review (FH141 audit correction, PASTE 14 - missed folder found and added)",
+    "screenFacesUser": true,
+    "gazeOnScreen": true,
+    "action": "Pass: no device, or device back/edge faces camera with screen facing the user (laptops throughout; one scene is paper documents, not a device)."
+  },
+  {
+    "file": "qa\\device_audit\\LegalServices\\Legal_2_Pre_Bill_Review_to_Paid_Invoice_scene02_t66.1.png",
+    "industry": "LegalServices",
+    "video": "Intelligent_Business_Process_Hub\\LegalServices\\Outcomes\\Legal_2_Pre_Bill_Review_to_Paid_Invoice.mp4",
+    "scene": "scene02",
+    "timecode": 66.1,
+    "method": "direct zoom review (FH141 audit correction, PASTE 14 - missed folder found and added)",
+    "screenFacesUser": true,
+    "gazeOnScreen": true,
+    "action": "Pass: no device, or device back/edge faces camera with screen facing the user (laptops throughout; one scene is paper documents, not a device)."
+  },
+  {
+    "file": "qa\\device_audit\\LegalServices\\Legal_2_Pre_Bill_Review_to_Paid_Invoice_scene03_t71.9.png",
+    "industry": "LegalServices",
+    "video": "Intelligent_Business_Process_Hub\\LegalServices\\Outcomes\\Legal_2_Pre_Bill_Review_to_Paid_Invoice.mp4",
+    "scene": "scene03",
+    "timecode": 71.9,
+    "method": "direct zoom review (FH141 audit correction, PASTE 14 - missed folder found and added)",
+    "screenFacesUser": true,
+    "gazeOnScreen": true,
+    "action": "Pass: no device, or device back/edge faces camera with screen facing the user (laptops throughout; one scene is paper documents, not a device)."
+  },
+  {
+    "file": "qa\\device_audit\\LegalServices\\Legal_3_Invoice_Dispute_to_Collection_scene00_t4.1.png",
+    "industry": "LegalServices",
+    "video": "Intelligent_Business_Process_Hub\\LegalServices\\Outcomes\\Legal_3_Invoice_Dispute_to_Collection.mp4",
+    "scene": "scene00",
+    "timecode": 4.1,
+    "method": "direct zoom review (FH141 audit correction, PASTE 14 - missed folder found and added)",
+    "screenFacesUser": true,
+    "gazeOnScreen": true,
+    "action": "Pass: no device, or device back/edge faces camera with screen facing the user (laptops throughout; one scene is paper documents, not a device)."
+  },
+  {
+    "file": "qa\\device_audit\\LegalServices\\Legal_3_Invoice_Dispute_to_Collection_scene01_t35.2.png",
+    "industry": "LegalServices",
+    "video": "Intelligent_Business_Process_Hub\\LegalServices\\Outcomes\\Legal_3_Invoice_Dispute_to_Collection.mp4",
+    "scene": "scene01",
+    "timecode": 35.2,
+    "method": "direct zoom review (FH141 audit correction, PASTE 14 - missed folder found and added)",
+    "screenFacesUser": true,
+    "gazeOnScreen": true,
+    "action": "Pass: no device, or device back/edge faces camera with screen facing the user (laptops throughout; one scene is paper documents, not a device)."
+  },
+  {
+    "file": "qa\\device_audit\\LegalServices\\Legal_3_Invoice_Dispute_to_Collection_scene02_t65.1.png",
+    "industry": "LegalServices",
+    "video": "Intelligent_Business_Process_Hub\\LegalServices\\Outcomes\\Legal_3_Invoice_Dispute_to_Collection.mp4",
+    "scene": "scene02",
+    "timecode": 65.1,
+    "method": "direct zoom review (FH141 audit correction, PASTE 14 - missed folder found and added)",
+    "screenFacesUser": true,
+    "gazeOnScreen": true,
+    "action": "Pass: no device, or device back/edge faces camera with screen facing the user (laptops throughout; one scene is paper documents, not a device)."
+  },
+  {
+    "file": "qa\\device_audit\\LegalServices\\Legal_3_Invoice_Dispute_to_Collection_scene03_t71.0.png",
+    "industry": "LegalServices",
+    "video": "Intelligent_Business_Process_Hub\\LegalServices\\Outcomes\\Legal_3_Invoice_Dispute_to_Collection.mp4",
+    "scene": "scene03",
+    "timecode": 71.0,
+    "method": "direct zoom review (FH141 audit correction, PASTE 14 - missed folder found and added)",
+    "screenFacesUser": true,
+    "gazeOnScreen": true,
+    "action": "Pass: no device, or device back/edge faces camera with screen facing the user (laptops throughout; one scene is paper documents, not a device)."
+  },
+  {
+    "file": "Intelligent_Business_Process_Hub/LegalServices/photos/why-microsoft.jpg",
+    "industry": "LegalServices",
+    "scene": "page still",
+    "method": "direct zoom review (FH141 audit correction, PASTE 14 - missed folder found and added)",
+    "screenFacesUser": true,
+    "gazeOnScreen": true,
+    "action": "Pass: no electronic device in frame (paper clipboard only)."
   }
 ]

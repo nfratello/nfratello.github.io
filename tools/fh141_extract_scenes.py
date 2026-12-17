@@ -22,8 +22,8 @@ OUT = os.path.join(REPO, "qa", "device_audit")
 os.makedirs(OUT, exist_ok=True)
 
 INDUSTRIES = ["Hospitality", "AEC", "Education", "Energy", "FinancialServices",
-              "Government", "Health", "HighTech", "Manufacturing", "Mobility",
-              "ProfessionalServices", "Retail", "Telecom"]
+              "Government", "Health", "HighTech", "LegalServices", "Manufacturing",
+              "Mobility", "ProfessionalServices", "Retail", "Telecom"]
 
 
 def probe_duration(path):
