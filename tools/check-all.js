@@ -1,10 +1,25 @@
 #!/usr/bin/env node
 /* tools/check-all.js — runs every static check and prints one PASS/FAIL
  * table. Does NOT run screenshots or deploy (those are explicit, separate
- * steps). Usage: node tools/check-all.js */
+ * steps). Usage: node tools/check-all.js
+ *
+ * FH143: full-site runs of the 19+ individual check scripts used to take
+ * well over 15 minutes, dominated by two things: (1) most of the
+ * browser-based checks each launched their own standalone Edge instance
+ * (several seconds of overhead apiece, ~10 checks = a lot of repeated
+ * startup cost), and (2) every check ran strictly one after another even
+ * though they are independent processes. Fixed by: starting ONE shared
+ * browser server for the whole run (every check's launchBrowser() in
+ * lib.js connects to it via CHECK_ALL_WS_ENDPOINT instead of launching its
+ * own — see lib.js), and running the checks themselves with a bounded
+ * concurrency pool instead of sequentially. shake-check.js and
+ * video-endcard-check.js additionally skip re-measuring any video whose
+ * file signature (size+mtime) matches its last clean (PASS) run, cached in
+ * qa/.shake-cache.json / qa/.endcard-cache.json. */
 'use strict';
-const { execFileSync } = require('child_process');
+const { execFile } = require('child_process');
 const path = require('path');
+const { runPool } = require('./lib');
 
 const CHECKS = [
   ['validate-html', 'validate-html.js'],
@@ -31,22 +46,55 @@ const CHECKS = [
   ['scroll-width (FH142)', 'fh142-scroll-width-check.js'],
 ];
 
-const results = [];
-for (const [label, script] of CHECKS) {
-  try {
-    const out = execFileSync('node', [path.join(__dirname, script)], { encoding: 'utf8' });
-    results.push({ label, pass: true, tail: out.trim().split('\n').slice(-1)[0] });
-  } catch (e) {
-    const out = (e.stdout || '').toString();
-    results.push({ label, pass: false, tail: out.trim().split('\n').slice(-1)[0] || e.message });
-  }
+// How many check scripts run at once. Each may itself open several browser
+// pages against the one shared browser server, so this is deliberately
+// below CHECKS.length to avoid over-subscribing CPU/ffmpeg — tuned from
+// observed full-site run time, not a hard limit. FH143: dropped from 6 to
+// 4 after a 6-wide run produced one transient page-load timeout/crash on
+// a shared, non-dedicated machine (the same check passed immediately when
+// re-run standalone) — trading a little speed for fewer false failures.
+const CONCURRENCY = 4;
+
+function runCheck(script, env) {
+  return new Promise((resolve) => {
+    execFile('node', [path.join(__dirname, script)], { encoding: 'utf8', maxBuffer: 1024 * 1024 * 64, env }, (err, stdout) => {
+      const tail = stdout.trim().split('\n').slice(-1)[0];
+      resolve({ pass: !err, tail: tail || (err && err.message) });
+    });
+  });
 }
 
-console.log('\nCheck                           | Result | Detail');
-console.log('---------------------------------|--------|-------');
-for (const r of results) {
-  console.log(`${r.label.padEnd(32)} | ${(r.pass ? 'PASS' : 'FAIL').padEnd(6)} | ${r.tail}`);
+async function main() {
+  const start = Date.now();
+  let browserServer = null;
+  let wsEndpoint = null;
+  try {
+    const { chromium } = require('playwright-core');
+    browserServer = await chromium.launchServer({ channel: 'msedge' });
+    wsEndpoint = browserServer.wsEndpoint();
+  } catch (e) {
+    console.log(`(could not start a shared browser server, each check will launch its own: ${e.message})`);
+  }
+  const env = Object.assign({}, process.env, wsEndpoint ? { CHECK_ALL_WS_ENDPOINT: wsEndpoint } : {});
+
+  const outcomes = await runPool(CHECKS, CONCURRENCY, async ([label, script]) => {
+    const t0 = Date.now();
+    process.stderr.write(`[start] ${label}\n`);
+    const r = await runCheck(script, env);
+    process.stderr.write(`[done]  ${label} (${Math.round((Date.now() - t0) / 1000)}s) ${r.pass ? 'PASS' : 'FAIL'}\n`);
+    return { label, pass: r.pass, tail: r.tail };
+  });
+
+  if (browserServer) await browserServer.close();
+
+  console.log('\nCheck                           | Result | Detail');
+  console.log('---------------------------------|--------|-------');
+  for (const r of outcomes) {
+    console.log(`${r.label.padEnd(32)} | ${(r.pass ? 'PASS' : 'FAIL').padEnd(6)} | ${r.tail}`);
+  }
+  const hardFailures = outcomes.filter((r) => !r.pass && !r.label.includes('(advisory)'));
+  const elapsedS = Math.round((Date.now() - start) / 1000);
+  console.log(`\n${hardFailures.length === 0 ? 'ALL CHECKS PASS' : hardFailures.length + ' CHECK(S) FAILED'} — ${CHECKS.length} checks in ${elapsedS}s (concurrency ${CONCURRENCY}${wsEndpoint ? ', shared browser' : ''})`);
+  process.exit(hardFailures.length ? 1 : 0);
 }
-const hardFailures = results.filter((r) => !r.pass && !r.label.includes('(advisory)'));
-console.log(`\n${hardFailures.length === 0 ? 'ALL CHECKS PASS' : hardFailures.length + ' CHECK(S) FAILED'}`);
-process.exit(hardFailures.length ? 1 : 0);
+main().catch((e) => { console.error(e); process.exit(2); });

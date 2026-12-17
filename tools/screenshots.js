@@ -22,7 +22,7 @@ async function main() {
     for (const p of pages) {
       for (const width of config.widths) {
         const page = await browser.newPage({ viewport: { width, height: 1000 } });
-        await page.goto(`http://127.0.0.1:${port}/${p}`, { waitUntil: 'load' });
+        await page.goto(`http://127.0.0.1:${port}/${p}`, { waitUntil: 'load', timeout: 60000 });
         const safe = p.replace(/[\\/]/g, '_').replace(/\.html$/, '');
         const file = path.join(outDir, `${safe}-${width}.png`);
         await page.screenshot({ path: file });

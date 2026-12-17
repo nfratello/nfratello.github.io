@@ -80,7 +80,7 @@ async function renderedOverlapScan(pages) {
     for (const p of pages) {
       for (const width of config.widths) {
         const page = await browser.newPage({ viewport: { width, height: 1000 } });
-        await page.goto(`http://127.0.0.1:${port}/${p}`, { waitUntil: 'load' });
+        await page.goto(`http://127.0.0.1:${port}/${p}`, { waitUntil: 'load', timeout: 60000 });
         // eslint-disable-next-line no-eval
         const found = await page.evaluate(new Function('return ' + OVERLAP_CHECK_FN)());
         if (found.length) findings.push({ page: p, width, found });

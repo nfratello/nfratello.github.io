@@ -49,7 +49,7 @@ async function measurePage(browser, port, relPath, viewport) {
   const page = await browser.newPage({ viewport: { width: viewport.w, height: viewport.h } });
   const chapters = [];
   try {
-    await page.goto(`http://127.0.0.1:${port}/${relPath}`, { waitUntil: 'load' });
+    await page.goto(`http://127.0.0.1:${port}/${relPath}`, { waitUntil: 'load', timeout: 60000 });
     const data = await page.evaluate(() => {
       function stickyBottom() {
         // Find every position:fixed/sticky element pinned to the top and

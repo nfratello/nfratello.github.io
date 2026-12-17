@@ -30,7 +30,7 @@ async function main() {
     for (const p of pages) {
       for (const sz of SIZES) {
         const page = await browser.newPage({ viewport: { width: sz.w, height: sz.h } });
-        await page.goto(`http://127.0.0.1:${port}/${p}`, { waitUntil: 'load' });
+        await page.goto(`http://127.0.0.1:${port}/${p}`, { waitUntil: 'load', timeout: 60000 });
         const data = await page.evaluate(() => {
           const header = document.querySelector('header.gh');
           const headerH = header ? header.getBoundingClientRect().height : 0;

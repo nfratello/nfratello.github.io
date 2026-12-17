@@ -29,7 +29,7 @@ async function main() {
     for (const industry of INDUSTRIES) {
       const page = await browser.newPage({ viewport: { width: 1440, height: 1000 } });
       const url = `http://127.0.0.1:${port}/Intelligent_Business_Process_Hub/${industry}/index.html`;
-      await page.goto(url, { waitUntil: 'load' });
+      await page.goto(url, { waitUntil: 'load', timeout: 60000 });
       await page.waitForTimeout(150);
       // eslint-disable-next-line no-eval
       const { cardCount, badgeCount, menuRowCount } = await page.evaluate(new Function('return ' + CHECK_FN)());

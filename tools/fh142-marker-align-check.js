@@ -41,7 +41,7 @@ async function main() {
     for (const p of pages) {
       for (const cfg of CONFIGS) {
         const page = await browser.newPage({ viewport: { width: cfg.w, height: cfg.h }, deviceScaleFactor: cfg.dsf });
-        await page.goto(`http://127.0.0.1:${port}/${p}`, { waitUntil: 'load' });
+        await page.goto(`http://127.0.0.1:${port}/${p}`, { waitUntil: 'load', timeout: 60000 });
         await page.waitForTimeout(500); // let alignAll() settle after fonts/layout
         for (const g of GROUPS) {
           const data = await page.evaluate(({ container, marker, line, axis }) => {

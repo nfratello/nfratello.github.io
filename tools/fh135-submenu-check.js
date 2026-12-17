@@ -37,7 +37,7 @@ async function main() {
     for (const rel of PAGES) {
       const page = await browser.newPage({ viewport: { width: 1440, height: 1000 } });
       const url = `http://127.0.0.1:${port}/${rel}`;
-      await page.goto(url, { waitUntil: 'load' });
+      await page.goto(url, { waitUntil: 'load', timeout: 60000 });
       await page.waitForTimeout(150);
 
       // eslint-disable-next-line no-eval

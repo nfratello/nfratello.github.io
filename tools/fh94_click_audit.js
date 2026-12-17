@@ -51,7 +51,7 @@ async function main() {
       await cdp.send('Network.setCacheDisabled', { cacheDisabled: true });
 
       // --- Hub index: section row + dropdowns ---
-      await page.goto(`http://localhost:${port}/Intelligent_Business_Process_Hub/index.html`, { waitUntil: 'load' });
+      await page.goto(`http://localhost:${port}/Intelligent_Business_Process_Hub/index.html`, { waitUntil: 'load', timeout: 60000 });
       await settle(page);
 
       // Better together -> #layers
@@ -77,7 +77,7 @@ async function main() {
       // matching #hub-<slug> group — NOT a direct #hub-<slug> hash.
       for (const [slug] of INDUSTRIES) {
         const anchorSlug = slug.toLowerCase();
-        await page.goto(`http://localhost:${port}/Intelligent_Business_Process_Hub/index.html#${anchorSlug}`, { waitUntil: 'load' });
+        await page.goto(`http://localhost:${port}/Intelligent_Business_Process_Hub/index.html#${anchorSlug}`, { waitUntil: 'load', timeout: 60000 });
         await settle(page);
         const exists = await page.evaluate((s) => !!document.getElementById('hub-' + s), anchorSlug);
         if (!exists) { continue; }
@@ -100,7 +100,7 @@ async function main() {
 
         if (cardHref) {
           const target = new URL(cardHref, `http://localhost:${port}/Intelligent_Business_Process_Hub/index.html`).toString();
-          await page.goto(target, { waitUntil: 'load' });
+          await page.goto(target, { waitUntil: 'load', timeout: 60000 });
           await settle(page);
           g = await gapFor(page);
           rows.push({ link: `${slug} outcome 1 — landing on storyboard`, page: `${slug} storyboard`, target: cardHref, w, gap: g.ok ? g.gap : g.reason, pass: g.ok && g.gap >= 0 && g.gap <= 60 });
@@ -124,7 +124,7 @@ async function main() {
           rows.push({ link: `${slug} storyboard — "The Hub" (back link)`, page: `${slug} storyboard`, target: backHref || 'NOT FOUND', w, gap: 'n/a (nav link)', pass: !!backHref });
           if (backHref) {
             const backTarget = new URL(backHref, target).toString();
-            await page.goto(backTarget, { waitUntil: 'load' });
+            await page.goto(backTarget, { waitUntil: 'load', timeout: 60000 });
             await settle(page);
             const g2 = await page.evaluate((s) => {
               const gh = document.querySelector('header.gh');
@@ -152,14 +152,14 @@ async function main() {
       const page = await context.newPage();
       const cdp2 = await context.newCDPSession(page);
       await cdp2.send('Network.setCacheDisabled', { cacheDisabled: true });
-      await page.goto('http://localhost:8744/', { waitUntil: 'load' });
+      await page.goto('http://localhost:8744/', { waitUntil: 'load', timeout: 60000 });
       await settle(page);
       const navLinks = await page.evaluate(() => Array.from(document.querySelectorAll('nav.lb a')).map((a) => ({ text: a.textContent.trim(), href: a.getAttribute('href') })));
       for (const { text, href } of navLinks) {
         const hashIdx = href ? href.indexOf('#') : -1;
         const isSamePageHash = href && hashIdx !== -1 && (href.slice(0, hashIdx) === '' || href.slice(0, hashIdx) === './');
         if (isSamePageHash) {
-          await page.goto(`http://localhost:8744/${href}`, { waitUntil: 'load' });
+          await page.goto(`http://localhost:8744/${href}`, { waitUntil: 'load', timeout: 60000 });
           await settle(page);
           const g = await gapFor(page);
           rows.push({ link: `Brief section row: ${text}`, page: 'Brief home', target: href, w, gap: g.ok ? g.gap : g.reason, pass: g.ok && g.gap >= 0 && g.gap <= 60 });

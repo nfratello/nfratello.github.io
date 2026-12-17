@@ -31,7 +31,7 @@ async function main() {
     for (const p of pages) {
       for (const w of WIDTHS) {
         const page = await browser.newPage({ viewport: { width: w, height: 900 } });
-        await page.goto(`http://127.0.0.1:${port}/${p}`, { waitUntil: 'load' });
+        await page.goto(`http://127.0.0.1:${port}/${p}`, { waitUntil: 'load', timeout: 60000 });
         const data = await page.evaluate(() => {
           const scrollW = document.documentElement.scrollWidth;
           const viewW = window.innerWidth;
