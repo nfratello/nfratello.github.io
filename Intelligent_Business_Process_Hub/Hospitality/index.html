@@ -112,9 +112,18 @@ footer .fw-bar{display:flex;margin-block-start:14px}@media (max-width:600px){foo
 /* Hero — photo scoped to img.ph only so pill icons above are never stretched
    by a generic ".hero img" rule (FH95 known-bug fix). */
 .hero{position:relative;min-height:540px;background:var(--navy);color:#fff;overflow:hidden}
-.hero .phwrap{position:absolute;inset-block:0;inset-inline-start:calc(max(0px,(100% - var(--page-max)) / 2) + var(--page-pad) + 560px + 40px);inset-inline-end:0;width:auto;max-width:none;height:100%;overflow:hidden}
+/* FH144: phwrap's left edge is the column's left edge + the 600px text
+   column (see #hero .in>* max-width below) + a 40px gutter, so the photo
+   always starts just clear of the text at every width, never under it. */
+.hero .phwrap{position:absolute;inset-block:0;inset-inline-start:calc(max(0px,(100% - var(--page-max)) / 2) + var(--page-pad) + 600px + 40px);inset-inline-end:0;width:auto;max-width:none;height:100%;overflow:hidden}
 .hero img.ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:100% 30%}
-.hero .fade{position:absolute;inset:0;background:linear-gradient(90deg,#081628 0%,rgba(8,22,40,.85) 6%,rgba(8,22,40,0) 14%)}
+/* FH144: the fade now shares .phwrap's exact box (same left/right insets)
+   instead of spanning the whole .hero, so its 0%-14% navy-to-transparent
+   gradient is relative to where the photo actually starts. Previously the
+   gradient was sized to the full hero width, so on wide screens the fade
+   finished (and became fully transparent) long before the photo began,
+   leaving a hard vertical edge with no fade (FH144 bug 2). */
+.hero .fade{position:absolute;inset-block:0;inset-inline-start:calc(max(0px,(100% - var(--page-max)) / 2) + var(--page-pad) + 600px + 40px);inset-inline-end:0;background:linear-gradient(90deg,#081628 0%,rgba(8,22,40,.85) 6%,rgba(8,22,40,0) 14%)}
 .hero .in{position:relative;max-width:var(--page-max);margin:0 auto;padding-block:52px 44px;padding-inline:var(--page-pad)}
 .hero h1{font-size:clamp(34px,2.6vw + 1rem,46px);line-height:1.1;margin-block:14px 18px;max-width:600px;text-wrap:balance}
 @media (max-width:1099px){
@@ -468,14 +477,32 @@ footer .flinks a:hover{text-decoration:underline}
 @media (max-width:760px){.crumbmenu{position:fixed;left:12px;right:12px;top:auto}}
 
 /* Hero (FH137 Option A) */
-#hero .in{max-width:620px}
+/* FH144: was max-width:620px, which made .in (already centred by margin:0
+   auto in the general .hero .in rule) a narrow box centred in the FULL
+   hero width rather than left-aligned inside the page's shared column —
+   on wide screens that put the headline at roughly mid-screen, running it
+   over the photo (FH144 bug 1). Dropping the override lets #hero .in fall
+   back to the general .hero .in rule (max-width:var(--page-max), the same
+   centred column every other section uses), so the column itself always
+   matches the rest of the page. The text elements inside are bounded to
+   600px (below) so they still sit at the column's left edge and stop well
+   clear of the photo, which starts at column-left + 600px + 40px gutter. */
+#hero .in>*{max-width:600px}
 #hero .eyebrow{font-size:var(--fs-eyebrow);font-weight:700;letter-spacing:.16em}
 #hero h1{font-size:var(--fs-h1);line-height:1.12;margin:10px 0 6px}
 #hero .byline{color:#cbd5e1;font-size:var(--fs-body);margin:0 0 20px}
 #hero .byline b{color:#fff}
 .hlines{position:relative;display:flex;flex-direction:column;gap:18px;margin:0 0 24px;padding-left:28px}
 .hlines .hln{position:absolute;left:6px;top:7px;bottom:7px;width:2px;background:var(--cp-grad);border-radius:2px}
-.hlines .hdot{position:absolute;left:0;width:14px;height:14px;border-radius:50%;background:#0b1830;border:3px solid #64748b;transform:translateX(-6px)}
+/* FH144: was background:#0b1830;border:3px solid #64748b — a dark fill
+   with a grey ring read as a hollow outline. Filled solid with each item's
+   own product colour (pink/violet/blue), matching the Why Microsoft
+   section's .wmark markers (same --cp-pink/--cp-violet/--cp-blue tokens),
+   so the rail reads as three distinct filled stops instead of rings. */
+.hlines .hdot{position:absolute;left:0;width:14px;height:14px;border-radius:50%;border:3px solid #0b1830;transform:translateX(-6px)}
+.hlines .hl:nth-of-type(1) .hdot{background:var(--cp-pink);box-shadow:0 0 10px 2px rgba(192,38,211,.5)}
+.hlines .hl:nth-of-type(2) .hdot{background:var(--cp-violet);box-shadow:0 0 10px 2px rgba(139,92,246,.5)}
+.hlines .hl:nth-of-type(3) .hdot{background:var(--cp-blue);box-shadow:0 0 10px 2px rgba(59,130,246,.5)}
 .hlines .hl{position:relative;display:grid;grid-template-columns:36px 1fr;align-items:center;gap:10px;min-height:36px}
 .hlines .hl .hmark{position:absolute;left:-28px;width:14px;height:14px}
 .hlines .hl .hic{display:flex;align-items:center;justify-content:center}
@@ -483,7 +510,13 @@ footer .flinks a:hover{text-decoration:underline}
 .hlines .hl span{color:#e2e8f0;font-size:var(--fs-body);font-weight:600}
 #hero .btnrow{display:flex;gap:12px;flex-wrap:wrap}
 #hero .btnrow .btn{font-size:14px}
-.hero .cwpane{position:absolute;left:24px;bottom:24px;width:330px;max-width:calc(100% - 48px);background:rgba(8,16,30,.92);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:14px 16px;color:#fff}
+/* FH144: was left:24px;bottom:24px — anchored to the full-width .hero
+   box, so on wide screens (where the photo starts far right of the hero's
+   left edge) the pane sat alone in the navy area, nowhere near the photo
+   or the person (FH144 bug 3). Anchored to the column's right edge
+   instead (same inset used by .wrap/.sec elsewhere), which keeps it over
+   the photo and inside the shared page column at every width. */
+.hero .cwpane{position:absolute;left:auto;right:calc(max(0px,(100% - var(--page-max)) / 2) + var(--page-pad));bottom:24px;width:330px;max-width:calc(100% - 48px);background:rgba(8,16,30,.92);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:14px 16px;color:#fff}
 .hero .cwpane .cwh{display:flex;align-items:center;gap:6px;font-size:13px;font-weight:700;color:#e2e8f0}
 .hero .cwpane .cwstate{margin-left:auto;font-size:11px;color:#93c5fd;background:rgba(59,130,246,.15);padding:2px 8px;border-radius:10px}
 .hero .cwpane .ask{font-size:12.5px;color:#cbd5e1;margin:8px 0}

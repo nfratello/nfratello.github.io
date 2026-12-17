@@ -44,6 +44,7 @@ const CHECKS = [
   ['section-fit (FH142)', 'fh142-section-fit-check.js'],
   ['marker-alignment (FH142)', 'fh142-marker-align-check.js'],
   ['scroll-width (FH142)', 'fh142-scroll-width-check.js'],
+  ['hero-wide-screen (FH144)', 'fh144-hero-wide-check.js'],
 ];
 
 // How many check scripts run at once. Each may itself open several browser

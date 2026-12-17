@@ -18,7 +18,7 @@
 const { startStaticServer, launchBrowser } = require('./lib');
 
 const PAGES = ['Intelligent_Business_Process_Hub/Hospitality/index.html'];
-const WIDTHS = [360, 768, 1024, 1280, 1440, 1920];
+const WIDTHS = [360, 768, 1024, 1280, 1440, 1536, 1680, 1920, 2560]; // FH144: added 1536/1680/2560
 const TOLERANCE_PX = 15; // matches tools/overlap-check.js's own threshold
 
 async function main() {
