@@ -2002,9 +2002,11 @@
     "scene": "scene04",
     "timecode": 34.0,
     "method": "contact sheet review + targeted zoom on every person+device frame",
-    "screenFacesUser": true,
+    "device": "handheld mobile device",
+    "person": "Sara Whitaker",
+    "screenFacesUser": false,
     "gazeOnScreen": true,
-    "action": "Pass: no device, or device back/edge faces camera with screen facing the user."
+    "action": "FAIL, found FH142 (Dec 17, 2026): this is the \"10:30 AM | THE FIX\" scene. Sara Whitaker's handheld device shows its own screen facing the camera while she looks at it from the side (kneeling beside the compressor). Earlier audit wrongly passed this frame. Clean, overlay-free source photo cropped from the full-resolution frame (no overlay card, captions or footer) uploaded to Handoff/From Scout/FH141_photos/Manufacturing_5_the-fix_SOURCE.png for Copilot to produce the corrected photo. Do not rebuild the film until the fixed photo arrives."
   },
   {
     "file": "qa\\device_audit\\Manufacturing\\Manufacturing_5_Installed_Equipment_Service_scene05_t40.0.png",

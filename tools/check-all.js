@@ -26,6 +26,9 @@ const CHECKS = [
   ['demo-responsive (FH136)', 'fh136-demo-responsive-check.js'],
   ['shake (FH139)', 'shake-check.js'],
   ['device-screen (FH141)', 'fh141-device-check.js'],
+  ['section-fit (FH142)', 'fh142-section-fit-check.js'],
+  ['marker-alignment (FH142)', 'fh142-marker-align-check.js'],
+  ['scroll-width (FH142)', 'fh142-scroll-width-check.js'],
 ];
 
 const results = [];
