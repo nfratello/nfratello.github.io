@@ -2,6 +2,12 @@ node_modules/
 tools/screenshots/
 tools/_tmp_*
 tools/*-check-output.txt
+# FH148: build-copy snapshots belong in the external Frontier Hub\Builds\
+# folder (sibling of this repo), never inside the repo itself -- a
+# misplaced robocopy target during FH147 swept a full site snapshot into
+# a live commit (caught and reverted by FH148). This ignore rule is a
+# backstop in case the mistake recurs.
+/Builds/
 # FH143: local-only check-all.js speed caches (size+mtime keyed; safe to
 # delete any time, just forces the next run to re-measure from cold).
 qa/.shake-cache.json
