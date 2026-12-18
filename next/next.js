@@ -12,23 +12,19 @@
   var FILMS = {
     vision: {
       src: '/Intelligent_Business_Process_Hub/Hospitality/Hospitality_Industry_Film_v1.1.mp4',
-      track: '/Intelligent_Business_Process_Hub/Hospitality/Hospitality_Industry_Film_v1.1.vtt',
-      label: "Hospitality and travel: the 90-second story",
+      label: "Hospitality and travel: the story",
     },
     outcome1: {
       src: '/Intelligent_Business_Process_Hub/Hospitality/Outcomes/Hospitality_1_Disruption_Recovery.mp4',
-      track: '/Intelligent_Business_Process_Hub/Hospitality/Outcomes/Hospitality_1_Disruption_Recovery.vtt',
-      label: 'Disruption recovery: 1:00',
+      label: 'Disruption recovery: 1:05',
     },
     outcome2: {
       src: '/Intelligent_Business_Process_Hub/Hospitality/Outcomes/Hospitality_2_Group_and_Events_Sales.mp4',
-      track: '/Intelligent_Business_Process_Hub/Hospitality/Outcomes/Hospitality_2_Group_and_Events_Sales.vtt',
-      label: 'Group and events sales: 1:00',
+      label: 'Group and events sales: 1:08',
     },
     outcome3: {
       src: '/Intelligent_Business_Process_Hub/Hospitality/Outcomes/Hospitality_3_Procure_to_Pay.mp4',
-      track: '/Intelligent_Business_Process_Hub/Hospitality/Outcomes/Hospitality_3_Procure_to_Pay.vtt',
-      label: 'Procure to pay and prime cost: 1:00',
+      label: 'Procure to pay and prime cost: 1:03',
     },
   };
 
@@ -78,15 +74,6 @@
     source.src = film.src;
     source.type = 'video/mp4';
     video.appendChild(source);
-    if (film.track) {
-      var track = document.createElement('track');
-      track.default = true;
-      track.kind = 'captions';
-      track.label = 'English';
-      track.src = film.track;
-      track.srclang = 'en';
-      video.appendChild(track);
-    }
     box.appendChild(closeBtn);
     box.appendChild(video);
     overlay.appendChild(box);

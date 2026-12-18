@@ -13,7 +13,7 @@
 <div class="pi" style="--c:#c026d3"><div class="pc"><img src="assets/img/hubhome-5d8b792c3b05cc6d.png" style="width:34px;height:34px"></div><b>Copilot</b><span>People direct the work</span></div>
 <div class="pi" style="--c:#8b5cf6"><div class="pc"><img src="assets/img/hubhome-7d7988f5d29d3d3b.svg" style="width:25px;height:25px"></div><b>Agents</b><span>Do the work around the clock</span></div>
 <div class="pi" style="--c:#3b82f6"><div class="pc"><img src="assets/img/hubhome-49b5b6959909a09a.svg" style="width:26px;height:26px"></div><b>Dynamics&nbsp;365</b><span>Runs the process and keeps the record</span></div></div><div style="height:22px"></div>
-<div class="searchbox"><div class="sin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><input id="hq" type="text" placeholder='Search outcomes, roles or processes, for example &quot;invoice matching&quot;' style="border:0;outline:0;background:transparent;font:inherit;color:inherit;width:100%"></div>
+<div class="searchbox"><div class="sin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><input id="hq" type="text" placeholder='Search outcomes, roles or processes, for example &quot;invoices matched&quot;' style="border:0;outline:0;background:transparent;font:inherit;color:inherit;width:100%"></div>
 <div id="hres" style="display:none;max-height:280px;overflow-y:auto"></div>
 <div class="tabs"><span class="on" id="tab-ind" onclick="showHomePanel('industry')">By industry</span><span id="tab-fn" onclick="showHomePanel('function')">By function</span></div></div></div>
 <div style="position:absolute;right:32px;bottom:22px;background:rgba(8,22,40,.75);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:6px 14px;font-size:13px;color:#e2e8f0">Duty manager, Contoso Airport Hotel</div>
@@ -44,27 +44,24 @@
 <div style="flex:none"><div class="eyebrow">People first</div><div style="font-weight:600;font-size:18px">Start from a role like yours</div></div><div style="display:flex;gap:10px;align-items:center"><img src="assets/img/hubhome-509c931b3dcf654a.jpg" style="width:44px;height:44px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px #fff,0 0 0 4px #c4b5fd"><div><div style="font-weight:600;font-size:14px;white-space:nowrap">Finance leader</div><div style="color:#64748b;font-size:12px;white-space:nowrap">Close, cash and cost</div></div></div><div style="display:flex;gap:10px;align-items:center"><img src="assets/img/hubhome-3c07b10b8038640a.jpg" style="width:44px;height:44px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px #fff,0 0 0 4px #c4b5fd"><div><div style="font-weight:600;font-size:14px;white-space:nowrap">Operations leader</div><div style="color:#64748b;font-size:12px;white-space:nowrap">Run the day, recover fast</div></div></div><div style="display:flex;gap:10px;align-items:center"><img src="assets/img/hubhome-ce249d7cef120b54.jpg" style="width:44px;height:44px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px #fff,0 0 0 4px #c4b5fd"><div><div style="font-weight:600;font-size:14px;white-space:nowrap">Sales leader</div><div style="color:#64748b;font-size:12px;white-space:nowrap">Pipeline to signed deal</div></div></div><div style="display:flex;gap:10px;align-items:center"><img src="assets/img/hubhome-2245d152082bf40e.jpg" style="width:44px;height:44px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px #fff,0 0 0 4px #c4b5fd"><div><div style="font-weight:600;font-size:14px;white-space:nowrap">Service leader</div><div style="color:#64748b;font-size:12px;white-space:nowrap">Every customer, every channel</div></div></div>
 <span class="link" style="margin-left:auto;display:flex;gap:6px;align-items:center;white-space:nowrap">See all roles <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span></div></div>
 <div class="wrap foot" style="border:0"><svg style="vertical-align:-4px;width:16px;height:16px;margin-right:6px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>Contoso companies and the people shown are fictional. Screens are re-created; each outcome's "What is real" note says what is available today, configurable or in preview.</div>
+<script src="search-index-data.js"></script>
 <script>
 (function(){
-  var SEARCH=[
-    {label:'Disruption recovery',sub:'Outcome · Duty manager · Hotel operations',href:'Hospitality/Outcomes/disruption-recovery/'},
-    {label:'Group and events sales',sub:'Outcome · Group sales manager · Sales and events',href:'Hospitality/Outcomes/group-events-sales/'},
-    {label:'Procure to pay and prime cost',sub:'Outcome · Director of food and beverage · Procurement and finance',href:'Hospitality/Outcomes/procure-to-pay/'}
-  ];
+  var SEARCH=SEARCH_OUTCOMES_DATA.slice();
   document.querySelectorAll('.indgrid .tile').forEach(function(a){
     var t=a.querySelector('div > div');
-    if(t) SEARCH.push({label:t.textContent.trim(),sub:'Industry',href:a.getAttribute('href')});
+    if(t) SEARCH.push({label:t.textContent.trim(),sub:'Industry',href:a.getAttribute('href'),keywords:t.textContent.trim().toLowerCase()});
   });
   document.querySelectorAll('.fngrid .ftile').forEach(function(a){
     var t=a.querySelector('div > div');
-    if(t) SEARCH.push({label:t.textContent.trim(),sub:'Function',href:a.getAttribute('href')});
+    if(t) SEARCH.push({label:t.textContent.trim(),sub:'Function',href:a.getAttribute('href'),keywords:t.textContent.trim().toLowerCase()});
   });
   var q=document.getElementById('hq'),res=document.getElementById('hres');
   q.addEventListener('input',function(){
     var v=q.value.trim().toLowerCase();
     if(!v){res.style.display='none';res.innerHTML='';return;}
-    var hits=SEARCH.filter(function(s){return s.label.toLowerCase().indexOf(v)>-1||s.sub.toLowerCase().indexOf(v)>-1;});
-    res.innerHTML=hits.length?hits.map(function(h){return '<a href="'+h.href+'" style="display:block;padding:8px 4px;color:#0f172a;text-decoration:none;border-top:1px solid #e2e8f0"><div style="font-weight:600;font-size:14px">'+h.label+'</div><div style="font-size:12px;color:#64748b">'+h.sub+'</div></a>';}).join(''):'<div style="padding:10px 4px;color:#64748b;font-size:14px;border-top:1px solid #e2e8f0">No matches</div>';
+    var hits=SEARCH.filter(function(s){return s.label.toLowerCase().indexOf(v)>-1||s.sub.toLowerCase().indexOf(v)>-1||(s.keywords||'').indexOf(v)>-1;});
+    res.innerHTML=hits.length?hits.slice(0,12).map(function(h){return '<a href="'+h.href+'" style="display:block;padding:8px 4px;color:#0f172a;text-decoration:none;border-top:1px solid #e2e8f0"><div style="font-weight:600;font-size:14px">'+h.label+'</div><div style="font-size:12px;color:#64748b">'+h.sub+'</div></a>';}).join(''):'<div style="padding:10px 4px;color:#64748b;font-size:14px;border-top:1px solid #e2e8f0">No matches</div>';
     res.style.display='block';
   });
   window.showHomePanel=function(which){

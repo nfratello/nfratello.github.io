@@ -47,14 +47,26 @@ h2{font-size:32px;line-height:1.2;font-weight:600}
 .ftile{display:flex;gap:12px;align-items:center;padding:12px 14px;transition:all .25s;cursor:pointer}
 .ftile:hover{border-color:#8b5cf6;box-shadow:0 8px 20px rgba(139,92,246,.14)}
 .prod{display:flex;flex-direction:column;align-items:center;gap:3px;width:76px}.prod img{width:24px;height:24px}.prod img.ic32{width:32px;height:32px}.prod img.ic27{width:27px;height:27px}.prod span{font-size:12px;color:#334155;font-weight:600;line-height:1.1;text-align:center;white-space:nowrap}
+/* FH149 item 5/8: fixed-height, bottom-aligned icon slot so every icon's
+   visible artwork bottom (not just its CSS box top) lands on one line,
+   whatever box size FH147 gave it -- a per-row max-icon-height slot,
+   never a per-icon pixel nudge. The connector (item 8) is a pseudo-
+   element on the row, not on .prod, so it sits centred on the slot and
+   never reaches the label line below. */
+.pslot{height:32px;display:flex;align-items:flex-end;justify-content:center}
+.prodrow{display:flex;gap:4px;position:relative}
+.prodrow:before{content:"";position:absolute;left:38px;right:38px;top:16px;height:2px;background:var(--layer-line);z-index:0}
+.prodrow .prod{position:relative;z-index:1}
 .av{width:34px;height:34px;border-radius:50%;border:2px solid #081628;object-fit:cover}
 .avs{display:flex}.avs img+img{margin-left:-9px}
 .chip{display:inline-flex;align-items:center;gap:6px;border:1px solid #cbd5e1;border-radius:999px;padding:4px 11px;font-size:13px;color:#334155;background:#fff}
 .chip img{width:16px;height:16px}
 .dark .chip{background:rgba(255,255,255,.06);color:#e2e8f0;border-color:#334155}
 .link{color:#0e7490;font-weight:600}
-/* video gradient frame */
-.vframe{border-radius:18px;padding:3px;background:linear-gradient(90deg,#e879f9,#8b5cf6,#3b82f6);box-shadow:0 0 36px rgba(192,38,211,.35),0 14px 40px rgba(0,0,0,.45)}
+/* video gradient frame -- the one shared connector gradient (--layer-line,
+   defined on :root below); every other connector in this file reuses the
+   same variable, never a re-typed copy of the colour stops (FH149 rule 26). */
+.vframe{border-radius:18px;padding:3px;background:var(--layer-line);box-shadow:0 0 36px rgba(192,38,211,.35),0 14px 40px rgba(0,0,0,.45)}
 .vframe .vi{border-radius:15px;overflow:hidden;position:relative}
 .vframe img{display:block;width:100%;object-fit:cover}
 .play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
@@ -110,8 +122,21 @@ h2{font-size:32px;line-height:1.2;font-weight:600}
 
 .irow{display:flex;align-items:center;margin-top:22px;height:44px;border:1px solid rgba(255,255,255,.16);border-radius:999px;padding:0 6px;width:max-content;background:rgba(255,255,255,.04)}
 .irow .it{display:flex;align-items:center;gap:9px;padding:0 16px;height:44px;font-size:15px;font-weight:600}
-.irow .bx{width:28px;height:28px;display:flex;align-items:center;justify-content:center}
-.irow .sep{width:1px;height:22px;background:rgba(255,255,255,.18)}
+.irow .bx{width:28px;height:28px;display:flex;align-items:flex-end;justify-content:center}
+/* FH149 item 5/9: the irow icons (hero + outcome-hero product strip)
+   were copied from the reference with hand-picked per-icon px sizes
+   (26/19/20) that were never run through the FH147 visible-size math --
+   same bug class, new row. Copilot 0.75 visible fraction, Agent 365 and
+   Dynamics 365 both 1.0 -- 20px visible target gives Copilot a 27px box,
+   the other two a 20px box. */
+.irow .bx img{width:20px;height:20px}
+.irow .bx img.ic27{width:27px;height:27px}
+/* FH149 item 7: was a 1px vertical divider wall between items; now a
+   short horizontal connector in the same gradient as the video-frame
+   outline (shared --layer-line var), so the three read as one
+   connected flow. align-self:center keeps it vertically centred on
+   the icons regardless of .irow's own height. */
+.irow .sep{align-self:center;width:24px;height:2px;background:var(--layer-line);margin-top:8px}
 .pn{background:rgba(8,22,40,.75);border-radius:999px;padding:4px 14px}
 .oh{position:relative;overflow:hidden;background:#081628;color:#fff}
 .oh .ph{position:absolute;right:0;top:0;bottom:0;width:50%;background:url(assets/img/hubhome-80d3b09a3c121fa4.jpg) 78% 22%/cover}
