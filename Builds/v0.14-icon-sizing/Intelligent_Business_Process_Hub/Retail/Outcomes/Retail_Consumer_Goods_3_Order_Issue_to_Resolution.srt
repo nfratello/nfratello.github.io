@@ -1,0 +1,44 @@
+1
+00:00:00,050 --> 00:00:05,958
+Contoso Brands. Order issue to resolution, with Copilot Cowork and Dynamics 365.
+
+2
+00:00:06,108 --> 00:00:10,279
+Seven forty-five p.m. Priya opens her delivery, and two glass jars are broken.
+
+3
+00:00:10,279 --> 00:00:14,879
+She sends a photo in chat. The service agent finds her order and offers a replacement.
+
+4
+00:00:15,029 --> 00:00:20,607
+The replacement order is created in Dynamics 365 Commerce within policy, and ships on the night truck.
+
+5
+00:00:20,607 --> 00:00:22,302
+No one had to approve an email.
+
+6
+00:00:22,452 --> 00:00:28,979
+The next day, twelve customers who need more than the policy allows reach a care specialist, with the full story already on screen.
+
+7
+00:00:29,129 --> 00:00:33,541
+On Friday, care lead Jasmine Brooks asks Cowork why damage cases are up.
+
+8
+00:00:33,541 --> 00:00:36,972
+One box size, one fulfillment center, one carrier route.
+
+9
+00:00:37,122 --> 00:00:42,683
+Two weeks after a packaging fix, damage cases are down by two thirds, and most customers are buying again.
+
+10
+00:00:42,833 --> 00:00:44,331
+Made right in one contact.
+
+11
+00:00:44,331 --> 00:00:50,612
+Dynamics runs the orders and cases, agents resolve the simple ones, and Cowork helps the team find the cause.
+

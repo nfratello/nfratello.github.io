@@ -1,0 +1,18 @@
+{
+  "title": "A day in the life \u00b7 Hospitality & Travel | Intelligent Business Process Hub",
+  "ogTitle": "A day in the life \u00b7 Hospitality & Travel | Intelligent Business Process Hub",
+  "ogDescription": "Walk one storm night at Contoso Hospitality, moment by moment, on Copilot, Cowork, Power Apps, Copilot Studio, Dynamics 365 and Agent 365.",
+  "ogImage": "https://nfratello.github.io/Intelligent_Business_Process_Hub/Hospitality/Day/poster.jpg",
+  "canonical": "https://nfratello.github.io/Intelligent_Business_Process_Hub/Hospitality/Day/",
+  "iconSwap": {
+    "i-copilot": "Microsoft Copilot",
+    "i-cowork": "Copilot Cowork",
+    "i-csvc": "Dynamics 365 Customer Service",
+    "i-pa": "Power Apps",
+    "i-cs": "Microsoft Copilot Studio",
+    "i-a365": "Microsoft Agent 365",
+    "i-d365": "Dynamics 365",
+    "i-pau": "Power Automate",
+    "i-dv": "Dataverse"
+  }
+}

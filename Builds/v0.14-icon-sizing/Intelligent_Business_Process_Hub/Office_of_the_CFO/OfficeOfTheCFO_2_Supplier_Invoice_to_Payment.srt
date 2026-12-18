@@ -1,0 +1,103 @@
+1
+00:00:00,100 --> 00:00:02,493
+Contoso Holdings, supplier
+invoice to payment.
+
+2
+00:00:02,543 --> 00:00:05,946
+A week of consumer products
+invoices, matched, answered and paid,
+
+3
+00:00:05,996 --> 00:00:07,168
+with one fraud stopped.
+
+4
+00:00:07,568 --> 00:00:11,738
+Today, invoices are keyed from PDFs,
+suppliers chase payments by email,
+
+5
+00:00:11,788 --> 00:00:15,601
+and bank-detail changes arrive by
+email with no consistent check.
+
+6
+00:00:16,001 --> 00:00:19,655
+On Monday, invoice capture
+has read 3,940 invoices,
+
+7
+00:00:19,705 --> 00:00:22,706
+and 91% matched their orders and receipts.
+
+8
+00:00:23,106 --> 00:00:27,346
+Cowork explains the biggest exception:
+a resin surcharge nobody announced.
+
+9
+00:00:27,396 --> 00:00:30,477
+Farida pays the matched lines
+and holds the surcharge.
+
+10
+00:00:30,877 --> 00:00:34,412
+Overnight, the supplier agent answers
+41 payment questions from the ledger,
+
+11
+00:00:34,462 --> 00:00:36,563
+and routes a bank-change
+request to the team.
+
+12
+00:00:36,963 --> 00:00:39,466
+Anouk calls the supplier
+on the number on file.
+
+13
+00:00:39,516 --> 00:00:44,030
+They never changed banks, so she rejects
+the change and protects a $212,000 payment.
+
+14
+00:00:44,430 --> 00:00:47,278
+On Thursday, Farida builds
+the payment proposal,
+
+15
+00:00:47,328 --> 00:00:51,746
+captures $46,000 of early-payment
+discounts, and leaves held invoices out.
+
+16
+00:00:52,146 --> 00:00:56,279
+On Friday, treasury checks the cash and
+the controls in Cowork, approves the run,
+
+17
+00:00:56,329 --> 00:00:57,880
+and suppliers are paid on time.
+
+18
+00:00:58,280 --> 00:01:00,377
+Dynamics 365 runs the transaction.
+
+19
+00:01:00,427 --> 00:01:02,651
+Agents do the work around the clock.
+
+20
+00:01:02,701 --> 00:01:04,798
+And Cowork is where people decide.
+
+21
+00:01:05,198 --> 00:01:08,967
+Contoso Holdings is a fictional company,
+and the figures are illustrative.
+
+22
+00:01:09,017 --> 00:01:11,290
+Start with one process,
+and your own numbers.

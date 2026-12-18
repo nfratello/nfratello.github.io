@@ -1,0 +1,110 @@
+1
+00:00:00,100 --> 00:00:02,488
+Contoso Worldwide, new
+agent to governed agent.
+
+2
+00:00:02,538 --> 00:00:03,836
+In the outpatient clinics,
+
+3
+00:00:03,886 --> 00:00:07,570
+a front-desk agent goes from first
+build to approved rollout in one day.
+
+4
+00:00:07,970 --> 00:00:10,057
+Today, security finds new agents late.
+
+5
+00:00:10,107 --> 00:00:13,320
+There's no list of owners, no
+view of the data they reach,
+
+6
+00:00:13,370 --> 00:00:14,951
+and reviews take three weeks.
+
+7
+00:00:15,351 --> 00:00:18,587
+At nine, Imogen builds Front
+Desk Helper in Copilot Studio,
+
+8
+00:00:18,637 --> 00:00:20,481
+for administrative questions only.
+
+9
+00:00:20,531 --> 00:00:22,542
+It gets its own Entra agent identity.
+
+10
+00:00:22,942 --> 00:00:26,898
+By 11, it's in the Agent 365
+registry with an owner and a sponsor,
+
+11
+00:00:26,948 --> 00:00:29,750
+waiting for approval to
+reach all clinic staff.
+
+12
+00:00:30,150 --> 00:00:33,093
+Purview finds a staff rosters
+folder the agent could reach.
+
+13
+00:00:33,143 --> 00:00:36,036
+It's taken out, and a data
+loss prevention policy goes on.
+
+14
+00:00:36,436 --> 00:00:38,803
+Gwendolyn reviews the evidence in Cowork.
+
+15
+00:00:38,853 --> 00:00:43,107
+One gap remains: runtime blocking
+isn't on yet, so she asks for it first.
+
+16
+00:00:43,507 --> 00:00:47,585
+With Defender protection on, she approves
+the agent for 640 administrative staff,
+
+17
+00:00:47,635 --> 00:00:49,368
+under the clinics' standard policy.
+
+18
+00:00:49,768 --> 00:00:52,893
+A week later, Cowork sums up
+usage and one blocked tool call,
+
+19
+00:00:52,943 --> 00:00:55,288
+and Gwendolyn shares it
+with the clinic leads.
+
+20
+00:00:55,688 --> 00:00:59,880
+Microsoft Entra, Defender, Purview
+and Sentinel enforce the controls.
+
+21
+00:00:59,930 --> 00:01:01,540
+Agents check and recommend.
+
+22
+00:01:01,590 --> 00:01:03,630
+And Cowork is where people decide.
+
+23
+00:01:04,030 --> 00:01:07,936
+Contoso Worldwide is a fictional company,
+and the figures are illustrative.
+
+24
+00:01:07,986 --> 00:01:10,310
+Start with one process,
+and your own numbers.

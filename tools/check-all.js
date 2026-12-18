@@ -46,6 +46,7 @@ const CHECKS = [
   ['scroll-width (FH142)', 'fh142-scroll-width-check.js'],
   ['hero-wide-screen (FH144)', 'fh144-hero-wide-check.js'],
   ['preview-scroll-hero (FH145/146)', 'fh145-next-check.js'],
+  ['icon-visible-size (FH147)', 'fh147-icon-size-check.js'],
 ];
 
 // How many check scripts run at once. Each may itself open several browser

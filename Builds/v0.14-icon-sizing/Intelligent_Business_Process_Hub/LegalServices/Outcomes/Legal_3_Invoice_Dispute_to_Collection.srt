@@ -1,0 +1,103 @@
+1
+00:00:00,100 --> 00:00:02,747
+Contoso Legal, invoice
+dispute to collection.
+
+2
+00:00:02,797 --> 00:00:07,122
+A $44,000 short payment, explained by
+lunch and collected in three weeks.
+
+3
+00:00:07,522 --> 00:00:09,631
+Today, short payments arrive unexplained,
+
+4
+00:00:09,681 --> 00:00:12,054
+rejected lines are matched
+to entries by hand,
+
+5
+00:00:12,104 --> 00:00:14,950
+and the evidence for an appeal
+sits in someone's inbox.
+
+6
+00:00:15,350 --> 00:00:15,918
+Overnight,
+
+7
+00:00:15,968 --> 00:00:21,113
+the firm's rejection agent reads Litware's
+report and matches all 38 rejected lines.
+
+8
+00:00:21,163 --> 00:00:23,586
+At 7:20, Leilani sees the short payment.
+
+9
+00:00:23,986 --> 00:00:26,200
+At 8:30, Cowork groups
+the lines by reason,
+
+10
+00:00:26,250 --> 00:00:30,254
+and finds the email where Litware approved
+this year's rates back in January.
+
+11
+00:00:30,654 --> 00:00:32,726
+At ten past ten, Quentin
+approves the appeal,
+
+12
+00:00:32,776 --> 00:00:36,592
+and decides to write off five expense lines
+that broke the client's travel limits.
+
+13
+00:00:36,992 --> 00:00:39,927
+Before noon, Leilani posts the
+write-off with a reason code,
+
+14
+00:00:39,977 --> 00:00:43,211
+and the appeal and corrected lines
+go to Litware's billing portal.
+
+15
+00:00:43,611 --> 00:00:46,685
+On day nine, Litware accepts the
+appeal and the corrected lines,
+
+16
+00:00:46,735 --> 00:00:50,054
+and the agent's rules are updated
+so next month's bill gets it right.
+
+17
+00:00:50,454 --> 00:00:54,450
+On day 21, the payment arrives, and
+the October invoice closes at zero.
+
+18
+00:00:54,850 --> 00:00:56,943
+Dynamics 365 runs the transaction.
+
+19
+00:00:56,993 --> 00:00:59,211
+Agents do the work around the clock.
+
+20
+00:00:59,261 --> 00:01:01,354
+And Cowork is where people decide.
+
+21
+00:01:01,754 --> 00:01:05,388
+Contoso Legal is a fictional law firm,
+and the figures are illustrative.
+
+22
+00:01:05,438 --> 00:01:07,690
+Start with one process,
+and your own numbers.

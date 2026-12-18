@@ -1,0 +1,301 @@
+{
+ "version": "1.0",
+ "date": "2026-12-04",
+ "note": "FH88 card text updates. For each card id: replace the questions list (now 'Questions for your team', written in the client's own voice) and use share_text as the text for 'Share this outcome'. Ids match the Hub cards built from Hub_Outcomes_Spec v1.0-v1.2 and TMG v1.0. Hospitality ids s1-s3 carry questions only; keep their existing LinkedIn text as share_text.",
+ "cards": {
+  "a1": {
+   "industry": "AEC",
+   "headline": "Every client change priced before the work starts",
+   "questions": [
+    "How do client changes reach our project teams today?",
+    "How long before we know what a change costs?",
+    "How often does design work start before a change is approved?",
+    "How much fee did unbilled changes cost us last year?",
+    "What does a principal see across all projects?"
+   ],
+   "share_text": "Client changes are where architecture fees quietly leak. In this illustrative Contoso story, every change request is logged against the project in Dynamics 365 Project Operations, Copilot Cowork shows the fee, schedule and contract impact in a minute, and the proposal goes out before anyone draws a line. Approved changes are billed. None are done for free. See the one-minute story:"
+  },
+  "e1": {
+   "industry": "AEC",
+   "headline": "Site questions answered in days, not weeks",
+   "questions": [
+    "How long does an RFI take to answer on our projects today?",
+    "How many questions get answered more than once?",
+    "Who checks submittals, and how long does it take?",
+    "Do we track the design hours RFIs use?",
+    "When does the owner hear about RFI delays?"
+   ],
+   "share_text": "The median RFI takes 9.7 days to answer, according to the Navigant Construction Forum. In this illustrative Contoso story, Copilot Cowork drafts answers from the spec, the drawings and past RFIs, an agent checks shop drawings against the spec, and every answer and design hour is tracked in Dynamics 365 Project Operations. See the one-minute story:"
+  },
+  "c1": {
+   "industry": "AEC",
+   "headline": "From site progress to a paid invoice in 24 days",
+   "questions": [
+    "How long does it take to build a pay application today?",
+    "How often does the owner dispute percent complete?",
+    "Where does progress evidence live?",
+    "How long from invoice to cash?",
+    "How is retainage tracked across projects?"
+   ],
+   "share_text": "US contractors waited 83 days on average from invoice to payment in 2024-25. In this illustrative Contoso story, daily site reports become progress in Dynamics 365 Project Operations, Copilot Cowork drafts and checks the pay application, and the invoice goes out from Dynamics 365 Finance with its proof attached. See the one-minute story:"
+  },
+  "m1": {
+   "industry": "Manufacturing",
+   "headline": "A 38-line order confirmed before lunch, with dates the plant can keep",
+   "questions": [
+    "How long does it take to enter a large order today?",
+    "How often do we change a promise date after we give it?",
+    "Where does our team get available-to-promise today?",
+    "When does credit find out about a big order?",
+    "How many orders are expedited each month, and what does it cost?"
+   ],
+   "share_text": "Most manufacturers still promise delivery dates from a spreadsheet. In this illustrative Contoso story, an order intake agent turns a 38-line PO email into a sales order in Dynamics 365 Supply Chain Management, Copilot Cowork checks every line against the plan, and credit is cleared in Dynamics 365 Finance before release. See the one-minute story:"
+  },
+  "m2": {
+   "industry": "Manufacturing",
+   "headline": "11 of 14 late orders rescued before the customer called",
+   "questions": [
+    "How do we find out an order is going to be late today?",
+    "How long does it take to line up sales, the plant and logistics?",
+    "How do we weigh expediting against splitting a shipment?",
+    "When does the customer hear about it?",
+    "What do we learn from each late order?"
+   ],
+   "share_text": "Most planners find out an order is late when the customer calls. In this illustrative Contoso story, Copilot Cowork flags the orders at risk with the reason, an agent weighs the options, and Dynamics 365 Supply Chain Management carries one plan across sales, the plant and logistics. See the one-minute story:"
+  },
+  "m3": {
+   "industry": "Manufacturing",
+   "headline": "Six failures predicted, six prevented",
+   "questions": [
+    "How many unplanned stops did we have last month?",
+    "What happens to sensor alerts today?",
+    "How do we choose when to take a machine down?",
+    "How often is the part missing when the technician arrives?",
+    "What does an hour of downtime cost on our busiest line?"
+   ],
+   "share_text": "The best breakdown is the one that never happens. In this illustrative Contoso story, an agent reads machine sensors and raises a request in Dynamics 365 Supply Chain Management, Copilot Cowork finds the best window, part and technician, and the fix happens during a planned changeover. See the one-minute story:"
+  },
+  "m4": {
+   "industry": "Manufacturing",
+   "headline": "Line failures and three complaints traced to one supplier lot, contained the same morning",
+   "questions": [
+    "How long does it take to connect a complaint to a supplier lot?",
+    "How do we trace a lot across plants, stock and shipments today?",
+    "When do affected customers hear from us?",
+    "How do we recover costs from suppliers today?",
+    "What is our cost of poor quality, and who sees it?"
+   ],
+   "share_text": "Quality signals rarely arrive as one clear message. In this illustrative Contoso story, Copilot Cowork links line test failures and three customer complaints to one supplier lot, Dynamics 365 Supply Chain Management blocks the stock, customers hear first, and the supplier gets a corrective action request with the evidence. See the one-minute story:"
+  },
+  "m5": {
+   "industry": "Manufacturing",
+   "headline": "A failing compressor fixed on the first visit, before the line stopped",
+   "questions": [
+    "How many of our installed machines send data today, and who sees it?",
+    "What share of jobs need a second visit for a part?",
+    "How do we decide which technician goes where?",
+    "How long from job complete to invoice?",
+    "How many agreements renew on time?"
+   ],
+   "share_text": "Most service still starts with an angry phone call. In this illustrative Contoso story, a compressor alert becomes a work order in Dynamics 365 Field Service, an agent proposes the right technician and part, Copilot Cowork checks the bill against the agreement, and sales gets a renewal with the story of the save. See the one-minute story:"
+  },
+  "r1": {
+   "industry": "Retail & Consumer Goods",
+   "headline": "Fourteen stores refilled before they ran out",
+   "questions": [
+    "How do we find out a store is about to run out today?",
+    "How long does it take to set up store transfers?",
+    "How often do we buy more while stock sits in other stores?",
+    "What did out-of-stocks cost us last promotion?",
+    "Who sees store and warehouse stock together?"
+   ],
+   "share_text": "Most stockouts are found after the weekend is over. In this illustrative Contoso story, an agent watches store sales against stock, Copilot Cowork builds a transfer plan in minutes, and Dynamics 365 Supply Chain Management moves stock before anyone buys more. See the one-minute story:"
+  },
+  "r2": {
+   "industry": "Retail & Consumer Goods",
+   "headline": "Retailer deductions matched in minutes, disputed in days",
+   "questions": [
+    "How many deductions do we receive each month?",
+    "How long does it take to match one to a promotion?",
+    "How many age past the dispute window?",
+    "What did we write off last year?",
+    "Do sales and finance see the same deductions?"
+   ],
+   "share_text": "Consumer goods companies write off deductions they could have disputed. In this illustrative Contoso story, an agent reads each remittance into Dynamics 365 Finance, Copilot Cowork matches deductions to promotions in Dynamics 365 Sales, and disputes go out with evidence the same morning. See the one-minute story:"
+  },
+  "r3": {
+   "industry": "Retail & Consumer Goods",
+   "headline": "A damaged delivery made right in one contact",
+   "questions": [
+    "How many contacts does a damaged delivery take to resolve?",
+    "Who can approve a replacement or refund today?",
+    "How often do customers repeat their story?",
+    "Do we know why the damage happens?",
+    "What do refunds cost us each month?"
+   ],
+   "share_text": "Customers should only have to tell their story once. In this illustrative Contoso story, a service agent in Dynamics 365 Contact Center resolves a damaged delivery in one chat, Dynamics 365 Commerce ships the replacement that night, and Copilot Cowork finds the packaging problem behind the cases. See the one-minute story:"
+  },
+  "h1": {
+   "industry": "Health & Life Sciences",
+   "headline": "Every recalled unit found and pulled the same day",
+   "questions": [
+    "How do recall notices reach our supply team today?",
+    "How long does it take to find every affected unit?",
+    "Do we track lots in carts and clinics?",
+    "How do we prove a recall is complete?",
+    "Who substitutes stock, and how fast?"
+   ],
+   "share_text": "Recalls should not depend on walking the floors. In this illustrative Contoso story, an agent matches a supplier recall to items in Dynamics 365 Supply Chain Management, Copilot Cowork traces every unit by location, and the lot is blocked and replaced the same day. See the one-minute story:"
+  },
+  "h2": {
+   "industry": "Health & Life Sciences",
+   "headline": "Referrals booked in days, not weeks, and none lost",
+   "questions": [
+    "How do referrals reach us today, and in how many formats?",
+    "How long before a referral is reviewed?",
+    "How often is information missing?",
+    "How many patients never get booked?",
+    "Who can see every open referral?"
+   ],
+   "share_text": "A referral that never gets booked is a patient who never gets seen. In this illustrative Contoso story, an agent turns every referral into a case in Dynamics 365 Customer Service, Copilot Cowork finds what is missing on day one, and patients book by text through Dynamics 365 Contact Center. See the one-minute story:"
+  },
+  "h3": {
+   "industry": "Health & Life Sciences",
+   "headline": "Sponsor invoices out the week the work is done",
+   "questions": [
+    "How often do we invoice study sponsors today?",
+    "How do completed visits reach finance?",
+    "How much study work goes unbilled?",
+    "How are contract budgets checked?",
+    "How long from visit to cash?"
+   ],
+   "share_text": "Research teams do the work every day but often bill it every quarter. In this illustrative Contoso story, an agent logs completed study visits in Dynamics 365 Project Operations, Copilot Cowork checks every line against the sponsor contract, and the invoice goes out from Dynamics 365 Finance the same week. See the one-minute story:"
+  },
+  "f1": {
+   "industry": "Financial Services",
+   "headline": "A $4 million line funded in 14 days, not six weeks",
+   "questions": [
+    "How long does it take to fund a commercial loan today?",
+    "How much banker time goes to chasing documents?",
+    "How are credit memos drafted?",
+    "How are closing conditions tracked?",
+    "How many deals go to faster lenders?"
+   ],
+   "share_text": "Commercial loans often wait weeks on paperwork, not decisions. In this illustrative Contoso story, a document agent collects and checks every file, Copilot Cowork drafts the credit memo for the analyst, and Dynamics 365 Sales and Customer Service track the deal to funding in two weeks. Credit decisions stay with people. See the one-minute story:"
+  },
+  "f2": {
+   "industry": "Financial Services",
+   "headline": "Storm claims paid in about two days, not weeks",
+   "questions": [
+    "How do customers report a claim today?",
+    "How long does a simple claim take to pay?",
+    "How much adjuster time goes to collecting documents?",
+    "How many calls are about claim status?",
+    "How do we see a catastrophe event as a whole?"
+   ],
+   "share_text": "After a storm, every hour matters to policyholders. In this illustrative Contoso story, a claims agent takes the first report in Dynamics 365 Contact Center, Copilot Cowork gives the adjuster the whole claim in one view, and Dynamics 365 Finance pays the shop the same day. Settlement decisions stay with people. See the one-minute story:"
+  },
+  "f3": {
+   "industry": "Financial Services",
+   "headline": "A business account open in two days, not two weeks",
+   "questions": [
+    "How long does it take to open a business account today?",
+    "When do we find out a document is missing?",
+    "How often are clients asked twice?",
+    "How do compliance reviewers see the file?",
+    "What does slow onboarding cost in deposits?"
+   ],
+   "share_text": "A new client should not wait two weeks to bank with you. In this illustrative Contoso story, an onboarding agent collects and checks every document in Dynamics 365 Customer Service, Copilot Cowork confirms the file before compliance, and the account opens on day two. Compliance decisions stay with people. See the one-minute story:"
+  },
+  "t1": {
+   "industry": "Telecommunications, Media & Gaming",
+   "headline": "47 stuck orders found overnight, all activated by morning",
+   "questions": [
+    "How do we find orders that fall out today?",
+    "How long does a stuck order sit before someone fixes it?",
+    "How many installs slip because of order errors?",
+    "Who fixes the root cause so it does not come back?",
+    "How many calls are customers chasing an order?"
+   ],
+   "share_text": "Most stuck orders are found when the customer calls. In this illustrative Contoso story, an agent fixes order fallout overnight, Copilot Cowork turns 16 exceptions into one decision, and Dynamics 365 Field Service keeps every install on schedule. See the one-minute story:"
+  },
+  "t2": {
+   "industry": "Telecommunications, Media & Gaming",
+   "headline": "A $42 surprise explained and credited in one reply",
+   "questions": [
+    "How long does a billing question take to answer today?",
+    "How many screens does care use to explain one charge?",
+    "Who approves credits, and how long does it take?",
+    "What are our top three causes of bill shock?",
+    "How many billing contacts become complaints?"
+   ],
+   "share_text": "Bill shock is one of the most manual jobs in telecom. In this illustrative Contoso story, an agent traces the charge, Copilot Cowork drafts a plain reply with the credit, and Dynamics 365 Customer Service closes it in one contact. See the one-minute story:"
+  },
+  "t3": {
+   "industry": "Telecommunications, Media & Gaming",
+   "headline": "3,412 customers told and credited before they called",
+   "questions": [
+    "How do we find out which customers an outage affects?",
+    "How long before customers hear from us?",
+    "How are outage credits calculated and applied today?",
+    "How many calls does a large outage create?",
+    "Who sees the network, field and care picture together?"
+   ],
+   "share_text": "In most outages, customers find out before the operator tells them. In this illustrative Contoso story, an agent maps a fiber cut to every account, Dynamics 365 Field Service sends the crew, and Copilot Cowork gets messages and credits out before the phones ring. See the one-minute story:"
+  },
+  "t4": {
+   "industry": "Telecommunications, Media & Gaming",
+   "headline": "A 40-site quote built, checked and approved in a day",
+   "questions": [
+    "How long does a multi-site business quote take today?",
+    "How do we check that every site can be served?",
+    "How long do discount approvals take?",
+    "How many signed orders fail later?",
+    "Where do sellers build quotes today?"
+   ],
+   "share_text": "Business quotes still take a week and some fail after signing. In this illustrative Contoso story, an agent checks every site, Copilot Cowork builds the quote in Dynamics 365 Sales, and the deal desk approves in minutes. See the one-minute story:"
+  },
+  "t5": {
+   "industry": "Telecommunications, Media & Gaming",
+   "headline": "71% of failed payments recovered, without blanket discounts",
+   "questions": [
+    "How many payments fail each month, and why?",
+    "How are retries timed today?",
+    "Do all subscribers get the same reminder?",
+    "Who decides when a save offer is worth it?",
+    "How many subscribers leave without choosing to?"
+   ],
+   "share_text": "Many subscribers who leave over a failed card never meant to go. In this illustrative Contoso story, an agent groups failed payments by reason, Copilot Cowork builds the recovery plan, and Dynamics 365 Customer Insights - Journeys reminds subscribers with consent. See the one-minute story:"
+  },
+  "s1": {
+   "industry": "Hospitality",
+   "questions": [
+    "What happened the last time weather or an oversell hit one of our properties?",
+    "How long does it take to know which guests are affected?",
+    "Who decides comp, and how consistent is it?",
+    "How many of those guests could have been served without a call?",
+    "When does revenue management find out?",
+    "What does leadership see the next morning?"
+   ]
+  },
+  "s2": {
+   "industry": "Hospitality",
+   "questions": [
+    "How fast do we answer a group RFP today?",
+    "How many RFPs do we decline for lack of time?",
+    "How do we decide if a group is worth the displacement?",
+    "How many master bills end in a dispute?",
+    "How long from event end to cash collected?"
+   ]
+  },
+  "s3": {
+   "industry": "Hospitality",
+   "questions": [
+    "How many days does AP spend each month matching invoices?",
+    "How often do we pay a price that differs from the order?",
+    "When does a GM see last week's food and labor cost?",
+    "Which outlet surprised us most last quarter?"
+   ]
+  }
+ }
+}

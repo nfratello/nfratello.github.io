@@ -1,0 +1,103 @@
+1
+00:00:00,100 --> 00:00:02,910
+Contoso Enterprises, campaign
+brief to live journey.
+
+2
+00:00:02,960 --> 00:00:07,530
+A holiday win-back campaign for the electronics
+stores, briefed and live in one day.
+
+3
+00:00:07,930 --> 00:00:10,915
+Today, a win-back campaign
+takes two weeks: five hand-offs,
+
+4
+00:00:10,965 --> 00:00:14,310
+consent checked at the last minute,
+and results reviewed too late.
+
+5
+00:00:14,710 --> 00:00:17,111
+At 8:30, Margaux asks Cowork for a brief.
+
+6
+00:00:17,161 --> 00:00:21,954
+It drafts one from last year's results:
+a trade-in bonus, two emails, four weeks.
+
+7
+00:00:22,354 --> 00:00:25,538
+Henrik describes the
+audience in one sentence.
+
+8
+00:00:25,588 --> 00:00:29,966
+Query assist builds the segment:
+48,200 lapsed loyalty members.
+
+9
+00:00:30,366 --> 00:00:33,073
+Isadora gives Copilot the
+key points and the tone.
+
+10
+00:00:33,123 --> 00:00:37,263
+It drafts the emails, and she rewrites
+the subject line and the offer terms.
+
+11
+00:00:37,663 --> 00:00:42,364
+At 1:30, the Journey Creation Agent proposes
+the journey from the segment and the emails.
+
+12
+00:00:42,414 --> 00:00:44,659
+Nothing goes live until
+a person publishes.
+
+13
+00:00:45,059 --> 00:00:49,010
+Cowork checks consent with the
+same rules used at send time.
+
+14
+00:00:49,060 --> 00:00:52,544
+46,890 members can be emailed,
+and Margaux publishes.
+
+15
+00:00:52,944 --> 00:00:54,580
+On day three, 41% have opened.
+
+16
+00:00:54,630 --> 00:00:58,008
+Cowork suggests leading the
+reminder with the trade-in offer,
+
+17
+00:00:58,058 --> 00:00:59,806
+and Margaux approves the change.
+
+18
+00:01:00,206 --> 00:01:02,296
+Dynamics 365 runs the transaction.
+
+19
+00:01:02,346 --> 00:01:04,562
+Agents do the work around the clock.
+
+20
+00:01:04,612 --> 00:01:06,702
+And Cowork is where people decide.
+
+21
+00:01:07,102 --> 00:01:10,926
+Contoso Enterprises is a fictional
+company, and the figures are illustrative.
+
+22
+00:01:10,976 --> 00:01:13,190
+Start with one process,
+and your own numbers.

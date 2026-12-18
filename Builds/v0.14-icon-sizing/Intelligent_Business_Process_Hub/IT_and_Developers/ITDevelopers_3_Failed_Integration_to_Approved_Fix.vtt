@@ -1,0 +1,82 @@
+WEBVTT
+
+00:00:00.100 --> 00:00:03.235
+Contoso Industries, failed
+integration to approved fix.
+
+00:00:03.285 --> 00:00:04.509
+On a Saturday morning,
+
+00:00:04.559 --> 00:00:08.274
+web orders at the home goods
+business stop reaching Dynamics 365.
+
+00:00:08.674 --> 00:00:12.094
+Today, failures are found by
+people, logs are searched by hand,
+
+00:00:12.144 --> 00:00:15.069
+and held orders are replayed
+by hand, sometimes twice.
+
+00:00:15.469 --> 00:00:18.274
+At 6:30, Azure SRE Agent
+traces the failures to
+
+00:00:18.324 --> 00:00:21.128
+an online store release
+that renamed one field.
+
+00:00:21.528 --> 00:00:23.290
+Dorotea asks Cowork for the options.
+
+00:00:23.340 --> 00:00:27.416
+Rolling back would pull the weekend
+promotion, so she approves fixing the mapping.
+
+00:00:27.816 --> 00:00:30.372
+Copilot drafts the fix as a pull request.
+
+00:00:30.422 --> 00:00:34.504
+Gideon reviews every line, applies
+one suggestion, and merges it.
+
+00:00:34.904 --> 00:00:36.967
+Production waits for a required reviewer.
+
+00:00:37.017 --> 00:00:39.749
+Oswin approves, and new
+orders flow again before nine.
+
+00:00:40.149 --> 00:00:44.998
+Cowork checks the replay: no
+duplicates, 41 possible back orders.
+
+00:00:45.048 --> 00:00:48.766
+Dorotea approves, and all
+1,312 orders go through.
+
+00:00:49.166 --> 00:00:52.225
+By a quarter past ten, Cowork
+drafts the update for the business,
+
+00:00:52.275 --> 00:00:53.229
+and Dorotea sends it.
+
+00:00:53.629 --> 00:00:56.373
+Power Platform, Azure and
+GitHub run the systems.
+
+00:00:56.423 --> 00:00:58.425
+Agents do the work around the clock.
+
+00:00:58.475 --> 00:01:00.364
+And Cowork is where people decide.
+
+00:01:00.764 --> 00:01:04.524
+Contoso Industries is a fictional
+company, and the figures are illustrative.
+
+00:01:04.574 --> 00:01:06.780
+Start with one process,
+and your own numbers.

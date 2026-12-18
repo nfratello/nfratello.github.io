@@ -1,0 +1,86 @@
+[
+  {
+    "industry": "LegalServices",
+    "video": "Intelligent_Business_Process_Hub\\LegalServices\\Outcomes\\Legal_1_New_Matter_Intake_to_Engagement.mp4",
+    "scene_index": 0,
+    "timecode": 3.9,
+    "still": "qa\\device_audit\\LegalServices\\Legal_1_New_Matter_Intake_to_Engagement_scene00_t3.9.png"
+  },
+  {
+    "industry": "LegalServices",
+    "video": "Intelligent_Business_Process_Hub\\LegalServices\\Outcomes\\Legal_1_New_Matter_Intake_to_Engagement.mp4",
+    "scene_index": 1,
+    "timecode": 34.5,
+    "still": "qa\\device_audit\\LegalServices\\Legal_1_New_Matter_Intake_to_Engagement_scene01_t34.5.png"
+  },
+  {
+    "industry": "LegalServices",
+    "video": "Intelligent_Business_Process_Hub\\LegalServices\\Outcomes\\Legal_1_New_Matter_Intake_to_Engagement.mp4",
+    "scene_index": 2,
+    "timecode": 64.4,
+    "still": "qa\\device_audit\\LegalServices\\Legal_1_New_Matter_Intake_to_Engagement_scene02_t64.4.png"
+  },
+  {
+    "industry": "LegalServices",
+    "video": "Intelligent_Business_Process_Hub\\LegalServices\\Outcomes\\Legal_1_New_Matter_Intake_to_Engagement.mp4",
+    "scene_index": 3,
+    "timecode": 70.3,
+    "still": "qa\\device_audit\\LegalServices\\Legal_1_New_Matter_Intake_to_Engagement_scene03_t70.3.png"
+  },
+  {
+    "industry": "LegalServices",
+    "video": "Intelligent_Business_Process_Hub\\LegalServices\\Outcomes\\Legal_2_Pre_Bill_Review_to_Paid_Invoice.mp4",
+    "scene_index": 0,
+    "timecode": 4.1,
+    "still": "qa\\device_audit\\LegalServices\\Legal_2_Pre_Bill_Review_to_Paid_Invoice_scene00_t4.1.png"
+  },
+  {
+    "industry": "LegalServices",
+    "video": "Intelligent_Business_Process_Hub\\LegalServices\\Outcomes\\Legal_2_Pre_Bill_Review_to_Paid_Invoice.mp4",
+    "scene_index": 1,
+    "timecode": 35.8,
+    "still": "qa\\device_audit\\LegalServices\\Legal_2_Pre_Bill_Review_to_Paid_Invoice_scene01_t35.8.png"
+  },
+  {
+    "industry": "LegalServices",
+    "video": "Intelligent_Business_Process_Hub\\LegalServices\\Outcomes\\Legal_2_Pre_Bill_Review_to_Paid_Invoice.mp4",
+    "scene_index": 2,
+    "timecode": 66.1,
+    "still": "qa\\device_audit\\LegalServices\\Legal_2_Pre_Bill_Review_to_Paid_Invoice_scene02_t66.1.png"
+  },
+  {
+    "industry": "LegalServices",
+    "video": "Intelligent_Business_Process_Hub\\LegalServices\\Outcomes\\Legal_2_Pre_Bill_Review_to_Paid_Invoice.mp4",
+    "scene_index": 3,
+    "timecode": 71.9,
+    "still": "qa\\device_audit\\LegalServices\\Legal_2_Pre_Bill_Review_to_Paid_Invoice_scene03_t71.9.png"
+  },
+  {
+    "industry": "LegalServices",
+    "video": "Intelligent_Business_Process_Hub\\LegalServices\\Outcomes\\Legal_3_Invoice_Dispute_to_Collection.mp4",
+    "scene_index": 0,
+    "timecode": 4.1,
+    "still": "qa\\device_audit\\LegalServices\\Legal_3_Invoice_Dispute_to_Collection_scene00_t4.1.png"
+  },
+  {
+    "industry": "LegalServices",
+    "video": "Intelligent_Business_Process_Hub\\LegalServices\\Outcomes\\Legal_3_Invoice_Dispute_to_Collection.mp4",
+    "scene_index": 1,
+    "timecode": 35.2,
+    "still": "qa\\device_audit\\LegalServices\\Legal_3_Invoice_Dispute_to_Collection_scene01_t35.2.png"
+  },
+  {
+    "industry": "LegalServices",
+    "video": "Intelligent_Business_Process_Hub\\LegalServices\\Outcomes\\Legal_3_Invoice_Dispute_to_Collection.mp4",
+    "scene_index": 2,
+    "timecode": 65.1,
+    "still": "qa\\device_audit\\LegalServices\\Legal_3_Invoice_Dispute_to_Collection_scene02_t65.1.png"
+  },
+  {
+    "industry": "LegalServices",
+    "video": "Intelligent_Business_Process_Hub\\LegalServices\\Outcomes\\Legal_3_Invoice_Dispute_to_Collection.mp4",
+    "scene_index": 3,
+    "timecode": 71.0,
+    "still": "qa\\device_audit\\LegalServices\\Legal_3_Invoice_Dispute_to_Collection_scene03_t71.0.png"
+  }
+]

@@ -1,0 +1,92 @@
+{
+  "name": "Frontier with Microsoft design tokens",
+  "version": "1.5",
+  "updated": "2026-11-22",
+  "font": "\"Segoe Sans Text\",\"Segoe UI Variable Text\",\"Segoe UI\",Carlito,Arial,sans-serif",
+  "font_display": "\"Segoe Sans Display\",\"Segoe UI Variable Display\",\"Segoe UI\",Carlito,Arial,sans-serif",
+  "pageMax": 1240,
+  "pagePad": {
+    "default": 28,
+    "mobile": 16
+  },
+  "journeyA": { "place": "Home", "from": "#0ea5e9", "to": "#2563eb" },
+  "journeyB": { "place": "The Brief", "from": "#2563eb", "to": "#6366f1" },
+  "journeyC": { "place": "The Hub", "from": "#6366f1", "to": "#a855f7" },
+  "journeyD": { "place": "The Coach", "from": "#a855f7", "to": "#db2777" },
+  "colors": {
+    "navy": "#081628",
+    "ink": "#0f172a",
+    "muted": "#475569",
+    "line": "#e2e8f0",
+    "off": "#f6f7f9",
+    "white": "#ffffff",
+    "d365": "#002050",
+    "agent": "#6d28d9",
+    "cowork": "#0e7490",
+    "teal_l": "#67e8f9",
+    "brief": "#c2410c",
+    "hub": "#0e7490",
+    "coach": "#6d28d9"
+  },
+  "buttons": {
+    "primary": { "note": "Subscribe only, header and any Subscribe form", "fill": "#0f6cbd", "hover": "#115ea3", "pressed": "#0f548c", "text": "#ffffff" },
+    "brief": { "note": "Anything that opens The Brief", "fill": "#1d4ed8", "hover": "#1e40af", "text": "#ffffff" },
+    "hub": { "note": "Anything that opens The Hub, the storyboard, Dynamics 365 skills or Industries", "fill": "#4f46e5", "hover": "#4338ca", "text": "#ffffff" },
+    "coach": { "note": "Anything that opens The Coach", "fill": "#9333ea", "hover": "#7e22ce", "text": "#ffffff" },
+    "rule": "Solid colors only, never gradients. White text at 4.5:1 or better in every state (default, hover, pressed, focus). Hover deepens the color, lifts 1px and adds a soft glow in the button's own color; pressed is deeper again with no lift; keyboard focus adds a white outline plus a ring in the button's color. 150ms transition, disabled under prefers-reduced-motion."
+  },
+  "industry_colors": {
+    "All Industries": "#c2410c",
+    "Hospitality": "#0e7490",
+    "Manufacturing": "#a16207",
+    "High Tech": "#6d28d9",
+    "Telecom": "#a21caf",
+    "Healthcare": "#0f766e",
+    "Financial Services": "#1d4ed8",
+    "Retail": "#be123c",
+    "Energy": "#15803d",
+    "Professional Services": "#475569",
+    "State, Local and Education": "#0369a1"
+  },
+  "spacing_px": [
+    4,
+    8,
+    12,
+    16,
+    24,
+    32,
+    48,
+    64
+  ],
+  "card": {
+    "radius_px": 16,
+    "padding_px": 24
+  },
+  "section_padding_px": 56,
+  "hero": {
+    "photo": "right 62 percent, max 1060 px, cover",
+    "fade": "linear-gradient(90deg,#081628 0%,#081628 40%,rgba(8,22,40,.72) 55%,rgba(8,22,40,0) 80%)",
+    "mobile": "under 760 px: photo full width at 0.45 opacity"
+  },
+  "microsoft_logo": {
+    "colors": [
+      "#f25022",
+      "#7fba00",
+      "#00a4ef",
+      "#ffb900"
+    ],
+    "min_px": 16,
+    "placement": "upper left of the top bar"
+  },
+  "msStrip": {
+    "colors": [
+      "#f25022",
+      "#7fba00",
+      "#00a4ef",
+      "#ffb900"
+    ],
+    "height_px": 4,
+    "placement": "full width, bottom edge of the sub header (or bottom of row 1 on pages with no sub header), equal quarters left to right",
+    "decoration_only": true
+  }
+}

@@ -1,0 +1,107 @@
+1
+00:00:00,100 --> 00:00:02,985
+Contoso County, resident
+request to resolved case.
+
+2
+00:00:03,035 --> 00:00:07,388
+One dark school crossing, four reports
+overnight, and one fix before lunch.
+
+3
+00:00:07,788 --> 00:00:10,472
+Today, one broken streetlight
+becomes four tickets,
+
+4
+00:00:10,522 --> 00:00:12,456
+safety waits behind routine requests,
+
+5
+00:00:12,506 --> 00:00:15,029
+and residents rarely hear
+that the work is done.
+
+6
+00:00:15,429 --> 00:00:20,545
+Overnight, the county's voice and chat agent
+answers residents and logs every request.
+
+7
+00:00:20,595 --> 00:00:23,669
+At 6:45, Marisol sees four
+reports about one corner.
+
+8
+00:00:24,069 --> 00:00:29,190
+At 7:05, Cowork puts the dark crossing
+first and suggests merging the four reports.
+
+9
+00:00:29,240 --> 00:00:31,682
+Marisol checks the preview and confirms.
+
+10
+00:00:32,082 --> 00:00:34,098
+At 7:30, the case becomes a work order,
+
+11
+00:00:34,148 --> 00:00:38,071
+and the Scheduling Operations Agent
+proposes a crew before school lets out.
+
+12
+00:00:38,121 --> 00:00:39,077
+Aaliyah applies it.
+
+13
+00:00:39,477 --> 00:00:42,722
+Before noon, Desmond replaces the
+failed driver, tests the light,
+
+14
+00:00:42,772 --> 00:00:45,004
+and closes the job on
+his phone with a photo.
+
+15
+00:00:45,404 --> 00:00:49,237
+At ten past 12, Cowork drafts a
+short reply for each resident.
+
+16
+00:00:49,287 --> 00:00:52,932
+Marisol reads them, sends them,
+and makes one call herself.
+
+17
+00:00:53,332 --> 00:00:56,736
+A week later, the county administrator
+sees where problems repeat,
+
+18
+00:00:56,786 --> 00:01:00,138
+and plans to replace aging parts
+before the next light goes dark.
+
+19
+00:01:00,538 --> 00:01:02,677
+Dynamics 365 runs the transaction.
+
+20
+00:01:02,727 --> 00:01:04,996
+Agents do the work around the clock.
+
+21
+00:01:05,046 --> 00:01:07,185
+And Cowork is where people decide.
+
+22
+00:01:07,585 --> 00:01:11,363
+Contoso County is a fictional county,
+and the figures are illustrative.
+
+23
+00:01:11,413 --> 00:01:13,790
+Start with one process,
+and your own numbers.

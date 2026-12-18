@@ -1,0 +1,110 @@
+1
+00:00:00,100 --> 00:00:02,557
+Contoso Holdings, forecast
+to board decision.
+
+2
+00:00:02,607 --> 00:00:05,120
+A delayed hospital tender,
+a resin price rise,
+
+3
+00:00:05,170 --> 00:00:07,293
+and three scenarios ready the same day.
+
+4
+00:00:07,693 --> 00:00:10,944
+Today, a big change means rebuilding
+the forecast in spreadsheets,
+
+5
+00:00:10,994 --> 00:00:14,596
+cash is checked separately, and the
+board pack is built the night before.
+
+6
+00:00:14,996 --> 00:00:19,111
+At 7:40, Cowork tells Kalani that
+Lamna Healthcare has delayed a tender,
+
+7
+00:00:19,161 --> 00:00:21,367
+moving $9.2 million out of the quarter.
+
+8
+00:00:21,767 --> 00:00:24,363
+At 8:30, Nikhil updates
+the health care drivers in
+
+9
+00:00:24,413 --> 00:00:27,220
+Business performance planning
+and saves a new version,
+
+10
+00:00:27,270 --> 00:00:28,860
+with a comment on every change.
+
+11
+00:00:29,260 --> 00:00:32,001
+At 11, the cash view
+uses payment predictions.
+
+12
+00:00:32,051 --> 00:00:35,945
+Cash dips to $38 million in week
+seven, still above the covenant.
+
+13
+00:00:36,345 --> 00:00:38,904
+At 12:30, Cowork compares three scenarios.
+
+14
+00:00:38,954 --> 00:00:43,189
+Shifting capacity to export orders
+protects the most margin and cash,
+
+15
+00:00:43,239 --> 00:00:44,369
+but needs overtime.
+
+16
+00:00:44,769 --> 00:00:47,824
+At 2:30, Cowork builds the
+board pack around scenario B.
+
+17
+00:00:47,874 --> 00:00:50,763
+Kalani checks every number
+before it goes to Lorenzo.
+
+18
+00:00:51,163 --> 00:00:55,408
+At five, Lorenzo walks through scenario
+B, confirms the overtime with operations,
+
+19
+00:00:55,458 --> 00:00:57,317
+and approves the plan for the board.
+
+20
+00:00:57,717 --> 00:00:59,869
+Dynamics 365 runs the transaction.
+
+21
+00:00:59,919 --> 00:01:02,200
+Agents do the work around the clock.
+
+22
+00:01:02,250 --> 00:01:04,402
+And Cowork is where people decide.
+
+23
+00:01:04,802 --> 00:01:08,507
+Contoso Holdings is a fictional company,
+and the figures are illustrative.
+
+24
+00:01:08,557 --> 00:01:10,790
+Start with one process,
+and your own numbers.

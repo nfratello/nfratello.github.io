@@ -1,0 +1,60 @@
+1
+00:00:00,050 --> 00:00:01,488
+Contoso Manufacturing.
+
+2
+00:00:01,488 --> 00:00:06,456
+Quality to supplier corrective action, with Copilot Cowork and Dynamics 365.
+
+3
+00:00:06,606 --> 00:00:07,526
+Seven forty a.m.
+
+4
+00:00:07,526 --> 00:00:12,185
+Seal leaks on line four jump overnight, from point four to two point one percent.
+
+5
+00:00:12,185 --> 00:00:16,385
+Quality manager Priya Raman finds the same seal lot in every failed unit.
+
+6
+00:00:16,535 --> 00:00:19,632
+By eight, three customers report the same air leak.
+
+7
+00:00:19,632 --> 00:00:24,309
+An agent links their cases in Dynamics 365 Customer Service to that seal lot.
+
+8
+00:00:24,459 --> 00:00:27,742
+Priya asks Cowork where the lot went. Two hundred twelve units:
+
+9
+00:00:27,742 --> 00:00:30,608
+in stock, in production, and shipped to nine customers.
+
+10
+00:00:30,758 --> 00:00:36,130
+One approval, and a nonconformance blocks the stock in Dynamics 365 Supply Chain Management.
+
+11
+00:00:36,130 --> 00:00:37,706
+Nothing from the lot ships.
+
+12
+00:00:37,856 --> 00:00:42,982
+Customer service tells all nine customers before they call, with replacement kits already reserved.
+
+13
+00:00:43,132 --> 00:00:48,826
+By ten, the supplier has a corrective action request with the evidence, and eighteen thousand dollars is claimed back.
+
+14
+00:00:48,976 --> 00:00:52,328
+Twelve days later the fix is verified and the issue is closed.
+
+15
+00:00:52,328 --> 00:00:56,924
+Dynamics holds the record, agents find the pattern, and Cowork helps the team decide.
+

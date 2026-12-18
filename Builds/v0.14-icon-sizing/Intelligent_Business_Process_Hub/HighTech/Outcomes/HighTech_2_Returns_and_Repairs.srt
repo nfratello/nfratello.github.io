@@ -1,0 +1,102 @@
+1
+00:00:00,100 --> 00:00:02,138
+Contoso Software, returns and repairs.
+
+2
+00:00:02,188 --> 00:00:04,665
+An edge gateway fails
+at a ski resort at dawn,
+
+3
+00:00:04,715 --> 00:00:07,082
+and the lift gate is
+running again by lunch.
+
+4
+00:00:07,482 --> 00:00:11,062
+Today, cases, warranty records and
+stock sit in different systems,
+
+5
+00:00:11,112 --> 00:00:15,517
+replacements wait for the broken unit,
+and engineering hears about failures last.
+
+6
+00:00:15,917 --> 00:00:18,758
+At 6:52, Alpine Ski House
+reports the problem by chat.
+
+7
+00:00:18,808 --> 00:00:22,560
+Case Management Agent creates the
+case with the device and the symptom.
+
+8
+00:00:22,960 --> 00:00:26,407
+At 7:05, Keisha asks Cowork
+about warranty and stock.
+
+9
+00:00:26,457 --> 00:00:29,509
+The unit is covered, and
+14 spares sit in Reno.
+
+10
+00:00:29,909 --> 00:00:31,557
+Fatima approves the return order,
+
+11
+00:00:31,607 --> 00:00:35,468
+and a replacement leaves by courier
+before the broken gateway is even boxed.
+
+12
+00:00:35,868 --> 00:00:40,904
+At 9:30, Cowork shows Arjun 23 similar
+failures, all from one power module lot,
+
+13
+00:00:40,954 --> 00:00:42,707
+and drafts a change request.
+
+14
+00:00:43,107 --> 00:00:46,110
+Just after one, the customer
+replies that the gate is online.
+
+15
+00:00:46,160 --> 00:00:49,112
+The agent updates the case,
+which stays open for the return.
+
+16
+00:00:49,512 --> 00:00:53,841
+On day nine, the old unit is refurbished,
+the warranty credit is posted,
+
+17
+00:00:53,891 --> 00:00:55,483
+and Keisha closes the case.
+
+18
+00:00:55,883 --> 00:00:58,007
+Dynamics 365 runs the transaction.
+
+19
+00:00:58,057 --> 00:01:00,308
+Agents do the work around the clock.
+
+20
+00:01:00,358 --> 00:01:02,482
+And Cowork is where people decide.
+
+21
+00:01:02,882 --> 00:01:06,692
+Contoso Software is a fictional company,
+and the figures are illustrative.
+
+22
+00:01:06,742 --> 00:01:09,040
+Start with one process,
+and your own numbers.

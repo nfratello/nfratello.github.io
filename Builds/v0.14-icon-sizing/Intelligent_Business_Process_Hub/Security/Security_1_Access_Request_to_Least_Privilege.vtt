@@ -1,0 +1,86 @@
+WEBVTT
+
+00:00:00.100 --> 00:00:02.910
+Contoso Worldwide, access
+request to least privilege.
+
+00:00:02.960 --> 00:00:04.313
+In the insurance business,
+
+00:00:04.363 --> 00:00:07.713
+a claims team lead needs payment
+approval rights for one month.
+
+00:00:08.113 --> 00:00:11.226
+Today, finance access takes
+six days of email and tickets.
+
+00:00:11.276 --> 00:00:15.316
+Conflicts surface at audit, and temporary
+access is rarely removed on time.
+
+00:00:15.716 --> 00:00:18.663
+At ten past eight, Fintan
+asks Cowork what to request.
+
+00:00:18.713 --> 00:00:21.771
+It finds the right access
+package and drafts his reason.
+
+00:00:22.171 --> 00:00:26.044
+Entitlement management checks for
+incompatible access, his manager approves,
+
+00:00:26.094 --> 00:00:28.676
+and the request waits for
+Rosalind, the role owner.
+
+00:00:29.076 --> 00:00:33.449
+In Dynamics 365 Finance, a segregation
+of duties rule blocks the role.
+
+00:00:33.499 --> 00:00:36.925
+Fintan still holds an old
+vendor role from procurement.
+
+00:00:37.325 --> 00:00:39.726
+Rosalind reviews the evidence in Cowork.
+
+00:00:39.776 --> 00:00:43.894
+She has the old role removed first,
+then approves 30 days of access.
+
+00:00:44.294 --> 00:00:46.089
+Hamish has no standing admin rights.
+
+00:00:46.139 --> 00:00:48.702
+He activates them in
+Privileged Identity Management
+
+00:00:48.752 --> 00:00:50.495
+for two hours and makes the change.
+
+00:00:50.895 --> 00:00:52.922
+On day 30, the access expires on its own,
+
+00:00:52.972 --> 00:00:56.113
+and Cowork assembles the close-out
+record for the audit folder.
+
+00:00:56.513 --> 00:01:00.729
+Microsoft Entra, Defender, Purview
+and Sentinel enforce the controls.
+
+00:01:00.779 --> 00:01:02.398
+Agents check and recommend.
+
+00:01:02.448 --> 00:01:04.500
+And Cowork is where people decide.
+
+00:01:04.900 --> 00:01:08.681
+Contoso Worldwide is a fictional company,
+and the figures are illustrative.
+
+00:01:08.731 --> 00:01:10.980
+Start with one process,
+and your own numbers.

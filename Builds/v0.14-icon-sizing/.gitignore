@@ -1,0 +1,8 @@
+node_modules/
+tools/screenshots/
+tools/_tmp_*
+tools/*-check-output.txt
+# FH143: local-only check-all.js speed caches (size+mtime keyed; safe to
+# delete any time, just forces the next run to re-measure from cold).
+qa/.shake-cache.json
+qa/.endcard-cache.json

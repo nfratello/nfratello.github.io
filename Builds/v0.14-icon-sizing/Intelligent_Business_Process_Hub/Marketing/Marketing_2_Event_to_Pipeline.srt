@@ -1,0 +1,104 @@
+1
+00:00:00,100 --> 00:00:02,140
+Contoso Enterprises, event to pipeline.
+
+2
+00:00:02,190 --> 00:00:04,498
+A field day for the
+farm equipment business,
+
+3
+00:00:04,548 --> 00:00:07,713
+from first invitation to
+sales-ready leads the next morning.
+
+4
+00:00:08,113 --> 00:00:11,813
+Today, registrations live in
+spreadsheets, reminders go out by hand,
+
+5
+00:00:11,863 --> 00:00:15,619
+nobody is sure who came, and demo
+requests reach sellers weeks later.
+
+6
+00:00:16,019 --> 00:00:19,914
+Five weeks out, Greta asks
+Cowork to plan the field day.
+
+7
+00:00:19,964 --> 00:00:22,943
+4,520 farms can be
+emailed; 80 are blocked.
+
+8
+00:00:23,343 --> 00:00:27,351
+That afternoon she sets up the event
+and publishes two journeys that invite,
+
+9
+00:00:27,401 --> 00:00:29,860
+remind and follow up,
+driven by event triggers.
+
+10
+00:00:30,260 --> 00:00:34,214
+On the day, Bastien's team scans
+attendees in with a custom app.
+
+11
+00:00:34,264 --> 00:00:36,466
+318 check in, and 38 ask for a demo.
+
+12
+00:00:36,866 --> 00:00:40,159
+Next morning, thank-you and
+we-missed-you emails are out.
+
+13
+00:00:40,209 --> 00:00:44,088
+Lead scoring marks 41 leads
+sales-ready and routes them to sellers.
+
+14
+00:00:44,488 --> 00:00:47,814
+Kasimir calls Coho Vineyard,
+books a demo at the vineyard,
+
+15
+00:00:47,864 --> 00:00:50,782
+and qualifies the lead into
+a $612,000 opportunity.
+
+16
+00:00:51,182 --> 00:00:54,720
+Three weeks on, the chief marketing
+officer asks Cowork what the
+
+17
+00:00:54,770 --> 00:00:57,860
+field day produced: 23
+opportunities worth $6.8 million.
+
+18
+00:00:58,260 --> 00:01:00,376
+Dynamics 365 runs the transaction.
+
+19
+00:01:00,426 --> 00:01:02,668
+Agents do the work around the clock.
+
+20
+00:01:02,718 --> 00:01:04,834
+And Cowork is where people decide.
+
+21
+00:01:05,234 --> 00:01:09,057
+Contoso Enterprises is a fictional
+company, and the figures are illustrative.
+
+22
+00:01:09,107 --> 00:01:11,320
+Start with one process,
+and your own numbers.

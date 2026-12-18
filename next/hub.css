@@ -46,7 +46,7 @@ h2{font-size:32px;line-height:1.2;font-weight:600}
 .dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;vertical-align:1px}
 .ftile{display:flex;gap:12px;align-items:center;padding:12px 14px;transition:all .25s;cursor:pointer}
 .ftile:hover{border-color:#8b5cf6;box-shadow:0 8px 20px rgba(139,92,246,.14)}
-.prod{display:flex;flex-direction:column;align-items:center;gap:3px;width:64px}.prod img{width:26px;height:26px}.prod span{font-size:12px;color:#334155;font-weight:600;line-height:1.1;text-align:center}
+.prod{display:flex;flex-direction:column;align-items:center;gap:3px;width:76px}.prod img{width:24px;height:24px}.prod img.ic32{width:32px;height:32px}.prod img.ic27{width:27px;height:27px}.prod span{font-size:12px;color:#334155;font-weight:600;line-height:1.1;text-align:center;white-space:nowrap}
 .av{width:34px;height:34px;border-radius:50%;border:2px solid #081628;object-fit:cover}
 .avs{display:flex}.avs img+img{margin-left:-9px}
 .chip{display:inline-flex;align-items:center;gap:6px;border:1px solid #cbd5e1;border-radius:999px;padding:4px 11px;font-size:13px;color:#334155;background:#fff}
@@ -90,7 +90,7 @@ h2{font-size:32px;line-height:1.2;font-weight:600}
 .ltag{width:100px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;text-align:right;flex:none}
 .lchips{display:flex;gap:6px;flex-wrap:wrap}
 .nd{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:5px 10px;font-size:13px;white-space:nowrap;background:rgba(255,255,255,.05);border:1px solid color-mix(in srgb,var(--c) 55%,transparent);color:#e2e8f0}
-.nd img{width:16px;height:16px}
+.nd img{width:16px;height:16px}.nd img.ic18{width:18px;height:18px}
 .orbrow{display:flex;align-items:center;gap:16px;padding:8px 0 8px 20px}
 .orb{width:92px;height:92px;position:relative;flex:none;display:flex;align-items:center;justify-content:center;margin-left:-6px}
 .orb .ring{position:absolute;border-radius:50%;inset:0;background:conic-gradient(from 0deg,#e879f9,#8b5cf6,#3b82f6,#e879f9);-webkit-mask:radial-gradient(circle,transparent 62%,#000 63%,#000 67%,transparent 68%);mask:radial-gradient(circle,transparent 62%,#000 63%,#000 67%,transparent 68%);animation:spin 18s linear infinite}

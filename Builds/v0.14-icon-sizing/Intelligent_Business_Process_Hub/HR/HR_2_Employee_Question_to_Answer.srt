@@ -1,0 +1,104 @@
+1
+00:00:00,100 --> 00:00:02,318
+Contoso Group, employee
+question to answer.
+
+2
+00:00:02,368 --> 00:00:05,114
+Grocery store associates
+get HR answers on any shift,
+
+3
+00:00:05,164 --> 00:00:07,541
+and sensitive matters
+go straight to a person.
+
+4
+00:00:07,941 --> 00:00:11,903
+Today, the HR line is open office hours,
+store managers answer from memory,
+
+5
+00:00:11,953 --> 00:00:14,524
+and nobody sees which
+questions keep coming back.
+
+6
+00:00:14,924 --> 00:00:19,128
+Before his shift, Amaru asks the agent
+in Teams about his leave and pay day.
+
+7
+00:00:19,178 --> 00:00:21,031
+He has an answer in eight seconds.
+
+8
+00:00:21,431 --> 00:00:24,787
+When an associate raises harassment,
+the agent doesn't advise.
+
+9
+00:00:24,837 --> 00:00:28,962
+It opens a confidential case, and Dagny
+from HR calls back within two hours.
+
+10
+00:00:29,362 --> 00:00:33,648
+On Tuesday, Cowork shows Briony the gap:
+holiday pay questions the agent can't answer,
+
+11
+00:00:33,698 --> 00:00:36,219
+because the new memo never
+reached the policy site.
+
+12
+00:00:36,619 --> 00:00:38,128
+Dagny checks the week's cases.
+
+13
+00:00:38,178 --> 00:00:41,559
+Every sensitive matter had a call
+from a person within four hours.
+
+14
+00:00:41,959 --> 00:00:45,467
+On Friday, Cowork summarizes
+the themes, never the names.
+
+15
+00:00:45,517 --> 00:00:48,338
+95% were answered, and
+shift swaps are rising.
+
+16
+00:00:48,738 --> 00:00:51,094
+On Monday, holiday pay
+questions are answered,
+
+17
+00:00:51,144 --> 00:00:55,175
+and Briony approves a pilot to let
+associates request leave through the agent.
+
+18
+00:00:55,575 --> 00:00:57,784
+Dynamics 365 runs the transaction.
+
+19
+00:00:57,834 --> 00:01:00,177
+Agents do the work around the clock.
+
+20
+00:01:00,227 --> 00:01:02,436
+And Cowork is where people decide.
+
+21
+00:01:02,836 --> 00:01:06,424
+Contoso Group is a fictional company,
+and the figures are illustrative.
+
+22
+00:01:06,474 --> 00:01:08,730
+Start with one process,
+and your own numbers.

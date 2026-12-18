@@ -1,0 +1,52 @@
+1
+00:00:00,050 --> 00:00:05,573
+Contoso Financial Group. Insurance claims, with Copilot Cowork and Dynamics 365.
+
+2
+00:00:05,723 --> 00:00:08,748
+Sunday afternoon. Hail damages a policyholder's car.
+
+3
+00:00:08,748 --> 00:00:14,739
+He reports the claim in one chat with six photos, and the claim opens in Dynamics 365 Customer Service.
+
+4
+00:00:14,889 --> 00:00:18,754
+Monday morning, claims adjuster Natalie Cruz starts with the whole claim:
+
+5
+00:00:18,754 --> 00:00:22,037
+photos, coverage and the shop estimate, in one Cowork summary.
+
+6
+00:00:22,187 --> 00:00:26,341
+Natalie checks the photos against the estimate, and approves the settlement.
+
+7
+00:00:26,341 --> 00:00:27,489
+The decision is hers.
+
+8
+00:00:27,639 --> 00:00:31,471
+The repair shop is paid that afternoon from Dynamics 365 Finance.
+
+9
+00:00:31,471 --> 00:00:33,004
+No one chases an approval.
+
+10
+00:00:33,154 --> 00:00:36,101
+By Friday, the VP of claims sees the whole storm:
+
+11
+00:00:36,101 --> 00:00:39,890
+most claims paid in about two days, and far fewer status calls.
+
+12
+00:00:40,040 --> 00:00:42,218
+Storm claims paid in days, not weeks.
+
+13
+00:00:42,218 --> 00:00:47,516
+Dynamics holds the claim, agents take the first report, and Cowork helps adjusters decide.
+

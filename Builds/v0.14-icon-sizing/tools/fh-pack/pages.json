@@ -1,0 +1,26 @@
+{
+ "Contoso_Mobility_Cowork_Dynamics365_Storyboard.html": {
+  "css": "Mobility.css",
+  "title": "Contoso Mobility: Intelligent Business Process with Copilot and Dynamics&nbsp;365"
+ },
+ "Contoso_ProfessionalServices_Cowork_Dynamics365_Storyboard.html": {
+  "css": "ProfessionalServices.css",
+  "title": "Contoso Consulting: Intelligent Business Process with Copilot and Dynamics&nbsp;365"
+ },
+ "Contoso_Government_Cowork_Dynamics365_Storyboard.html": {
+  "css": "Government.css",
+  "title": "Contoso County: Intelligent Business Process with Copilot and Dynamics&nbsp;365"
+ },
+ "Contoso_Energy_Cowork_Dynamics365_Storyboard.html": {
+  "css": "Energy.css",
+  "title": "Contoso Energy: Intelligent Business Process with Copilot and Dynamics&nbsp;365"
+ },
+ "Contoso_HighTech_Cowork_Dynamics365_Storyboard.html": {
+  "css": "HighTech.css",
+  "title": "Contoso Software: Intelligent Business Process with Copilot and Dynamics&nbsp;365"
+ },
+ "Contoso_Education_Cowork_Dynamics365_Storyboard.html": {
+  "css": "Education.css",
+  "title": "Contoso University: Intelligent Business Process with Copilot and Dynamics&nbsp;365"
+ }
+}
