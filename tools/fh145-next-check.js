@@ -28,7 +28,7 @@ const LAPTOP_SIZES = [
   { w: 1536, h: 730, label: '1536x730' },
   { w: 1440, h: 790, label: '1440x790' },
 ];
-const WIDTHS = [1280, 1440, 1920, 2560];
+const WIDTHS = [360, 768, 1024, 1280, 1440, 1920, 2560]; // FH146: added 360/768/1024
 const SCROLL_TOLERANCE_PX = 15;
 
 async function main() {
