@@ -38,6 +38,13 @@ def probe_duration(path):
     return float(json.loads(out)["format"]["duration"])
 
 
+def has_audio(path):
+    out = subprocess.run(
+        ["ffprobe", "-v", "error", "-select_streams", "a", "-show_entries", "stream=index", "-of", "csv=p=0", path],
+        check=True, capture_output=True, text=True).stdout
+    return bool(out.strip())
+
+
 def parse_scenes(spec, total_duration):
     scenes = []
     for part in spec.split(","):
@@ -105,12 +112,16 @@ def main():
             cum = cum + holds[i] - t
 
         filter_complex = ";".join(filter_parts)
+        vmap = "[vout]" if n > 1 else "0:v"
+        audio_present = has_audio(args.input)
 
-        cmd = [
-            "ffmpeg", "-y", *inputs,
-            "-i", args.input,
-            "-filter_complex", filter_complex,
-            "-map", "[vout]", "-map", f"{n}:a",
+        cmd = ["ffmpeg", "-y", *inputs, "-i", args.input]
+        if filter_complex:
+            cmd += ["-filter_complex", filter_complex]
+        cmd += ["-map", vmap]
+        if audio_present:
+            cmd += ["-map", f"{n}:a"]
+        cmd += [
             "-c:v", "libx264", "-preset", "slow", "-crf", "18", "-pix_fmt", "yuv420p",
             "-c:a", "copy",
             "-movflags", "+faststart",

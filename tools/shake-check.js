@@ -1,11 +1,18 @@
 #!/usr/bin/env node
-/* tools/shake-check.js — FH139. Samples 3 evenly-spaced windows per outcome
- * video (25%/50%/75% of duration, well clear of the 0.8s crossfades at
- * scene boundaries used by tools/rebuild_outcome_film.py) and fails if
+/* tools/shake-check.js — FH139 + FH152. Samples 3 evenly-spaced windows
+ * per video (25%/50%/75% of duration, well clear of the 0.8s crossfades
+ * at scene boundaries used by tools/rebuild_outcome_film.py) and fails if
  * background jitter exceeds 0.15px (measured by tools/measure-jitter.py,
- * phase-correlation residual). Scans every *.mp4 under an Outcomes/
- * folder, so new/rebuilt outcome videos are covered automatically — no
- * per-video hand-picked windows to maintain. Usage: node tools/shake-check.js
+ * phase-correlation residual). FH139 (Dec 15) only scanned Outcomes/*.mp4
+ * folders; FH152 (Dec 18, URGENT) found the live Manufacturing industry
+ * film still shaking because the Vision/Industry films were never in
+ * scope at all. Now scans every *.mp4 under Intelligent_Business_Process_Hub/
+ * and next/ (the whole Hub's video footprint, live and preview) — no
+ * per-folder-name allowlist to maintain, so a new video of any kind is
+ * covered automatically. (assets/skills/*.mp4 are a separate, unrelated
+ * screen-recording demo library for the Dynamics 365 Skills page, not
+ * part of the Hub's filmed-scene pipeline this check and rebuild method
+ * target — out of scope per FH152's own "Live pages and next/" line.)
  *
  * FH143: skips re-measuring a video whose file signature (size+mtime)
  * matches the last time it PASSED (cached in qa/.shake-cache.json) — a
@@ -27,6 +34,7 @@ const { REPO_ROOT, fileSignature, loadCache, saveCache, runPool } = require('./l
 const ROOT = path.join(__dirname, '..');
 const THRESHOLD_PX = 0.15;
 const HUB = path.join(ROOT, 'Intelligent_Business_Process_Hub');
+const NEXT = path.join(ROOT, 'next');
 const CACHE_PATH = path.join(ROOT, 'qa', '.shake-cache.json');
 // Each video now runs its 3 windows concurrently too (see measureVideo),
 // so this caps at CONCURRENCY*3 simultaneous python processes — kept at 3
@@ -34,13 +42,14 @@ const CACHE_PATH = path.join(ROOT, 'qa', '.shake-cache.json');
 // shared, non-dedicated machine.
 const CONCURRENCY = 3;
 
-function findOutcomeVideos(dir) {
+function findAllVideos(dir) {
   const results = [];
+  if (!fs.existsSync(dir)) return results;
   for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
     const full = path.join(dir, entry.name);
     if (entry.isDirectory()) {
-      results.push(...findOutcomeVideos(full));
-    } else if (entry.isFile() && entry.name.endsWith('.mp4') && path.basename(dir) === 'Outcomes') {
+      results.push(...findAllVideos(full));
+    } else if (entry.isFile() && entry.name.endsWith('.mp4')) {
       results.push(full);
     }
   }
@@ -56,7 +65,7 @@ async function probeDuration(file) {
 }
 
 async function measureVideo(abs) {
-  const label = path.relative(HUB, abs);
+  const label = path.relative(ROOT, abs).replace(/\\/g, '/');
   let duration;
   try {
     duration = await probeDuration(abs);
@@ -84,7 +93,7 @@ async function measureVideo(abs) {
 }
 
 async function main() {
-  const videos = findOutcomeVideos(HUB).sort();
+  const videos = [...findAllVideos(HUB), ...findAllVideos(NEXT)].sort();
   const cache = loadCache(CACHE_PATH);
   const toMeasure = [];
   const cached = [];
@@ -93,7 +102,7 @@ async function main() {
     const rel = path.relative(REPO_ROOT, abs);
     const entry = cache[rel];
     if (entry && entry.sig === sig && entry.pass) {
-      cached.push({ label: path.relative(HUB, abs), rel, sig });
+      cached.push({ label: path.relative(ROOT, abs).replace(/\\/g, '/'), rel, sig });
     } else {
       toMeasure.push({ abs, rel, sig });
     }
