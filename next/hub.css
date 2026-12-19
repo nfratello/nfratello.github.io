@@ -136,7 +136,7 @@ h2{font-size:32px;line-height:1.2;font-weight:600}
 .viz{background:#0b1c35;border:1px solid #1e3354;border-radius:16px;padding:18px 18px 16px;position:relative}
 .lrow{display:flex;align-items:center;gap:14px;padding:8px 0;position:relative}
 .ltag{width:100px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;text-align:right;flex:none}
-.lchips{display:flex;gap:6px;flex-wrap:wrap}
+.lchips{display:flex;gap:6px;flex-wrap:wrap;min-width:0}
 .nd{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:5px 10px;font-size:13px;white-space:nowrap;background:rgba(255,255,255,.05);border:1px solid color-mix(in srgb,var(--c) 55%,transparent);color:#e2e8f0}
 .nd img{width:16px;height:16px}
 .orbrow{display:flex;align-items:center;gap:16px;padding:8px 0 8px 20px}
@@ -276,6 +276,22 @@ h2{font-size:32px;line-height:1.2;font-weight:600}
      even once their children wrap, so it still overflows. Letting them
      shrink/wrap like everything else at this breakpoint closes the gap. */
   [style*="flex:none"]{flex:1 1 auto!important;max-width:100%}
+}
+@media (max-width:760px){
+  /* FH150 (fixing the FH153-reported gap): the Why Microsoft section's
+     two-column grid (viz lanes | .mv timeline) had no narrow-width
+     collapse rule at all, so below ~760px the two fixed-fraction tracks
+     stayed side by side and clipped instead of stacking. One column,
+     same gap, below 760px. */
+  .mvgrid{grid-template-columns:minmax(0,1fr)!important}
+  /* Stacking .mvgrid alone wasn't enough: .lrow's fixed 100px .ltag
+     label column still ate most of a now-narrower .viz box, leaving
+     too little room for even the smallest chip to wrap into (a single
+     white-space:nowrap chip wider than the leftover space can't be
+     "wrapped" into it). Stack the label above the chips instead of
+     beside them so .lchips gets the row's full width to wrap into. */
+  .lrow{flex-direction:column;align-items:flex-start;gap:6px}
+  .ltag{width:auto;text-align:left}
 }
 @media (max-width:420px){
   .indgrid{grid-template-columns:minmax(0,1fr)!important}
