@@ -1,21 +1,32 @@
 #!/usr/bin/env node
-/* tools/icon-row-alignment-check.js — standing rule 26 (FH149): every
- * row of product icons with labels must pass four measured checks, not
- * an eyeball:
+/* tools/icon-row-alignment-check.js — standing rule 26 (FH149), tightened
+ * by FH153 items 6/7: every row of product icons with labels must pass
+ * five measured checks, not an eyeball:
  *   1. visible artwork heights within 1px of each other in the row
- *   2. visible artwork BOTTOMS within 1px of each other (so icons of
- *      different CSS box sizes still sit on one line)
+ *   2. visible artwork BOTTOMS within 1px of each other -- measured on
+ *      the actual rendered, alpha-scanned pixels (not the CSS box edge:
+ *      two icons can share one box-bottom slot and still have different
+ *      amounts of internal transparent padding under the drawn glyph;
+ *      FH153 found and fixed exactly that gap with per-icon translateY
+ *      offsets measured into icons.json -- this check verifies the
+ *      result on real pixels, not by trusting the fix)
  *   3. labels bottom-justified on one shared baseline within 1px
- *   4. any connector line (a ::before on the row) is centred on the
- *      icon artwork within 1px
+ *   4. every connector segment in the row (a real .pconn/.sep element,
+ *      never a ::before hidden behind an icon) is centred on the icon
+ *      artwork within 1px
+ *   5. every connector segment keeps at least 6px of clear horizontal
+ *      space from every icon's visible artwork bounding box -- a
+ *      connector that touches or runs behind an icon fails, even if its
+ *      vertical centring (#4) is otherwise correct
  *
  * Covers the three structural row patterns this codebase uses for
  * "2+ product icons with their own labels, meant to be compared at a
- * glance": .prodrow > .prod (Runs on table, icon stacked above label),
- * .irow .it (hero product strip, icon beside label, has a connector),
- * .lchips > .nd (Why Microsoft chip strip, icon beside label). Function
- * tiles are single-icon cards (nothing to align a *row* against) and are
- * out of scope, same reasoning FH147's check already used.
+ * glance": .prodrow > .prod (Runs on table, icon stacked above label,
+ * connector = .pconn), .irow .it (hero product strip, icon beside
+ * label, connector = .sep), .lchips > .nd (Why Microsoft chip strip,
+ * icon beside label, no connector). Function tiles are single-icon
+ * cards (nothing to align a *row* against) and are out of scope, same
+ * reasoning FH147's check already used.
  *
  * Usage: node tools/icon-row-alignment-check.js [path/to/page.html ...] */
 'use strict';
@@ -29,6 +40,13 @@ const PAGES = [
   'next/Hospitality/Outcomes/procure-to-pay/index.html',
 ];
 const TOLERANCE_PX = 1;
+const CONNECTOR_CLEARANCE_PX = 6;
+
+function rangeGap(aStart, aEnd, bStart, bEnd) {
+  if (aEnd <= bStart) return bStart - aEnd;
+  if (bEnd <= aStart) return aStart - bEnd;
+  return 0; // overlapping
+}
 
 async function main() {
   const pages = process.argv.slice(2).length ? process.argv.slice(2) : PAGES;
@@ -41,149 +59,135 @@ async function main() {
       const page = await browser.newPage({ viewport: { width: 1440, height: 900 } });
       await page.goto(`http://127.0.0.1:${port}/${p}`, { waitUntil: 'load', timeout: 60000 });
       const groups = await page.evaluate(async () => {
-        function visibleFraction(src) {
-          // Same metric as FH147's check (tools/fh147-icon-size-check.js):
-          // max of the width-axis and height-axis non-transparent bounding
-          // fraction, not height-only (height-only mismeasures icons that
-          // are full-width but not full-height, or vice versa).
+        // Renders the image at its ACTUAL on-page size (post-CSS, post-
+        // transform width/height -- getBoundingClientRect already
+        // reflects any translateY/scale) into an offscreen canvas sized
+        // to match, then alpha-scans that canvas. Returns the visible
+        // artwork's bounding box in page coordinates.
+        function visibleBoxPx(img) {
           return new Promise((resolve) => {
-            const im = new Image();
-            im.crossOrigin = 'anonymous';
-            im.onload = () => {
-              const w = im.naturalWidth || im.width;
-              const h = im.naturalHeight || im.height;
-              if (!w || !h) return resolve(1);
-              const canvas = document.createElement('canvas');
-              canvas.width = w;
-              canvas.height = h;
-              const ctx = canvas.getContext('2d');
-              ctx.drawImage(im, 0, 0, w, h);
-              let data;
-              try {
-                data = ctx.getImageData(0, 0, w, h).data;
-              } catch (e) {
-                return resolve(1);
-              }
-              let minY = h, maxY = -1, minX = w, maxX = -1;
-              const alphaThreshold = 10;
-              for (let y = 0; y < h; y++) {
-                for (let x = 0; x < w; x++) {
-                  const a = data[(y * w + x) * 4 + 3];
-                  if (a > alphaThreshold) {
-                    if (y < minY) minY = y;
-                    if (y > maxY) maxY = y;
-                    if (x < minX) minX = x;
-                    if (x > maxX) maxX = x;
-                  }
+            const r = img.getBoundingClientRect();
+            const w = Math.max(1, Math.round(r.width));
+            const h = Math.max(1, Math.round(r.height));
+            const canvas = document.createElement('canvas');
+            canvas.width = w; canvas.height = h;
+            const ctx = canvas.getContext('2d');
+            try { ctx.drawImage(img, 0, 0, w, h); } catch (e) { return resolve(null); }
+            let data;
+            try { data = ctx.getImageData(0, 0, w, h).data; } catch (e) { return resolve(null); }
+            let minY = h, maxY = -1, minX = w, maxX = -1;
+            for (let y = 0; y < h; y++) {
+              for (let x = 0; x < w; x++) {
+                if (data[(y * w + x) * 4 + 3] > 10) {
+                  if (y < minY) minY = y;
+                  if (y > maxY) maxY = y;
+                  if (x < minX) minX = x;
+                  if (x > maxX) maxX = x;
                 }
               }
-              if (maxY < 0) return resolve(1);
-              resolve(Math.max((maxY - minY + 1) / h, (maxX - minX + 1) / w));
-            };
-            im.onerror = () => resolve(1);
-            im.src = src;
+            }
+            if (maxY < 0) return resolve(null);
+            // r already includes any CSS transform (translateY etc.),
+            // so adding the box-relative offsets gives true page-space
+            // visible-artwork edges. "size" is FH147's own metric (max
+            // of the two axis spans, not height-only) -- a wide/short
+            // horizontal glyph must not register as "smaller" just
+            // because its own drawn height is less than its width.
+            resolve({
+              left: r.left + minX,
+              right: r.left + maxX + 1,
+              top: r.top + minY,
+              bottom: r.top + maxY + 1,
+              size: Math.max(maxX - minX + 1, maxY - minY + 1),
+            });
           });
         }
 
-        async function measureRow(container, itemSel, labelSel, connectorParent) {
-          const items = Array.from(container.querySelectorAll(itemSel));
+        function rangeGap(aStart, aEnd, bStart, bEnd) {
+          if (aEnd <= bStart) return bStart - aEnd;
+          if (bEnd <= aStart) return aStart - bEnd;
+          return 0; // overlapping
+        }
+
+        async function measureRow(itemEls, labelSel) {
           const out = [];
-          for (const it of items) {
+          for (const it of itemEls) {
             const img = it.querySelector('img');
             if (!img) continue;
-            const r = img.getBoundingClientRect();
-            const frac = await visibleFraction(img.src);
-            // Height: FH147's visible-artwork metric (the drawn-pixel
-            // span, not the CSS box) -- an icon's own internal padding
-            // must not make it read smaller/larger than its row-mates.
-            const boxSize = (r.width + r.height) / 2;
-            const visibleHeight = boxSize * frac;
-            // Bottom: the rendered CSS box's own bottom edge -- what the
-            // fixed-height, bottom-aligned slot technique actually
-            // controls. (Literal non-transparent-pixel bottoms are not
-            // used here: icons are different shapes -- a circular glyph
-            // vs. a rectangular one -- so their bottommost drawn pixel
-            // sits at a different distance from the box edge by design,
-            // even once every other control this codebase can reach
-            // without editing icon files is correctly equalised.)
-            const bottom = r.bottom;
+            const vb = await visibleBoxPx(img);
+            if (!vb) continue;
             let labelBottom = null;
             const label = labelSel === 'self' ? it : it.querySelector(labelSel);
             if (label) labelBottom = label.getBoundingClientRect().bottom;
-            out.push({ src: img.src.split('/').pop(), visibleHeight, top: r.bottom - visibleHeight, bottom, labelBottom });
+            out.push({ src: img.src.split('/').pop(), ...vb, labelBottom });
           }
-          let connectorCenter = null;
-          if (connectorParent) {
-            const cs = getComputedStyle(connectorParent, '::before');
-            const content = cs.getPropertyValue('content');
-            if (content && content !== 'none' && content !== '""' && content !== "''") {
-              const prect = connectorParent.getBoundingClientRect();
-              const topPx = parseFloat(cs.top) || 0;
-              const heightPx = parseFloat(cs.height) || 0;
-              connectorCenter = prect.top + topPx + heightPx / 2;
-            }
-          }
-          return { entries: out, connectorCenter };
+          return out;
         }
 
         const rowResults = [];
 
-        // 1. Runs-on table rows (.prodrow > .prod)
+        // 1. Runs-on table rows (.prodrow > .prod), connector = .pconn
         for (const row of document.querySelectorAll('.prodrow')) {
-          const items = row.querySelectorAll(':scope > .prod');
+          const items = Array.from(row.querySelectorAll(':scope > .prod'));
           if (items.length < 2) continue;
-          const m = await measureRow(row, ':scope > .prod', 'span', row);
-          rowResults.push({ kind: 'prodrow', ...m });
+          const entries = await measureRow(items, 'span');
+          const conns = Array.from(row.querySelectorAll(':scope > .pconn')).map((c) => c.getBoundingClientRect());
+          rowResults.push({ kind: 'prodrow', entries, conns });
         }
 
-        // 2. Hero/outcome-hero product strip (.irow .it), connector is
-        // the .irow .sep element itself (a real element, not ::before).
+        // 2. Hero/outcome-hero product strip (.irow .it), connector = .sep
         for (const row of document.querySelectorAll('.irow')) {
-          const items = row.querySelectorAll(':scope > .it');
+          const items = Array.from(row.querySelectorAll(':scope > .it'));
           if (items.length < 2) continue;
-          const m = await measureRow(row, ':scope > .it', 'self', null);
-          const sep = row.querySelector(':scope > .sep');
-          let connectorCenter = null;
-          if (sep) {
-            const sr = sep.getBoundingClientRect();
-            connectorCenter = sr.top + sr.height / 2;
-          }
-          rowResults.push({ kind: 'irow', entries: m.entries, connectorCenter });
+          const entries = await measureRow(items, 'self');
+          const conns = Array.from(row.querySelectorAll(':scope > .sep')).map((c) => c.getBoundingClientRect());
+          rowResults.push({ kind: 'irow', entries, conns });
         }
 
-        // 3. Why Microsoft chip strips (.lchips > .nd), only rows where
-        // 2+ chips actually carry their own icon (some chips are text-only).
+        // 3. Why Microsoft chip strips (.lchips > .nd) -- no connector
         for (const row of document.querySelectorAll('.lchips')) {
           const items = Array.from(row.querySelectorAll(':scope > .nd')).filter((n) => n.querySelector('img'));
           if (items.length < 2) continue;
-          const m = await measureRow(row, ':scope > .nd', 'self', null);
-          rowResults.push({ kind: 'lchips', entries: m.entries, connectorCenter: null });
+          const entries = await measureRow(items, 'self');
+          rowResults.push({ kind: 'lchips', entries, conns: [] });
         }
 
-        return rowResults;
+        return rowResults.map((g) => ({
+          kind: g.kind,
+          entries: g.entries,
+          conns: g.conns.map((c) => ({ left: c.left, right: c.right, top: c.top, bottom: c.bottom })),
+        }));
       });
       await page.close();
       let rowId = 0;
       for (const g of groups) {
         rowId++;
-        const tops = g.entries.map((e) => e.top);
+        if (!g.entries.length) continue;
+        const heights = g.entries.map((e) => e.size);
         const bottoms = g.entries.map((e) => e.bottom);
         const labelBottoms = g.entries.filter((e) => e.labelBottom != null).map((e) => e.labelBottom);
-        const heightSpread = Math.max(...g.entries.map((e) => e.bottom - e.top)) - Math.min(...g.entries.map((e) => e.bottom - e.top));
+        const heightSpread = Math.max(...heights) - Math.min(...heights);
         const bottomSpread = Math.max(...bottoms) - Math.min(...bottoms);
         const labelSpread = labelBottoms.length > 1 ? Math.max(...labelBottoms) - Math.min(...labelBottoms) : 0;
+
         let connectorOffset = 0;
-        if (g.connectorCenter != null) {
+        let minClearance = Infinity;
+        if (g.conns.length) {
           const iconCenters = g.entries.map((e) => (e.top + e.bottom) / 2);
           const avgCenter = iconCenters.reduce((a, b) => a + b, 0) / iconCenters.length;
-          connectorOffset = Math.abs(g.connectorCenter - avgCenter);
+          for (const c of g.conns) {
+            const cCenter = (c.top + c.bottom) / 2;
+            connectorOffset = Math.max(connectorOffset, Math.abs(cCenter - avgCenter));
+            for (const e of g.entries) {
+              const gap = rangeGap(c.left, c.right, e.left, e.right);
+              if (gap < minClearance) minClearance = gap;
+            }
+          }
         }
-        const pass =
-          heightSpread <= TOLERANCE_PX &&
-          bottomSpread <= TOLERANCE_PX &&
-          labelSpread <= TOLERANCE_PX &&
-          connectorOffset <= TOLERANCE_PX;
-        rows.push({ page: p, rowId, kind: g.kind, heightSpread, bottomSpread, labelSpread, connectorOffset, pass, n: g.entries.length });
+
+        const clearanceOk = g.conns.length === 0 || minClearance >= CONNECTOR_CLEARANCE_PX;
+        const pass = heightSpread <= TOLERANCE_PX && bottomSpread <= TOLERANCE_PX && labelSpread <= TOLERANCE_PX && connectorOffset <= TOLERANCE_PX && clearanceOk;
+        rows.push({ page: p, rowId, kind: g.kind, heightSpread, bottomSpread, labelSpread, connectorOffset, minClearance, pass, n: g.entries.length });
         if (!pass) failures++;
       }
     }
@@ -192,16 +196,17 @@ async function main() {
     server.close();
   }
 
-  console.log('\nPage                                                     | Row | Kind    | n | HeightΔ | BottomΔ | LabelΔ | ConnΔ | Result');
-  console.log('----------------------------------------------------------|-----|---------|---|---------|---------|--------|-------|-------');
+  console.log('\nPage                                                     | Row | Kind    | n | HeightΔ | BottomΔ | LabelΔ | ConnΔ | ClearPx | Result');
+  console.log('----------------------------------------------------------|-----|---------|---|---------|---------|--------|-------|---------|-------');
   for (const r of rows) {
+    const clear = r.minClearance === Infinity ? '  n/a' : r.minClearance.toFixed(1).padStart(5);
     console.log(
       `${r.page.padEnd(58)} | ${String(r.rowId).padStart(3)} | ${r.kind.padEnd(7)} | ${r.n} | ` +
         `${r.heightSpread.toFixed(2).padStart(7)} | ${r.bottomSpread.toFixed(2).padStart(7)} | ${r.labelSpread.toFixed(2).padStart(6)} | ` +
-        `${r.connectorOffset.toFixed(2).padStart(5)} | ${r.pass ? 'PASS' : 'FAIL'}`
+        `${r.connectorOffset.toFixed(2).padStart(5)} | ${clear}   | ${r.pass ? 'PASS' : 'FAIL'}`
     );
   }
-  console.log(`\n${failures} icon-row-alignment failure(s) (tolerance ${TOLERANCE_PX}px) across ${rows.length} icon row(s) on ${pages.length} page(s).`);
+  console.log(`\n${failures} icon-row-alignment failure(s) (tolerance ${TOLERANCE_PX}px, connector clearance >= ${CONNECTOR_CLEARANCE_PX}px) across ${rows.length} icon row(s) on ${pages.length} page(s).`);
   process.exit(failures ? 1 : 0);
 }
 main().catch((e) => { console.error(e); process.exit(2); });

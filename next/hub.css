@@ -46,7 +46,32 @@ h2{font-size:32px;line-height:1.2;font-weight:600}
 .dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;vertical-align:1px}
 .ftile{display:flex;gap:12px;align-items:center;padding:12px 14px;transition:all .25s;cursor:pointer}
 .ftile:hover{border-color:#8b5cf6;box-shadow:0 8px 20px rgba(139,92,246,.14)}
-.prod{display:flex;flex-direction:column;align-items:center;gap:3px;width:76px}.prod img{width:24px;height:24px}.prod img.ic32{width:32px;height:32px}.prod img.ic27{width:27px;height:27px}.prod span{font-size:12px;color:#334155;font-weight:600;line-height:1.1;text-align:center;white-space:nowrap}
+.prod{display:flex;flex-direction:column;align-items:center;gap:3px;width:76px}.prod img{width:24px;height:24px}.prod span{font-size:12px;color:#334155;font-weight:600;line-height:1.1;text-align:center;white-space:nowrap}
+/* FH153: sized icon classes are now GLOBAL (not scoped to one container's
+   img descendant selector) -- the Why Microsoft Copilot icon used class
+   "ic27" from a context (.mv .mi) that never defined it, so it rendered
+   at its 512x512 natural size. A class scoped per-container is exactly
+   the bug: every container that uses one of these classes must get the
+   same size without redefining it. max-width/max-height:100% on every
+   icon-tile/chip/row img below is a second, independent safety net: even
+   a brand-new ic* class nobody sizes, or a future container nobody
+   thought to add a rule for, can never render larger than its own box. */
+.ic32{width:32px!important;height:32px!important}
+.ic27{width:27px!important;height:27px!important}
+.ic18{width:18px!important;height:18px!important}
+/* FH153 item 6/7: measured per-icon visible-artwork offsets (icons.json
+   has the source measurements) -- some icon files carry more internal
+   transparent padding below the drawn glyph than others, so even after
+   FH149 aligned every CSS box bottom on one slot line, the DRAWN PIXELS
+   still sat at different heights above that line. translateY is a
+   paint-only shift (no effect on layout/flex alignment), so this nudges
+   each icon's visible artwork down to the slot's bottom line without
+   moving its box. */
+.ao1{transform:translateY(1px)}
+.ao2{transform:translateY(2px)}
+.ao4{transform:translateY(4px)}
+.ao5{transform:translateY(5px)}
+.mv .mi img,.bx img,.pslot img,.nd img,.pc img,.orb .core img{max-width:100%;max-height:100%}
 /* FH149 item 5/8: fixed-height, bottom-aligned icon slot so every icon's
    visible artwork bottom (not just its CSS box top) lands on one line,
    whatever box size FH147 gave it -- a per-row max-icon-height slot,
@@ -54,9 +79,20 @@ h2{font-size:32px;line-height:1.2;font-weight:600}
    element on the row, not on .prod, so it sits centred on the slot and
    never reaches the label line below. */
 .pslot{height:32px;display:flex;align-items:flex-end;justify-content:center}
-.prodrow{display:flex;gap:4px;position:relative}
-.prodrow:before{content:"";position:absolute;left:38px;right:38px;top:16px;height:2px;background:var(--layer-line);z-index:0}
-.prodrow .prod{position:relative;z-index:1}
+/* FH153 items 6/7: the connector is no longer one bar that runs the full
+   row width and hides behind each icon (z-index trick) -- it's now a
+   real element that only EXISTS in the gap between two icons, so it is
+   structurally impossible for it to touch or sit behind one. .prod is a
+   fixed 76px box with its icon centred inside, so even with zero extra
+   margin the box edge itself already sits 22-26px clear of every icon
+   used here (always well past the required 8px). Each .pconn shows one
+   leg of the shared pink/violet/blue flow (matching the colour stops of
+   --layer-line) so the two segments still read as one continuous line
+   across the row, not two unrelated gradients. */
+.prodrow{display:flex;position:relative}
+.pconn{flex:none;width:28px;height:2px;margin-top:19px}
+.pconn:first-of-type{background:linear-gradient(90deg,#e879f9,#8b5cf6)}
+.pconn:last-of-type{background:linear-gradient(90deg,#8b5cf6,#3b82f6)}
 .av{width:34px;height:34px;border-radius:50%;border:2px solid #081628;object-fit:cover}
 .avs{display:flex}.avs img+img{margin-left:-9px}
 .chip{display:inline-flex;align-items:center;gap:6px;border:1px solid #cbd5e1;border-radius:999px;padding:4px 11px;font-size:13px;color:#334155;background:#fff}
@@ -102,7 +138,7 @@ h2{font-size:32px;line-height:1.2;font-weight:600}
 .ltag{width:100px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;text-align:right;flex:none}
 .lchips{display:flex;gap:6px;flex-wrap:wrap}
 .nd{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:5px 10px;font-size:13px;white-space:nowrap;background:rgba(255,255,255,.05);border:1px solid color-mix(in srgb,var(--c) 55%,transparent);color:#e2e8f0}
-.nd img{width:16px;height:16px}.nd img.ic18{width:18px;height:18px}
+.nd img{width:16px;height:16px}
 .orbrow{display:flex;align-items:center;gap:16px;padding:8px 0 8px 20px}
 .orb{width:92px;height:92px;position:relative;flex:none;display:flex;align-items:center;justify-content:center;margin-left:-6px}
 .orb .ring{position:absolute;border-radius:50%;inset:0;background:conic-gradient(from 0deg,#e879f9,#8b5cf6,#3b82f6,#e879f9);-webkit-mask:radial-gradient(circle,transparent 62%,#000 63%,#000 67%,transparent 68%);mask:radial-gradient(circle,transparent 62%,#000 63%,#000 67%,transparent 68%);animation:spin 18s linear infinite}
@@ -115,6 +151,7 @@ h2{font-size:32px;line-height:1.2;font-weight:600}
 .mv:hover{transform:translateX(3px);border-color:var(--c);box-shadow:0 0 0 1px var(--c),0 10px 26px color-mix(in srgb,var(--c) 30%,transparent)}
 .mv .mk{position:absolute;left:-33px;top:50%;margin-top:-10px;width:20px;height:20px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff 0,var(--c2) 35%,var(--c) 100%);box-shadow:0 0 0 2px #081628,0 0 0 4px var(--c),0 0 14px var(--c);z-index:1}
 .mv .mi{width:40px;height:40px;border-radius:10px;background:#fff;display:flex;align-items:center;justify-content:center;flex:none}
+.mv .mi img{width:24px;height:24px}
 .mline{position:absolute;left:6px;top:16%;bottom:16%;width:3px;border-radius:3px;background:linear-gradient(180deg,#e879f9,#8b5cf6,#3b82f6)}
 .foot{padding:22px 0;color:#64748b;font-size:13px;border-top:1px solid #e2e8f0}
 .ul{display:inline-block;padding-bottom:4px;border-bottom:3px solid var(--c)}
@@ -130,13 +167,18 @@ h2{font-size:32px;line-height:1.2;font-weight:600}
    Dynamics 365 both 1.0 -- 20px visible target gives Copilot a 27px box,
    the other two a 20px box. */
 .irow .bx img{width:20px;height:20px}
-.irow .bx img.ic27{width:27px;height:27px}
-/* FH149 item 7: was a 1px vertical divider wall between items; now a
-   short horizontal connector in the same gradient as the video-frame
-   outline (shared --layer-line var), so the three read as one
-   connected flow. align-self:center keeps it vertically centred on
-   the icons regardless of .irow's own height. */
-.irow .sep{align-self:center;width:24px;height:2px;background:var(--layer-line);margin-top:8px}
+/* FH153 item 6/7: two-stop legs instead of one shared gradient on both
+   segments -- each .sep already only exists in the gap (it's a real
+   flex sibling between .it items, never an overlay behind an icon), but
+   with the old rule both segments painted the SAME full pink-violet-
+   blue gradient independently, so the row read as pink-blue, pink-blue
+   rather than one flow. Giving the first segment pink->violet and the
+   second violet->blue means the colour at the shared midpoint (violet)
+   matches on both sides of the middle icon, so the two real segments
+   still read as one continuous line. */
+.irow .sep{align-self:center;width:24px;height:2px;margin-top:8px}
+.irow .sep:first-of-type{background:linear-gradient(90deg,#e879f9,#8b5cf6)}
+.irow .sep:last-of-type{background:linear-gradient(90deg,#8b5cf6,#3b82f6)}
 .pn{background:rgba(8,22,40,.75);border-radius:999px;padding:4px 14px}
 .oh{position:relative;overflow:hidden;background:#081628;color:#fff}
 .oh .ph{position:absolute;right:0;top:0;bottom:0;width:50%;background:url(assets/img/hubhome-80d3b09a3c121fa4.jpg) 78% 22%/cover}

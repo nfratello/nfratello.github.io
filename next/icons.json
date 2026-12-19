@@ -1,0 +1,17 @@
+{
+  "_comment": "FH153 items 6/7 -- measured, not eyeballed, per-icon visible-artwork bottom padding, by icon file + rendered CSS box size. botPadPx = box height minus the rendered, alpha-scanned visible-artwork bottom pixel (alpha threshold 10), measured with Playwright at 1440px viewport. appliedClass is the .ao* CSS class (next/hub.css) that applies transform:translateY(botPadPx) to that <img>, a paint-only shift that pushes the visible artwork down to the fixed-height slot's bottom edge (FH149's .pslot/.bx align-items:flex-end) without moving the CSS box or affecting flex layout. Icons with botPadPx 0 need no class. Source measurement script: session files/measure-artwork-bottom.js.",
+  "icons": [
+    { "file": "industry-e7142a45c8c4332e.png", "label": "Cowork", "context": ".prodrow .prod .pslot", "boxPx": 32, "botPadPx": 4, "appliedClass": "ao4" },
+    { "file": "hubhome-7d7988f5d29d3d3b.svg", "label": "Agents", "context": ".prodrow .prod .pslot", "boxPx": 24, "botPadPx": 0, "appliedClass": null },
+    { "file": "hubhome-0027a7a3ae702f49.svg", "label": "Service", "context": ".prodrow .prod .pslot", "boxPx": 24, "botPadPx": 1, "appliedClass": "ao1" },
+    { "file": "hubhome-62b95f9c2cc91b32.svg", "label": "Sales", "context": ".prodrow .prod .pslot", "boxPx": 24, "botPadPx": 0, "appliedClass": null },
+    { "file": "hubhome-a727ac0f1cd8c599.svg", "label": "Supply chain", "context": ".prodrow .prod .pslot", "boxPx": 24, "botPadPx": 1, "appliedClass": "ao1" },
+    { "file": "hubhome-9baf17ae04e9e642.svg", "label": "Finance", "context": ".prodrow .prod .pslot", "boxPx": 27, "botPadPx": 2, "appliedClass": "ao2" },
+    { "file": "hubhome-5d8b792c3b05cc6d.png", "label": "Copilot", "context": ".irow .bx", "boxPx": 27, "botPadPx": 4, "appliedClass": "ao4" },
+    { "file": "hubhome-7d7988f5d29d3d3b.svg", "label": "Agents", "context": ".irow .bx", "boxPx": 20, "botPadPx": 0, "appliedClass": null },
+    { "file": "hubhome-49b5b6959909a09a.svg", "label": "Dynamics 365", "context": ".irow .bx", "boxPx": 20, "botPadPx": 0, "appliedClass": null },
+    { "file": "hubhome-5d8b792c3b05cc6d.png", "label": "Copilot", "context": ".mv .mi", "boxPx": 32, "botPadPx": 5, "appliedClass": "ao5" },
+    { "file": "hubhome-7d7988f5d29d3d3b.svg", "label": "Agents", "context": ".mv .mi", "boxPx": 24, "botPadPx": 0, "appliedClass": null },
+    { "file": "hubhome-49b5b6959909a09a.svg", "label": "Dynamics 365", "context": ".mv .mi", "boxPx": 24, "botPadPx": 0, "appliedClass": null }
+  ]
+}

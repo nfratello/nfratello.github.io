@@ -49,6 +49,7 @@ const CHECKS = [
   ['icon-visible-size (FH147)', 'fh147-icon-size-check.js'],
   ['icon-row-alignment (FH149)', 'icon-row-alignment-check.js'],
   ['button-verb (FH149)', 'button-verb-check.js'],
+  ['icon-size-guard (FH153)', 'icon-size-guard.js'],
 ];
 
 // How many check scripts run at once. Each may itself open several browser
