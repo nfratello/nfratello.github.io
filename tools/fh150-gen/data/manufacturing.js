@@ -17,8 +17,8 @@ module.exports = {
   displayName: 'Manufacturing',
   liveFolder: 'Manufacturing',
   accent: '#7c3aed',
-  heroPhoto: 'manufacturing-hero-card.jpg', // copied from live Outcomes/Manufacturing_1_..._Card.jpg (current live hero photo, kept per FH150 item 9)
-  heroPhotoPos: '70% 30%',
+  heroPhoto: 'manufacturing-hero-wide.png', // FH150 correction (Dec 19): manufacturing-hero-plant.png (the Rev8-sourced plant-floor crop) also had zero horizontal pan room for the same cover-sizing reason as HighTech; this wide letterbox crop of the same photo creates pan room, repositioned to show Marcus Bell's face only, clear of the demo-card overlay at 1366/1440/1536. No new photo generated.
+  heroPhotoPos: '100% 25%',
   headline: 'Six failures predicted, six prevented',
   heroBody: 'A winter maintenance window closes in on a bearing about to fail. Copilot plans the repair, an agent books the work around the production plan, and Dynamics\u00a0365 keeps the record.',
   personaRole: 'Maintenance Supervisor',

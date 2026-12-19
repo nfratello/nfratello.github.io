@@ -14,10 +14,10 @@ module.exports = {
   displayName: 'High Tech',
   liveFolder: 'HighTech',
   accent: '#0e7490',
-  heroPhoto: 'hightech-hero.png',
-  heroPhotoPos: '70% 25%',
+  heroPhoto: 'hightech-hero-wide.png', // FH150 correction (Dec 19): the original hightech-hero.png crop has zero horizontal pan room (background-size:cover is width-constrained for a near-square photo in this box), so position alone could not clear the demo-card overlay off the woman's face. This wide letterbox crop of the same existing photo (more width, less height) creates real horizontal pan room; repositioned to show the man's face only, fully clear of the card at 1366/1440/1536. No new photo generated.
+  heroPhotoPos: '100% 30%',
   headline: 'An expansion quote approved, signed and billing the same day',
-  heroBody: 'Northwind Traders wants 400 more seats before its renewal. Copilot builds the quote, an agent routes the approval and the signature, and Dynamics 365 keeps the record.',
+  heroBody: 'Fabrikam wants 400 more seats before its renewal. Copilot builds the quote, an agent routes the approval and the signature, and Dynamics\u00a0365 keeps the record.',
   personaRole: 'Account Executive',
   personaCompany: 'Contoso Software',
   visionPoster: 'hightech-vision-poster.jpg',
@@ -79,18 +79,18 @@ module.exports = {
   whyMicrosoftBody: 'People first, agents on the busywork, one secure platform underneath. Three moves leading high-tech companies are making.',
   vizPeople: ['Account executive', 'Customer care', 'Channel sales', 'Billing'],
   vizCopilotBody: 'One place to ask, plan and approve. Cowork carries out the multi-step work.',
-  vizAgents: ['Approval flow agent', 'Billing setup agent', 'Case management agent'],
+  vizAgents: ['Approval agent', 'Billing agent', 'Case agent'],
   vizDyn365: [
-    { icon: 'sales', label: 'Sales' },
+    { icon: null, label: 'Sales' },
     { icon: 'finance', label: 'Finance' },
     { icon: 'supplychain', label: 'Supply Chain' },
-    { icon: null, label: 'Customer Service' },
+    { icon: null, label: 'Customer\u00a0Service' },
   ],
   vizFooter: 'Connects to the systems the software company already runs.',
   mvCards: [
-    { color: '#0e7490', color2: '#67e8f9', title: 'Copilot for every rep and engineer', body: 'Faster answers for sales, support and partner teams, in Copilot and Cowork.', link: 'See Microsoft 365 Copilot' },
-    { color: '#6d28d9', color2: '#c4b5fd', title: 'Agents across quote, case and partner deal', body: 'Self-service and exception agents on top of the CRM and ERP you already run.', link: 'See Copilot Studio and Agent 365' },
-    { color: '#002050', color2: '#93c5fd', title: 'Customer and partner data you can trust', body: 'Know which agents can reach quote, case and partner data, and control it.', link: 'See Dynamics 365 and Microsoft Security' },
+    { color: '#0e7490', color2: '#67e8f9', title: 'Copilot for every rep and engineer', body: 'Faster answers for sales, support and partner teams, in Copilot and Cowork.', link: 'See Microsoft\u00a0365 Copilot' },
+    { color: '#6d28d9', color2: '#c4b5fd', title: 'Agents across quote, case and partner deal', body: 'Self-service and exception agents on top of the CRM and ERP you already run.', link: 'See Copilot\u00a0Studio and Agent\u00a0365' },
+    { color: '#002050', color2: '#93c5fd', title: 'Customer and partner data you can trust', body: 'Know which agents can reach quote, case and partner data, and control it.', link: 'See Dynamics\u00a0365 and Microsoft Security' },
   ],
   runsOnFooter: 'Runs on: Cowork in Copilot plans the work. Agents are built in Copilot\u00a0Studio. Sales, Finance, Supply chain and Service are Dynamics\u00a0365 apps.',
 
@@ -108,7 +108,7 @@ module.exports = {
       role2: 'Account Executive', company: 'Contoso Software',
       momentsHeadline: "Lucia's day, in five moments", momentsSub: 'From the expansion ask to the revenue check. Each moment shows what does the work.',
       moments: [
-        { color: '#0e7490', time: '8:05 AM', title: 'The quote', body: 'Northwind Traders wants 400 more seats. Cowork builds the quote from the contract and flags the 22% discount as over policy.', tag: 'Copilot', icon: 'copilot', photo: 'hightech-outcome1-persona.png' },
+        { color: '#0e7490', time: '8:05 AM', title: 'The quote', body: 'Fabrikam wants 400 more seats. Cowork builds the quote from the contract and flags the 22% discount as over policy.', tag: 'Copilot', icon: 'copilot', photo: 'hightech-outcome1-persona.png' },
         { color: '#6d28d9', time: '8:40 AM', title: 'The approval', body: 'An approval flow routes the discount to the deal desk with account history; 18% is approved instead of 22%.', tag: 'Agents', icon: 'agents', photo: 'hightech-outcome1-persona.png' },
         { color: '#0e7490', time: '11:30 AM', title: 'The billing', body: 'The signed quote syncs to Finance; a billing setup agent adds the 400 seats to the existing schedule for review.', tag: 'Agents', icon: 'agents', photo: 'hightech-outcome1-persona.png' },
         { color: '#3b82f6', time: '2:00 PM', title: 'The usage', body: 'Cowork checks November usage against the tiers and drafts a $6,520 overage invoice.', tag: 'Dynamics\u00a0365', icon: 'dynamics365', photo: 'hightech-outcome1-persona.png' },
@@ -127,7 +127,7 @@ module.exports = {
         { color: '#3b82f6', big: '$6,520', label: 'Usage overage invoiced', sub: 'Not missed' },
         { color: '#0f172a', big: '6 months', label: 'Of warning before renewal', sub: 'Not the last month' },
       ],
-      askerLabel: 'Lucia Ferreira asks', askPrompt: 'Quote 400 more seats for Northwind, co-termed to August 31.',
+      askerLabel: 'Lucia Ferreira asks', askPrompt: 'Quote 400 more seats for Fabrikam, co-termed to August 31.',
       demoLinkIcon: 'sales', demoLinkTitle: 'Try the Dynamics\u00a0365 demo', demoLinkBody: 'Sales and Finance, Contoso tenant. Starts at 8:05 AM, the quote.',
     }),
     outcome({
@@ -154,7 +154,7 @@ module.exports = {
       lanes: [
         { color: '#e879f9', icon: 'copilot', label: 'Copilot \u00b7 Cowork', title: 'Decides and checks', steps: ['Reads warranty, stock and the fix', 'Checks the failure pattern', 'Reviews the case close-out', 'Flags the engineering change'], footer: 'Approved in one step.' },
         { color: '#a78bfa', icon: 'agents', label: 'Agents', title: 'Create and track', steps: ['Case Management Agent creates the case from chat', 'Updates case fields from incoming email', 'Tracks the return and replacement', 'Hands exceptions to a person'], footer: 'Built in Copilot\u00a0Studio, governed in Agent\u00a0365.' },
-        { color: '#60a5fa', icon: 'dynamics365', label: 'Dynamics\u00a0365', title: 'Keeps the record', steps: ['Customer Service holds the case and entitlement', 'Supply Chain Management holds the serial history', 'Return orders and disposition codes', 'Engineering change requests routed'], footer: 'Customer Service and Supply Chain Management.' },
+        { color: '#60a5fa', icon: 'dynamics365', label: 'Dynamics\u00a0365', title: 'Keeps the record', steps: ['Customer\u00a0Service holds the case and entitlement', 'Supply\u00a0Chain\u00a0Management holds the serial history', 'Return orders and disposition codes', 'Engineering change requests routed'], footer: 'Customer\u00a0Service and Supply\u00a0Chain\u00a0Management.' },
       ],
       kpis: [
         { color: '#7c3aed', big: '6.5 hours', label: 'From failure to a running gate', sub: 'Same morning' },
@@ -163,7 +163,7 @@ module.exports = {
         { color: '#0f172a', big: 'Day 9', label: 'Unit refurbished, credit posted', sub: 'Closed out' },
       ],
       askerLabel: 'Keisha Banks asks', askPrompt: 'What is the warranty, stock and fix for this edge gateway failure?',
-      demoLinkIcon: 'service', demoLinkTitle: 'Try the Dynamics\u00a0365 demo', demoLinkBody: 'Customer Service and Supply Chain Management, Contoso tenant. Starts at 9:30 AM, the pattern.',
+      demoLinkIcon: 'service', demoLinkTitle: 'Try the Dynamics\u00a0365 demo', demoLinkBody: 'Customer\u00a0Service and Supply\u00a0Chain\u00a0Management, Contoso tenant. Starts at 9:30 AM, the pattern.',
     }),
     outcome({
       slug: 'partner-deal-to-order',
@@ -189,7 +189,7 @@ module.exports = {
       lanes: [
         { color: '#e879f9', icon: 'copilot', label: 'Copilot \u00b7 Cowork', title: 'Decides the conflict', steps: ['Settles the registration conflict', 'Reviews the extra discount request', 'Checks the partner statement', 'Shares the rebate estimate'], footer: 'Approved in one step.' },
         { color: '#a78bfa', icon: 'agents', label: 'Agents', title: 'Check and route', steps: ['Deal registration agent checks conflicts overnight', 'Approval flow routes extra discounts', 'Built in Copilot\u00a0Studio', 'Hands exceptions to a person'], footer: 'Built in Copilot\u00a0Studio, governed in Agent\u00a0365.' },
-        { color: '#60a5fa', icon: 'dynamics365', label: 'Dynamics\u00a0365', title: 'Keeps the record', steps: ['Sales holds the registration and quote', 'Supply Chain Management holds the order', 'Reseller price list applied', 'Partner rebate tracked'], footer: 'Sales and Supply Chain Management.' },
+        { color: '#60a5fa', icon: 'dynamics365', label: 'Dynamics\u00a0365', title: 'Keeps the record', steps: ['Sales holds the registration and quote', 'Supply\u00a0Chain\u00a0Management holds the order', 'Reseller price list applied', 'Partner rebate tracked'], footer: 'Sales and Supply\u00a0Chain\u00a0Management.' },
       ],
       kpis: [
         { color: '#0e7490', big: 'Under 16 hours', label: 'From registration to order', sub: 'Same business day' },
@@ -198,7 +198,7 @@ module.exports = {
         { color: '#0f172a', big: '3%', label: 'Partner rebate on the order', sub: 'Not at quarter end' },
       ],
       askerLabel: 'Tara Lindqvist asks', askPrompt: 'Check Proseware\u2019s new registration for conflicts and price the reseller quote.',
-      demoLinkIcon: 'sales', demoLinkTitle: 'Try the Dynamics\u00a0365 demo', demoLinkBody: 'Sales and Supply Chain Management, Contoso tenant. Starts at 10:30 AM, the quote.',
+      demoLinkIcon: 'sales', demoLinkTitle: 'Try the Dynamics\u00a0365 demo', demoLinkBody: 'Sales and Supply\u00a0Chain\u00a0Management, Contoso tenant. Starts at 10:30 AM, the quote.',
     }),
   ],
 };
