@@ -85,39 +85,53 @@ function parseCard(block, baseUrl) {
 
 const entries = [];
 
-// Hospitality: scrape the real next/ build so hrefs point at the
-// rebuilt preview pages, not the (still-live, soon superseded) old page.
-const hospPath = path.join(REPO, 'next', 'Hospitality', 'index.html');
-if (fs.existsSync(hospPath)) {
-  const html = fs.readFileSync(hospPath, 'utf8');
+// Any industry already rebuilt in next/ (Hospitality, and now each FH150
+// industry as it ships): scrape the real next/ build so hrefs point at
+// the rebuilt preview pages, not the live page it supersedes.
+function scrapeNextIndustry(dir) {
+  const htmlPath = path.join(REPO, 'next', dir, 'index.html');
+  if (!fs.existsSync(htmlPath)) return [];
+  const html = fs.readFileSync(htmlPath, 'utf8');
+  const out = [];
   // next/ outcome rows are <tr ... onclick="location.href='Outcomes/x/'" data-outcome="x">
   const rowRe = /onclick="location\.href='([^']+)'"[^>]*data-outcome="([^"]+)">(.*?)<\/tr>/gs;
   let rm;
   while ((rm = rowRe.exec(html))) {
-    const href = 'Hospitality/' + rm[1];
+    const href = dir + '/' + rm[1];
     const row = rm[3];
     const roleM = /font-weight:600">([^<]+)<\/div><div style="color:#64748b;font-size:13px">([^<]+)<\/div>/.exec(row);
     const outM = /--c:#[0-9a-f]+;font-weight:600;font-size:17px">([^<]+)<\/span><div[^>]*>([^<]+)<\/div>/.exec(row);
     const role = roleM ? stripTags(roleM[1]) + ' ' + stripTags(roleM[2]) : '';
     const title = outM ? stripTags(outM[1]) : rm[2];
     const result = outM ? stripTags(outM[2]) : '';
-    // Pull the KPI line (and the "before" list) from the outcome's own
-    // subpage too, so real phrases like "invoices matched" are
-    // searchable even though they're not on the industry page's row.
+    // Pull the KPI line from the outcome's own subpage too, so real
+    // phrases like "invoices matched" are searchable even though they're
+    // not on the industry page's row.
     let extra = '';
-    const subPath = path.join(REPO, 'next', 'Hospitality', rm[1], 'index.html');
+    const subPath = path.join(REPO, 'next', dir, rm[1], 'index.html');
     if (fs.existsSync(subPath)) {
       const subHtml = fs.readFileSync(subPath, 'utf8');
       const evMs = [...subHtml.matchAll(/<span class="ev">([^<]*)<\/span>/g)];
       extra = evMs.map((e) => stripTags(e[1])).join(' ');
     }
     const keywords = [title, result, role, extra].join(' ').toLowerCase();
-    entries.push({ label: title, sub: 'Outcome · ' + role, href, keywords });
+    out.push({ label: title, sub: 'Outcome · ' + role, href, keywords });
   }
+  return out;
 }
 
-// The other 9 industries: scrape their live page's own outcome cards.
+const NEXT_BUILT_DIRS = fs
+  .readdirSync(path.join(REPO, 'next'), { withFileTypes: true })
+  .filter((e) => e.isDirectory() && e.name !== 'functions' && !e.name.startsWith('.'))
+  .map((e) => e.name)
+  .filter((name) => fs.existsSync(path.join(REPO, 'next', name, 'index.html')));
+
+for (const dir of NEXT_BUILT_DIRS) entries.push(...scrapeNextIndustry(dir));
+
+// Any industry NOT yet rebuilt in next/: scrape its live page's own
+// outcome cards instead.
 for (const { dir } of INDUSTRIES) {
+  if (NEXT_BUILT_DIRS.includes(dir)) continue; // already covered above
   const file = path.join(LIVE, dir, 'index.html');
   if (!fs.existsSync(file)) continue;
   const html = fs.readFileSync(file, 'utf8');

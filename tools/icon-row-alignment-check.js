@@ -30,15 +30,26 @@
  *
  * Usage: node tools/icon-row-alignment-check.js [path/to/page.html ...] */
 'use strict';
-const { startStaticServer, launchBrowser } = require('./lib');
+const fs = require('fs');
+const path = require('path');
+const { REPO_ROOT, startStaticServer, launchBrowser } = require('./lib');
 
-const PAGES = [
-  'next/index.html',
-  'next/Hospitality/index.html',
-  'next/Hospitality/Outcomes/disruption-recovery/index.html',
-  'next/Hospitality/Outcomes/group-events-sales/index.html',
-  'next/Hospitality/Outcomes/procure-to-pay/index.html',
-];
+function findPages() {
+  // Walks every next/ page (not a hand-maintained list), so FH150's new
+  // industries and outcome pages are covered automatically -- same
+  // discovery icon-size-guard.js (FH153) already uses.
+  const dir = path.join(REPO_ROOT, 'next');
+  const out = [];
+  (function walk(d) {
+    for (const entry of fs.readdirSync(d, { withFileTypes: true })) {
+      const full = path.join(d, entry.name);
+      if (entry.isDirectory()) walk(full);
+      else if (entry.name.endsWith('.html')) out.push(path.relative(REPO_ROOT, full).replace(/\\/g, '/'));
+    }
+  })(dir);
+  return out;
+}
+const PAGES = findPages();
 const TOLERANCE_PX = 1;
 const CONNECTOR_CLEARANCE_PX = 6;
 

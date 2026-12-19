@@ -8,14 +8,38 @@
  * page's shared 1216px-equivalent column.
  * Usage: node tools/fh145-next-check.js */
 'use strict';
+const fs = require('fs');
+const path = require('path');
 const { startStaticServer, launchBrowser } = require('./lib');
+
+const REPO_ROOT = path.join(__dirname, '..');
+function discoverNextPages() {
+  // Auto-discovers every next/<Industry>/index.html and every
+  // next/<Industry>/Outcomes/<slug>/index.html, so FH150's new industries
+  // (and any added later) are covered without hand-maintaining this list
+  // page by page. Function pages and next/index.html stay explicit below
+  // since there's a small, fixed set of them.
+  const nextDir = path.join(REPO_ROOT, 'next');
+  const pages = [];
+  for (const entry of fs.readdirSync(nextDir, { withFileTypes: true })) {
+    if (!entry.isDirectory() || entry.name === 'functions' || entry.name.startsWith('.')) continue;
+    const idx = path.join(nextDir, entry.name, 'index.html');
+    if (fs.existsSync(idx)) pages.push(`next/${entry.name}/index.html`);
+    const outDir = path.join(nextDir, entry.name, 'Outcomes');
+    if (fs.existsSync(outDir)) {
+      for (const o of fs.readdirSync(outDir, { withFileTypes: true })) {
+        if (!o.isDirectory()) continue;
+        const oidx = path.join(outDir, o.name, 'index.html');
+        if (fs.existsSync(oidx)) pages.push(`next/${entry.name}/Outcomes/${o.name}/index.html`);
+      }
+    }
+  }
+  return pages;
+}
 
 const PAGES = [
   'next/index.html',
-  'next/Hospitality/index.html',
-  'next/Hospitality/Outcomes/disruption-recovery/index.html',
-  'next/Hospitality/Outcomes/group-events-sales/index.html',
-  'next/Hospitality/Outcomes/procure-to-pay/index.html',
+  ...discoverNextPages(),
   'next/functions/sales/index.html',
   'next/functions/customer-service/index.html',
   'next/functions/field-service/index.html',

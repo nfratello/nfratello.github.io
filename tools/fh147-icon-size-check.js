@@ -25,15 +25,23 @@
  *
  * Usage: node tools/fh147-icon-size-check.js [path/to/page.html ...] */
 'use strict';
-const { startStaticServer, launchBrowser } = require('./lib');
+const fs = require('fs');
+const path = require('path');
+const { REPO_ROOT, startStaticServer, launchBrowser } = require('./lib');
 
-const PAGES = [
-  'next/index.html',
-  'next/Hospitality/index.html',
-  'next/Hospitality/Outcomes/disruption-recovery/index.html',
-  'next/Hospitality/Outcomes/group-events-sales/index.html',
-  'next/Hospitality/Outcomes/procure-to-pay/index.html',
-];
+function findPages() {
+  const dir = path.join(REPO_ROOT, 'next');
+  const out = [];
+  (function walk(d) {
+    for (const entry of fs.readdirSync(d, { withFileTypes: true })) {
+      const full = path.join(d, entry.name);
+      if (entry.isDirectory()) walk(full);
+      else if (entry.name.endsWith('.html')) out.push(path.relative(REPO_ROOT, full).replace(/\\/g, '/'));
+    }
+  })(dir);
+  return out;
+}
+const PAGES = findPages();
 const TOLERANCE_PX = 1;
 
 async function main() {
