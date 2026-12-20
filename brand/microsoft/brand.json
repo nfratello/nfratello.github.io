@@ -1,0 +1,32 @@
+{
+  "_comment": "FH156: official Microsoft logo manifest. Every file here is byte-identical (no resize, no recompression) to Documents/Cowork/Frontier Hub/Brand Assets/Logos/Microsoft/, the one official source named in that folder's BRAND_KIT_INDEX.md. See Handoff/SCOUT_STANDING_RULES.md rule 29.",
+  "files": [
+    {
+      "file": "Microsoft-logo_rgb_c-gray_trim.png",
+      "ground": "light",
+      "width": 1408,
+      "height": 301,
+      "source_path": "Brand Assets/Logos/Microsoft/Microsoft-logo_rgb_c-gray_trim.png",
+      "sha256": "ADF0A566655ED57CEE360A164ACB6850AA465D720006948CB0F8A899A5BA7AA7",
+      "last_checked": "2026-12-20"
+    },
+    {
+      "file": "Microsoft-logo_rgb_c-wht_trim.png",
+      "ground": "dark",
+      "width": 1408,
+      "height": 301,
+      "source_path": "Brand Assets/Logos/Microsoft/Microsoft-logo_rgb_c-wht_trim.png",
+      "sha256": "2E7DCEA1A3070F09BBB4F63675B7B34A5047310C413AD1D76C625E8F8A07A315",
+      "last_checked": "2026-12-20"
+    },
+    {
+      "file": "MicrosoftLogo-Full.svg",
+      "ground": "web (vector, any ground via its own fill)",
+      "width": 337.6,
+      "height": 72,
+      "source_path": "Brand Assets/Logos/Microsoft/MicrosoftLogo-Full.svg",
+      "sha256": "34EC1619E4A62515D67C5240FE5762EF5A1838FE67D2FB1FB0B001099CEBF1DB",
+      "last_checked": "2026-12-20"
+    }
+  ]
+}
