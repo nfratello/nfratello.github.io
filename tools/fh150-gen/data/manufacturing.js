@@ -17,8 +17,8 @@ module.exports = {
   displayName: 'Manufacturing',
   liveFolder: 'Manufacturing',
   accent: '#7c3aed',
-  heroPhoto: 'manufacturing-hero-wide.png', // FH150 correction (Dec 19): manufacturing-hero-plant.png (the Rev8-sourced plant-floor crop) also had zero horizontal pan room for the same cover-sizing reason as HighTech; this wide letterbox crop of the same photo creates pan room, repositioned to show Marcus Bell's face only, clear of the demo-card overlay at 1366/1440/1536. No new photo generated.
-  heroPhotoPos: '100% 25%',
+  heroPhoto: 'manufacturing-hero-wide.png', // FH154 fix (Dec 20): the FH150 correction's wide-letterbox crop was rendered from the Rev8 PDF page at 400dpi -- far beyond the embedded slide image's own native 1440x1103 pixels -- so it was upsampled before ever being cropped, visibly soft, and cut Marcus's face at the frame's own right edge. Re-extracted the slide's actual embedded JPEG (PyMuPDF, true native pixels, zero resampling) and cropped the photo region above the slide's own baked-in chat-card overlay, at native 736x375 (no upscale in either dimension) -- both Marcus Bell (the named persona, right) and his colleague fully in frame, no card, no clipped face. This is the maximum resolution available from the approved source; a larger original would need Nick to supply one (flagged under Needs Nick).
+  heroPhotoPos: '50% 30%',
   headline: 'Six failures predicted, six prevented',
   heroBody: 'A winter maintenance window closes in on a bearing about to fail. Copilot plans the repair, an agent books the work around the production plan, and Dynamics\u00a0365 keeps the record.',
   personaRole: 'Maintenance Supervisor',

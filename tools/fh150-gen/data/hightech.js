@@ -14,8 +14,8 @@ module.exports = {
   displayName: 'High Tech',
   liveFolder: 'HighTech',
   accent: '#0e7490',
-  heroPhoto: 'hightech-hero-wide.png', // FH150 correction (Dec 19): the original hightech-hero.png crop has zero horizontal pan room (background-size:cover is width-constrained for a near-square photo in this box), so position alone could not clear the demo-card overlay off the woman's face. This wide letterbox crop of the same existing photo (more width, less height) creates real horizontal pan room; repositioned to show the man's face only, fully clear of the card at 1366/1440/1536. No new photo generated.
-  heroPhotoPos: '100% 30%',
+  heroPhoto: 'hightech-hero-wide.png', // FH154 fix (Dec 20): the FH150 correction's man-only crop still left zero horizontal pan room once the box widened past ~1700px (box aspect overtook the crop's own aspect), so at 1920 a second person (Lucia Ferreira, the actual named Account Executive persona) became partly visible at the card's left edge, face half covered. Re-cropped the SAME approved source (FH150_Hero_HighTech.png) to Lucia alone -- she is the role the badge/demo copy names, the male colleague is cropped out cleanly, no half face -- at a wider letterbox aspect (1.82) so pan room holds through 1920. No new photo generated.
+  heroPhotoPos: '60% 15%',
   headline: 'An expansion quote approved, signed and billing the same day',
   heroBody: 'Fabrikam wants 400 more seats before its renewal. Copilot builds the quote, an agent routes the approval and the signature, and Dynamics\u00a0365 keeps the record.',
   personaRole: 'Account Executive',

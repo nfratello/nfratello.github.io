@@ -50,6 +50,7 @@ const CHECKS = [
   ['icon-row-alignment (FH149)', 'icon-row-alignment-check.js'],
   ['button-verb (FH149)', 'button-verb-check.js'],
   ['icon-size-guard (FH153)', 'icon-size-guard.js'],
+  ['hero-overlap (FH154)', 'fh154-hero-overlap-check.js'],
 ];
 
 // How many check scripts run at once. Each may itself open several browser

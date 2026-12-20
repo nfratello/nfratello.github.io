@@ -16,8 +16,8 @@ module.exports = {
   displayName: 'Health &amp; Life Sciences',
   liveFolder: 'Health',
   accent: '#0e7490',
-  heroPhoto: 'health-hero-wide.png', // wide letterbox crop of the same photo (more width, less height) to create horizontal pan room under background-size:cover -- same fix as Manufacturing/High Tech (FH150 correction, Dec 19); repositioned clear of the demo card at 1366/1440/1536.
-  heroPhotoPos: '100% 30%',
+  heroPhoto: 'health-hero-wide.png', // FH154 fix (Dec 20): the FH150 wide-letterbox crop kept both colleagues, so at 1440 the real named persona (Angela Ruiz, Director of Supply Chain, dark hair + badge) sat partly behind the demo card while her blonde colleague showed fully clear -- backwards per the "keep the person who matches the role label" rule. Re-cropped the SAME approved source (FH150_Hero_Health.png) to Angela alone, colleague cropped out cleanly, no half face, at a wider letterbox aspect (2.26) so pan room holds through 1920 (this page's shorter hd needs more pan room than most, since its own box is proportionally wider). No new photo generated.
+  heroPhotoPos: '45% 20%',
   headline: 'Every recalled unit found and pulled the same day',
   heroBody: 'Copilot plans the recall, an agent finds and pulls every unit, and Dynamics\u00a0365 keeps the record.',
   personaRole: 'Director of Supply Chain',

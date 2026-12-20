@@ -244,10 +244,36 @@ h2{font-size:32px;line-height:1.2;font-weight:600}
   .sub{gap:12px;font-size:13px}
   .ohgrid{grid-template-columns:minmax(0,1fr)!important}
   .lanesgrid{grid-template-columns:minmax(0,1fr)!important}
+  .indgrid{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+}
+/* FH154: the hero's 3-column grid (text, 420px film card, 150px spacer)
+   held that fixed card width all the way down to 900px, so the text
+   column's own "Copilot · Agents · Dynamics 365" product strip
+   (.irow, width:max-content, no wrap) ran out of room before it ran
+   out of width:max-content and visually overflowed UNDER the card
+   (the card paints later in source order, so it wins) instead of
+   wrapping or shrinking -- happened on every industry hero between
+   ~901px and ~1180px (confirmed by measurement, not just the 4 pages
+   the paste named). Moving the stack-to-one-column breakpoint up to
+   1200px removes the side-by-side conflict entirely before it can
+   happen, while 1201px+ keeps the exact 3-column layout already
+   signed off for Hospitality at 1366/1440/1536 (unchanged pixels). */
+@media (max-width:1200px){
   .hdgrid{grid-template-columns:minmax(0,1fr)!important}
   .irow{width:auto;flex-wrap:wrap;height:auto;padding:8px 6px}
   .irow .it{height:auto;padding:4px 10px}
-  .indgrid{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+}
+/* FH154 item 1: once the hdgrid stacks (<=1200px, see above) the film
+   card renders in normal flow below the text, landing in whatever part
+   of the full-height background photo happens to be there -- for every
+   industry whose subject sits mid-frame that's the person's own face.
+   Cap the photo (and its matching gradient, the very next absolute
+   sibling) to a fixed band behind the headline/sentence only, with a
+   solid match to .hd's own navy fill below it, so the stacked card
+   never has any photo -- and so never any face -- underneath it. */
+@media (max-width:1200px){
+  .hd{background:#081628}
+  .hd>div:nth-child(-n+2){bottom:auto!important;height:300px!important}
 }
 @media (max-width:900px){
   .crumb{flex-wrap:wrap;row-gap:6px}
