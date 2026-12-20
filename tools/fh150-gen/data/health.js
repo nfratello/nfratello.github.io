@@ -102,7 +102,7 @@ module.exports = {
       title: 'Medical supply recall',
       subtitle: 'A supplier recall traced to every storeroom, cart and clinic, and replaced before anyone runs short',
       role: 'Director of Supply Chain', roleGroup: 'Health system supply chain',
-      accent: accentFor.h1, cardImg: 'health-outcome1-card.jpg', filmLen: null,
+      accent: accentFor.h1, cardImg: 'health-outcome1-card.jpg', faceImg: 'health-outcome1-face.jpg', filmLen: '0:53',
       runsOn: [{ key: 'cowork', label: 'Cowork' }, { key: 'supplychain', label: 'Supply chain' }, { key: 'agents', label: 'Agents' }],
       hgroup1: 'Medical supply', hgroup2: 'recall',
       problem: 'Recall notices arrive by email and fax. Supply teams search storerooms, carts and clinics by hand, units are missed, and the health system cannot easily prove the recall is complete.',
@@ -137,7 +137,7 @@ module.exports = {
       title: 'Referral to appointment',
       subtitle: 'Every referral tracked, missing information requested on day one, and the patient booked without phone tag',
       role: 'Patient Access Manager', roleGroup: 'Patient access',
-      accent: accentFor.h2, cardImg: 'health-outcome2-card.jpg', filmLen: null,
+      accent: accentFor.h2, cardImg: 'health-outcome2-card.jpg', faceImg: 'health-outcome2-face.jpg', filmLen: '0:52',
       runsOn: [{ key: 'cowork', label: 'Cowork' }, { key: 'service', label: 'Customer service' }, { key: 'agents', label: 'Agents' }],
       hgroup1: 'Referral to', hgroup2: 'appointment',
       problem: 'A clinic sends a referral. It sits in a fax queue, a form is missing, the patient is hard to reach, and the appointment happens weeks later, if it happens at all.',
@@ -172,7 +172,7 @@ module.exports = {
       title: 'Clinical trial billing',
       subtitle: 'Completed study visits become sponsor invoices, checked against the contract, and paid sooner',
       role: 'Research Finance Manager', roleGroup: 'Clinical research finance',
-      accent: accentFor.h3, cardImg: 'health-outcome3-card.jpg', filmLen: null,
+      accent: accentFor.h3, cardImg: 'health-outcome3-card.jpg', faceImg: 'health-outcome3-face.jpg', filmLen: '0:53',
       runsOn: [{ key: 'cowork', label: 'Cowork' }, { key: 'sales', label: 'Project Operations' }, { key: 'finance', label: 'Finance' }],
       hgroup1: 'Clinical trial', hgroup2: 'billing',
       problem: 'Study teams complete visits and procedures every day. Billing waits for a quarterly reconciliation against long contract budgets, items are missed, and sponsors dispute what is sent.',
@@ -203,4 +203,38 @@ module.exports = {
       demoLinkIcon: 'finance', demoLinkTitle: 'Try the Dynamics\u00a0365 demo', demoLinkBody: 'Project Operations and Finance, Contoso tenant. Starts at 9:00 AM, the check.',
     }),
   ],
+  successStories:   {
+    "hero": {
+      "kicker": "FROM THE FIELD · HEALTHEQUITY",
+      "fig": "more than 220,000",
+      "headline": "monthly Copilot actions, up from about 50,000",
+      "body": "Microsoft 365 Copilot as the central AI layer; non-technical employees build agents, one cutting marketing compliance reviews from days to minutes.",
+      "products": [
+        "Microsoft 365 Copilot"
+      ],
+      "href": "https://www.microsoft.com/en/customers/story/26568-healthequity-microsoft-365-copilot",
+      "photoOut": "health-ss-hero-photo.webp",
+      "logoOut": "health-ss-hero-logo.png"
+    },
+    "cards": [
+      {
+        "kicker": "BROWN UNIVERSITY HEALTH",
+        "fig": "24+",
+        "headline": "AI agents built with Copilot Studio",
+        "body": "Dragon Copilot for clinical documentation, Microsoft 365 Copilot across departments and Copilot Studio agents for ED guidance, routing, translation, scheduling and operations.",
+        "href": "https://www.microsoft.com/en/customers/story/26765-brown-university-health-microsoft-365-copilot",
+        "photoOut": "health-ss-card1-photo.webp",
+        "logoOut": "health-ss-card1-logo.png"
+      },
+      {
+        "kicker": "BRISTOL MYERS SQUIBB",
+        "fig": "20%",
+        "headline": "of project manager time saved (estimated, up to)",
+        "body": "Microsoft 365 Copilot for a 30,000-person workforce, and a Copilot Studio agent that turns meeting transcripts into risks and actions for project managers.",
+        "href": "https://www.microsoft.com/en/customers/story/27424-bristol-myers-squibb-microsoft-365-copilot",
+        "photoOut": "health-ss-card2-photo.webp",
+        "logoOut": "health-ss-card2-logo.png"
+      }
+    ]
+  },
 };

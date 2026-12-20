@@ -62,7 +62,7 @@ module.exports = {
       title: 'Research grant to spend',
       subtitle: 'A sponsored award set up as a project by noon, spent within its terms, and invoiced early',
       role: 'Director of Research Finance', roleGroup: 'Research finance',
-      accent: accentFor.ed1, cardImg: 'education-outcome1-card.jpg', filmLen: null,
+      accent: accentFor.ed1, cardImg: 'education-outcome1-card.jpg', faceImg: 'education-outcome1-face.jpg', filmLen: '1:14',
       runsOn: [{ key: 'cowork', label: 'Cowork' }, { key: 'finance', label: 'Finance' }, { key: 'agents', label: 'Agents' }],
       hgroup1: 'Research grant', hgroup2: 'to spend',
       problem: 'Award notices sit in inboxes while researchers wait for a project number. Terms are retyped, unusual conditions are missed, and principal investigators cannot see what they are allowed to spend.',
@@ -97,7 +97,7 @@ module.exports = {
       title: 'Campus facilities work orders',
       subtitle: 'From the first report of a cold exam hall to a first-visit fix, on the Friday before exams',
       role: 'Director of Facilities Operations', roleGroup: 'Facilities',
-      accent: accentFor.ed2, cardImg: 'education-outcome2-card.jpg', filmLen: null,
+      accent: accentFor.ed2, cardImg: 'education-outcome2-card.jpg', faceImg: 'education-outcome2-face.jpg', filmLen: '1:11',
       runsOn: [{ key: 'cowork', label: 'Cowork' }, { key: 'service', label: 'Field service' }, { key: 'agents', label: 'Agents' }],
       hgroup1: 'Campus facilities', hgroup2: 'work orders',
       problem: 'Requests arrive by email, phone and hallway conversation. Dispatch cannot see which rooms host exams, technicians make a second trip for parts, and the same equipment fails again because nobody connects its history.',
@@ -132,7 +132,7 @@ module.exports = {
       title: 'Student services case to resolution',
       subtitle: 'A financial aid problem that blocked spring registration, cleared across three offices before 10 AM',
       role: 'Director of Student Services', roleGroup: 'Student services',
-      accent: accentFor.ed3, cardImg: 'education-outcome3-card.jpg', filmLen: null,
+      accent: accentFor.ed3, cardImg: 'education-outcome3-card.jpg', faceImg: 'education-outcome3-face.jpg', filmLen: '1:14',
       runsOn: [{ key: 'cowork', label: 'Cowork' }, { key: 'service', label: 'Contact center' }, { key: 'agents', label: 'Agents' }],
       hgroup1: 'Student services', hgroup2: 'case to resolution',
       problem: 'A registration hold is often a financial aid or billing problem in disguise. The student calls one office, is sent to another, and waits while each looks at its own screen. Classes fill while the offices email each other.',
@@ -163,4 +163,38 @@ module.exports = {
       demoLinkIcon: 'service', demoLinkTitle: 'Try the Dynamics\u00a0365 demo', demoLinkBody: 'Contact\u00a0Center and Customer\u00a0Service, Contoso tenant. Starts at 8:05 AM, the cause.',
     }),
   ],
+  successStories:   {
+    "hero": {
+      "kicker": "FROM THE FIELD · UNIVERSITY OF SOUTH CAROLINA",
+      "fig": "84%",
+      "headline": "of users save one to five hours a week",
+      "body": "Faculty, staff and students across many departments use Microsoft 365 Copilot, reporting weekly time savings and higher-quality work.",
+      "products": [
+        "Microsoft 365 Copilot"
+      ],
+      "href": "https://www.microsoft.com/en/customers/story/25399-university-of-south-carolina-microsoft-365-copilot/",
+      "photoOut": "education-ss-hero-photo.webp",
+      "logoOut": "education-ss-hero-logo.png"
+    },
+    "cards": [
+      {
+        "kicker": "CALIFORNIA STATE UNIVERSITY SAN MARCOS",
+        "fig": "50%",
+        "headline": "faster email response times",
+        "body": "CSUSM brought student conversations on every channel into one profile with Dynamics 365 Contact Center, Customer Service, Customer Insights and Copilot Studio.",
+        "href": "https://www.microsoft.com/en/customers/story/26714-california-state-university-san-marcos-dynamics-365-contact-center",
+        "photoOut": "education-ss-card1-photo.webp",
+        "logoOut": "education-ss-card1-logo.png"
+      },
+      {
+        "kicker": "UNIVERSITY OF LEICESTER",
+        "fig": "312 hours",
+        "headline": "saved per year on enquiry handling",
+        "body": "Admissions enquiries run on Dynamics 365, halving processing time, and Citizen, a Copilot Studio agent, answers student questions around the clock.",
+        "href": "https://www.microsoft.com/en/customers/story/23345-university-of-leicester-dynamics-365",
+        "photoOut": "education-ss-card2-photo.webp",
+        "logoOut": "education-ss-card2-logo.png"
+      }
+    ]
+  },
 };

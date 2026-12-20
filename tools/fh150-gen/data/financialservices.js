@@ -102,7 +102,7 @@ module.exports = {
       title: 'Commercial lending',
       subtitle: 'Documents gathered, the credit memo drafted and conditions tracked, so bankers spend time with clients',
       role: 'Commercial Relationship Manager', roleGroup: 'Commercial banking',
-      accent: accentFor.f1, cardImg: 'financialservices-outcome1-card.jpg', filmLen: null,
+      accent: accentFor.f1, cardImg: 'financialservices-outcome1-card.jpg', faceImg: 'financialservices-outcome1-face.jpg', filmLen: '0:58',
       runsOn: [{ key: 'cowork', label: 'Cowork' }, { key: 'sales', label: 'Sales' }, { key: 'service', label: 'Customer service' }],
       hgroup1: 'Commercial', hgroup2: 'lending',
       problem: 'A business asks for a loan. Documents arrive in pieces, analysts rebuild memos by hand, conditions are tracked in spreadsheets, and the client waits weeks for an answer.',
@@ -137,7 +137,7 @@ module.exports = {
       title: 'Insurance claims',
       subtitle: 'A claim reported once, documented by the customer, and settled by an adjuster with the full picture',
       role: 'Claims Adjuster', roleGroup: 'Insurance',
-      accent: accentFor.f2, cardImg: 'financialservices-outcome2-card.jpg', filmLen: null,
+      accent: accentFor.f2, cardImg: 'financialservices-outcome2-card.jpg', faceImg: 'financialservices-outcome2-face.jpg', filmLen: '0:53',
       runsOn: [{ key: 'cowork', label: 'Cowork' }, { key: 'service', label: 'Contact center' }, { key: 'finance', label: 'Finance' }],
       hgroup1: 'Insurance', hgroup2: 'claims',
       problem: 'A customer reports a claim by phone, then emails photos and estimates. The adjuster rebuilds the story, the customer calls for updates, and simple claims take weeks to pay.',
@@ -172,7 +172,7 @@ module.exports = {
       title: 'Client onboarding',
       subtitle: 'Documents collected once, checks done in order, and the client banking by day two',
       role: 'Client Onboarding Specialist', roleGroup: 'Business onboarding',
-      accent: accentFor.f3, cardImg: 'financialservices-outcome3-card.jpg', filmLen: null,
+      accent: accentFor.f3, cardImg: 'financialservices-outcome3-card.jpg', faceImg: 'financialservices-outcome3-face.jpg', filmLen: '0:56',
       runsOn: [{ key: 'cowork', label: 'Cowork' }, { key: 'sales', label: 'Sales' }, { key: 'service', label: 'Customer service' }],
       hgroup1: 'Client', hgroup2: 'onboarding',
       problem: 'A new business client signs up. Ownership forms, IDs and documents arrive in pieces, compliance checks wait for the last one, and the client cannot use the account for weeks.',
@@ -203,4 +203,39 @@ module.exports = {
       demoLinkIcon: 'sales', demoLinkTitle: 'Try the Dynamics\u00a0365 demo', demoLinkBody: 'Sales and Customer\u00a0Service, Contoso tenant. Starts at 2:00 PM, the check.',
     }),
   ],
+  successStories:   {
+    "hero": {
+      "kicker": "FROM THE FIELD · GENERALI FRANCE",
+      "fig": "1.3 million",
+      "headline": "calls resolved with no human intervention",
+      "body": "3,700 employees use Microsoft 365 Copilot and about fifty Copilot Studio agents run, including a 24/7 voice assistant for claims calls.",
+      "products": [
+        "Microsoft 365 Copilot",
+        "Copilot Studio"
+      ],
+      "href": "https://www.microsoft.com/en/customers/story/25382-generali-microsoft-365-copilot",
+      "photoOut": "financialservices-ss-hero-photo.webp",
+      "logoOut": "financialservices-ss-hero-logo.png"
+    },
+    "cards": [
+      {
+        "kicker": "ZURICH INSURANCE GROUP",
+        "fig": "14,000 hours",
+        "headline": "estimated saved over the next year",
+        "body": "Commercial insurance teams use Copilot for Sales on Dynamics 365 Sales to keep CRM current and see relationship insights in Outlook and Teams.",
+        "href": "https://www.microsoft.com/en/customers/story/23452-zurich-schweiz-microsoft-365-copilot-for-sales",
+        "photoOut": "financialservices-ss-card1-photo.webp",
+        "logoOut": "financialservices-ss-card1-logo.png"
+      },
+      {
+        "kicker": "VIRGIN MONEY",
+        "fig": "over 90%",
+        "headline": "of customers get what they want from Redi",
+        "body": "Redi, built in Copilot Studio, draws on the Dynamics 365 knowledge base and hands customers to live agents in Dynamics 365 Customer Service with the conversation attached.",
+        "href": "https://www.microsoft.com/en/customers/story/1795836141096013038-virgin-money-dynamics-365-customer-service-banking-and-capital-markets-en-united-kingdom",
+        "photoOut": "financialservices-ss-card2-photo.webp",
+        "logoOut": "financialservices-ss-card2-logo.png"
+      }
+    ]
+  },
 };

@@ -103,7 +103,7 @@ module.exports = {
       title: 'Opportunity to project setup',
       subtitle: 'A statement of work priced, approved and set up as a project before the next morning',
       role: 'Engagement Director', roleGroup: 'Engagement management',
-      accent: accentFor.p1, cardImg: 'professionalservices-outcome1-card.jpg', filmLen: null,
+      accent: accentFor.p1, cardImg: 'professionalservices-outcome1-card.jpg', faceImg: 'professionalservices-outcome1-face.jpg', filmLen: '1:16',
       runsOn: [{ key: 'cowork', label: 'Cowork' }, { key: 'sales', label: 'Sales' }, { key: 'agents', label: 'Agents' }],
       hgroup1: 'Opportunity to', hgroup2: 'project setup',
       problem: 'Estimates are rebuilt in spreadsheets from old proposals. Margin is checked late, approvals wait in inboxes, and after the client signs, someone retypes the deal into a project and asks for staff by email.',
@@ -138,7 +138,7 @@ module.exports = {
       title: 'Time and expense to invoice',
       subtitle: 'Missing time, receipts and approvals cleared by lunch, and the invoice posted the same day',
       role: 'Project Controller', roleGroup: 'Project finance',
-      accent: accentFor.p2, cardImg: 'professionalservices-outcome2-card.jpg', filmLen: null,
+      accent: accentFor.p2, cardImg: 'professionalservices-outcome2-card.jpg', faceImg: 'professionalservices-outcome2-face.jpg', filmLen: '1:15',
       runsOn: [{ key: 'cowork', label: 'Cowork' }, { key: 'sales', label: 'Project Operations' }, { key: 'finance', label: 'Finance' }],
       hgroup1: 'Time and expense', hgroup2: 'to invoice',
       problem: 'Consultants submit time late and receipts later. Project managers approve hundreds of entries one by one, invoices go out a week after month-end, and work in progress sits unbilled while cash waits.',
@@ -173,7 +173,7 @@ module.exports = {
       title: 'Resource planning and staffing',
       subtitle: 'From six resource requests to a hard-booked team and a utilization forecast, in one day',
       role: 'Resource Manager', roleGroup: 'Resourcing',
-      accent: accentFor.p3, cardImg: 'professionalservices-outcome3-card.jpg', filmLen: null,
+      accent: accentFor.p3, cardImg: 'professionalservices-outcome3-card.jpg', faceImg: 'professionalservices-outcome3-face.jpg', filmLen: '1:16',
       runsOn: [{ key: 'cowork', label: 'Cowork' }, { key: 'sales', label: 'Project Operations' }, { key: 'agents', label: 'Agents' }],
       hgroup1: 'Resource planning', hgroup2: 'and staffing',
       problem: 'Requests arrive by email. Skills sit in profiles nobody updates, availability lives on the schedule board and cost in finance. Consultants wait on the bench while projects wait for people, and double bookings surface after the client meets the team.',
@@ -204,4 +204,41 @@ module.exports = {
       demoLinkIcon: 'sales', demoLinkTitle: 'Try the Dynamics\u00a0365 demo', demoLinkBody: 'Project Operations, Contoso tenant. Starts at 8:00 AM, the bench.',
     }),
   ],
+  successStories:   {
+    "hero": {
+      "kicker": "FROM THE FIELD · COSMO CONSULT",
+      "fig": "€124 million",
+      "headline": "sales pipeline, up from €30 million in three years",
+      "body": "The 1,600-person Microsoft partner moved scattered CRM systems onto one Dynamics 365 platform, then added Copilot Studio agents that capture leads, check data quality and map expenses.",
+      "products": [
+        "Dynamics 365 Sales",
+        "Dynamics 365 Project Operations",
+        "Dynamics 365 Customer Insights",
+        "Copilot Studio"
+      ],
+      "href": "https://www.microsoft.com/en/customers/story/27037-cosmo-consult-microsoft-copilot-studio",
+      "photoOut": "professionalservices-ss-hero-photo.webp",
+      "logoOut": "professionalservices-ss-hero-logo.png"
+    },
+    "cards": [
+      {
+        "kicker": "MARLABS",
+        "fig": "60%",
+        "headline": "faster HR response times with a Copilot agent",
+        "body": "The AI transformation partner built Copilot Studio agents for HR, onboarding and approvals, uses Microsoft 365 Copilot across the business, and is bringing delivery operations onto Dynamics 365 Project Operations.",
+        "href": "https://www.microsoft.com/en/customers/story/26644-marlabs-microsoft-365-copilot",
+        "photoOut": "professionalservices-ss-card1-photo.webp",
+        "logoOut": "professionalservices-ss-card1-logo.png"
+      },
+      {
+        "kicker": "BDO USA",
+        "fig": "up to 20%",
+        "headline": "faster workflow creation and execution",
+        "body": "The accounting and advisory firm built its tax practice platform on Dynamics 365 Project Operations with Copilot, so 4,000 tax professionals work from one consistent system.",
+        "href": "https://www.microsoft.com/en/customers/story/1763806297989579042-bdo-dynamics-365-project-operations-professional-services-en-united-states",
+        "photoOut": "professionalservices-ss-card2-photo.webp",
+        "logoOut": "professionalservices-ss-card2-logo.png"
+      }
+    ]
+  },
 };

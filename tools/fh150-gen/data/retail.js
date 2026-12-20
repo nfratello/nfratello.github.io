@@ -102,7 +102,7 @@ module.exports = {
       title: 'Stockout to shelf',
       subtitle: 'Stores about to run out are found early, and stock is moved before customers notice',
       role: 'Replenishment Manager', roleGroup: 'Store replenishment',
-      accent: accentFor.r1, cardImg: 'retail-outcome1-card.jpg', filmLen: null,
+      accent: accentFor.r1, cardImg: 'retail-outcome1-card.jpg', faceImg: 'retail-outcome1-face.jpg', filmLen: '0:55',
       runsOn: [{ key: 'cowork', label: 'Cowork' }, { key: 'sales', label: 'Commerce' }, { key: 'supplychain', label: 'Supply chain' }],
       hgroup1: 'Stockout to', hgroup2: 'shelf',
       problem: 'A promotion sells faster than planned. Store sales live in the point of sale, stock lives in the warehouse system, and the planner finds out when stores call -- by then the weekend sales are lost.',
@@ -137,7 +137,7 @@ module.exports = {
       title: 'Deductions to cash',
       subtitle: 'Every short payment matched to its promotion or claim, and resolved before it is written off',
       role: 'Deductions Analyst', roleGroup: 'Trade finance',
-      accent: accentFor.r2, cardImg: 'retail-outcome2-card.jpg', filmLen: null,
+      accent: accentFor.r2, cardImg: 'retail-outcome2-card.jpg', faceImg: 'retail-outcome2-face.jpg', filmLen: '0:56',
       runsOn: [{ key: 'cowork', label: 'Cowork' }, { key: 'finance', label: 'Finance' }, { key: 'sales', label: 'Sales' }],
       hgroup1: 'Deductions to', hgroup2: 'cash',
       problem: 'Retailers take deductions for promotions, damages and late deliveries. Each has to be matched to a promotion, proof of delivery or claim; most teams work them by hand, and the old ones are written off.',
@@ -172,7 +172,7 @@ module.exports = {
       title: 'Order issue to resolution',
       subtitle: 'A customer reports a problem once, and the replacement, exceptions and fix happen without a second call',
       role: 'Customer Care Lead', roleGroup: 'Customer care',
-      accent: accentFor.r3, cardImg: 'retail-outcome3-card.jpg', filmLen: null,
+      accent: accentFor.r3, cardImg: 'retail-outcome3-card.jpg', faceImg: 'retail-outcome3-face.jpg', filmLen: '0:56',
       runsOn: [{ key: 'cowork', label: 'Cowork' }, { key: 'service', label: 'Contact center' }, { key: 'sales', label: 'Commerce' }],
       hgroup1: 'Order issue to', hgroup2: 'resolution',
       problem: 'A customer gets a damaged order. The chat cannot see the order, the agent cannot issue the replacement, and the refund waits for an email approval. The customer calls back, and the same damage happens again next week.',
@@ -203,4 +203,39 @@ module.exports = {
       demoLinkIcon: 'service', demoLinkTitle: 'Try the Dynamics\u00a0365 demo', demoLinkBody: 'Contact\u00a0Center and Commerce, Contoso tenant. Starts at 7:45 PM, the report.',
     }),
   ],
+  successStories:   {
+    "hero": {
+      "kicker": "FROM THE FIELD · TIENDAS CUADRA",
+      "fig": "100%",
+      "headline": "of customer questions it receives resolved by the assistant",
+      "body": "A 24/7 Copilot Studio assistant connected to Dynamics 365 Customer Service and Finance answers order, shipping and product questions and opens cases when a person is needed.",
+      "products": [
+        "Copilot Studio",
+        "Dynamics 365 Customer Service"
+      ],
+      "href": "https://www.microsoft.com/en/customers/story/26459-tiendas-cuadra-microsoft-copilot-studio/",
+      "photoOut": "retail-ss-hero-photo.webp",
+      "logoOut": "retail-ss-hero-logo.png"
+    },
+    "cards": [
+      {
+        "kicker": "VERA BRADLEY",
+        "fig": "25%",
+        "headline": "fewer live-agent chat escalations",
+        "body": "Moved finance, commerce, supply chain, sales and service onto Dynamics 365, then added a Copilot Studio self-service agent in Dynamics 365 Customer Service.",
+        "href": "https://www.microsoft.com/en/customers/story/24992-vera-bradley-dynamics-365-finance",
+        "photoOut": "retail-ss-card1-photo.webp",
+        "logoOut": "retail-ss-card1-logo.png"
+      },
+      {
+        "kicker": "LC WAIKIKI",
+        "fig": "30-50%",
+        "headline": "less time retrieving routine financial data",
+        "body": "Runs Dynamics 365 Finance and Supply Chain Management with Copilot Studio agents such as FinChat, and cut its monthly close from 10-12 days to five.",
+        "href": "https://www.microsoft.com/en/customers/story/26176-lc-waikiki-dynamics-365-finance/",
+        "photoOut": "retail-ss-card2-photo.webp",
+        "logoOut": "retail-ss-card2-logo.png"
+      }
+    ]
+  },
 };

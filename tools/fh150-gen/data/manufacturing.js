@@ -106,7 +106,7 @@ module.exports = {
       title: 'Order to cash with promise dates',
       subtitle: 'A 38-line order confirmed with real dates before lunch, and paid on time',
       role: 'Order Management Lead', roleGroup: 'Sales and fulfillment',
-      accent: accentFor.m1, cardImg: 'manufacturing-outcome1-card.jpg', filmLen: null,
+      accent: accentFor.m1, cardImg: 'manufacturing-outcome1-card.jpg', faceImg: 'manufacturing-outcome1-face.jpg', filmLen: '1:09',
       runsOn: [{ key: 'cowork', label: 'Cowork' }, { key: 'sales', label: 'Sales' }, { key: 'supplychain', label: 'Supply chain' }],
       hgroup1: 'Order to cash with', hgroup2: 'promise dates',
       problem: 'Orders arrive as PDFs and are retyped. Dates are promised before anyone checks capacity or parts, so the plant expedites, customers chase, and credit issues appear only when the truck is loading.',
@@ -141,7 +141,7 @@ module.exports = {
       title: 'Order-to-delivery exceptions',
       subtitle: 'Late orders rescued before the customer calls',
       role: 'Fulfillment Planner', roleGroup: 'Supply chain',
-      accent: accentFor.m2, cardImg: 'manufacturing-outcome2-card.jpg', filmLen: null,
+      accent: accentFor.m2, cardImg: 'manufacturing-outcome2-card.jpg', faceImg: 'manufacturing-outcome2-face.jpg', filmLen: '0:58',
       runsOn: [{ key: 'cowork', label: 'Cowork' }, { key: 'supplychain', label: 'Supply chain' }, { key: 'sales', label: 'Sales' }],
       hgroup1: 'Order-to-delivery', hgroup2: 'exceptions',
       problem: 'At-risk orders are found when the customer calls. Options are worked out in spreadsheets, and sales, the plant and logistics each run their own plan.',
@@ -176,7 +176,7 @@ module.exports = {
       title: 'Predictive maintenance',
       subtitle: 'Six failures predicted, six prevented',
       role: 'Maintenance Supervisor', roleGroup: 'Plant operations',
-      accent: accentFor.m3, cardImg: 'manufacturing-outcome3-card.jpg', filmLen: '1:05',
+      accent: accentFor.m3, cardImg: 'manufacturing-outcome3-card.jpg', faceImg: 'manufacturing-outcome3-face.jpg', filmLen: '0:51',
       runsOn: [{ key: 'cowork', label: 'Cowork' }, { key: 'agents', label: 'Agents' }, { key: 'service', label: 'Service' }],
       hgroup1: 'Predictive maintenance:', hgroup2: 'the breakdown that never happened',
       problem: 'Failures are found when the machine stops. Sensor alerts go unread, and parts and people are found at the last minute, with overtime to catch up.',
@@ -211,7 +211,7 @@ module.exports = {
       title: 'Quality to supplier corrective action',
       subtitle: 'One cause, contained the same morning',
       role: 'Quality Manager', roleGroup: 'Quality and compliance',
-      accent: accentFor.m4, cardImg: 'manufacturing-outcome4-card.jpg', filmLen: null,
+      accent: accentFor.m4, cardImg: 'manufacturing-outcome4-card.jpg', faceImg: 'manufacturing-outcome4-face.jpg', filmLen: '1:03',
       runsOn: [{ key: 'cowork', label: 'Cowork' }, { key: 'service', label: 'Service' }, { key: 'finance', label: 'Finance' }],
       hgroup1: 'Quality to supplier', hgroup2: 'corrective action',
       problem: 'Line data and customer complaints are reviewed separately. Lot tracing is done by spreadsheet and phone, and customers find out when units fail.',
@@ -246,7 +246,7 @@ module.exports = {
       title: 'Installed equipment service',
       subtitle: 'Fixed before the line stops',
       role: 'Service Operations Manager', roleGroup: 'Field service',
-      accent: accentFor.m5, cardImg: 'manufacturing-outcome5-card.jpg', filmLen: null,
+      accent: accentFor.m5, cardImg: 'manufacturing-outcome5-card.jpg', faceImg: 'manufacturing-outcome5-face.jpg', filmLen: '1:00',
       runsOn: [{ key: 'cowork', label: 'Cowork' }, { key: 'service', label: 'Service' }, { key: 'sales', label: 'Sales' }],
       hgroup1: 'Installed equipment', hgroup2: 'service',
       problem: 'Service starts with the customer\u2019s call. Technicians arrive without the part, schedules are rebuilt by hand, and renewals are found after they lapse.',
@@ -277,4 +277,40 @@ module.exports = {
       demoLinkIcon: 'service', demoLinkTitle: 'Try the Dynamics\u00a0365 demo', demoLinkBody: 'Field\u00a0Service, Contoso tenant. Starts at 2:10 PM, the agent.',
     }),
   ],
+  successStories:   {
+    "hero": {
+      "kicker": "FROM THE FIELD · LIFETIME PRODUCTS · CONSUMER PRODUCTS",
+      "fig": "50–80 to zero",
+      "headline": "daily manual order touches",
+      "body": "Dynamics 365 Finance and Supply Chain Management with Copilot Studio agents, Microsoft 365 Copilot and Power Automate now close retail orders overnight, and 45 employees have moved into new roles.",
+      "products": [
+        "Dynamics 365 Finance",
+        "Dynamics 365 Supply Chain Management",
+        "Copilot Studio"
+      ],
+      "href": "https://www.microsoft.com/en/customers/story/27087-lifetime-products-microsoft-copilot-studio",
+      "photoOut": "manufacturing-ss-hero-photo.webp",
+      "logoOut": "manufacturing-ss-hero-logo.png"
+    },
+    "cards": [
+      {
+        "kicker": "PAMARCO · MANUFACTURING",
+        "fig": "up to 40%",
+        "headline": "of financial close tasks automated by agents",
+        "body": "Copilot Studio agents connected to Dynamics 365 through the Dynamics 365 ERP MCP Server automate month-end close, invoice coding and recurring reporting for a lean finance team.",
+        "href": "https://www.microsoft.com/en/customers/story/27289-pamarco-technologies-dynamics-365-finance",
+        "photoOut": "manufacturing-ss-card1-photo.webp",
+        "logoOut": "manufacturing-ss-card1-logo.png"
+      },
+      {
+        "kicker": "SIEMENS SMART INFRASTRUCTURE · GLOBAL",
+        "fig": "25%",
+        "headline": "less project slip, with reviews 20% faster",
+        "body": "Project management, procurement, engineering, quality and finance run on Dynamics 365 Project Operations for more than 10,000 users across thousands of projects.",
+        "href": "https://www.microsoft.com/en/customers/story/27349-siemens-smart-infrastructure-dynamics-365-project-operations",
+        "photoOut": "manufacturing-ss-card2-photo.webp",
+        "logoOut": "manufacturing-ss-card2-logo.png"
+      }
+    ]
+  },
 };

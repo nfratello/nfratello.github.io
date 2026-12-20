@@ -56,13 +56,17 @@ function runsOnRow(products, imgPrefix) {
   return `<div class="prodrow">${parts.join('<span class="pconn"></span>')}</div>`;
 }
 
-function outcomesTableRows(outcomes, imgPrefix) {
+function outcomesTableRows(outcomes, imgPrefix, industrySlug) {
   return outcomes.map((o, i) => {
     const n = i + 1;
-    return `<tr class="" style="cursor:pointer" onclick="location.href='Outcomes/${o.slug}/'" data-outcome="${o.slug}"><td><div style="display:flex;gap:12px;align-items:center"><img src="${imgPrefix}assets/img/${o.cardImg}" style="width:52px;height:52px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px #fff,0 0 0 4px ${o.accent}"><div><div style="font-weight:600">${esc(o.role)}</div><div style="color:#64748b;font-size:13px">${esc(o.roleGroup)}</div></div></div></td>
-<td><span class="ul" style="--c:${o.accent};font-weight:600;font-size:17px">${esc(o.title)}</span><div style="color:#475569;font-size:14px;margin-top:6px">${esc(o.subtitle)}</div></td>
+    const filmKey = `${industrySlug}_outcome${n}`;
+    const filmCell = o.filmLen
+      ? `<span class="chip" style="border:2px solid transparent;background:linear-gradient(#fff,#fff) padding-box,linear-gradient(90deg,#e879f9,#8b5cf6,#3b82f6) border-box;font-weight:600;cursor:pointer" onclick="event.stopPropagation();playFilm('${filmKey}')"><span style="color:#8b5cf6"><svg viewBox="0 0 24 24" fill="currentColor"><polygon points="7 4 20 12 7 20 7 4"/></svg></span>${esc(o.filmLen)}</span>`
+      : `<span class="filmna">Film coming</span>`;
+    return `<tr class="" style="cursor:pointer" onclick="location.href='Outcomes/${o.slug}/'" data-outcome="${o.slug}"><td><div style="display:flex;gap:12px;align-items:center"><div class="rolepic"><div class="rpw"><img src="${imgPrefix}assets/img/${o.faceImg || o.cardImg}"></div></div><div><div style="font-weight:600">${esc(o.role)}</div><div style="color:#64748b;font-size:13px">${esc(o.roleGroup)}</div></div></div></td>
+<td><span class="oname">${esc(o.title)}</span><div style="color:#475569;font-size:14px;margin-top:6px">${esc(o.subtitle)}</div></td>
 <td>${runsOnRow(o.runsOn, imgPrefix)}</td>
-<td><span class="chip" style="border:2px solid transparent;background:linear-gradient(#fff,#fff) padding-box,linear-gradient(90deg,#e879f9,#8b5cf6,#3b82f6) border-box;font-weight:600;cursor:pointer" onclick="event.stopPropagation();playFilm('outcome${n}')"><span style="color:#8b5cf6"><svg viewBox="0 0 24 24" fill="currentColor"><polygon points="7 4 20 12 7 20 7 4"/></svg></span>${o.filmLen || '—'}</span></td></tr>`;
+<td>${filmCell}</td></tr>`;
   }).join('');
 }
 
@@ -72,6 +76,19 @@ function dchButtons(moments) {
 
 function irowHtml(prefix, imgPrefix) {
   return `<div class="irow"${prefix ? ' style="margin-left:17px"' : ''}><div class="it"><span class="bx">${prodIcon('copilot', 'ic27 ' + AO.copilot_irow, imgPrefix)}</span>Copilot</div><span class="sep"></span><div class="it"><span class="bx">${prodIcon('agents', '', imgPrefix)}</span>Agents</div><span class="sep"></span><div class="it"><span class="bx">${prodIcon('dynamics365', '', imgPrefix)}</span>Dynamics&nbsp;365</div></div>`;
+}
+
+// FH155 item 5: real success-stories hero + two-card layout (ported from
+// each industry's own live page), replacing the single flattened image
+// FH145/146 had reduced this section to. d.successStories = { hero, cards[] },
+// each with { photo, logo, kicker, fig, headline, body, href, products? }.
+function successStoriesHtml(ss, imgPrefix) {
+  if (!ss) return '';
+  const h = ss.hero;
+  const products = h.products && h.products.length
+    ? `<div class="ss-pr">${h.products.map((p) => `<span>${esc(p)}</span>`).join('')}</div>` : '';
+  const cards = ss.cards.map((c) => `<div class="ss-dt"><div class="ss-dim"><img src="${imgPrefix}assets/img/${c.photoOut}" alt="" loading="lazy"></div><div class="ss-chip"><img src="${imgPrefix}assets/img/${c.logoOut}" alt=""></div><div class="ss-dtx"><div class="ss-kk">${esc(c.kicker)}</div><div class="ss-fig">${esc(c.fig)}</div><h4>${esc(c.headline)}</h4><p>${esc(c.body)}</p><a href="${c.href}" rel="noopener" target="_blank">Read the story</a></div></div>`).join('');
+  return `<div class="ss-hero"><div class="ss-him"><img src="${imgPrefix}assets/img/${h.photoOut}" alt="" loading="lazy"><div class="ss-chip"><img src="${imgPrefix}assets/img/${h.logoOut}" alt=""></div></div><div class="ss-htx"><div class="ss-kk">${esc(h.kicker)}</div><div class="ss-fig">${esc(h.fig)}</div><h3>${esc(h.headline)}</h3><p>${esc(h.body)}</p>${products}<a href="${h.href}" rel="noopener" target="_blank">Read the story</a></div></div><div class="ss-two">${cards}</div>`;
 }
 
 // ================= INDUSTRY INDEX PAGE =================
@@ -102,7 +119,7 @@ ${d.visionPoster ? `<div class="vcard"><div class="vi"><img src="../assets/img/$
 </div>
 <div class="card tablewrap" style="overflow:hidden;position:relative"><div class="gline" style="border-radius:0"></div><table style="width:100%;border-collapse:collapse">
 <thead><tr style="background:#f8fafc;color:#475569;font-size:13px;text-align:left"><th style="padding:10px 18px;font-weight:600;width:27%">Role</th><th style="font-weight:600">Outcome and result</th><th style="font-weight:600;width:24%">Runs on</th><th style="font-weight:600;width:9%">Film</th></tr></thead>
-<tbody>${outcomesTableRows(d.outcomes, '../')}<tr id="onomatch" style="display:none"><td colspan="4" style="text-align:center;color:#64748b;padding:24px 18px">No matches</td></tr></tbody></table></div>
+<tbody>${outcomesTableRows(d.outcomes, '../', d.folderName.toLowerCase())}<tr id="onomatch" style="display:none"><td colspan="4" style="text-align:center;color:#64748b;padding:24px 18px">No matches</td></tr></tbody></table></div>
 <div style="color:#64748b;font-size:13px;margin-top:10px">${esc(d.runsOnFooter)}</div>
 </div>
 ${d.demoPoster ? `<div class="dark" id="demo" style="padding:40px 0 44px"><div class="wrap">
@@ -122,7 +139,7 @@ ${dchButtons(d.demoMoments)}
 <div style="background:#f4f7fb;padding:40px 0 44px"><div class="wrap">
 <div style="display:flex;align-items:flex-end;justify-content:space-between"><div><div class="eyebrow">Success stories</div><h2 style="margin-top:6px">Your peers, already doing it</h2><div style="color:#475569;margin-top:4px">Public Microsoft customer stories. Logos and figures exactly as published on each story page.</div></div>
 <span class="link">See more customer stories on Microsoft.com</span></div>
-<div style="margin-top:18px;border-radius:18px;overflow:hidden"><img src="../assets/img/${d.successStoryImg}" style="width:100%;display:block"></div>
+<div style="margin-top:18px">${successStoriesHtml(d.successStories, '../')}</div>
 
 </div></div>
 <div style="padding:40px 0 44px"><div class="wrap"><div class="pwf"><div class="pw">
@@ -184,7 +201,7 @@ function renderOutcome(o, idx) {
 <div style="margin-top:14px;font-size:13px;color:#94a3b8;font-weight:600">KPI it moves</div><div style="font-size:20px;font-weight:600"><span class="ev">${esc(o.kpiHeadline)}</span></div>
 <div style="font-size:15px;color:#cbd5e1;margin-top:2px">${esc(o.kpiSub)}</div></div></div>
 ${irowHtml(true, '../../../')}</div>
-<div><div class="vframe" style="cursor:pointer" onclick="playFilm('outcome${n}')"><div class="vi"><img src="../../../assets/img/${o.cardImg}" style="height:250px;object-position:60% 35%"><div class="play"><span><svg viewBox="0 0 24 24" fill="currentColor"><polygon points="7 4 20 12 7 20 7 4"/></svg></span></div>
+<div><div class="vframe" style="cursor:pointer" onclick="playFilm('${data.folderName.toLowerCase()}_outcome${n}')"><div class="vi"><img src="../../../assets/img/${o.cardImg}" style="height:250px;object-position:60% 35%"><div class="play"><span><svg viewBox="0 0 24 24" fill="currentColor"><polygon points="7 4 20 12 7 20 7 4"/></svg></span></div>
 <div style="position:absolute;left:12px;bottom:12px;background:rgba(15,23,42,.88);color:#fff;border-radius:8px;padding:5px 10px;font-weight:600;font-size:14px">Watch how it works${o.filmLen ? ' · ' + o.filmLen : ''}</div></div></div></div>
 </div></div>
 <div style="position:absolute;right:28px;bottom:16px;z-index:2;background:rgba(8,22,40,.75);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:5px 13px;font-size:13px;color:#e2e8f0">${esc(o.role)}, ${esc(o.company)}</div></div>

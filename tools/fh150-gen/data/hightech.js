@@ -100,7 +100,7 @@ module.exports = {
       title: 'Quote to cash for subscriptions',
       subtitle: 'An expansion quote approved, signed and on a billing schedule the same day',
       role: 'Account Executive', roleGroup: 'Sales',
-      accent: accentFor.h1, cardImg: 'hightech-outcome1-card.jpg', filmLen: null,
+      accent: accentFor.h1, cardImg: 'hightech-outcome1-card.jpg', faceImg: 'hightech-outcome1-face.jpg', filmLen: '1:14',
       runsOn: [{ key: 'cowork', label: 'Cowork' }, { key: 'sales', label: 'Sales' }, { key: 'finance', label: 'Finance' }],
       hgroup1: 'Quote to cash for', hgroup2: 'subscriptions',
       problem: 'Quotes are built from old contracts by hand. Discount approvals are chased by email, signed quotes are rekeyed into billing, and usage overage is billed from spreadsheets.',
@@ -135,7 +135,7 @@ module.exports = {
       title: 'Returns and repairs',
       subtitle: 'A failed edge gateway replaced the same day, and the cause sent to engineering',
       role: 'Customer Care Lead', roleGroup: 'Customer support',
-      accent: accentFor.h2, cardImg: 'hightech-outcome2-card.jpg', filmLen: null,
+      accent: accentFor.h2, cardImg: 'hightech-outcome2-card.jpg', faceImg: 'hightech-outcome2-face.jpg', filmLen: '1:15',
       runsOn: [{ key: 'cowork', label: 'Cowork' }, { key: 'service', label: 'Service' }, { key: 'supplychain', label: 'Supply chain' }],
       hgroup1: 'Returns and', hgroup2: 'repairs',
       problem: 'Cases are typed by hand during the call. Warranty is checked serial by serial, replacements wait for the return, and failure patterns are found months later.',
@@ -170,7 +170,7 @@ module.exports = {
       title: 'Partner deal to order',
       subtitle: 'A partner deal registered overnight becomes an order by the afternoon',
       role: 'Channel Sales Manager', roleGroup: 'Partner sales',
-      accent: accentFor.h3, cardImg: 'hightech-outcome3-card.jpg', filmLen: null,
+      accent: accentFor.h3, cardImg: 'hightech-outcome3-card.jpg', faceImg: 'hightech-outcome3-face.jpg', filmLen: '1:14',
       runsOn: [{ key: 'cowork', label: 'Cowork' }, { key: 'sales', label: 'Sales' }, { key: 'supplychain', label: 'Supply chain' }],
       hgroup1: 'Partner deal', hgroup2: 'to order',
       problem: 'Registrations arrive by email and spreadsheet. Conflicts are found after both partners invest, partner prices are typed on each quote, and incentives are calculated at quarter end.',
@@ -201,4 +201,40 @@ module.exports = {
       demoLinkIcon: 'sales', demoLinkTitle: 'Try the Dynamics\u00a0365 demo', demoLinkBody: 'Sales and Supply\u00a0Chain\u00a0Management, Contoso tenant. Starts at 10:30 AM, the quote.',
     }),
   ],
+  successStories:   {
+    "hero": {
+      "kicker": "FROM THE FIELD · MICROSOFT · DEVICES",
+      "fig": "85%",
+      "headline": "of demand for discontinued spare parts met from recovered hardware",
+      "body": "Microsoft connects Copilot Cowork to Dynamics 365 ERP to speed sourcing decisions and put recovered datacenter hardware back to work, with 92% of decommissioned hardware reused or recycled.",
+      "products": [
+        "Copilot Cowork",
+        "Microsoft 365 Copilot",
+        "Dynamics 365 ERP"
+      ],
+      "href": "https://www.microsoft.com/en/customers/story/27804-microsoft-dynamics-erp",
+      "photoOut": "hightech-ss-hero-photo.webp",
+      "logoOut": "hightech-ss-hero-logo.png"
+    },
+    "cards": [
+      {
+        "kicker": "LENOVO · DEVICES",
+        "fig": "15%",
+        "headline": "higher support agent productivity, 20% less handling time",
+        "body": "Lenovo Premier Support uses Dynamics 365 Contact Center and Customer Service with Copilot to deliver AI-assisted support around the clock in nine languages.",
+        "href": "https://www.microsoft.com/en/customers/story/19784-lenovo-dynamics-365-customer-service",
+        "photoOut": "hightech-ss-card1-photo.webp",
+        "logoOut": "hightech-ss-card1-logo.png"
+      },
+      {
+        "kicker": "LTM · TECHNOLOGY CONSULTING",
+        "fig": "15%",
+        "headline": "productivity increase in key areas",
+        "body": "The technology consulting company built governed Copilot Studio agents for HR, sales, customer feedback and revenue operations, reached through Microsoft 365 Copilot and Teams.",
+        "href": "https://www.microsoft.com/en/customers/story/27781-ltm-microsoft-copilot-studio",
+        "photoOut": "hightech-ss-card2-photo.webp",
+        "logoOut": "hightech-ss-card2-logo.png"
+      }
+    ]
+  },
 };

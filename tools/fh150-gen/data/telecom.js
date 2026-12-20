@@ -102,7 +102,7 @@ module.exports = {
       title: 'Order fallout to activation',
       subtitle: 'Orders that fall out between systems are found overnight, fixed in a batch, and installs stay on schedule',
       role: 'Order Operations Manager', roleGroup: 'Network operations',
-      accent: accentFor.t1, cardImg: 'telecom-outcome1-card.jpg', filmLen: null,
+      accent: accentFor.t1, cardImg: 'telecom-outcome1-card.jpg', faceImg: 'telecom-outcome1-face.jpg', filmLen: '0:52',
       runsOn: [{ key: 'cowork', label: 'Cowork' }, { key: 'service', label: 'Field service' }, { key: 'sales', label: 'Customer service' }],
       hgroup1: 'Order fallout to', hgroup2: 'activation',
       problem: 'Orders fall out between systems, and nobody knows until the customer calls. The team fixes them one at a time, installs slip, and customers call to ask what happened.',
@@ -137,7 +137,7 @@ module.exports = {
       title: 'Bill shock to resolution',
       subtitle: 'A surprise charge is explained in plain words and credited in the same reply',
       role: 'Customer Care Specialist', roleGroup: 'Customer care',
-      accent: accentFor.t2, cardImg: 'telecom-outcome2-card.jpg', filmLen: null,
+      accent: accentFor.t2, cardImg: 'telecom-outcome2-card.jpg', faceImg: 'telecom-outcome2-face.jpg', filmLen: '0:51',
       runsOn: [{ key: 'cowork', label: 'Cowork' }, { key: 'sales', label: 'Customer service' }, { key: 'service', label: 'Contact center' }],
       hgroup1: 'Bill shock to', hgroup2: 'resolution',
       problem: 'A bill goes up, and nobody can say why. Care traces the charge across billing screens, asks a supervisor about the credit, and calls the customer back days later. Many become complaints.',
@@ -172,7 +172,7 @@ module.exports = {
       title: 'Outage to proactive credit',
       subtitle: 'A fiber cut is mapped to every affected customer, crews are sent, and credits go out before the phones ring',
       role: 'Care Director', roleGroup: 'Customer care',
-      accent: accentFor.t3, cardImg: 'telecom-outcome3-card.jpg', filmLen: null,
+      accent: accentFor.t3, cardImg: 'telecom-outcome3-card.jpg', faceImg: 'telecom-outcome3-face.jpg', filmLen: '0:49',
       runsOn: [{ key: 'cowork', label: 'Cowork' }, { key: 'service', label: 'Field service' }, { key: 'sales', label: 'Customer service' }],
       hgroup1: 'Outage to proactive', hgroup2: 'credit',
       problem: 'When service goes down, customers find out first. The network team sees alarms, care sees angry calls, and nobody can say who is affected. Credits are applied weeks later, if at all.',
@@ -207,7 +207,7 @@ module.exports = {
       title: 'Business quote to order',
       subtitle: 'A multi-site quote is built from the catalog, checked for every site, and approved in minutes',
       role: 'Enterprise Account Executive', roleGroup: 'Business sales',
-      accent: accentFor.t4, cardImg: 'telecom-outcome4-card.jpg', filmLen: null,
+      accent: accentFor.t4, cardImg: 'telecom-outcome4-card.jpg', faceImg: 'telecom-outcome4-face.jpg', filmLen: '0:49',
       runsOn: [{ key: 'cowork', label: 'Cowork' }, { key: 'sales', label: 'Sales' }, { key: 'service', label: 'Field service' }],
       hgroup1: 'Business quote', hgroup2: 'to order',
       problem: 'A customer asks to add 40 sites. The seller rebuilds the quote in a spreadsheet, checks each address by email, and waits days for a discount approval. Some signed orders fail later because a site cannot be served.',
@@ -242,7 +242,7 @@ module.exports = {
       title: 'Failed payment to kept subscriber',
       subtitle: 'Failed payments are retried smartly, subscribers are reminded kindly, and the right ones get a save offer',
       role: 'Subscriber Retention Lead', roleGroup: 'Contoso Media',
-      accent: accentFor.t5, cardImg: 'telecom-outcome5-card.jpg', filmLen: null,
+      accent: accentFor.t5, cardImg: 'telecom-outcome5-card.jpg', faceImg: 'telecom-outcome5-face.jpg', filmLen: '0:53',
       runsOn: [{ key: 'cowork', label: 'Cowork' }, { key: 'sales', label: 'Customer Insights' }, { key: 'service', label: 'Customer service' }],
       hgroup1: 'Failed payment to', hgroup2: 'kept subscriber',
       problem: 'A streaming service sees thousands of failed payments each month. Retries run on a fixed schedule, every subscriber gets the same email, and access stops. Many never come back, even though they never chose to leave.',
@@ -273,4 +273,38 @@ module.exports = {
       demoLinkIcon: 'service', demoLinkTitle: 'Try the Dynamics\u00a0365 demo', demoLinkBody: 'Customer Insights and Customer\u00a0Service, Contoso tenant. Starts at 8:00 AM, the list.',
     }),
   ],
+  successStories:   {
+    "hero": {
+      "kicker": "FROM THE FIELD · TELEKOM SRBIJA · SERBIA",
+      "fig": "80–90%",
+      "headline": "Copilot adoption across 1,000 users",
+      "body": "Microsoft 365 Copilot built into its Microsoft 365 setup with governance and champions; grew from 1,000 to 4,500 licenses.",
+      "products": [
+        "Microsoft 365 Copilot"
+      ],
+      "href": "https://www.microsoft.com/en/customers/story/26889-telekom-srbija-microsoft-teams",
+      "photoOut": "telecom-ss-hero-photo.webp",
+      "logoOut": "telecom-ss-hero-logo.png"
+    },
+    "cards": [
+      {
+        "kicker": "MOBILEZONE · TELECOM RETAIL",
+        "fig": "50%",
+        "headline": "cut in IT resolution time",
+        "body": "Two Copilot Studio agents, one for customers drawing on Dynamics 365 and one for IT in Teams, both escalating to Dynamics 365 Customer Service with full context.",
+        "href": "https://www.microsoft.com/en/customers/story/26389-mobilezone-dynamics-365-customer-service",
+        "photoOut": "telecom-ss-card1-photo.webp",
+        "logoOut": "telecom-ss-card1-logo.png"
+      },
+      {
+        "kicker": "VODAFONE · LEGAL DEPARTMENT",
+        "fig": "four hours",
+        "headline": "per week saved on average by Copilot users in legal",
+        "body": "Analysis in the legal department found Microsoft 365 Copilot users save on average four hours per week, per person.",
+        "href": "https://www.microsoft.com/en/customers/story/19346-vodafone-microsoft-365-copilot",
+        "photoOut": "telecom-ss-card2-photo.webp",
+        "logoOut": "telecom-ss-card2-logo.png"
+      }
+    ]
+  },
 };

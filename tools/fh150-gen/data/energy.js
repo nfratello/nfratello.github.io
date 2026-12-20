@@ -103,7 +103,7 @@ module.exports = {
       title: 'Work order to asset maintenance',
       subtitle: 'From a dissolved gas signal to a same-day repair, with no unplanned outage',
       role: 'Substation Maintenance Manager', roleGroup: 'Asset maintenance',
-      accent: accentFor.e1, cardImg: 'energy-outcome1-card.jpg', filmLen: null,
+      accent: accentFor.e1, cardImg: 'energy-outcome1-card.jpg', faceImg: 'energy-outcome1-face.jpg', filmLen: '1:15',
       runsOn: [{ key: 'cowork', label: 'Cowork' }, { key: 'supplychain', label: 'Supply chain' }, { key: 'service', label: 'Field service' }],
       hgroup1: 'Work order to', hgroup2: 'asset maintenance',
       problem: 'Substation monitors already report gas and temperature, but the readings live in a separate system, maintenance requests are typed by hand, parts and clearances are chased by phone, and crews close jobs on paper -- the asset history is never complete.',
@@ -138,7 +138,7 @@ module.exports = {
       title: 'Storm response and restoration',
       subtitle: 'From the first outage call to restored power and a regulator-ready report',
       role: 'Director of Customer Operations', roleGroup: 'Customer operations',
-      accent: accentFor.e2, cardImg: 'energy-outcome2-card.jpg', filmLen: null,
+      accent: accentFor.e2, cardImg: 'energy-outcome2-card.jpg', faceImg: 'energy-outcome2-face.jpg', filmLen: '1:18',
       runsOn: [{ key: 'cowork', label: 'Cowork' }, { key: 'service', label: 'Contact center' }, { key: 'agents', label: 'Agents' }],
       hgroup1: 'Storm response and', hgroup2: 'restoration',
       problem: 'When a storm hits, call volume jumps tenfold. Restoration times live in the outage system but never reach customers, crews are tracked on whiteboards, critical-care customers wait in the same queue as everyone else, and the after-action report takes weeks.',
@@ -173,7 +173,7 @@ module.exports = {
       title: 'Field materials procure to pay',
       subtitle: 'From a crew request at dawn to materials in the yard and a matched invoice the same day',
       role: 'Supply Chain Manager', roleGroup: 'Field materials',
-      accent: accentFor.e3, cardImg: 'energy-outcome3-card.jpg', filmLen: null,
+      accent: accentFor.e3, cardImg: 'energy-outcome3-card.jpg', faceImg: 'energy-outcome3-face.jpg', filmLen: '1:13',
       runsOn: [{ key: 'cowork', label: 'Cowork' }, { key: 'supplychain', label: 'Supply chain' }, { key: 'finance', label: 'Finance' }],
       hgroup1: 'Field materials', hgroup2: 'procure to pay',
       problem: 'After a storm, crews need materials now. Requests arrive by text, buyers chase suppliers by email, laydown yard receipts are written on paper, and accounting sorts capital from O&M weeks later -- so invoices get paid for goods that never arrived in good shape.',
@@ -204,4 +204,39 @@ module.exports = {
       demoLinkIcon: 'finance', demoLinkTitle: 'Try the Dynamics\u00a0365 demo', demoLinkBody: 'Supply\u00a0Chain\u00a0Management and Finance, Contoso tenant. Starts at 7:30 AM, the order.',
     }),
   ],
+  successStories:   {
+    "hero": {
+      "kicker": "FROM THE FIELD · ADNOC",
+      "fig": "up to 75,000 hours",
+      "headline": "saved per month with Copilot",
+      "body": "ADNOC deployed Copilot company-wide and employees have built more than 36,000 agents that automate work such as bid evaluation and compliance reviews.",
+      "products": [
+        "Microsoft Copilot",
+        "Copilot Studio"
+      ],
+      "href": "https://www.microsoft.com/en/customers/story/27796-abu-dhabi-national-oil-company-microsoft-copilot",
+      "photoOut": "energy-ss-hero-photo.webp",
+      "logoOut": "energy-ss-hero-logo.png"
+    },
+    "cards": [
+      {
+        "kicker": "REGIONAL WATER AUTHORITY",
+        "fig": "10 hours",
+        "headline": "saved weekly per customer service employee",
+        "body": "The utility replaced an aging SAP system with Dynamics 365 and added Copilot for call summaries and agent assistance, automating billing and largely eliminating billing errors.",
+        "href": "https://www.microsoft.com/en/customers/story/25543-regional-water-authority-dynamics-365-contact-center/",
+        "photoOut": "energy-ss-card1-photo.webp",
+        "logoOut": "energy-ss-card1-logo.png"
+      },
+      {
+        "kicker": "E.ON UK",
+        "fig": "20%",
+        "headline": "shorter field job duration",
+        "body": "Sales, customer service, field service and asset management run on Dynamics 365 for 2,900 employees, with technicians on the Field Service mobile app.",
+        "href": "https://www.microsoft.com/en/customers/story/23367-eon-uk-dynamics-365-customer-service/",
+        "photoOut": "energy-ss-card2-photo.webp",
+        "logoOut": "energy-ss-card2-logo.png"
+      }
+    ]
+  },
 };
