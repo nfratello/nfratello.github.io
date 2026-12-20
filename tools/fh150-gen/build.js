@@ -84,7 +84,7 @@ function renderIndex() {
 <title>${esc(d.displayName)} (preview) | The Hub</title>
 <link rel="stylesheet" href="../hub.css">
 </head><body><div class="top"><div class="brand"><span class="ms"><i style="background:#f25022"></i><i style="background:#7fba00"></i><i style="background:#00a4ef"></i><i style="background:#ffb900"></i></span><b>Microsoft</b>Becoming Frontier</div>
-<div class="nav"><span>The Brief</span><span class="on">The Hub</span><span>Demos</span><span>The Coach</span></div></div><div class="sub"><b>The Hub</b><span class="sep">/</span><b>${esc(d.displayName)}</b><span class="sep">|</span><span>Outcomes</span><span>Demo</span><span>Success stories</span><span>Why Microsoft</span></div><div class="msbar"></div>
+<div class="nav"><span>The Brief</span><span class="on">The Hub</span><span>Demos</span><span>The Coach</span></div></div><div class="sub"><b>The Hub</b><span class="sep">/</span><b>${esc(d.displayName)}</b><span class="sep">|</span><span>Outcomes</span>${d.demoPoster ? '<span>Demo</span>' : ''}<span>Success stories</span><span>Why Microsoft</span></div><div class="msbar"></div>
 <div class="hd"><div style="position:absolute;right:0;top:0;bottom:0;width:46%;background:url(../assets/img/${d.heroPhoto}) ${d.heroPhotoPos || '80% 22%'}/cover"></div>
 <div style="position:absolute;right:0;top:0;bottom:0;width:46%;background:linear-gradient(90deg,#081628 0%,rgba(8,22,40,.85) 35%,rgba(8,22,40,.2) 75%,rgba(8,22,40,0))"></div>
 <div class="wrap" style="padding:30px 32px 44px;position:relative">
@@ -93,8 +93,8 @@ function renderIndex() {
 <h1 style="font-size:42px">${esc(d.headline)}</h1>
 <div style="font-size:18px;color:#e2e8f0;line-height:1.5;margin-top:12px">${esc(d.heroBody)}</div>
 ${irowHtml(false, '../')}
-<div style="display:flex;gap:12px;margin-top:22px"><span class="chip" style="background:#fff;color:#0f172a;border:0;font-weight:600;padding:8px 16px;cursor:pointer" onclick="document.getElementById('outcomes').scrollIntoView({behavior:'smooth'})">Pick an outcome</span><span class="chip" style="background:transparent;color:#fff;border-color:#475569;padding:8px 16px;cursor:pointer" onclick="document.getElementById('demo').scrollIntoView({behavior:'smooth'})">Try the demo</span></div></div>
-<div class="vcard"><div class="vi"><img src="../assets/img/${d.visionPoster}" style="height:250px;object-position:${d.visionPosterPos || '55% 40%'}"><div class="play" style="cursor:pointer" onclick="playFilm('vision')"><span><svg viewBox="0 0 24 24" fill="currentColor"><polygon points="7 4 20 12 7 20 7 4"/></svg></span></div><div class="vlab">Watch the story <span>${d.visionLen}</span></div></div></div><div></div></div>
+<div style="display:flex;gap:12px;margin-top:22px"><span class="chip" style="background:#fff;color:#0f172a;border:0;font-weight:600;padding:8px 16px;cursor:pointer" onclick="document.getElementById('outcomes').scrollIntoView({behavior:'smooth'})">Pick an outcome</span>${d.demoPoster ? `<span class="chip" style="background:transparent;color:#fff;border-color:#475569;padding:8px 16px;cursor:pointer" onclick="document.getElementById('demo').scrollIntoView({behavior:'smooth'})">Try the demo</span>` : ''}</div></div>
+${d.visionPoster ? `<div class="vcard"><div class="vi"><img src="../assets/img/${d.visionPoster}" style="height:250px;object-position:${d.visionPosterPos || '55% 40%'}"><div class="play" style="cursor:pointer" onclick="playFilm('vision')"><span><svg viewBox="0 0 24 24" fill="currentColor"><polygon points="7 4 20 12 7 20 7 4"/></svg></span></div><div class="vlab">Watch the story <span>${d.visionLen}</span></div></div></div><div></div>` : '<div></div><div></div>'}</div>
 <div style="color:#94a3b8;font-size:14px;margin-top:18px">Share it: aka.ms/BusinessProcessHub/${d.liveFolder}</div></div>
 <div style="position:absolute;right:24px;bottom:16px;background:rgba(8,22,40,.75);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:5px 13px;font-size:13px;color:#e2e8f0">${esc(d.personaRole)}, ${esc(d.personaCompany)}</div></div>
 <div class="wrap" id="outcomes" style="padding:34px 32px 34px"><div class="eyebrow">Outcomes</div><h2 style="margin:6px 0 16px">Pick an outcome</h2>
@@ -105,7 +105,7 @@ ${irowHtml(false, '../')}
 <tbody>${outcomesTableRows(d.outcomes, '../')}<tr id="onomatch" style="display:none"><td colspan="4" style="text-align:center;color:#64748b;padding:24px 18px">No matches</td></tr></tbody></table></div>
 <div style="color:#64748b;font-size:13px;margin-top:10px">${esc(d.runsOnFooter)}</div>
 </div>
-<div class="dark" id="demo" style="padding:40px 0 44px"><div class="wrap">
+${d.demoPoster ? `<div class="dark" id="demo" style="padding:40px 0 44px"><div class="wrap">
 <div class="flexwrap" style="display:flex;align-items:flex-end;justify-content:space-between;gap:20px"><div><div class="eyebrow">Demo · ${esc(d.demoEyebrow)} <span style="margin-left:8px;background:rgba(34,197,94,.15);color:#4ade80;border-radius:999px;padding:3px 10px;letter-spacing:.06em">Live preview</span></div>
 <h2 style="margin-top:8px">${esc(d.demoHeadline)}</h2><div style="color:#cbd5e1;margin-top:6px">${esc(d.demoBody)}</div></div>
 <div style="display:flex;gap:10px;align-items:center;flex:none"><span class="chip" id="dStart" style="background:transparent;color:#fff;border-color:#475569;padding:8px 16px;cursor:pointer">Start from ${d.demoMoments[0].time}</span><span class="chip" id="dOpen" style="background:#fff;color:#0f172a;border:0;font-weight:600;padding:8px 16px;cursor:pointer">Try the demo</span><a href="/Intelligent_Business_Process_Hub/Demo/" style="color:#7dd3fc;font-weight:600;font-size:14px;text-decoration:none">See all ten demos</a></div></div>
@@ -117,7 +117,7 @@ ${irowHtml(false, '../')}
 ${dchButtons(d.demoMoments)}
 </div>
 
-</div></div>
+</div></div>` : ''}
 
 <div style="background:#f4f7fb;padding:40px 0 44px"><div class="wrap">
 <div style="display:flex;align-items:flex-end;justify-content:space-between"><div><div class="eyebrow">Success stories</div><h2 style="margin-top:6px">Your peers, already doing it</h2><div style="color:#475569;margin-top:4px">Public Microsoft customer stories. Logos and figures exactly as published on each story page.</div></div>
