@@ -1,101 +1,1914 @@
 {
   "_comment": "FH157 customer logo repository. One entry per customer. Sources: Microsoft customer story pages (microsoft.com/en/customers/story/...), logo file taken directly from the page's own CDN asset. Never redrawn/recolored/AI-generated/cropped from a photo. logo_file:null entries have no usable on-page logo and are listed under Needs Nick in Scout_Report_FH157.md. retrieved_date is when Scout fetched the asset.",
   "customers": [
-    { "name": "FRP Advisory", "industry": "Professional Services", "story_url": "https://www.microsoft.com/en/customers/story/25864-frp-advisory-dynamics-365-customer-insights", "story_title": "FRP Advisory provides expert guidance for businesses by standardizing on Dynamics 365", "story_date": null, "products": ["Dynamics 365 Customer Insights", "Power BI"], "switched_from_salesforce": "assessing", "logo_file": "frp-advisory.png", "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/25864_FRP%20Advisory%20Logo", "format": "png", "width": 640, "height": 640, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21" },
-    { "name": "Barona", "industry": "Professional Services", "story_url": "https://www.microsoft.com/en/customers/story/25790-barona-dynamics-365-sales", "story_title": "Barona accelerates business growth and strategy execution with Dynamics 365", "story_date": null, "products": ["Dynamics 365 Sales"], "switched_from_salesforce": "assessing", "logo_file": "barona.png", "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/25790_Barona%20Logo", "format": "png", "width": 640, "height": 640, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21" },
-    { "name": "Eide Bailly", "industry": "Professional Services", "story_url": "https://www.microsoft.com/en/customers/story/24830-eide-bailly-dynamics-365-customer-service", "story_title": "Appreciating innovation: Eide Bailly optimizes customer experience with Dynamics 365", "story_date": null, "products": ["Dynamics 365 Customer Service"], "switched_from_salesforce": "assessing", "logo_file": "eide-bailly.png", "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/24830_Eide%20Bailly%20Logo", "format": "png", "width": 640, "height": 640, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21" },
-    { "name": "RWDI", "industry": "Professional Services", "story_url": "https://www.microsoft.com/en/customers/story/25359-rwdi-dynamics-365-project-operations", "story_title": "RWDI engineers a unified project management, accounting, and marketing solution with Dynamics 365", "story_date": null, "products": ["Dynamics 365 Project Operations"], "switched_from_salesforce": "assessing", "logo_file": "rwdi.png", "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/25359_RWDI%20Logo", "format": "png", "width": 640, "height": 640, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21" },
-    { "name": "Union Financière de France", "industry": "Financial Services", "story_url": "https://www.microsoft.com/en/customers/story/26209-union-financiere-de-france-dynamics-365-sales", "story_title": "Union Financière de France transforms client relationship management and advisor performance with Dynamics 365 Sales", "story_date": null, "products": ["Dynamics 365 Sales"], "switched_from_salesforce": "assessing", "logo_file": "union-financiere-de-france.png", "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/26209_Union%20Financiere%20de%20France%20Logo", "format": "png", "width": 640, "height": 640, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21" },
-    { "name": "Lexmark", "industry": "High Tech", "industry_secondary": "Manufacturing", "story_url": "https://www.microsoft.com/en/customers/story/18861-lexmark-international-dynamics-365-customer-service", "story_title": "Lexmark makes lasting impressions with Dynamics 365", "story_date": null, "products": ["Dynamics 365 Customer Service"], "switched_from_salesforce": "assessing", "logo_file": "lexmark.png", "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Lexmark%20International%20Logo-2", "format": "png", "width": 640, "height": 640, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21" },
-    { "name": "Elior Group", "industry": "Hospitality and Travel", "story_url": "https://www.microsoft.com/en/customers/story/25271-elior-group-dynamics-365-sales", "story_title": "Elior Group elevates industries with Dynamics 365", "story_date": null, "products": ["Dynamics 365 Sales"], "switched_from_salesforce": "assessing", "logo_file": "elior-group.png", "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/25271_Elior%20Group%20Logo", "format": "png", "width": 640, "height": 640, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21" },
-    { "name": "Apollo", "industry": "Hospitality and Travel", "story_url": "https://www.microsoft.com/en/customers/story/1762371625245829135-apollo-dynamics-365-customer-service-professional-services-en-sweden", "story_title": "Customers travel smart with Apollo and Dynamics 365", "story_date": null, "products": ["Dynamics 365 Customer Service", "Professional Services"], "switched_from_salesforce": "assessing", "logo_file": null, "logo_source_url": null, "format": null, "width": null, "height": null, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21", "needs_nick": "No on-page logo asset found (only a header banner and story thumbnail, no dedicated company-logo image). Would need Apollo's own press/brand page per rule 2." },
-    { "name": "Comcast", "industry": "Telecom and Media", "story_url": "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2026/09/09/accelerate-your-move-to-agentic-business-applications-with-dynamics-365-activate/", "story_title": "Accelerate your move to agentic business applications with Dynamics 365 Activate (blog post)", "story_date": "2026-09-09", "products": ["Dynamics 365 Activate"], "switched_from_salesforce": "assessing", "logo_file": null, "logo_source_url": null, "format": null, "width": null, "height": null, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21", "needs_nick": "Named only in the Activate blog post text, no dedicated Microsoft customer-story page found with an on-page logo." },
-    { "name": "Ziwi Pets", "industry": "Retail and Consumer Goods", "story_url": "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2026/09/09/accelerate-your-move-to-agentic-business-applications-with-dynamics-365-activate/", "story_title": "Accelerate your move to agentic business applications with Dynamics 365 Activate (blog post)", "story_date": "2026-09-09", "products": ["Dynamics 365 Activate"], "switched_from_salesforce": "assessing", "logo_file": null, "logo_source_url": null, "format": null, "width": null, "height": null, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21", "needs_nick": "Named only in the Activate blog post quote, no dedicated Microsoft customer-story page found." },
-
-    { "name": "Lifetime Products", "industry": "Manufacturing", "story_url": "https://www.microsoft.com/en/customers/story/23004-lifetime-products-dynamics-365-finance/", "story_title": "Lifetime Products rebalances workforce with autonomous agents in Dynamics 365", "story_date": null, "products": ["Dynamics 365 Finance", "Dynamics 365 Supply Chain Management"], "switched_from_salesforce": false, "logo_file": "lifetime-products.png", "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/23004_Lifetime%20Products%20Logo", "format": "png", "width": 640, "height": 640, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21" },
-    { "name": "Pamarco", "industry": "Manufacturing", "story_url": "https://www.microsoft.com/en/customers/story/27289-pamarco-technologies-dynamics-365-finance", "story_title": "Pamarco accelerates finance operations with autonomous agents and Copilot Cowork", "story_date": null, "products": ["Dynamics 365 Finance", "Dynamics 365 Supply Chain Management", "Copilot Studio"], "switched_from_salesforce": false, "logo_file": "pamarco.png", "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27289_Pamarco%20Technologies%20Logo", "format": "png", "width": 640, "height": 640, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21" },
-    { "name": "Poloplast", "industry": "Manufacturing", "story_url": "https://www.microsoft.com/en/customers/story/26178-poloplast-dynamics-365-finance/", "story_title": "Poloplast modernizes manufacturing and streamlines forecasting and planning with Dynamics 365", "story_date": null, "products": ["Dynamics 365 Supply Chain Management", "Dynamics 365 Finance"], "switched_from_salesforce": false, "logo_file": "poloplast.png", "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/26178_Poloplast%20Logo", "format": "png", "width": 640, "height": 640, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21" },
-    { "name": "Weetabix", "industry": "Manufacturing", "story_url": "https://www.microsoft.com/en/customers/story/26314-weetabix-dynamics-365-supply-chain-management", "story_title": "Weetabix modernizes supply chain with Dynamics 365 to scale with confidence", "story_date": null, "products": ["Dynamics 365 Finance", "Dynamics 365 Supply Chain Management"], "switched_from_salesforce": false, "logo_file": "weetabix.png", "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/26314_Weetabix%20Logo", "format": "png", "width": 640, "height": 640, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21" },
-    { "name": "Siemens Smart Infrastructure", "industry": "Manufacturing", "story_url": "https://www.microsoft.com/en/customers/story/27349-siemens-smart-infrastructure-dynamics-365-project-operations", "story_title": "Siemens transforms engineering project management with Microsoft Dynamics 365 Project Operations", "story_date": null, "products": ["Dynamics 365 Project Operations"], "switched_from_salesforce": false, "logo_file": "siemens-smart-infrastructure.png", "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27349_Siemens%20Smart%20Infrastructure%20Logo", "format": "png", "width": 640, "height": 640, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21" },
-    { "name": "Belgotex", "industry": "Manufacturing", "story_url": "https://www.microsoft.com/en/customers/story/19270-belgotex-carpets-dynamics-365-finance", "story_title": "Belgotex unifies sales and manufacturing operations with Dynamics 365", "story_date": "2024-10-21", "products": ["Dynamics 365 Finance", "Supply Chain Management", "Customer Service", "Sales"], "switched_from_salesforce": false, "logo_file": "belgotex.png", "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/19270_Belgotex%20Carpets%20Logo", "format": "png", "width": 640, "height": 640, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21" },
-    { "name": "Golden State Foods", "industry": "Manufacturing", "story_url": "https://www.microsoft.com/en/customers/story/1569510450676323766-gsf-manufacturing-d365", "story_title": "Golden State Foods modernizes manufacturing and operations with Dynamics 365", "story_date": "2022-11-11", "products": ["Dynamics 365 Finance", "Supply Chain Management"], "switched_from_salesforce": false, "logo_file": null, "logo_source_url": null, "format": null, "width": null, "height": null, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21", "needs_nick": "No on-page logo image found." },
-    { "name": "Camfil", "industry": "Manufacturing", "story_url": "https://www.microsoft.com/en/customers/story/1728487199220427682-camfil-dynamics365-manufacturing-sweden", "story_title": "Camfil harmonizes processes with Dynamics 365 to bolster sustainability and profitability", "story_date": "2024-01-29", "products": ["Dynamics 365 Finance", "Supply Chain Management", "Project Operations", "Customer Service", "Sales"], "switched_from_salesforce": false, "logo_file": "camfil.png", "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Camfil%20Logo", "format": "png", "width": 640, "height": 640, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21" },
-    { "name": "Lantmannen Unibake", "industry": "Manufacturing", "story_url": "https://www.microsoft.com/en/customers/story/25187-lantmannen-unibake-dynamics-365-finance", "story_title": "Unibake uses Dynamics 365 to power productivity and growth for global bakeries", "story_date": "2025-09-12", "products": ["Dynamics 365 Finance", "Supply Chain Management"], "switched_from_salesforce": false, "logo_file": "lantmannen-unibake.png", "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/25187_Lantmannen%20Unibake%20Logo", "format": "png", "width": 640, "height": 640, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21" },
-
-    { "name": "Lenovo", "industry": "High Tech", "story_url": "https://www.microsoft.com/en/customers/story/19784-lenovo-dynamics-365-customer-service", "story_title": "Lenovo increases support agent productivity by 15% with Dynamics 365 Contact Center", "story_date": null, "products": ["Dynamics 365 Contact Center", "Dynamics 365 Customer Service"], "switched_from_salesforce": false, "logo_file": "lenovo.png", "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/19784_Lenovo%20Logo", "format": "png", "width": 640, "height": 640, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21" },
-    { "name": "Tyler Technologies", "industry": "High Tech", "story_url": "https://www.microsoft.com/en/customers/story/1789445947196840881-tylertech-dynamics-365-finance-professional-services-en-united-states", "story_title": "Tyler Technologies lays the foundation for its future with Dynamics 365", "story_date": null, "products": ["Dynamics 365 Finance", "Dynamics 365 Supply Chain Management"], "switched_from_salesforce": false, "logo_file": null, "logo_source_url": null, "format": null, "width": null, "height": null, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21", "needs_nick": "No on-page logo image found." },
-    { "name": "Long View", "industry": "High Tech", "story_url": "https://www.microsoft.com/en/customers/story/23521-long-view-dynamics-365-project-operations", "story_title": "Long View innovates with foresight choosing Dynamics 365 for operational excellence", "story_date": null, "products": ["Dynamics 365 Human Resources", "Finance", "Sales", "Project Operations"], "switched_from_salesforce": false, "logo_file": "long-view.png", "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/23521_Long%20View%20Logo", "format": "png", "width": 640, "height": 640, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21" },
-    { "name": "Onventis", "industry": "High Tech", "story_url": "https://www.microsoft.com/en/customers/story/27641-onvenits-dynamics-365-project-operations", "story_title": "Onventis unifies project delivery with Dynamics 365 Project Operations approval agent", "story_date": null, "products": ["Dynamics 365 Project Operations", "Dynamics 365 Sales"], "switched_from_salesforce": false, "logo_file": "onventis.png", "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27641_Onvenits%20Logo", "format": "png", "width": 640, "height": 640, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21" },
-    { "name": "MaxLinear", "industry": "High Tech", "story_url": "https://www.microsoft.com/en/customers/story/22833-maxlinear-dynamics-365-finance/", "story_title": "MaxLinear embraces cloud technology with Dynamics 365", "story_date": "2025-03-11", "products": ["Dynamics 365 Finance", "Supply Chain Management", "Customer Service", "Sales"], "switched_from_salesforce": false, "logo_file": "maxlinear.png", "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/22833_MaxLinear%20Logo", "format": "png", "width": 640, "height": 640, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21" },
-    { "name": "Kurt J. Lesker Company", "industry": "High Tech", "story_url": "https://www.microsoft.com/en/customers/story/18988-kurt-j-lesker-company-dynamics-365-finance", "story_title": "Kurt J. Lesker Company modernizes business operations with Dynamics 365", "story_date": "2024-10-11", "products": ["Dynamics 365 Finance", "Supply Chain Management", "Sales", "Project Operations", "Human Resources"], "switched_from_salesforce": false, "logo_file": "kurt-j-lesker.png", "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/18988_Kurt%20J%20Lesker%20Company%20Logo", "format": "png", "width": 640, "height": 640, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21" },
-    { "name": "Zones", "industry": "High Tech", "story_url": "https://www.microsoft.com/en/customers/story/23692-zones-dynamics-365-sales", "story_title": "Zones soars from servers to the sky with Dynamics 365 cloud transformation", "story_date": "2025-04-28", "products": ["Dynamics 365 Sales", "Finance", "Supply Chain Management"], "switched_from_salesforce": false, "logo_file": "zones.png", "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/23692_Zones%20Logo", "format": "png", "width": 640, "height": 640, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21" },
-
-    { "name": "mobilezone", "industry": "Telecom and Media", "story_url": "https://www.microsoft.com/en/customers/story/26389-mobilezone-dynamics-365-customer-service", "story_title": "mobilezone switches on an agentic transformation with Microsoft Copilot Studio", "story_date": null, "products": ["Dynamics 365 Customer Service", "Dynamics 365 Finance", "Copilot Studio"], "switched_from_salesforce": false, "logo_file": "mobilezone.png", "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/26389_mobilezone%20Logo", "format": "png", "width": 640, "height": 640, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21" },
-    { "name": "PLDT", "industry": "Telecom and Media", "story_url": "https://www.microsoft.com/en/customers/story/27670-philippine-long-distance-telephone-company-azure", "story_title": "PLDT improves service experience with Amdocs, Microsoft Dynamics 365, and Azure", "story_date": null, "products": ["Dynamics 365", "Azure"], "switched_from_salesforce": false, "logo_file": "pldt.png", "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27670_Philippine%20Long%20Distance%20Telephone%20Company%20Logo", "format": "png", "width": 640, "height": 640, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21" },
-    { "name": "Spark New Zealand", "industry": "Telecom and Media", "story_url": "https://www.microsoft.com/en/customers/story/1622553917091025523-spark-dynamics365-newzealand", "story_title": "Spark's big-bang back-office transformation with Dynamics 365", "story_date": "2023-04-07", "products": ["Dynamics 365 Finance", "Dynamics 365 Supply Chain Management"], "switched_from_salesforce": false, "logo_file": null, "logo_source_url": null, "format": null, "width": null, "height": null, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21", "needs_nick": "No on-page logo image found." },
-    { "name": "Ooredoo Qatar", "industry": "Telecom and Media", "story_url": "https://www.microsoft.com/en/customers/story/25777-ooredoo-qsc-dynamics-365/", "story_title": "Ooredoo Qatar uses Dynamics 365 and sets a new standard", "story_date": "2025-12-01", "products": ["Dynamics 365"], "switched_from_salesforce": false, "logo_file": "ooredoo.png", "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/25777_Ooredoo%20QSC%20Logo", "format": "png", "width": 640, "height": 640, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21" },
-    { "name": "TalkTalk Group", "industry": "Telecom and Media", "story_url": "https://www.microsoft.com/en/customers/story/23266-talktalk-dynamics-365-finance/", "story_title": "TalkTalk Group dials in digital transformation with Dynamics 365 Finance", "story_date": "2025-04-09", "products": ["Dynamics 365 Finance"], "switched_from_salesforce": false, "logo_file": "talktalk.png", "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/23266_TalkTalk%20Logo", "format": "png", "width": 640, "height": 640, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21" },
-    { "name": "APRA AMCOS", "industry": "Telecom and Media", "story_url": "https://www.microsoft.com/en/customers/story/24566-apra-amcos-dynamics-365-finance", "story_title": "APRA AMCOS transforms customer engagement with Dynamics 365", "story_date": "2025-07-24", "products": ["Dynamics 365 Sales", "Customer Service", "Customer Insights", "Finance and Operations"], "switched_from_salesforce": false, "logo_file": "apra-amcos.png", "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/24566_APRA%20AMCOS%20Logo", "format": "png", "width": 640, "height": 640, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21" },
-    { "name": "Sony Europe", "industry": "Telecom and Media", "story_url": "https://www.microsoft.com/en/customers/story/26502-sony-dynamics-365-sales", "story_title": "Sony Europe modernizes sales and marketing management with Dynamics 365 and Power Platform", "story_date": "2026-06-01", "products": ["Dynamics 365 Sales", "Dynamics 365 Customer Insights – Journeys"], "switched_from_salesforce": true, "logo_file": "sony-europe.png", "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/26502_Sony%20Logo", "format": "png", "width": 640, "height": 640, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21" },
-
-    { "name": "Wellstar Health System", "industry": "Health and Life Sciences", "story_url": "https://www.microsoft.com/en/customers/story/1690783687300630698-wellstar-healthcare-microsoft-cloud-for-healthcare", "story_title": "Wellstar builds stronger ties to patients through Microsoft Dynamics 365 and Cloud for Healthcare", "story_date": null, "products": ["Dynamics 365 Customer Insights", "Dynamics 365 Sales", "Dynamics 365 Marketing"], "switched_from_salesforce": false, "logo_file": null, "logo_source_url": null, "format": null, "width": null, "height": null, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21", "needs_nick": "No on-page logo image found." },
-    { "name": "Community Health Network", "industry": "Health and Life Sciences", "story_url": "https://www.microsoft.com/en/customers/story/1802085812540282894-ecommunity-dynamics-365-customer-service-health-provider-en-united-states", "story_title": "Community Health Network removes friction for patients with Microsoft Cloud for Healthcare", "story_date": null, "products": ["Dynamics 365 Customer Service", "Dynamics 365 Customer Insights"], "switched_from_salesforce": false, "logo_file": "community-health-network.png", "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Community%20Health%20Network%20Logo", "format": "png", "width": 640, "height": 640, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21" },
-    { "name": "St. Luke's University Health Network", "industry": "Health and Life Sciences", "story_url": "https://www.microsoft.com/en/customers/story/1621925017936200520-slhn-health-provider-azure-en-united-states", "story_title": "St. Luke's delivers 360-degree patient view to access center agents with Microsoft Dynamics 365", "story_date": null, "products": ["Dynamics 365"], "switched_from_salesforce": false, "logo_file": null, "logo_source_url": null, "format": null, "width": null, "height": null, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21", "needs_nick": "No on-page logo image found." },
-    { "name": "MVP Health Care", "industry": "Health and Life Sciences", "story_url": "https://www.microsoft.com/en/customers/story/773408-mvp-health-care-health-payor-dynamics-365", "story_title": "MVP Health Care uses Dynamics 365 to personalize member support, promote healthy communities", "story_date": null, "products": ["Dynamics 365 Customer Insights", "Dynamics 365 Customer Service", "Dynamics 365 Marketing"], "switched_from_salesforce": false, "logo_file": "mvp-health-care.png", "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/MVP-logo-512px-Mar2020", "format": "png", "width": 640, "height": 640, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21" },
-    { "name": "Carle Health", "industry": "Health and Life Sciences", "story_url": "https://www.microsoft.com/en/customers/story/23790-carle-health-dynamics-365-customer-insights", "story_title": "Carle Health boosts patient response to 87% with Microsoft Dynamics 365 Customer Insights", "story_date": "2025-05-05", "products": ["Dynamics 365 Customer Insights"], "switched_from_salesforce": false, "logo_file": "carle-health.png", "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/23790_Carle%20Health%20Logo", "format": "png", "width": 640, "height": 640, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21" },
-    { "name": "CareSource", "industry": "Health and Life Sciences", "story_url": "https://www.microsoft.com/en/customers/story/25041-caresource-azure", "story_title": "Microsoft AI drives greater efficiency and a human touch in CareSource member experience", "story_date": "2025-08-19", "products": ["Dynamics 365", "Azure OpenAI"], "switched_from_salesforce": false, "logo_file": "caresource.png", "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/25041_CareSource%20Logo", "format": "png", "width": 640, "height": 640, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21" },
-    { "name": "Sciensus", "industry": "Health and Life Sciences", "story_url": "https://www.microsoft.com/en/customers/story/27820-sciensus-dynamics-365", "story_title": "Sciensus increases prescription transcription throughput by 13.5% with Microsoft Azure AI", "story_date": "2026-12-08", "products": ["Dynamics 365", "Azure AI"], "switched_from_salesforce": false, "logo_file": "sciensus.png", "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27820_Sciensus%20Logo", "format": "png", "width": 640, "height": 640, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21" },
-    { "name": "Dynamic Health Systems", "industry": "Health and Life Sciences", "story_url": "https://www.microsoft.com/en/customers/story/21035-dynamic-health-systems-azure", "story_title": "Dynamic Health Systems uses Microsoft Cloud for Healthcare to reduce clinical workloads", "story_date": "2025-01-23", "products": ["Dynamics 365", "Azure"], "switched_from_salesforce": false, "logo_file": "dynamic-health-systems.png", "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/21035_Dynamic%20Health%20Systems%20Logo", "format": "png", "width": 640, "height": 640, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21" },
-
-    { "name": "ABN AMRO", "industry": "Financial Services", "story_url": "https://www.microsoft.com/en/customers/story/1749521455051546098-abnamro-microsoft-365-banking-and-capital-markets-en-netherlands", "story_title": "ABN AMRO boosts Employee Net Promoter Scores by 46% and lowers costs by 40% with Dynamics 365", "story_date": null, "products": ["Dynamics 365 Customer Service", "Dynamics 365 Sales"], "switched_from_salesforce": false, "logo_file": null, "logo_source_url": null, "format": null, "width": null, "height": null, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21", "needs_nick": "No on-page logo image found." },
-    { "name": "Banco PAN", "industry": "Financial Services", "story_url": "https://www.microsoft.com/en/customers/story/24200-banco-pan-dynamics-365-customer-service", "story_title": "Banco PAN implements Microsoft Dynamics 365 Customer Service, reducing operator execution time by 33%", "story_date": null, "products": ["Dynamics 365 Customer Service"], "switched_from_salesforce": false, "logo_file": "banco-pan.png", "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/24200_Banco%20PAN%20Logo", "format": "png", "width": 640, "height": 640, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21" },
-    { "name": "Banco Hipotecario", "industry": "Financial Services", "story_url": "https://www.microsoft.com/en/customers/story/26969-banco-hipotecario-github-copilot", "story_title": "Banco Hipotecario transforms banking and customer service with Dynamics 365 and Copilot Studio AI agents", "story_date": null, "products": ["Dynamics 365 Sales", "Dynamics 365 Customer Service"], "switched_from_salesforce": false, "logo_file": "banco-hipotecario.png", "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/26969_Banco%20Hipotecario%20Logo", "format": "png", "width": 640, "height": 640, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21" },
-    { "name": "TruStone Financial", "industry": "Financial Services", "story_url": "https://www.microsoft.com/en/customers/story/26877-trustone-financial-dynamics-365-customer-insights", "story_title": "TruStone Financial Credit Union transforms member engagement with a unified Dynamics 365 Member 360 platform", "story_date": null, "products": ["Dynamics 365 Sales", "Customer Service", "Customer Insights"], "switched_from_salesforce": false, "logo_file": "trustone-financial.png", "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/26877_TruStone%20Financial%20Logo", "format": "png", "width": 640, "height": 640, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21" },
-    { "name": "Zavarovalnica Triglav", "industry": "Financial Services", "story_url": "https://www.microsoft.com/en/customers/story/1752754742242485191-zavarovalnica-triglav-azure-openai-service-insurance-en-slovenia", "story_title": "Zavarovalnica Triglav modernizes customer service with Dynamics 365 and Azure OpenAI Service", "story_date": null, "products": ["Dynamics 365", "Azure OpenAI Service"], "switched_from_salesforce": false, "logo_file": null, "logo_source_url": null, "format": null, "width": null, "height": null, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21", "needs_nick": "No on-page logo image found." },
-    { "name": "Visa", "industry": "Financial Services", "story_url": null, "story_title": null, "story_date": null, "products": [], "switched_from_salesforce": false, "logo_file": null, "logo_source_url": null, "format": null, "width": null, "height": null, "retrieved_date": null, "last_checked": "2026-12-21", "needs_nick": "No Microsoft Dynamics 365 customer-story page found for Visa after multiple searches. Confirm spelling/company or whether the story is unpublished." },
-    { "name": "Emperor Financial Services Group", "industry": "Financial Services", "story_url": "https://www.microsoft.com/en/customers/story/26072-emperor-group-dynamics-365-contact-center", "story_title": "Emperor Financial Services elevates customer engagement using Dynamics 365 and Copilot Studio", "story_date": "2026-02-10", "products": ["Dynamics 365 Contact Center", "Dynamics 365 Customer Service"], "switched_from_salesforce": false, "logo_file": "emperor-group.png", "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/26072_EMPEROR%20GROUP%20Logo", "format": "png", "width": 640, "height": 640, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21" },
-    { "name": "Innovation Federal Credit Union", "industry": "Financial Services", "story_url": "https://www.microsoft.com/en/customers/story/23794-innovation-federal-credit-union-dynamics-365-contact-center", "story_title": "Innovation Federal Credit Union improves member experience and contact center productivity with Dynamics 365 Contact Center", "story_date": "2025-05-13", "products": ["Dynamics 365 Contact Center", "Finance", "Sales", "Customer Service", "Customer Insights"], "switched_from_salesforce": false, "logo_file": "innovation-federal-credit-union.png", "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/23794_Innovation%20Federal%20Credit%20Union%20Logo", "format": "png", "width": 640, "height": 640, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21" },
-
-    { "name": "Coca-Cola HBC", "industry": "Retail and Consumer Goods", "story_url": "https://www.microsoft.com/en/customers/story/26347-coca-cola-hbc-dynamics-365-sales", "story_title": "Coca-Cola HBC uses Dynamics 365 to drive productivity and better serve customers", "story_date": null, "products": ["Dynamics 365 Sales", "Customer Service", "Customer Insights"], "switched_from_salesforce": false, "logo_file": null, "logo_source_url": null, "format": null, "width": null, "height": null, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21", "needs_nick": "Not yet downloaded this session (URL verified by research pass, logo not fetched before time ran out)." },
-    { "name": "KMD Brands", "industry": "Retail and Consumer Goods", "story_url": "https://www.microsoft.com/en/customers/story/27276-kmd-brands-dynamics-365-commerce", "story_title": "KMD Brands unifies retail brands on a single Microsoft Dynamics 365 platform", "story_date": null, "products": ["Dynamics 365 Commerce", "Dynamics 365 Supply Chain Management"], "switched_from_salesforce": false, "logo_file": null, "logo_source_url": null, "format": null, "width": null, "height": null, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21", "needs_nick": "Not yet downloaded this session." },
-    { "name": "PETER HAHN", "industry": "Retail and Consumer Goods", "story_url": "https://www.microsoft.com/en/customers/story/25985-peter-hahn-dynamics-365-commerce", "story_title": "PETER HAHN finds the right fit for modernization and growth with Dynamics 365", "story_date": null, "products": ["Dynamics 365 Commerce"], "switched_from_salesforce": false, "logo_file": null, "logo_source_url": null, "format": null, "width": null, "height": null, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21", "needs_nick": "Not yet downloaded this session." },
-    { "name": "Mountain Equipment Company", "industry": "Retail and Consumer Goods", "story_url": "https://www.microsoft.com/en/customers/story/24979-mountain-equipment-company-dynamics-365-finance", "story_title": "Mountain Equipment Company gears up for better customer experience with Dynamics 365", "story_date": null, "products": ["Dynamics 365 Finance", "Supply Chain Management", "Commerce"], "switched_from_salesforce": false, "logo_file": null, "logo_source_url": null, "format": null, "width": null, "height": null, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21", "needs_nick": "Not yet downloaded this session." },
-    { "name": "Tiendas Cuadra", "industry": "Retail and Consumer Goods", "story_url": "https://www.microsoft.com/en/customers/story/26459-tiendas-cuadra-microsoft-copilot-studio/", "story_title": "Tiendas Cuadra reinvents customer service with a virtual assistant built on Microsoft Copilot Studio", "story_date": null, "products": ["Dynamics 365 Customer Service", "Dynamics 365 Finance", "Copilot Studio"], "switched_from_salesforce": false, "logo_file": null, "logo_source_url": null, "format": null, "width": null, "height": null, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21", "needs_nick": "Not yet downloaded this session." },
-    { "name": "Threads", "industry": "Retail and Consumer Goods", "story_url": "https://www.microsoft.com/en/customers/story/25621-threads-dynamics-365-commerce", "story_title": "Threads simplifies retail ops and futureproofs customer journeys with Dynamics 365 Commerce", "story_date": null, "products": ["Dynamics 365 Commerce"], "switched_from_salesforce": false, "logo_file": null, "logo_source_url": null, "format": null, "width": null, "height": null, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21", "needs_nick": "Not yet downloaded this session." },
-    { "name": "Gardens Alive", "industry": "Retail and Consumer Goods", "story_url": "https://www.microsoft.com/en/customers/story/1749889274081927842-gardensalive-dynamics-365-customer-service-retailers-en-united-states", "story_title": "Gardens Alive grows with Dynamics 365", "story_date": "2024-03-27", "products": ["Dynamics 365 Finance", "Dynamics 365 Customer Service"], "switched_from_salesforce": true, "logo_file": null, "logo_source_url": null, "format": null, "width": null, "height": null, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21", "needs_nick": "No on-page logo image found (checked, not present in rendered DOM)." },
-    { "name": "BESTSELLER (ONLY)", "industry": "Retail and Consumer Goods", "story_url": "https://www.microsoft.com/en/customers/story/19850-bestseller-dynamics-365-commerce", "story_title": "BESTSELLER ONLY dresses up omnichannel retail with Dynamics 365", "story_date": "2024-12-03", "products": ["Dynamics 365 Commerce", "Supply Chain Management", "Customer Insights"], "switched_from_salesforce": false, "logo_file": "bestseller-only.png", "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/19850_BESTSELLER%20Logo", "format": "png", "width": 640, "height": 640, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21" },
-
-    { "name": "E.ON UK", "industry": "Energy", "story_url": "https://www.microsoft.com/en/customers/story/23367-eon-uk-dynamics-365-customer-service/", "story_title": "E.ON UK powers transition to renewable energy with Dynamics 365", "story_date": null, "products": ["Dynamics 365 Sales", "Customer Service", "Field Service", "Asset Management"], "switched_from_salesforce": false, "logo_file": null, "logo_source_url": null, "format": null, "width": null, "height": null, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21", "needs_nick": "Not yet downloaded this session." },
-    { "name": "St1 Nordic", "industry": "Energy", "story_url": "https://www.microsoft.com/en/customers/story/1581897351734706809-st1-energy-dynamics-365", "story_title": "Dynamics 365 powers system harmonization and growth for energy company St1 Nordic", "story_date": null, "products": ["Dynamics 365 Supply Chain Management", "Dynamics 365 Finance"], "switched_from_salesforce": false, "logo_file": null, "logo_source_url": null, "format": null, "width": null, "height": null, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21", "needs_nick": "Not yet downloaded this session." },
-    { "name": "Enerjisa Üretim", "industry": "Energy", "story_url": "https://www.microsoft.com/en/customers/story/22622-enerjisa-uretim-azure", "story_title": "Enerjisa Üretim revolutionizes operations and maintenance with asset management add-in", "story_date": null, "products": ["Asset Management Add-in for Dynamics 365 Supply Chain Management"], "switched_from_salesforce": false, "logo_file": null, "logo_source_url": null, "format": null, "width": null, "height": null, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21", "needs_nick": "Not yet downloaded this session." },
-    { "name": "Východoslovenská energetika", "industry": "Energy", "story_url": "https://www.microsoft.com/en/customers/story/20328-vychodoslovenska-energetika-power-bi", "story_title": "VSE unifies customer service with Dynamics 365, cutting response times from days to hours", "story_date": null, "products": ["Dynamics 365 Sales", "Customer Service", "Field Service", "Customer Insights – Journeys"], "switched_from_salesforce": false, "logo_file": null, "logo_source_url": null, "format": null, "width": null, "height": null, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21", "needs_nick": "Not yet downloaded this session." },
-    { "name": "Sapphire Gas Solutions", "industry": "Energy", "story_url": "https://www.microsoft.com/en/customers/story/24559-sapphire-gas-solutions-dynamics-365-business-central", "story_title": "Sapphire Gas Solutions streamlines operations and cuts month-end close time by 80%", "story_date": null, "products": ["Dynamics 365 Business Central", "Dynamics 365 Sales"], "switched_from_salesforce": false, "logo_file": null, "logo_source_url": null, "format": null, "width": null, "height": null, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21", "needs_nick": "Not yet downloaded this session." },
-    { "name": "Vattenfall", "industry": "Energy", "story_url": null, "story_title": null, "story_date": null, "products": [], "switched_from_salesforce": false, "logo_file": null, "logo_source_url": null, "format": null, "width": null, "height": null, "retrieved_date": null, "last_checked": "2026-12-21", "needs_nick": "The only candidate URL found is indexed in search but returns 404 live. Page appears to have been taken down or moved." },
-    { "name": "Ausgrid", "industry": "Energy", "story_url": "https://www.microsoft.com/en/customers/story/25279-ausgrid-dynamics-365-field-service", "story_title": "Ausgrid turns on productivity and efficiency for field workers with Dynamics 365 Field Service", "story_date": "2025-09-30", "products": ["Dynamics 365 Field Service", "Dynamics 365 Customer Service"], "switched_from_salesforce": false, "logo_file": "ausgrid.png", "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/25279_Ausgrid%20Logo", "format": "png", "width": 640, "height": 640, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21" },
-    { "name": "ELES", "industry": "Energy", "story_url": "https://www.microsoft.com/en/customers/story/1740073344311759223-eles-dynamics-365-energy-en-slovenia", "story_title": "Power transmission operator ELES gains agility with Microsoft Dynamics 365", "story_date": "2024-02-27", "products": ["Dynamics 365 (ERP)"], "switched_from_salesforce": false, "logo_file": null, "logo_source_url": null, "format": null, "width": null, "height": null, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21", "needs_nick": "No on-page logo image found." },
-    { "name": "Repower AG", "industry": "Energy", "story_url": "https://www.microsoft.com/en/customers/story/1772346269220900699-repower-ag-dynamics-365-field-service-energy-en-switzerland", "story_title": "Repower accelerates innovation at its e-mobility brand, PLUG'N ROLL, with Dynamics 365", "story_date": "2024-06-04", "products": ["Dynamics 365 Finance", "Dynamics 365 Sales", "Dynamics 365 Field Service"], "switched_from_salesforce": false, "logo_file": null, "logo_source_url": null, "format": null, "width": null, "height": null, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21", "needs_nick": "No on-page logo image found." },
-
-    { "name": "KPMG US", "industry": "Professional Services", "story_url": "https://www.microsoft.com/en/customers/story/20635-kpmg-dynamics-365-project-operations", "story_title": "KPMG streamlines tax compliance services with Dynamics 365", "story_date": null, "products": ["Dynamics 365 Project Operations"], "switched_from_salesforce": false, "logo_file": null, "logo_source_url": null, "format": null, "width": null, "height": null, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21", "needs_nick": "Not yet downloaded this session." },
-    { "name": "BDO USA", "industry": "Professional Services", "story_url": "https://www.microsoft.com/en/customers/story/1763806297989579042-bdo-dynamics-365-project-operations-professional-services-en-united-states", "story_title": "BDO unifies tax and accounting services with Dynamics 365 Project Operations and Copilot", "story_date": null, "products": ["Dynamics 365 Project Operations"], "switched_from_salesforce": false, "logo_file": null, "logo_source_url": null, "format": null, "width": null, "height": null, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21", "needs_nick": "Not yet downloaded this session." },
-    { "name": "UnitedLex", "industry": "Professional Services", "story_url": "https://www.microsoft.com/en/customers/story/26035-unitedlex-dynamics-365-finance", "story_title": "UnitedLex streamlines financial processes and optimizes project management by migrating to Dynamics 365", "story_date": "2026-02-05", "products": ["Dynamics 365 Finance", "Supply Chain Management"], "switched_from_salesforce": false, "logo_file": "unitedlex.png", "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/26035_UnitedLex%20Logo", "format": "png", "width": 640, "height": 640, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21" },
-    { "name": "Quiddity", "industry": "Professional Services", "story_url": "https://www.microsoft.com/en/customers/story/1762923739740682617-quiddity-dynamics-365-professional-services-en-united-states", "story_title": "Quiddity engineers a better system with Dynamics 365", "story_date": "2024-04-30", "products": ["Dynamics 365 Sales", "Dynamics 365 Project Operations"], "switched_from_salesforce": false, "logo_file": null, "logo_source_url": null, "format": null, "width": null, "height": null, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21", "needs_nick": "No on-page logo image found." },
-    { "name": "American Engineering Testing", "industry": "Professional Services", "story_url": "https://www.microsoft.com/en/customers/story/1790850501137665313-american-engineering-testing-dynamics-365-finance-professional-services-en-united-states", "story_title": "American Engineering Testing (AET) builds a foundation on Dynamics 365", "story_date": "2024-07-24", "products": ["Dynamics 365 Finance", "Dynamics 365 Project Operations"], "switched_from_salesforce": false, "logo_file": "american-engineering-testing.png", "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/AMERICAN%20ENGINEERING%20TESTING%20Logo", "format": "png", "width": 640, "height": 640, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21" },
-
-    { "name": "California State University San Marcos", "industry": "State, Local and Education", "story_url": "https://www.microsoft.com/en/customers/story/26714-california-state-university-san-marcos-dynamics-365-contact-center", "story_title": "CSUSM modernizes student support with Dynamics 365 Contact Center", "story_date": null, "products": ["Dynamics 365 Contact Center", "Customer Service", "Customer Insights"], "switched_from_salesforce": false, "logo_file": "california-state-university-san-marcos.png", "logo_source_url": "live site asset (already in use on next/Education/, see FH150/FH155)", "format": "png", "width": 480, "height": 237, "retrieved_date": "2026-12-20", "last_checked": "2026-12-21", "note": "Already published on the site from an earlier build (next/assets/img/education-ss-card1-logo.png); copying into this repository for the Activate page too." },
-    { "name": "Somerset Council", "industry": "State, Local and Education", "story_url": "https://www.microsoft.com/en/customers/story/1801046125609063628-somerset-dynamics-365-finance-national-government-en-united-kingdom", "story_title": "Somerset councils merge and modernize with Dynamics 365", "story_date": null, "products": ["Dynamics 365 Finance", "Dynamics 365 Supply Chain Management"], "switched_from_salesforce": false, "logo_file": null, "logo_source_url": null, "format": null, "width": null, "height": null, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21", "needs_nick": "Not yet downloaded this session." },
-    { "name": "City of Redmond", "industry": "State, Local and Education", "story_url": "https://www.microsoft.com/en/customers/story/22671-city-of-redmond-dynamics-365-finance", "story_title": "City of Redmond marks municipal milestones with Dynamics 365", "story_date": null, "products": ["Dynamics 365 Finance"], "switched_from_salesforce": false, "logo_file": null, "logo_source_url": null, "format": null, "width": null, "height": null, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21", "needs_nick": "Not yet downloaded this session." },
-    { "name": "SIAG", "industry": "State, Local and Education", "story_url": "https://www.microsoft.com/en/customers/story/26118-siag-dynamics-365-customer-service/", "story_title": "SIAG transforms public services and enhances support for citizens with Dynamics 365", "story_date": null, "products": ["Dynamics 365 Customer Service", "Dynamics 365 Contact Center"], "switched_from_salesforce": false, "logo_file": null, "logo_source_url": null, "format": null, "width": null, "height": null, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21", "needs_nick": "Not yet downloaded this session." },
-    { "name": "Smart Zambia Institute", "industry": "State, Local and Education", "story_url": "https://www.microsoft.com/en/customers/story/24666-smart-zambia-institute-dynamics-365-customer-service/", "story_title": "Smart Zambia boosts citizen trust and service speed with Dynamics 365 Customer Service", "story_date": null, "products": ["Dynamics 365 Customer Service"], "switched_from_salesforce": false, "logo_file": null, "logo_source_url": null, "format": null, "width": null, "height": null, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21", "needs_nick": "Not yet downloaded this session." },
-    { "name": "University of Leicester", "industry": "State, Local and Education", "story_url": "https://www.microsoft.com/en/customers/story/23345-university-of-leicester-dynamics-365", "story_title": "University of Leicester transforms student services with Microsoft Dynamics 365, AI Agents", "story_date": "2025-06-03", "products": ["Dynamics 365 (CRM)"], "switched_from_salesforce": false, "logo_file": null, "logo_source_url": null, "format": null, "width": null, "height": null, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21", "needs_nick": "No on-page logo image found. Note: already on the site (next/assets/img/education-ss-card2-logo.png) from an earlier build (FH150/FH155)." },
-    { "name": "Montgomery County Community College", "industry": "State, Local and Education", "story_url": "https://www.microsoft.com/en/customers/story/1753952983407696265-mc3-dynamics-365-higher-education-en-united-states", "story_title": "Montgomery County Community College redefines student data, journeys, and engagement", "story_date": "2024-04-03", "products": ["Dynamics 365 Marketing"], "switched_from_salesforce": false, "logo_file": null, "logo_source_url": null, "format": null, "width": null, "height": null, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21", "needs_nick": "No on-page logo image found." },
-    { "name": "Xavier College", "industry": "State, Local and Education", "story_url": "https://www.microsoft.com/en/customers/story/1805346719014513003-xavier-college-dynamics-365-customer-insights-higher-education-en-australia", "story_title": "Xavier College modernises student information systems on Dynamics 365 and AI", "story_date": "2024-08-23", "products": ["Dynamics 365 (CRM)", "Dynamics 365 Customer Insights"], "switched_from_salesforce": false, "logo_file": "xavier-college.png", "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Xavier%20College%20Logo", "format": "png", "width": 640, "height": 640, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21" },
-    { "name": "Brisbane Grammar School", "industry": "State, Local and Education", "story_url": "https://www.microsoft.com/en/customers/story/26970-brisbane-grammar-school-dynamics-365", "story_title": "Brisbane Grammar School replaces 42 systems, saves 30% manual work on Dynamics 365", "story_date": "2026-08-19", "products": ["Dynamics 365 (BGS Connect)"], "switched_from_salesforce": false, "logo_file": "brisbane-grammar-school.png", "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/26970_Brisbane%20Grammar%20School%20Logo", "format": "png", "width": 640, "height": 640, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21" },
-
-    { "name": "Snö Hotels", "industry": "Hospitality and Travel", "story_url": null, "story_title": null, "story_date": null, "products": [], "switched_from_salesforce": false, "logo_file": null, "logo_source_url": null, "format": null, "width": null, "height": null, "retrieved_date": null, "last_checked": "2026-12-21", "needs_nick": "Not yet researched this session — carried over from the original named list, no story URL found yet." },
-    { "name": "Globus", "industry": "Hospitality and Travel", "story_url": "https://www.microsoft.com/en/customers/story/18881-globus-dynamics-365-customer-insights", "story_title": "Globus reimagines the customer experience with Dynamics 365", "story_date": "2025-03-21", "products": ["Dynamics 365 Customer Insights", "Sales", "Customer Service", "Contact Center"], "switched_from_salesforce": false, "logo_file": "globus.png", "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/18881_Globus%20Logo", "format": "png", "width": 640, "height": 640, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21" },
-    { "name": "Azerbaijan Airlines", "industry": "Hospitality and Travel", "story_url": "https://www.microsoft.com/en/customers/story/18749-azerbaijan-airlines-dynamics-365", "story_title": "Azerbaijan Airlines expands data access to increase efficiency by 70%", "story_date": "2024-09-17", "products": ["Dynamics 365 Finance"], "switched_from_salesforce": false, "logo_file": "azerbaijan-airlines.png", "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Azerbaijan%20Airlines%20Logo", "format": "png", "width": 640, "height": 640, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21" },
-    { "name": "Caledonian Sleeper", "industry": "Hospitality and Travel", "story_url": "https://www.microsoft.com/en/customers/story/26875-caledonian-sleeper-dynamics-365-contact-center", "story_title": "Caledonian Sleeper ensures a smooth journey for staff and guests with Dynamics 365", "story_date": "2026-08-10", "products": ["Dynamics 365 Contact Center", "Customer Service", "Customer Insights"], "switched_from_salesforce": false, "logo_file": "caledonian-sleeper.png", "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/26875_Caledonian%20Sleeper%20Logo", "format": "png", "width": 640, "height": 640, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21" },
-    { "name": "Australia Pacific Airports Corporation", "industry": "Hospitality and Travel", "story_url": "https://www.microsoft.com/en/customers/story/1762949112231803577-melbourneairport-dynamics-365-customer-insights-professional-services-en-australia", "story_title": "Australia Pacific Airports Corporation elevates operations with Dynamics 365", "story_date": "2024-05-12", "products": ["Dynamics 365 Customer Insights"], "switched_from_salesforce": false, "logo_file": null, "logo_source_url": null, "format": null, "width": null, "height": null, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21", "needs_nick": "No on-page logo image found." },
-    { "name": "GVB", "industry": "Hospitality and Travel", "story_url": "https://www.microsoft.com/en/customers/story/25298-gvb-dynamics-365", "story_title": "GVB boosts customer service for its 5,000+ staff with Dynamics 365 Contact Center", "story_date": "2025-09-22", "products": ["Dynamics 365 Contact Center"], "switched_from_salesforce": false, "logo_file": "gvb.png", "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/25298_GVB%20Logo", "format": "png", "width": 640, "height": 640, "retrieved_date": "2026-12-21", "last_checked": "2026-12-21" }
+    {
+      "name": "FRP Advisory",
+      "industry": "Professional Services",
+      "story_url": "https://www.microsoft.com/en/customers/story/25864-frp-advisory-dynamics-365-customer-insights",
+      "story_title": "FRP Advisory provides expert guidance for businesses by standardizing on Dynamics 365",
+      "story_date": null,
+      "products": [
+        "Dynamics 365 Customer Insights",
+        "Power BI"
+      ],
+      "switched_from_salesforce": "assessing",
+      "logo_file": "frp-advisory.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/25864_FRP%20Advisory%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 640,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21"
+    },
+    {
+      "name": "Barona",
+      "industry": "Professional Services",
+      "story_url": "https://www.microsoft.com/en/customers/story/25790-barona-dynamics-365-sales",
+      "story_title": "Barona accelerates business growth and strategy execution with Dynamics 365",
+      "story_date": null,
+      "products": [
+        "Dynamics 365 Sales"
+      ],
+      "switched_from_salesforce": "assessing",
+      "logo_file": "barona.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/25790_Barona%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 640,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21"
+    },
+    {
+      "name": "Eide Bailly",
+      "industry": "Professional Services",
+      "story_url": "https://www.microsoft.com/en/customers/story/24830-eide-bailly-dynamics-365-customer-service",
+      "story_title": "Appreciating innovation: Eide Bailly optimizes customer experience with Dynamics 365",
+      "story_date": null,
+      "products": [
+        "Dynamics 365 Customer Service"
+      ],
+      "switched_from_salesforce": "assessing",
+      "logo_file": "eide-bailly.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/24830_Eide%20Bailly%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 640,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21"
+    },
+    {
+      "name": "RWDI",
+      "industry": "Professional Services",
+      "story_url": "https://www.microsoft.com/en/customers/story/25359-rwdi-dynamics-365-project-operations",
+      "story_title": "RWDI engineers a unified project management, accounting, and marketing solution with Dynamics 365",
+      "story_date": null,
+      "products": [
+        "Dynamics 365 Project Operations"
+      ],
+      "switched_from_salesforce": "assessing",
+      "logo_file": "rwdi.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/25359_RWDI%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 640,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21"
+    },
+    {
+      "name": "Union Financière de France",
+      "industry": "Financial Services",
+      "story_url": "https://www.microsoft.com/en/customers/story/26209-union-financiere-de-france-dynamics-365-sales",
+      "story_title": "Union Financière de France transforms client relationship management and advisor performance with Dynamics 365 Sales",
+      "story_date": null,
+      "products": [
+        "Dynamics 365 Sales"
+      ],
+      "switched_from_salesforce": "assessing",
+      "logo_file": "union-financiere-de-france.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/26209_Union%20Financiere%20de%20France%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 640,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21"
+    },
+    {
+      "name": "Lexmark",
+      "industry": "High Tech",
+      "industry_secondary": "Manufacturing",
+      "story_url": "https://www.microsoft.com/en/customers/story/18861-lexmark-international-dynamics-365-customer-service",
+      "story_title": "Lexmark makes lasting impressions with Dynamics 365",
+      "story_date": null,
+      "products": [
+        "Dynamics 365 Customer Service"
+      ],
+      "switched_from_salesforce": "assessing",
+      "logo_file": "lexmark.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Lexmark%20International%20Logo-2",
+      "format": "png",
+      "width": 640,
+      "height": 640,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21"
+    },
+    {
+      "name": "Elior Group",
+      "industry": "Hospitality and Travel",
+      "story_url": "https://www.microsoft.com/en/customers/story/25271-elior-group-dynamics-365-sales",
+      "story_title": "Elior Group elevates industries with Dynamics 365",
+      "story_date": null,
+      "products": [
+        "Dynamics 365 Sales"
+      ],
+      "switched_from_salesforce": "assessing",
+      "logo_file": "elior-group.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/25271_Elior%20Group%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 640,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21"
+    },
+    {
+      "name": "Apollo",
+      "industry": "Hospitality and Travel",
+      "story_url": "https://www.microsoft.com/en/customers/story/1762371625245829135-apollo-dynamics-365-customer-service-professional-services-en-sweden",
+      "story_title": "Customers travel smart with Apollo and Dynamics 365",
+      "story_date": null,
+      "products": [
+        "Dynamics 365 Customer Service",
+        "Professional Services"
+      ],
+      "switched_from_salesforce": "assessing",
+      "logo_file": null,
+      "logo_source_url": null,
+      "format": null,
+      "width": null,
+      "height": null,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21",
+      "needs_nick": "Re-checked 2026-12-21: fetched the story page HTML and enumerated every cdn-dynmedia image, including the d-none share-card blocks. Only \"Apollo Travel Group Header Image\", \"Apollo Travel Group Story Thumbnail\" and generic card backgrounds exist; no \"...Logo\" asset belongs to this story (the only Logo assets on the page are other customers in the related-stories carousel). No genuine on-page logo, so none downloaded."
+    },
+    {
+      "name": "Comcast",
+      "industry": "Telecom and Media",
+      "story_url": "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2026/09/09/accelerate-your-move-to-agentic-business-applications-with-dynamics-365-activate/",
+      "story_title": "Accelerate your move to agentic business applications with Dynamics 365 Activate (blog post)",
+      "story_date": "2026-09-09",
+      "products": [
+        "Dynamics 365 Activate"
+      ],
+      "switched_from_salesforce": "assessing",
+      "logo_file": null,
+      "logo_source_url": null,
+      "format": null,
+      "width": null,
+      "height": null,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21",
+      "needs_nick": "Confirmed no usable logo: named only in the Sept 9, 2026 Activate blog post, no customer story page. Per Nick (FH157b) leave logo_file null; do NOT show on the logo wall or contact sheet. Any text-only Comcast quote card stays as is."
+    },
+    {
+      "name": "Ziwi Pets",
+      "industry": "Retail and Consumer Goods",
+      "story_url": "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2026/09/09/accelerate-your-move-to-agentic-business-applications-with-dynamics-365-activate/",
+      "story_title": "Accelerate your move to agentic business applications with Dynamics 365 Activate (blog post)",
+      "story_date": "2026-09-09",
+      "products": [
+        "Dynamics 365 Activate"
+      ],
+      "switched_from_salesforce": "assessing",
+      "logo_file": null,
+      "logo_source_url": null,
+      "format": null,
+      "width": null,
+      "height": null,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21",
+      "needs_nick": "Confirmed no usable logo: named only in the Sept 9, 2026 Activate blog post, no customer story page. Per Nick (FH157b) leave logo_file null; do NOT show on the logo wall or contact sheet. Any text-only Comcast quote card stays as is."
+    },
+    {
+      "name": "Lifetime Products",
+      "industry": "Manufacturing",
+      "story_url": "https://www.microsoft.com/en/customers/story/23004-lifetime-products-dynamics-365-finance/",
+      "story_title": "Lifetime Products rebalances workforce with autonomous agents in Dynamics 365",
+      "story_date": null,
+      "products": [
+        "Dynamics 365 Finance",
+        "Dynamics 365 Supply Chain Management"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": "lifetime-products.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/23004_Lifetime%20Products%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 640,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21"
+    },
+    {
+      "name": "Pamarco",
+      "industry": "Manufacturing",
+      "story_url": "https://www.microsoft.com/en/customers/story/27289-pamarco-technologies-dynamics-365-finance",
+      "story_title": "Pamarco accelerates finance operations with autonomous agents and Copilot Cowork",
+      "story_date": null,
+      "products": [
+        "Dynamics 365 Finance",
+        "Dynamics 365 Supply Chain Management",
+        "Copilot Studio"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": "pamarco.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27289_Pamarco%20Technologies%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 640,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21"
+    },
+    {
+      "name": "Poloplast",
+      "industry": "Manufacturing",
+      "story_url": "https://www.microsoft.com/en/customers/story/26178-poloplast-dynamics-365-finance/",
+      "story_title": "Poloplast modernizes manufacturing and streamlines forecasting and planning with Dynamics 365",
+      "story_date": null,
+      "products": [
+        "Dynamics 365 Supply Chain Management",
+        "Dynamics 365 Finance"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": "poloplast.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/26178_Poloplast%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 640,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21"
+    },
+    {
+      "name": "Weetabix",
+      "industry": "Manufacturing",
+      "story_url": "https://www.microsoft.com/en/customers/story/26314-weetabix-dynamics-365-supply-chain-management",
+      "story_title": "Weetabix modernizes supply chain with Dynamics 365 to scale with confidence",
+      "story_date": null,
+      "products": [
+        "Dynamics 365 Finance",
+        "Dynamics 365 Supply Chain Management"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": "weetabix.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/26314_Weetabix%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 640,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21"
+    },
+    {
+      "name": "Siemens Smart Infrastructure",
+      "industry": "Manufacturing",
+      "story_url": "https://www.microsoft.com/en/customers/story/27349-siemens-smart-infrastructure-dynamics-365-project-operations",
+      "story_title": "Siemens transforms engineering project management with Microsoft Dynamics 365 Project Operations",
+      "story_date": null,
+      "products": [
+        "Dynamics 365 Project Operations"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": "siemens-smart-infrastructure.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27349_Siemens%20Smart%20Infrastructure%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 640,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21"
+    },
+    {
+      "name": "Belgotex",
+      "industry": "Manufacturing",
+      "story_url": "https://www.microsoft.com/en/customers/story/19270-belgotex-carpets-dynamics-365-finance",
+      "story_title": "Belgotex unifies sales and manufacturing operations with Dynamics 365",
+      "story_date": "2024-10-21",
+      "products": [
+        "Dynamics 365 Finance",
+        "Supply Chain Management",
+        "Customer Service",
+        "Sales"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": "belgotex.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/19270_Belgotex%20Carpets%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 640,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21"
+    },
+    {
+      "name": "Golden State Foods",
+      "industry": "Manufacturing",
+      "story_url": "https://www.microsoft.com/en/customers/story/1569510450676323766-gsf-manufacturing-d365",
+      "story_title": "Golden State Foods modernizes manufacturing and operations with Dynamics 365",
+      "story_date": "2022-11-11",
+      "products": [
+        "Dynamics 365 Finance",
+        "Supply Chain Management"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": null,
+      "logo_source_url": null,
+      "format": null,
+      "width": null,
+      "height": null,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21",
+      "needs_nick": "Re-checked 2026-12-21: story page fetched; no logo asset in a d-none share-card block or elsewhere belongs to this story (only header/thumbnail/card images, plus other customers' logos in the related-stories carousel). No genuine on-page company logo, so left null; nothing drawn or cropped."
+    },
+    {
+      "name": "Camfil",
+      "industry": "Manufacturing",
+      "story_url": "https://www.microsoft.com/en/customers/story/1728487199220427682-camfil-dynamics365-manufacturing-sweden",
+      "story_title": "Camfil harmonizes processes with Dynamics 365 to bolster sustainability and profitability",
+      "story_date": "2024-01-29",
+      "products": [
+        "Dynamics 365 Finance",
+        "Supply Chain Management",
+        "Project Operations",
+        "Customer Service",
+        "Sales"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": "camfil.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Camfil%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 640,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21"
+    },
+    {
+      "name": "Lantmannen Unibake",
+      "industry": "Manufacturing",
+      "story_url": "https://www.microsoft.com/en/customers/story/25187-lantmannen-unibake-dynamics-365-finance",
+      "story_title": "Unibake uses Dynamics 365 to power productivity and growth for global bakeries",
+      "story_date": "2025-09-12",
+      "products": [
+        "Dynamics 365 Finance",
+        "Supply Chain Management"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": "lantmannen-unibake.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/25187_Lantmannen%20Unibake%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 640,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21"
+    },
+    {
+      "name": "Lenovo",
+      "industry": "High Tech",
+      "story_url": "https://www.microsoft.com/en/customers/story/19784-lenovo-dynamics-365-customer-service",
+      "story_title": "Lenovo increases support agent productivity by 15% with Dynamics 365 Contact Center",
+      "story_date": null,
+      "products": [
+        "Dynamics 365 Contact Center",
+        "Dynamics 365 Customer Service"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": "lenovo.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/19784_Lenovo%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 640,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21"
+    },
+    {
+      "name": "Tyler Technologies",
+      "industry": "High Tech",
+      "story_url": "https://www.microsoft.com/en/customers/story/1789445947196840881-tylertech-dynamics-365-finance-professional-services-en-united-states",
+      "story_title": "Tyler Technologies lays the foundation for its future with Dynamics 365",
+      "story_date": null,
+      "products": [
+        "Dynamics 365 Finance",
+        "Dynamics 365 Supply Chain Management"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": null,
+      "logo_source_url": null,
+      "format": null,
+      "width": null,
+      "height": null,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21",
+      "needs_nick": "Re-checked 2026-12-21: story page fetched; no logo asset in a d-none share-card block or elsewhere belongs to this story (only header/thumbnail/card images, plus other customers' logos in the related-stories carousel). No genuine on-page company logo, so left null; nothing drawn or cropped."
+    },
+    {
+      "name": "Long View",
+      "industry": "High Tech",
+      "story_url": "https://www.microsoft.com/en/customers/story/23521-long-view-dynamics-365-project-operations",
+      "story_title": "Long View innovates with foresight choosing Dynamics 365 for operational excellence",
+      "story_date": null,
+      "products": [
+        "Dynamics 365 Human Resources",
+        "Finance",
+        "Sales",
+        "Project Operations"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": "long-view.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/23521_Long%20View%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 640,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21"
+    },
+    {
+      "name": "Onventis",
+      "industry": "High Tech",
+      "story_url": "https://www.microsoft.com/en/customers/story/27641-onvenits-dynamics-365-project-operations",
+      "story_title": "Onventis unifies project delivery with Dynamics 365 Project Operations approval agent",
+      "story_date": null,
+      "products": [
+        "Dynamics 365 Project Operations",
+        "Dynamics 365 Sales"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": "onventis.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27641_Onvenits%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 640,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21"
+    },
+    {
+      "name": "MaxLinear",
+      "industry": "High Tech",
+      "story_url": "https://www.microsoft.com/en/customers/story/22833-maxlinear-dynamics-365-finance/",
+      "story_title": "MaxLinear embraces cloud technology with Dynamics 365",
+      "story_date": "2025-03-11",
+      "products": [
+        "Dynamics 365 Finance",
+        "Supply Chain Management",
+        "Customer Service",
+        "Sales"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": "maxlinear.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/22833_MaxLinear%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 640,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21"
+    },
+    {
+      "name": "Kurt J. Lesker Company",
+      "industry": "High Tech",
+      "story_url": "https://www.microsoft.com/en/customers/story/18988-kurt-j-lesker-company-dynamics-365-finance",
+      "story_title": "Kurt J. Lesker Company modernizes business operations with Dynamics 365",
+      "story_date": "2024-10-11",
+      "products": [
+        "Dynamics 365 Finance",
+        "Supply Chain Management",
+        "Sales",
+        "Project Operations",
+        "Human Resources"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": "kurt-j-lesker.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/18988_Kurt%20J%20Lesker%20Company%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 640,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21"
+    },
+    {
+      "name": "Zones",
+      "industry": "High Tech",
+      "story_url": "https://www.microsoft.com/en/customers/story/23692-zones-dynamics-365-sales",
+      "story_title": "Zones soars from servers to the sky with Dynamics 365 cloud transformation",
+      "story_date": "2025-04-28",
+      "products": [
+        "Dynamics 365 Sales",
+        "Finance",
+        "Supply Chain Management"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": "zones.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/23692_Zones%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 640,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21"
+    },
+    {
+      "name": "mobilezone",
+      "industry": "Telecom and Media",
+      "story_url": "https://www.microsoft.com/en/customers/story/26389-mobilezone-dynamics-365-customer-service",
+      "story_title": "mobilezone switches on an agentic transformation with Microsoft Copilot Studio",
+      "story_date": null,
+      "products": [
+        "Dynamics 365 Customer Service",
+        "Dynamics 365 Finance",
+        "Copilot Studio"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": "mobilezone.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/26389_mobilezone%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 640,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21"
+    },
+    {
+      "name": "PLDT",
+      "industry": "Telecom and Media",
+      "story_url": "https://www.microsoft.com/en/customers/story/27670-philippine-long-distance-telephone-company-azure",
+      "story_title": "PLDT improves service experience with Amdocs, Microsoft Dynamics 365, and Azure",
+      "story_date": null,
+      "products": [
+        "Dynamics 365",
+        "Azure"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": "pldt.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27670_Philippine%20Long%20Distance%20Telephone%20Company%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 640,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21"
+    },
+    {
+      "name": "Spark New Zealand",
+      "industry": "Telecom and Media",
+      "story_url": "https://www.microsoft.com/en/customers/story/1622553917091025523-spark-dynamics365-newzealand",
+      "story_title": "Spark's big-bang back-office transformation with Dynamics 365",
+      "story_date": "2023-04-07",
+      "products": [
+        "Dynamics 365 Finance",
+        "Dynamics 365 Supply Chain Management"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": null,
+      "logo_source_url": null,
+      "format": null,
+      "width": null,
+      "height": null,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21",
+      "needs_nick": "Re-checked 2026-12-21: story page fetched; no logo asset in a d-none share-card block or elsewhere belongs to this story (only header/thumbnail/card images, plus other customers' logos in the related-stories carousel). No genuine on-page company logo, so left null; nothing drawn or cropped."
+    },
+    {
+      "name": "Ooredoo Qatar",
+      "industry": "Telecom and Media",
+      "story_url": "https://www.microsoft.com/en/customers/story/25777-ooredoo-qsc-dynamics-365/",
+      "story_title": "Ooredoo Qatar uses Dynamics 365 and sets a new standard",
+      "story_date": "2025-12-01",
+      "products": [
+        "Dynamics 365"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": "ooredoo.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/25777_Ooredoo%20QSC%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 640,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21"
+    },
+    {
+      "name": "TalkTalk Group",
+      "industry": "Telecom and Media",
+      "story_url": "https://www.microsoft.com/en/customers/story/23266-talktalk-dynamics-365-finance/",
+      "story_title": "TalkTalk Group dials in digital transformation with Dynamics 365 Finance",
+      "story_date": "2025-04-09",
+      "products": [
+        "Dynamics 365 Finance"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": "talktalk.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/23266_TalkTalk%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 640,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21"
+    },
+    {
+      "name": "APRA AMCOS",
+      "industry": "Telecom and Media",
+      "story_url": "https://www.microsoft.com/en/customers/story/24566-apra-amcos-dynamics-365-finance",
+      "story_title": "APRA AMCOS transforms customer engagement with Dynamics 365",
+      "story_date": "2025-07-24",
+      "products": [
+        "Dynamics 365 Sales",
+        "Customer Service",
+        "Customer Insights",
+        "Finance and Operations"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": "apra-amcos.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/24566_APRA%20AMCOS%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 640,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21"
+    },
+    {
+      "name": "Sony Europe",
+      "industry": "Telecom and Media",
+      "story_url": "https://www.microsoft.com/en/customers/story/26502-sony-dynamics-365-sales",
+      "story_title": "Sony Europe modernizes sales and marketing management with Dynamics 365 and Power Platform",
+      "story_date": "2026-06-01",
+      "products": [
+        "Dynamics 365 Sales",
+        "Dynamics 365 Customer Insights – Journeys"
+      ],
+      "switched_from_salesforce": true,
+      "logo_file": "sony-europe.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/26502_Sony%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 640,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21"
+    },
+    {
+      "name": "Wellstar Health System",
+      "industry": "Health and Life Sciences",
+      "story_url": "https://www.microsoft.com/en/customers/story/1690783687300630698-wellstar-healthcare-microsoft-cloud-for-healthcare",
+      "story_title": "Wellstar builds stronger ties to patients through Microsoft Dynamics 365 and Cloud for Healthcare",
+      "story_date": null,
+      "products": [
+        "Dynamics 365 Customer Insights",
+        "Dynamics 365 Sales",
+        "Dynamics 365 Marketing"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": null,
+      "logo_source_url": null,
+      "format": null,
+      "width": null,
+      "height": null,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21",
+      "needs_nick": "Re-checked 2026-12-21: story page fetched; no logo asset in a d-none share-card block or elsewhere belongs to this story (only header/thumbnail/card images, plus other customers' logos in the related-stories carousel). No genuine on-page company logo, so left null; nothing drawn or cropped."
+    },
+    {
+      "name": "Community Health Network",
+      "industry": "Health and Life Sciences",
+      "story_url": "https://www.microsoft.com/en/customers/story/1802085812540282894-ecommunity-dynamics-365-customer-service-health-provider-en-united-states",
+      "story_title": "Community Health Network removes friction for patients with Microsoft Cloud for Healthcare",
+      "story_date": null,
+      "products": [
+        "Dynamics 365 Customer Service",
+        "Dynamics 365 Customer Insights"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": "community-health-network.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Community%20Health%20Network%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 640,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21"
+    },
+    {
+      "name": "St. Luke's University Health Network",
+      "industry": "Health and Life Sciences",
+      "story_url": "https://www.microsoft.com/en/customers/story/1621925017936200520-slhn-health-provider-azure-en-united-states",
+      "story_title": "St. Luke's delivers 360-degree patient view to access center agents with Microsoft Dynamics 365",
+      "story_date": null,
+      "products": [
+        "Dynamics 365"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": null,
+      "logo_source_url": null,
+      "format": null,
+      "width": null,
+      "height": null,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21",
+      "needs_nick": "Re-checked 2026-12-21: story page fetched; no logo asset in a d-none share-card block or elsewhere belongs to this story (only header/thumbnail/card images, plus other customers' logos in the related-stories carousel). No genuine on-page company logo, so left null; nothing drawn or cropped."
+    },
+    {
+      "name": "MVP Health Care",
+      "industry": "Health and Life Sciences",
+      "story_url": "https://www.microsoft.com/en/customers/story/773408-mvp-health-care-health-payor-dynamics-365",
+      "story_title": "MVP Health Care uses Dynamics 365 to personalize member support, promote healthy communities",
+      "story_date": null,
+      "products": [
+        "Dynamics 365 Customer Insights",
+        "Dynamics 365 Customer Service",
+        "Dynamics 365 Marketing"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": "mvp-health-care.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/MVP-logo-512px-Mar2020",
+      "format": "png",
+      "width": 640,
+      "height": 640,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21"
+    },
+    {
+      "name": "Carle Health",
+      "industry": "Health and Life Sciences",
+      "story_url": "https://www.microsoft.com/en/customers/story/23790-carle-health-dynamics-365-customer-insights",
+      "story_title": "Carle Health boosts patient response to 87% with Microsoft Dynamics 365 Customer Insights",
+      "story_date": "2025-05-05",
+      "products": [
+        "Dynamics 365 Customer Insights"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": "carle-health.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/23790_Carle%20Health%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 640,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21"
+    },
+    {
+      "name": "CareSource",
+      "industry": "Health and Life Sciences",
+      "story_url": "https://www.microsoft.com/en/customers/story/25041-caresource-azure",
+      "story_title": "Microsoft AI drives greater efficiency and a human touch in CareSource member experience",
+      "story_date": "2025-08-19",
+      "products": [
+        "Dynamics 365",
+        "Azure OpenAI"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": "caresource.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/25041_CareSource%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 640,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21"
+    },
+    {
+      "name": "Sciensus",
+      "industry": "Health and Life Sciences",
+      "story_url": "https://www.microsoft.com/en/customers/story/27820-sciensus-dynamics-365",
+      "story_title": "Sciensus increases prescription transcription throughput by 13.5% with Microsoft Azure AI",
+      "story_date": "2026-12-08",
+      "products": [
+        "Dynamics 365",
+        "Azure AI"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": "sciensus.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27820_Sciensus%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 640,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21"
+    },
+    {
+      "name": "Dynamic Health Systems",
+      "industry": "Health and Life Sciences",
+      "story_url": "https://www.microsoft.com/en/customers/story/21035-dynamic-health-systems-azure",
+      "story_title": "Dynamic Health Systems uses Microsoft Cloud for Healthcare to reduce clinical workloads",
+      "story_date": "2025-01-23",
+      "products": [
+        "Dynamics 365",
+        "Azure"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": "dynamic-health-systems.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/21035_Dynamic%20Health%20Systems%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 640,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21"
+    },
+    {
+      "name": "ABN AMRO",
+      "industry": "Financial Services",
+      "story_url": "https://www.microsoft.com/en/customers/story/1749521455051546098-abnamro-microsoft-365-banking-and-capital-markets-en-netherlands",
+      "story_title": "ABN AMRO boosts Employee Net Promoter Scores by 46% and lowers costs by 40% with Dynamics 365",
+      "story_date": null,
+      "products": [
+        "Dynamics 365 Customer Service",
+        "Dynamics 365 Sales"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": null,
+      "logo_source_url": null,
+      "format": null,
+      "width": null,
+      "height": null,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21",
+      "needs_nick": "Re-checked 2026-12-21: story page fetched; no logo asset in a d-none share-card block or elsewhere belongs to this story (only header/thumbnail/card images, plus other customers' logos in the related-stories carousel). No genuine on-page company logo, so left null; nothing drawn or cropped."
+    },
+    {
+      "name": "Banco PAN",
+      "industry": "Financial Services",
+      "story_url": "https://www.microsoft.com/en/customers/story/24200-banco-pan-dynamics-365-customer-service",
+      "story_title": "Banco PAN implements Microsoft Dynamics 365 Customer Service, reducing operator execution time by 33%",
+      "story_date": null,
+      "products": [
+        "Dynamics 365 Customer Service"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": "banco-pan.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/24200_Banco%20PAN%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 640,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21"
+    },
+    {
+      "name": "Banco Hipotecario",
+      "industry": "Financial Services",
+      "story_url": "https://www.microsoft.com/en/customers/story/26969-banco-hipotecario-github-copilot",
+      "story_title": "Banco Hipotecario transforms banking and customer service with Dynamics 365 and Copilot Studio AI agents",
+      "story_date": null,
+      "products": [
+        "Dynamics 365 Sales",
+        "Dynamics 365 Customer Service"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": "banco-hipotecario.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/26969_Banco%20Hipotecario%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 640,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21"
+    },
+    {
+      "name": "TruStone Financial",
+      "industry": "Financial Services",
+      "story_url": "https://www.microsoft.com/en/customers/story/26877-trustone-financial-dynamics-365-customer-insights",
+      "story_title": "TruStone Financial Credit Union transforms member engagement with a unified Dynamics 365 Member 360 platform",
+      "story_date": null,
+      "products": [
+        "Dynamics 365 Sales",
+        "Customer Service",
+        "Customer Insights"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": "trustone-financial.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/26877_TruStone%20Financial%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 640,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21"
+    },
+    {
+      "name": "Zavarovalnica Triglav",
+      "industry": "Financial Services",
+      "story_url": "https://www.microsoft.com/en/customers/story/1752754742242485191-zavarovalnica-triglav-azure-openai-service-insurance-en-slovenia",
+      "story_title": "Zavarovalnica Triglav modernizes customer service with Dynamics 365 and Azure OpenAI Service",
+      "story_date": null,
+      "products": [
+        "Dynamics 365",
+        "Azure OpenAI Service"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": null,
+      "logo_source_url": null,
+      "format": null,
+      "width": null,
+      "height": null,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21",
+      "needs_nick": "Re-checked 2026-12-21: story page fetched; no logo asset in a d-none share-card block or elsewhere belongs to this story (only header/thumbnail/card images, plus other customers' logos in the related-stories carousel). No genuine on-page company logo, so left null; nothing drawn or cropped."
+    },
+    {
+      "name": "Emperor Financial Services Group",
+      "industry": "Financial Services",
+      "story_url": "https://www.microsoft.com/en/customers/story/26072-emperor-group-dynamics-365-contact-center",
+      "story_title": "Emperor Financial Services elevates customer engagement using Dynamics 365 and Copilot Studio",
+      "story_date": "2026-02-10",
+      "products": [
+        "Dynamics 365 Contact Center",
+        "Dynamics 365 Customer Service"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": "emperor-group.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/26072_EMPEROR%20GROUP%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 640,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21"
+    },
+    {
+      "name": "Innovation Federal Credit Union",
+      "industry": "Financial Services",
+      "story_url": "https://www.microsoft.com/en/customers/story/23794-innovation-federal-credit-union-dynamics-365-contact-center",
+      "story_title": "Innovation Federal Credit Union improves member experience and contact center productivity with Dynamics 365 Contact Center",
+      "story_date": "2025-05-13",
+      "products": [
+        "Dynamics 365 Contact Center",
+        "Finance",
+        "Sales",
+        "Customer Service",
+        "Customer Insights"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": "innovation-federal-credit-union.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/23794_Innovation%20Federal%20Credit%20Union%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 640,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21"
+    },
+    {
+      "name": "Coca-Cola HBC",
+      "industry": "Retail and Consumer Goods",
+      "story_url": "https://www.microsoft.com/en/customers/story/26347-coca-cola-hbc-dynamics-365-sales",
+      "story_title": "Coca-Cola HBC uses Dynamics 365 to drive productivity and better serve customers",
+      "story_date": null,
+      "products": [
+        "Dynamics 365 Sales",
+        "Customer Service",
+        "Customer Insights"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": "coca-cola-hbc.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/26347_Coca%20Cola%20HBC%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 640,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21"
+    },
+    {
+      "name": "KMD Brands",
+      "industry": "Retail and Consumer Goods",
+      "story_url": "https://www.microsoft.com/en/customers/story/27276-kmd-brands-dynamics-365-commerce",
+      "story_title": "KMD Brands unifies retail brands on a single Microsoft Dynamics 365 platform",
+      "story_date": null,
+      "products": [
+        "Dynamics 365 Commerce",
+        "Dynamics 365 Supply Chain Management"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": "kmd-brands.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27276_KMD%20Brands%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 600,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21"
+    },
+    {
+      "name": "PETER HAHN",
+      "industry": "Retail and Consumer Goods",
+      "story_url": "https://www.microsoft.com/en/customers/story/25985-peter-hahn-dynamics-365-commerce",
+      "story_title": "PETER HAHN finds the right fit for modernization and growth with Dynamics 365",
+      "story_date": null,
+      "products": [
+        "Dynamics 365 Commerce"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": "peter-hahn.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/25985_PETER%20HAHN%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 640,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21"
+    },
+    {
+      "name": "Mountain Equipment Company",
+      "industry": "Retail and Consumer Goods",
+      "story_url": "https://www.microsoft.com/en/customers/story/24979-mountain-equipment-company-dynamics-365-finance",
+      "story_title": "Mountain Equipment Company gears up for better customer experience with Dynamics 365",
+      "story_date": null,
+      "products": [
+        "Dynamics 365 Finance",
+        "Supply Chain Management",
+        "Commerce"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": "mountain-equipment-company.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/24979_Mountain%20Equipment%20Company%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 640,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21"
+    },
+    {
+      "name": "Tiendas Cuadra",
+      "industry": "Retail and Consumer Goods",
+      "story_url": "https://www.microsoft.com/en/customers/story/26459-tiendas-cuadra-microsoft-copilot-studio/",
+      "story_title": "Tiendas Cuadra reinvents customer service with a virtual assistant built on Microsoft Copilot Studio",
+      "story_date": null,
+      "products": [
+        "Dynamics 365 Customer Service",
+        "Dynamics 365 Finance",
+        "Copilot Studio"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": "tiendas-cuadra.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/26459_Tiendas%20Cuadra%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 640,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21"
+    },
+    {
+      "name": "Threads",
+      "industry": "Retail and Consumer Goods",
+      "story_url": "https://www.microsoft.com/en/customers/story/25621-threads-dynamics-365-commerce",
+      "story_title": "Threads simplifies retail ops and futureproofs customer journeys with Dynamics 365 Commerce",
+      "story_date": null,
+      "products": [
+        "Dynamics 365 Commerce"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": "threads.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/25621_Threads%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 640,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21"
+    },
+    {
+      "name": "Gardens Alive",
+      "industry": "Retail and Consumer Goods",
+      "story_url": "https://www.microsoft.com/en/customers/story/1749889274081927842-gardensalive-dynamics-365-customer-service-retailers-en-united-states",
+      "story_title": "Gardens Alive grows with Dynamics 365",
+      "story_date": "2024-03-27",
+      "products": [
+        "Dynamics 365 Finance",
+        "Dynamics 365 Customer Service"
+      ],
+      "switched_from_salesforce": true,
+      "logo_file": null,
+      "logo_source_url": null,
+      "format": null,
+      "width": null,
+      "height": null,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21",
+      "needs_nick": "Re-checked 2026-12-21: story page fetched; no logo asset in a d-none share-card block or elsewhere belongs to this story (only header/thumbnail/card images, plus other customers' logos in the related-stories carousel). No genuine on-page company logo, so left null; nothing drawn or cropped."
+    },
+    {
+      "name": "BESTSELLER (ONLY)",
+      "industry": "Retail and Consumer Goods",
+      "story_url": "https://www.microsoft.com/en/customers/story/19850-bestseller-dynamics-365-commerce",
+      "story_title": "BESTSELLER ONLY dresses up omnichannel retail with Dynamics 365",
+      "story_date": "2024-12-03",
+      "products": [
+        "Dynamics 365 Commerce",
+        "Supply Chain Management",
+        "Customer Insights"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": "bestseller-only.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/19850_BESTSELLER%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 640,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21"
+    },
+    {
+      "name": "E.ON UK",
+      "industry": "Energy",
+      "story_url": "https://www.microsoft.com/en/customers/story/23367-eon-uk-dynamics-365-customer-service/",
+      "story_title": "E.ON UK powers transition to renewable energy with Dynamics 365",
+      "story_date": null,
+      "products": [
+        "Dynamics 365 Sales",
+        "Customer Service",
+        "Field Service",
+        "Asset Management"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": "e-on-uk.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/23367_EON%20UK%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 640,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21"
+    },
+    {
+      "name": "St1 Nordic",
+      "industry": "Energy",
+      "story_url": "https://www.microsoft.com/en/customers/story/1581897351734706809-st1-energy-dynamics-365",
+      "story_title": "Dynamics 365 powers system harmonization and growth for energy company St1 Nordic",
+      "story_date": null,
+      "products": [
+        "Dynamics 365 Supply Chain Management",
+        "Dynamics 365 Finance"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": null,
+      "logo_source_url": null,
+      "format": null,
+      "width": null,
+      "height": null,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21",
+      "needs_nick": "Re-checked 2026-12-21: story page fetched; no logo asset in a d-none share-card block or elsewhere belongs to this story (only header/thumbnail/card images, plus other customers' logos in the related-stories carousel). No genuine on-page company logo, so left null; nothing drawn or cropped."
+    },
+    {
+      "name": "Enerjisa Üretim",
+      "industry": "Energy",
+      "story_url": "https://www.microsoft.com/en/customers/story/22622-enerjisa-uretim-azure",
+      "story_title": "Enerjisa Üretim revolutionizes operations and maintenance with asset management add-in",
+      "story_date": null,
+      "products": [
+        "Asset Management Add-in for Dynamics 365 Supply Chain Management"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": "enerjisa-uretim.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/22622_Enerjisa%20Uretim%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 640,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21"
+    },
+    {
+      "name": "Východoslovenská energetika",
+      "industry": "Energy",
+      "story_url": "https://www.microsoft.com/en/customers/story/20328-vychodoslovenska-energetika-power-bi",
+      "story_title": "VSE unifies customer service with Dynamics 365, cutting response times from days to hours",
+      "story_date": null,
+      "products": [
+        "Dynamics 365 Sales",
+        "Customer Service",
+        "Field Service",
+        "Customer Insights – Journeys"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": "vychodoslovenska-energetika.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/20328_Vychodoslovenska%20Energetika%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 400,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21"
+    },
+    {
+      "name": "Sapphire Gas Solutions",
+      "industry": "Energy",
+      "story_url": "https://www.microsoft.com/en/customers/story/24559-sapphire-gas-solutions-dynamics-365-business-central",
+      "story_title": "Sapphire Gas Solutions streamlines operations and cuts month-end close time by 80%",
+      "story_date": null,
+      "products": [
+        "Dynamics 365 Business Central",
+        "Dynamics 365 Sales"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": "sapphire-gas-solutions.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/24559_Sapphire%20Gas%20Solutions%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 640,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21"
+    },
+    {
+      "name": "Ausgrid",
+      "industry": "Energy",
+      "story_url": "https://www.microsoft.com/en/customers/story/25279-ausgrid-dynamics-365-field-service",
+      "story_title": "Ausgrid turns on productivity and efficiency for field workers with Dynamics 365 Field Service",
+      "story_date": "2025-09-30",
+      "products": [
+        "Dynamics 365 Field Service",
+        "Dynamics 365 Customer Service"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": "ausgrid.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/25279_Ausgrid%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 640,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21"
+    },
+    {
+      "name": "ELES",
+      "industry": "Energy",
+      "story_url": "https://www.microsoft.com/en/customers/story/1740073344311759223-eles-dynamics-365-energy-en-slovenia",
+      "story_title": "Power transmission operator ELES gains agility with Microsoft Dynamics 365",
+      "story_date": "2024-02-27",
+      "products": [
+        "Dynamics 365 (ERP)"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": null,
+      "logo_source_url": null,
+      "format": null,
+      "width": null,
+      "height": null,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21",
+      "needs_nick": "Re-checked 2026-12-21: story page fetched; no logo asset in a d-none share-card block or elsewhere belongs to this story (only header/thumbnail/card images, plus other customers' logos in the related-stories carousel). No genuine on-page company logo, so left null; nothing drawn or cropped."
+    },
+    {
+      "name": "Repower AG",
+      "industry": "Energy",
+      "story_url": "https://www.microsoft.com/en/customers/story/1772346269220900699-repower-ag-dynamics-365-field-service-energy-en-switzerland",
+      "story_title": "Repower accelerates innovation at its e-mobility brand, PLUG'N ROLL, with Dynamics 365",
+      "story_date": "2024-06-04",
+      "products": [
+        "Dynamics 365 Finance",
+        "Dynamics 365 Sales",
+        "Dynamics 365 Field Service"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": null,
+      "logo_source_url": null,
+      "format": null,
+      "width": null,
+      "height": null,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21",
+      "needs_nick": "Re-checked 2026-12-21: story page fetched; no logo asset in a d-none share-card block or elsewhere belongs to this story (only header/thumbnail/card images, plus other customers' logos in the related-stories carousel). No genuine on-page company logo, so left null; nothing drawn or cropped."
+    },
+    {
+      "name": "KPMG US",
+      "industry": "Professional Services",
+      "story_url": "https://www.microsoft.com/en/customers/story/20635-kpmg-dynamics-365-project-operations",
+      "story_title": "KPMG streamlines tax compliance services with Dynamics 365",
+      "story_date": null,
+      "products": [
+        "Dynamics 365 Project Operations"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": "kpmg-us.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/20635_KPMG%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 640,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21"
+    },
+    {
+      "name": "BDO USA",
+      "industry": "Professional Services",
+      "story_url": "https://www.microsoft.com/en/customers/story/1763806297989579042-bdo-dynamics-365-project-operations-professional-services-en-united-states",
+      "story_title": "BDO unifies tax and accounting services with Dynamics 365 Project Operations and Copilot",
+      "story_date": null,
+      "products": [
+        "Dynamics 365 Project Operations"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": null,
+      "logo_source_url": null,
+      "format": null,
+      "width": null,
+      "height": null,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21",
+      "needs_nick": "Re-checked 2026-12-21: story page fetched; no logo asset in a d-none share-card block or elsewhere belongs to this story (only header/thumbnail/card images, plus other customers' logos in the related-stories carousel). No genuine on-page company logo, so left null; nothing drawn or cropped."
+    },
+    {
+      "name": "UnitedLex",
+      "industry": "Professional Services",
+      "story_url": "https://www.microsoft.com/en/customers/story/26035-unitedlex-dynamics-365-finance",
+      "story_title": "UnitedLex streamlines financial processes and optimizes project management by migrating to Dynamics 365",
+      "story_date": "2026-02-05",
+      "products": [
+        "Dynamics 365 Finance",
+        "Supply Chain Management"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": "unitedlex.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/26035_UnitedLex%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 640,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21"
+    },
+    {
+      "name": "Quiddity",
+      "industry": "Professional Services",
+      "story_url": "https://www.microsoft.com/en/customers/story/1762923739740682617-quiddity-dynamics-365-professional-services-en-united-states",
+      "story_title": "Quiddity engineers a better system with Dynamics 365",
+      "story_date": "2024-04-30",
+      "products": [
+        "Dynamics 365 Sales",
+        "Dynamics 365 Project Operations"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": null,
+      "logo_source_url": null,
+      "format": null,
+      "width": null,
+      "height": null,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21",
+      "needs_nick": "Re-checked 2026-12-21: story page fetched; no logo asset in a d-none share-card block or elsewhere belongs to this story (only header/thumbnail/card images, plus other customers' logos in the related-stories carousel). No genuine on-page company logo, so left null; nothing drawn or cropped."
+    },
+    {
+      "name": "American Engineering Testing",
+      "industry": "Professional Services",
+      "story_url": "https://www.microsoft.com/en/customers/story/1790850501137665313-american-engineering-testing-dynamics-365-finance-professional-services-en-united-states",
+      "story_title": "American Engineering Testing (AET) builds a foundation on Dynamics 365",
+      "story_date": "2024-07-24",
+      "products": [
+        "Dynamics 365 Finance",
+        "Dynamics 365 Project Operations"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": "american-engineering-testing.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/AMERICAN%20ENGINEERING%20TESTING%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 640,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21"
+    },
+    {
+      "name": "California State University San Marcos",
+      "industry": "State, Local and Education",
+      "story_url": "https://www.microsoft.com/en/customers/story/26714-california-state-university-san-marcos-dynamics-365-contact-center",
+      "story_title": "CSUSM modernizes student support with Dynamics 365 Contact Center",
+      "story_date": null,
+      "products": [
+        "Dynamics 365 Contact Center",
+        "Customer Service",
+        "Customer Insights"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": "california-state-university-san-marcos.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/26714_California%20State%20University%20San%20Marcos%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 640,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21",
+      "note": "Previously referenced the live-site asset next/assets/img/education-ss-card1-logo.png (480px) with no file in next/logos/; FH157b downloaded the story page's own logo at 640px."
+    },
+    {
+      "name": "Somerset Council",
+      "industry": "State, Local and Education",
+      "story_url": "https://www.microsoft.com/en/customers/story/1801046125609063628-somerset-dynamics-365-finance-national-government-en-united-kingdom",
+      "story_title": "Somerset councils merge and modernize with Dynamics 365",
+      "story_date": null,
+      "products": [
+        "Dynamics 365 Finance",
+        "Dynamics 365 Supply Chain Management"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": "somerset-council.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Somerset%20County%20Council%20Logo-1",
+      "format": "png",
+      "width": 640,
+      "height": 512,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21"
+    },
+    {
+      "name": "City of Redmond",
+      "industry": "State, Local and Education",
+      "story_url": "https://www.microsoft.com/en/customers/story/22671-city-of-redmond-dynamics-365-finance",
+      "story_title": "City of Redmond marks municipal milestones with Dynamics 365",
+      "story_date": null,
+      "products": [
+        "Dynamics 365 Finance"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": "city-of-redmond.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/22671_City%20of%20Redmond%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 641,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21"
+    },
+    {
+      "name": "SIAG",
+      "industry": "State, Local and Education",
+      "story_url": "https://www.microsoft.com/en/customers/story/26118-siag-dynamics-365-customer-service/",
+      "story_title": "SIAG transforms public services and enhances support for citizens with Dynamics 365",
+      "story_date": null,
+      "products": [
+        "Dynamics 365 Customer Service",
+        "Dynamics 365 Contact Center"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": "siag.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/26118_SIAG%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 600,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21"
+    },
+    {
+      "name": "Smart Zambia Institute",
+      "industry": "State, Local and Education",
+      "story_url": "https://www.microsoft.com/en/customers/story/24666-smart-zambia-institute-dynamics-365-customer-service/",
+      "story_title": "Smart Zambia boosts citizen trust and service speed with Dynamics 365 Customer Service",
+      "story_date": null,
+      "products": [
+        "Dynamics 365 Customer Service"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": "smart-zambia-institute.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/24666_Smart%20Zambia%20Institute%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 512,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21"
+    },
+    {
+      "name": "University of Leicester",
+      "industry": "State, Local and Education",
+      "story_url": "https://www.microsoft.com/en/customers/story/23345-university-of-leicester-dynamics-365",
+      "story_title": "University of Leicester transforms student services with Microsoft Dynamics 365, AI Agents",
+      "story_date": "2025-06-03",
+      "products": [
+        "Dynamics 365 (CRM)"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": null,
+      "logo_source_url": null,
+      "format": null,
+      "width": null,
+      "height": null,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21",
+      "needs_nick": "Re-checked 2026-12-21: story page fetched; no logo asset in a d-none share-card block or elsewhere belongs to this story (only header/thumbnail/card images, plus other customers' logos in the related-stories carousel). No genuine on-page company logo, so left null; nothing drawn or cropped."
+    },
+    {
+      "name": "Montgomery County Community College",
+      "industry": "State, Local and Education",
+      "story_url": "https://www.microsoft.com/en/customers/story/1753952983407696265-mc3-dynamics-365-higher-education-en-united-states",
+      "story_title": "Montgomery County Community College redefines student data, journeys, and engagement",
+      "story_date": "2024-04-03",
+      "products": [
+        "Dynamics 365 Marketing"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": null,
+      "logo_source_url": null,
+      "format": null,
+      "width": null,
+      "height": null,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21",
+      "needs_nick": "Re-checked 2026-12-21: story page fetched; no logo asset in a d-none share-card block or elsewhere belongs to this story (only header/thumbnail/card images, plus other customers' logos in the related-stories carousel). No genuine on-page company logo, so left null; nothing drawn or cropped."
+    },
+    {
+      "name": "Xavier College",
+      "industry": "State, Local and Education",
+      "story_url": "https://www.microsoft.com/en/customers/story/1805346719014513003-xavier-college-dynamics-365-customer-insights-higher-education-en-australia",
+      "story_title": "Xavier College modernises student information systems on Dynamics 365 and AI",
+      "story_date": "2024-08-23",
+      "products": [
+        "Dynamics 365 (CRM)",
+        "Dynamics 365 Customer Insights"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": "xavier-college.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Xavier%20College%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 640,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21"
+    },
+    {
+      "name": "Brisbane Grammar School",
+      "industry": "State, Local and Education",
+      "story_url": "https://www.microsoft.com/en/customers/story/26970-brisbane-grammar-school-dynamics-365",
+      "story_title": "Brisbane Grammar School replaces 42 systems, saves 30% manual work on Dynamics 365",
+      "story_date": "2026-08-19",
+      "products": [
+        "Dynamics 365 (BGS Connect)"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": "brisbane-grammar-school.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/26970_Brisbane%20Grammar%20School%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 640,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21"
+    },
+    {
+      "name": "Snö Hotels",
+      "industry": "Hospitality and Travel",
+      "story_url": "https://www.microsoft.com/en/customers/story/25861-sno-hotels-dynamics-365-business-central",
+      "story_title": null,
+      "story_date": null,
+      "products": [],
+      "switched_from_salesforce": false,
+      "logo_file": "sno-hotels.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/25861_SNO%20Hotels%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 512,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21",
+      "reused_from": "next/assets/img/hospitality-ss-card1-logo.png (Hospitality success-story chip, 333px); re-fetched at 640px from the same Microsoft story-page asset"
+    },
+    {
+      "name": "Globus",
+      "industry": "Hospitality and Travel",
+      "story_url": "https://www.microsoft.com/en/customers/story/18881-globus-dynamics-365-customer-insights",
+      "story_title": "Globus reimagines the customer experience with Dynamics 365",
+      "story_date": "2025-03-21",
+      "products": [
+        "Dynamics 365 Customer Insights",
+        "Sales",
+        "Customer Service",
+        "Contact Center"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": "globus.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/18881_Globus%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 640,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21"
+    },
+    {
+      "name": "Azerbaijan Airlines",
+      "industry": "Hospitality and Travel",
+      "story_url": "https://www.microsoft.com/en/customers/story/18749-azerbaijan-airlines-dynamics-365",
+      "story_title": "Azerbaijan Airlines expands data access to increase efficiency by 70%",
+      "story_date": "2024-09-17",
+      "products": [
+        "Dynamics 365 Finance"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": "azerbaijan-airlines.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Azerbaijan%20Airlines%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 640,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21"
+    },
+    {
+      "name": "Caledonian Sleeper",
+      "industry": "Hospitality and Travel",
+      "story_url": "https://www.microsoft.com/en/customers/story/26875-caledonian-sleeper-dynamics-365-contact-center",
+      "story_title": "Caledonian Sleeper ensures a smooth journey for staff and guests with Dynamics 365",
+      "story_date": "2026-08-10",
+      "products": [
+        "Dynamics 365 Contact Center",
+        "Customer Service",
+        "Customer Insights"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": "caledonian-sleeper.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/26875_Caledonian%20Sleeper%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 640,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21"
+    },
+    {
+      "name": "Australia Pacific Airports Corporation",
+      "industry": "Hospitality and Travel",
+      "story_url": "https://www.microsoft.com/en/customers/story/1762949112231803577-melbourneairport-dynamics-365-customer-insights-professional-services-en-australia",
+      "story_title": "Australia Pacific Airports Corporation elevates operations with Dynamics 365",
+      "story_date": "2024-05-12",
+      "products": [
+        "Dynamics 365 Customer Insights"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": null,
+      "logo_source_url": null,
+      "format": null,
+      "width": null,
+      "height": null,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21",
+      "needs_nick": "Re-checked 2026-12-21: story page fetched; no logo asset in a d-none share-card block or elsewhere belongs to this story (only header/thumbnail/card images, plus other customers' logos in the related-stories carousel). No genuine on-page company logo, so left null; nothing drawn or cropped."
+    },
+    {
+      "name": "GVB",
+      "industry": "Hospitality and Travel",
+      "story_url": "https://www.microsoft.com/en/customers/story/25298-gvb-dynamics-365",
+      "story_title": "GVB boosts customer service for its 5,000+ staff with Dynamics 365 Contact Center",
+      "story_date": "2025-09-22",
+      "products": [
+        "Dynamics 365 Contact Center"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": "gvb.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/25298_GVB%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 640,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21"
+    },
+    {
+      "name": "AIA Group",
+      "industry": "Financial Services",
+      "story_url": "https://www.microsoft.com/en/customers/story/21062-aia-group-dynamics-365-customer-service",
+      "story_title": "AIA transforms customer service with Copilot in Dynamics 365 Customer Service",
+      "story_date": null,
+      "products": [
+        "Dynamics 365 Customer Service"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": "aia-group.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/21062_AIA%20Group%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 640,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21",
+      "added_note": "FH157b replacement/addition (Dynamics 365 customer story with its own on-page logo)."
+    },
+    {
+      "name": "NFU Mutual",
+      "industry": "Financial Services",
+      "story_url": "https://www.microsoft.com/en/customers/story/22718-nfu-mutual-dynamics-365-customer-service",
+      "story_title": "NFU Mutual: Revolutionizing customer engagement with Copilot for Sales and Dynamics 365",
+      "story_date": null,
+      "products": [
+        "Dynamics 365"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": "nfu-mutual.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/22718_NFU%20Mutual%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 640,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21",
+      "added_note": "FH157b replacement/addition (Dynamics 365 customer story with its own on-page logo)."
+    },
+    {
+      "name": "Adecco Group",
+      "industry": "Professional Services",
+      "story_url": "https://www.microsoft.com/en/customers/story/23910-adecco-dynamics-365-finance",
+      "story_title": "Transforming finance at The Adecco Group with Microsoft Dynamics 365",
+      "story_date": null,
+      "products": [
+        "Dynamics 365"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": "adecco-group.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/23910_Adecco%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 640,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21",
+      "added_note": "FH157b replacement/addition (Dynamics 365 customer story with its own on-page logo)."
+    },
+    {
+      "name": "US Small Business Administration",
+      "industry": "State, Local and Education",
+      "story_url": "https://www.microsoft.com/en/customers/story/21407-us-small-business-administration-dynamics-365-customer-service",
+      "story_title": "US Small Business Administration saves millions with Dynamics 365 and Power Platform",
+      "story_date": null,
+      "products": [
+        "Dynamics 365"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": "us-small-business-administration.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/21407_US%20Small%20Business%20Administration%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 370,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21",
+      "added_note": "FH157b replacement/addition (Dynamics 365 customer story with its own on-page logo)."
+    },
+    {
+      "name": "Vera Bradley",
+      "industry": "Retail and Consumer Goods",
+      "story_url": "https://www.microsoft.com/en/customers/story/24992-vera-bradley-dynamics-365-finance",
+      "story_title": "Vera Bradley designs efficiency and better customer experiences with Dynamics 365",
+      "story_date": null,
+      "products": [
+        "Dynamics 365"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": "vera-bradley.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/24992_Vera%20Bradley%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 500,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21",
+      "added_note": "FH157b replacement/addition (Dynamics 365 customer story with its own on-page logo)."
+    },
+    {
+      "name": "NPC Ukrenergo",
+      "industry": "Energy",
+      "story_url": "https://www.microsoft.com/en/customers/story/26713-npc-ukrenergo-dynamics-365-finance",
+      "story_title": "NPC Ukrenergo unifies HR and cuts payroll time by 83% with Microsoft Dynamics 365",
+      "story_date": null,
+      "products": [
+        "Dynamics 365"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": "npc-ukrenergo.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/26713_NPC%20Ukrenergo%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 640,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21",
+      "added_note": "FH157b replacement/addition (Dynamics 365 customer story with its own on-page logo). Utility / grid operator. Utility / grid operator."
+    },
+    {
+      "name": "Dunea",
+      "industry": "Energy",
+      "story_url": "https://www.microsoft.com/en/customers/story/27252-dunea-dynamics-365-customer-service",
+      "story_title": "Dunea taps into efficiency, productivity, and better service with Dynamics 365",
+      "story_date": null,
+      "products": [
+        "Dynamics 365"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": "dunea.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27252_Dunea%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 640,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21",
+      "added_note": "FH157b replacement/addition (Dynamics 365 customer story with its own on-page logo). Utility / grid operator. Utility / grid operator."
+    },
+    {
+      "name": "Waterbedrijf Groningen",
+      "industry": "Energy",
+      "story_url": "https://www.microsoft.com/en/customers/story/26828-waterbedrijf-groningen-dynamics-365-finance",
+      "story_title": "Waterbedrijf Groningen turns data into drinking water intelligence with Dynamics 365",
+      "story_date": null,
+      "products": [
+        "Dynamics 365"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": "waterbedrijf-groningen.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/26828_Waterbedrijf%20Groningen%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 640,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21",
+      "added_note": "FH157b replacement/addition (Dynamics 365 customer story with its own on-page logo). Utility / grid operator. Utility / grid operator."
+    },
+    {
+      "name": "KPN",
+      "industry": "Telecom and Media",
+      "story_url": "https://www.microsoft.com/en/customers/story/24202-kpn-microsoft-365-copilot-for-sales",
+      "story_title": "KPN amplifies marketing and sales productivity with Microsoft 365 Copilot for Sales",
+      "story_date": null,
+      "products": [
+        "Microsoft 365 Copilot for Sales",
+        "Dynamics 365 Sales"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": "kpn.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/24202_KPN%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 640,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21",
+      "added_note": "FH157b replacement/addition (Dynamics 365 customer story with its own on-page logo). Industry: Telecommunications. Industry: Telecommunications."
+    },
+    {
+      "name": "Vend Marketplaces",
+      "industry": "Telecom and Media",
+      "story_url": "https://www.microsoft.com/en/customers/story/27150-vend-marketplaces-dynamics-365-finance",
+      "story_title": "Vend transforms its Nordic digital marketplaces, streamlines finances, and enhances personalization with Dynamics 365",
+      "story_date": null,
+      "products": [
+        "Dynamics 365"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": "vend-marketplaces.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27150_Vend%20Marketplaces%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 640,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21",
+      "added_note": "FH157b replacement/addition (Dynamics 365 customer story with its own on-page logo). Classified under Telecom and Media as a digital-marketplace/media-adjacent operator; no pure telco or media Dynamics 365 story with its own logo was found for the 8th slot - Nick may swap. Classified under Telecom and Media as a digital-marketplace/media-adjacent operator; no pure telco or media Dynamics 365 story with its own logo was found for the 8th slot - Nick may swap."
+    },
+    {
+      "name": "Rohto Pharmaceutical",
+      "industry": "Health and Life Sciences",
+      "story_url": "https://www.microsoft.com/en/customers/story/25534-rohto-dynamics-365",
+      "story_title": "Rohto Pharmaceutical builds a global ERP platform with Dynamics 365",
+      "story_date": null,
+      "products": [
+        "Dynamics 365"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": "rohto-pharmaceutical.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/25534_Rohto%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 640,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21",
+      "added_note": "FH157b replacement/addition (Dynamics 365 customer story with its own on-page logo)."
+    },
+    {
+      "name": "Vaxxinova",
+      "industry": "Health and Life Sciences",
+      "story_url": "https://www.microsoft.com/en/customers/story/24199-vaxxinova-dynamics-365-business-central",
+      "story_title": "Vaxxinova improves production traceability by 100% with Microsoft Dynamics 365 Business Central",
+      "story_date": null,
+      "products": [
+        "Dynamics 365 Business Central"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": "vaxxinova.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/24199_Vaxxinova%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 640,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21",
+      "added_note": "FH157b replacement/addition (Dynamics 365 customer story with its own on-page logo)."
+    },
+    {
+      "name": "Maxim's",
+      "industry": "Hospitality and Travel",
+      "story_url": "https://www.microsoft.com/en/customers/story/19781-maxims-dynamics-365-finance",
+      "story_title": "Maxim’s brews success in Starbucks operations across Southeast Asia with Dynamics 365",
+      "story_date": null,
+      "products": [
+        "Dynamics 365"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": "maxim-s.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/19781_Maxims%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 640,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21",
+      "added_note": "FH157b replacement/addition (Dynamics 365 customer story with its own on-page logo)."
+    },
+    {
+      "name": "Domino's",
+      "industry": "Hospitality and Travel",
+      "story_url": "https://www.microsoft.com/en/customers/story/26334-dominos-dynamics-365-finance",
+      "story_title": "Domino’s delivers operational excellence with Dynamics 365",
+      "story_date": null,
+      "products": [
+        "Dynamics 365"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": "domino-s.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/26334_Dominos%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 640,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21",
+      "added_note": "FH157b replacement/addition (Dynamics 365 customer story with its own on-page logo)."
+    },
+    {
+      "name": "Anthology",
+      "industry": "High Tech",
+      "story_url": "https://www.microsoft.com/en/customers/story/23437-anthology-dynamics-365-finance",
+      "story_title": "Anthology drives efficiency and growth in educational technology with Dynamics 365 Finance",
+      "story_date": null,
+      "products": [
+        "Dynamics 365 Finance"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": "anthology.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/23437_Anthology%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 640,
+      "retrieved_date": "2026-12-21",
+      "last_checked": "2026-12-21",
+      "added_note": "FH157b replacement/addition (Dynamics 365 customer story with its own on-page logo). Education-technology software company (High Tech). Education-technology software company (High Tech)."
+    }
   ]
 }
