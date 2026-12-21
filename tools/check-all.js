@@ -53,6 +53,7 @@ const CHECKS = [
   ['hero-overlap (FH154)', 'fh154-hero-overlap-check.js'],
   ['outcome-table-stories (FH155)', 'fh155-outcome-check.js'],
   ['logo-official (FH156)', 'logo-official-check.js'],
+  ['hero-face-overlay (FH160)', 'fh160-hero-check.js'],
 ];
 
 // How many check scripts run at once. Each may itself open several browser

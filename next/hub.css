@@ -201,7 +201,20 @@ tr:hover .oname{color:#1e40af}
 .ss-dt{position:relative;display:grid;grid-template-columns:190px 1fr;gap:22px;align-items:center;border-radius:18px;padding:18px 22px;background:linear-gradient(110deg,#0b2545,#0e3f66);color:#fff}
 .ss-dim{position:relative;border-radius:14px;overflow:hidden;width:190px;height:150px;box-shadow:0 8px 20px rgba(0,0,0,.28)}
 .ss-dim img{width:100%;height:100%;object-fit:cover;display:block}
-.ss-dt .ss-chip{left:18px;bottom:18px}
+/* FH160 (FH156 item 5, deferred): the chip's own height used to be driven
+   by its logo's natural rendered height (img{max-height:32px} lets a wide,
+   short logo render well under 32px while a tall/square logo maxes out at
+   32px), so two different customers' chips in a paired .ss-two row could
+   be different heights -- with both chips bottom-anchored at the same
+   18px, a shorter chip's TOP edge sits lower than a taller chip's, which
+   is what read as the kicker/figure column misalignment (the chip and the
+   .ss-dtx text column are unrelated in the grid, but a visibly uneven
+   logo row above two otherwise-identical cards is what the paste meant).
+   Fixing the chip to one height, and scaling every logo to the same
+   fixed inner height instead of a variable max-height, makes every card's
+   chip identical regardless of its logo's own aspect ratio. */
+.ss-dt .ss-chip{left:18px;bottom:18px;height:40px;display:flex;align-items:center;justify-content:center}
+.ss-dt .ss-chip img{height:28px;max-height:28px;width:auto;max-width:100%}
 .ss-dtx{min-width:0}
 .ss-dtx .ss-fig{font-size:36px;margin-bottom:4px}
 .ss-dtx .ss-kk{font-size:11px;margin-bottom:6px}
@@ -211,7 +224,7 @@ tr:hover .oname{color:#1e40af}
 @media (max-width:1366px){
   .ss-dt{grid-template-columns:1fr}
   .ss-dim{display:none}
-  .ss-dt .ss-chip{position:static;display:inline-flex;margin-bottom:10px}
+  .ss-dt .ss-chip{position:static;display:inline-flex;align-items:center;margin-bottom:10px}
 }
 @media (max-width:860px){
   .ss-hero{grid-template-columns:1fr;padding:22px}
@@ -252,7 +265,26 @@ tr:hover .oname{color:#1e40af}
 .mo{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;position:relative}
 .mo:before{content:"";position:absolute;left:10%;right:10%;top:7px;height:3px;border-radius:3px;background:linear-gradient(90deg,#e879f9,#8b5cf6,#3b82f6)}
 /* FH148: unified industry hero (REF_Industry_Hero_Unified.html) */
-.hd{position:relative;overflow:hidden;background:#081628;color:#fff}
+/* FH160: isolation:isolate gives .hd its own stacking context so the
+   explicit z-index values below are the only thing that decides paint
+   order, regardless of source order -- this is the actual fix for the
+   FH156b regression where the narrow-width fade (generated content on
+   .hd itself, painted last in source order) sat on top of .wrap's real
+   content (buttons/strip) instead of behind it. .wrap and .heropill are
+   given z-index:2 (always on top); .herophoto/.herofade sit at 0/1
+   underneath, at every width -- not just >=1200px, so the bug cannot
+   come back narrow OR wide, on any page including Hospitality. */
+.hd{position:relative;overflow:hidden;background:#081628;color:#fff;isolation:isolate}
+.hd>.wrap,.heropill{position:relative;z-index:2}
+/* FH160: the hero photo used to be a background-image div (background-size
+   zoom hacks were the actual cause of faces being pushed out of frame, and
+   background-repeat was the cause of the Energy/ProfessionalServices
+   horizontal seam once a zoom made the image shorter than its box). A real
+   <img> with object-fit:cover never repeats/seams, and lets the same
+   element simply drop into normal flow (position:static) below the text at
+   narrow widths instead of needing a second, separate narrow-width image. */
+.herophoto{position:absolute;right:0;top:0;bottom:0;height:100%;object-fit:cover;z-index:0;display:block}
+.herofade{position:absolute;right:0;top:0;bottom:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,#081628 0%,rgba(8,22,40,.85) 35%,rgba(8,22,40,.2) 75%,rgba(8,22,40,0))}
 .vcard{border-radius:18px;padding:3px;background:linear-gradient(90deg,#e879f9,#8b5cf6,#3b82f6);box-shadow:0 0 30px rgba(192,38,211,.3),0 18px 40px rgba(0,0,0,.45)}
 .vcard .vi{border-radius:15px;overflow:hidden;position:relative}
 .vcard img{display:block;width:100%;object-fit:cover}
@@ -325,22 +357,48 @@ tr:hover .oname{color:#1e40af}
   .irow{width:auto;flex-wrap:wrap;height:auto;padding:8px 6px}
   .irow .it{height:auto;padding:4px 10px}
 }
-/* FH154 item 1: once the hdgrid stacks (<=1200px, see above) the film
-   card renders in normal flow below the text, landing in whatever part
-   of the full-height background photo happens to be there -- for every
-   industry whose subject sits mid-frame that's the person's own face.
-   Cap the photo (and its matching gradient, the very next absolute
-   sibling) to a fixed band behind the headline/sentence only, with a
-   solid match to .hd's own navy fill below it, so the stacked card
-   never has any photo -- and so never any face -- underneath it. */
-@media (max-width:1200px){
-  .hd{background:#081628}
-  .hd>div:nth-child(-n+2){bottom:auto!important;height:300px!important}
-  /* FH156b item 1: the capped 300px band ended in a hard horizontal
-     edge at the strip line on every page, cutting people at the chin
-     or chest. Fade the last 70px of the band into the solid navy
-     below instead of cutting it off. */
-  .hd::after{content:"";position:absolute;left:0;right:0;top:230px;height:70px;background:linear-gradient(180deg,rgba(8,22,40,0) 0%,#081628 100%);pointer-events:none}
+/* FH160: replaces the FH154/156b "cap the photo to a 300px band behind
+   the headline, then zoom/pan each page's photo with a page-scoped
+   !important background-size override" approach. That zoom math is what
+   actually pushed every face out of frame (Manufacturing lost its people
+   entirely at 230% zoom) and, combined with the fade being generated
+   content on .hd itself (painted after -- i.e. on top of -- .wrap in
+   source order), left the fade sitting over the buttons/product strip
+   instead of behind them, on every page including signed-off Hospitality
+   (the fade rule had no Hospitality exception -- it truly applied to all
+   10). Root fix: .herophoto/.herofade are real elements with explicit
+   z-index BELOW .wrap/.heropill (see the .hd rule above) at every width,
+   so neither bug can recur. >=1200px is completely untouched by this
+   rule block -- Hospitality's signed-off 1366/1440/1536 pixels are
+   unaffected.
+   A first version of this fix tried a true side-by-side split (text
+   <=56%, photo in the remaining ~44%) for the whole 900-1199px band, per
+   the brief's literal wording. Measured against every page's actual
+   photo it does not hold up: at 900-1199px the hdgrid has already
+   stacked to one column (see the 1200px rule above), so the hero's
+   height balloons with text wrapping (verified over 800px tall at
+   1024px on several pages) while the photo column is only ~46-55% wide
+   -- a tall, narrow box. Every hero photo here is a wide landscape shot
+   (1.8:1 to 2.3:1), and object-fit:cover on a tall narrow box can only
+   ever reveal a narrow vertical SLICE of a wide photo's width; measured
+   against the real face boxes (fh160-face-boxes.json), Health and High
+   Tech's faces are wider than any such slice at any position -- no
+   object-position value can show the whole face, only cropping which
+   part gets cut. Rather than carry a per-page width exception that
+   would still be fragile to the next text-length change, every page
+   uses the SAME stacked-band treatment (full-width image band in flow
+   below the text, fixed height) for the whole <1200px range -- proven
+   to work because every photo already has to fit a similarly wide/short
+   band at phone widths. */
+@media (max-width:1199px){
+  /* !important: both herophoto and heropill carry an inline `style=` with
+     their own width/position (set per page, desktop values) -- inline
+     style wins over any stylesheet rule regardless of specificity, so
+     only an !important declaration here can override it at this
+     breakpoint. */
+  .herophoto{position:static!important;width:100%!important;height:460px!important}
+  .herofade{display:none}
+  .heropill{position:static!important;display:inline-block;margin:14px 32px 0}
 }
 @media (max-width:900px){
   .crumb{flex-wrap:wrap;row-gap:6px}
