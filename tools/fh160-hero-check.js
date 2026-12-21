@@ -34,6 +34,7 @@ const PAGES = [
   'next/Energy/index.html',
   'next/ProfessionalServices/index.html',
   'next/Education/index.html',
+  'next/Salesforce/index.html', // FH158: reuses the High Tech Lucia Ferreira photo/crop (face box registered for hightech-hero-wide.png)
 ];
 // Widths the paste named explicitly, plus 390 for the stacked (<900px)
 // layout check.

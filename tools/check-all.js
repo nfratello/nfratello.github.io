@@ -54,6 +54,7 @@ const CHECKS = [
   ['outcome-table-stories (FH155)', 'fh155-outcome-check.js'],
   ['logo-official (FH156)', 'logo-official-check.js'],
   ['hero-face-overlay (FH160)', 'fh160-hero-check.js'],
+  ['salesforce-activate-pages (FH158)', 'fh158-pages-check.js'],
 ];
 
 // How many check scripts run at once. Each may itself open several browser
