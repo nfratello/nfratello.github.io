@@ -3,9 +3,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>State, Local &amp; Education (preview) | The Hub</title>
 <link rel="stylesheet" href="../hub.css">
+<style>
+@media (max-width:1200px){
+  #heroPhoto{background:url('../assets/img/education-hero-wide.png') 100% 170% / 210% auto !important}
+}
+</style>
 </head><body><div class="top"><div class="brand"><span class="ms"><i style="background:#f25022"></i><i style="background:#7fba00"></i><i style="background:#00a4ef"></i><i style="background:#ffb900"></i></span><b>Microsoft</b>Becoming Frontier</div>
 <div class="nav"><span>The Brief</span><span class="on">The Hub</span><span>Demos</span><span>The Coach</span></div></div><div class="sub"><b>The Hub</b><span class="sep">/</span><b>State, Local &amp; Education</b><span class="sep">|</span><span>Outcomes</span><span>Success stories</span><span>Why Microsoft</span></div><div class="msbar"></div>
-<div class="hd"><div style="position:absolute;right:0;top:0;bottom:0;width:46%;background:url(../assets/img/education-hero-wide.png) 100% 25%/cover"></div>
+<div class="hd"><div id="heroPhoto" style="position:absolute;right:0;top:0;bottom:0;width:46%;background:url(../assets/img/education-hero-wide.png) 100% 25%/cover"></div>
 <div style="position:absolute;right:0;top:0;bottom:0;width:46%;background:linear-gradient(90deg,#081628 0%,rgba(8,22,40,.85) 35%,rgba(8,22,40,.2) 75%,rgba(8,22,40,0))"></div>
 <div class="wrap" style="padding:30px 32px 44px;position:relative">
 <div class="eyebrow"><span class="dot" style="background:#4338ca;box-shadow:0 0 0 3px color-mix(in srgb,#4338ca 35%,transparent)"></span>State, Local &amp; Education · 3 outcomes</div>
@@ -13,8 +18,15 @@
 <h1 style="font-size:42px">A new research award set up the day it arrives</h1>
 <div style="font-size:18px;color:#e2e8f0;line-height:1.5;margin-top:12px">Copilot sets up the award, an agent watches every charge against the limit, and Dynamics 365 keeps the record.</div>
 <div class="irow"><div class="it"><span class="bx"><img class="ic27 ao4" src="../assets/img/hubhome-5d8b792c3b05cc6d.png"></span>Copilot</div><span class="sep"></span><div class="it"><span class="bx"><img src="../assets/img/hubhome-7d7988f5d29d3d3b.svg"></span>Agents</div><span class="sep"></span><div class="it"><span class="bx"><img src="../assets/img/hubhome-49b5b6959909a09a.svg"></span>Dynamics&nbsp;365</div></div>
-<div style="display:flex;gap:12px;margin-top:22px"><span class="chip" style="background:#fff;color:#0f172a;border:0;font-weight:600;padding:8px 16px;cursor:pointer" onclick="document.getElementById('outcomes').scrollIntoView({behavior:'smooth'})">Pick an outcome</span></div></div>
-<div></div><div></div></div>
+<div style="display:flex;gap:12px;margin-top:22px"><span class="chip" style="background:#fff;color:#0f172a;border:0;font-weight:600;padding:8px 16px;cursor:pointer" onclick="document.getElementById('outcomes').scrollIntoView({behavior:'smooth'})">Pick an outcome</span></div></div></div>
+<!-- FH156b item 6: no vision film or demo exists yet for this industry (FH150),
+     so unlike every other page this hdgrid has no film-card/spacer columns to
+     fill. Those were kept as two empty grid children, which still consumed
+     two 36px row-gaps once the grid stacks to one column below 1200px,
+     leaving ~100px of dead space before the share line. Removed -- the grid
+     now has just the one real child, so there is nothing to stack and no
+     extra gap, at any width. Restore the two placeholder columns here the
+     day a real film/demo is added. -->
 <div style="color:#94a3b8;font-size:14px;margin-top:18px">Share it: aka.ms/BusinessProcessHub/Education</div></div>
 <div style="position:absolute;right:24px;bottom:16px;background:rgba(8,22,40,.75);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:5px 13px;font-size:13px;color:#e2e8f0">Director of Research Finance, Contoso University</div></div>
 <div class="wrap" id="outcomes" style="padding:34px 32px 34px"><div class="eyebrow">Outcomes</div><h2 style="margin:6px 0 16px">Pick an outcome</h2>

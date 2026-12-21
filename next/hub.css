@@ -336,6 +336,11 @@ tr:hover .oname{color:#1e40af}
 @media (max-width:1200px){
   .hd{background:#081628}
   .hd>div:nth-child(-n+2){bottom:auto!important;height:300px!important}
+  /* FH156b item 1: the capped 300px band ended in a hard horizontal
+     edge at the strip line on every page, cutting people at the chin
+     or chest. Fade the last 70px of the band into the solid navy
+     below instead of cutting it off. */
+  .hd::after{content:"";position:absolute;left:0;right:0;top:230px;height:70px;background:linear-gradient(180deg,rgba(8,22,40,0) 0%,#081628 100%);pointer-events:none}
 }
 @media (max-width:900px){
   .crumb{flex-wrap:wrap;row-gap:6px}
