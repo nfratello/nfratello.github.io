@@ -1,0 +1,555 @@
+{
+ "hightech-hero-poster.jpg": {
+  "industry": "HighTech",
+  "sourceCrop": "hightech_30.png crop=(960, 0, 1920, 910)",
+  "sourceDescription": "HighTech_2_Returns_and_Repairs.mp4 @30.0s",
+  "personaNote": "Fatima Noor, Returns Coordinator (warehouse, laptop) -- different named character, not Lucia Ferreira",
+  "cleanOfText": true,
+  "cleanOfCard": true,
+  "naturalSize": [
+   960,
+   910
+  ],
+  "objectPosition": "50.0% 0.0%",
+  "faceBoxPx": [
+   227,
+   201,
+   273,
+   273
+  ],
+  "otherFaceBoxesPx": [
+   [
+    700,
+    605,
+    117,
+    117
+   ]
+  ],
+  "measurements": {
+   "1024": {
+    "faceHeightFraction": 0.6166,
+    "faceOver30pct": true,
+    "faceTouchesEdge": [
+     "bottom"
+    ],
+    "headroomPx": 199.7,
+    "headroomOk": true,
+    "centreCircleOverlap": true,
+    "pass": false
+   },
+   "1440": {
+    "faceHeightFraction": 0.4709,
+    "faceOver30pct": true,
+    "faceTouchesEdge": [],
+    "headroomPx": 86.7,
+    "headroomOk": true,
+    "centreCircleOverlap": true,
+    "pass": false
+   },
+   "1735": {
+    "faceHeightFraction": 0.4709,
+    "faceOver30pct": true,
+    "faceTouchesEdge": [],
+    "headroomPx": 86.7,
+    "headroomOk": true,
+    "centreCircleOverlap": true,
+    "pass": false
+   },
+   "390": {
+    "faceHeightFraction": 0.364,
+    "faceOver30pct": true,
+    "faceTouchesEdge": [],
+    "headroomPx": 67.0,
+    "headroomOk": true,
+    "centreCircleOverlap": true,
+    "pass": false
+   }
+  },
+  "overallPassStrict": false,
+  "cropOnly": true,
+  "noUpscale": true
+ },
+ "telecom-hero-poster.jpg": {
+  "industry": "Telecom",
+  "sourceCrop": "telecom_33.png crop=(960, 0, 1920, 980)",
+  "sourceDescription": "Telecommunications_Media_1_Order_Fallout_to_Activation.mp4 @33.0s",
+  "personaNote": "a colleague at her monitors -- different named character, not Rhea Banerjee (whose own beat in this film could not clear the data card without cutting her face, see report)",
+  "cleanOfText": true,
+  "cleanOfCard": true,
+  "naturalSize": [
+   960,
+   980
+  ],
+  "objectPosition": "50.0% 0.0%",
+  "faceBoxPx": [
+   131,
+   195,
+   228,
+   228
+  ],
+  "otherFaceBoxesPx": [],
+  "measurements": {
+   "1024": {
+    "faceHeightFraction": 0.5149,
+    "faceOver30pct": true,
+    "faceTouchesEdge": [],
+    "headroomPx": 193.8,
+    "headroomOk": true,
+    "centreCircleOverlap": false,
+    "pass": false
+   },
+   "1440": {
+    "faceHeightFraction": 0.3933,
+    "faceOver30pct": true,
+    "faceTouchesEdge": [],
+    "headroomPx": 84.1,
+    "headroomOk": true,
+    "centreCircleOverlap": true,
+    "pass": false
+   },
+   "1735": {
+    "faceHeightFraction": 0.3933,
+    "faceOver30pct": true,
+    "faceTouchesEdge": [],
+    "headroomPx": 84.1,
+    "headroomOk": true,
+    "centreCircleOverlap": true,
+    "pass": false
+   },
+   "390": {
+    "faceHeightFraction": 0.304,
+    "faceOver30pct": true,
+    "faceTouchesEdge": [],
+    "headroomPx": 65.0,
+    "headroomOk": true,
+    "centreCircleOverlap": true,
+    "pass": false
+   }
+  },
+  "overallPassStrict": false,
+  "cropOnly": true,
+  "noUpscale": true
+ },
+ "health-hero-poster.jpg": {
+  "industry": "Health",
+  "sourceCrop": "health_12.png crop=(950, 0, 1920, 1000)",
+  "sourceDescription": "Health_Life_Sciences_1_Medical_Supply_Recall.mp4 @12.0s",
+  "personaNote": "Angela Ruiz, Director of Supply Chain -- the page persona herself, a different moment than the banner",
+  "cleanOfText": true,
+  "cleanOfCard": true,
+  "naturalSize": [
+   970,
+   1000
+  ],
+  "objectPosition": "50.0% 0.0%",
+  "faceBoxPx": [
+   257,
+   142,
+   406,
+   406
+  ],
+  "otherFaceBoxesPx": [
+   [
+    168,
+    302,
+    111,
+    111
+   ],
+   [
+    646,
+    82,
+    91,
+    91
+   ]
+  ],
+  "measurements": {
+   "1024": {
+    "faceHeightFraction": 0.9075,
+    "faceOver30pct": true,
+    "faceTouchesEdge": [
+     "bottom"
+    ],
+    "headroomPx": 139.7,
+    "headroomOk": true,
+    "centreCircleOverlap": true,
+    "pass": false
+   },
+   "1440": {
+    "faceHeightFraction": 0.6931,
+    "faceOver30pct": true,
+    "faceTouchesEdge": [],
+    "headroomPx": 60.6,
+    "headroomOk": true,
+    "centreCircleOverlap": true,
+    "pass": false
+   },
+   "1735": {
+    "faceHeightFraction": 0.6931,
+    "faceOver30pct": true,
+    "faceTouchesEdge": [],
+    "headroomPx": 60.6,
+    "headroomOk": true,
+    "centreCircleOverlap": true,
+    "pass": false
+   },
+   "390": {
+    "faceHeightFraction": 0.5358,
+    "faceOver30pct": true,
+    "faceTouchesEdge": [],
+    "headroomPx": 46.8,
+    "headroomOk": true,
+    "centreCircleOverlap": true,
+    "pass": false
+   }
+  },
+  "overallPassStrict": false,
+  "cropOnly": true,
+  "noUpscale": true
+ },
+ "energy-hero-poster.jpg": {
+  "industry": "Energy",
+  "sourceCrop": "energy_35.png crop=(960, 0, 1920, 940)",
+  "sourceDescription": "Energy_1_Storm_Response_and_Restoration.mp4 @35.0s",
+  "personaNote": "Nadia Haddad at the storm command centre -- different named character, not Isaac Adeyemi",
+  "cleanOfText": true,
+  "cleanOfCard": true,
+  "naturalSize": [
+   960,
+   940
+  ],
+  "objectPosition": "50.0% 0.0%",
+  "faceBoxPx": [
+   247,
+   200,
+   356,
+   356
+  ],
+  "otherFaceBoxesPx": [],
+  "measurements": {
+   "1024": {
+    "faceHeightFraction": 0.804,
+    "faceOver30pct": true,
+    "faceTouchesEdge": [
+     "bottom"
+    ],
+    "headroomPx": 198.8,
+    "headroomOk": true,
+    "centreCircleOverlap": true,
+    "pass": false
+   },
+   "1440": {
+    "faceHeightFraction": 0.6141,
+    "faceOver30pct": true,
+    "faceTouchesEdge": [],
+    "headroomPx": 86.2,
+    "headroomOk": true,
+    "centreCircleOverlap": true,
+    "pass": false
+   },
+   "1735": {
+    "faceHeightFraction": 0.6141,
+    "faceOver30pct": true,
+    "faceTouchesEdge": [],
+    "headroomPx": 86.2,
+    "headroomOk": true,
+    "centreCircleOverlap": true,
+    "pass": false
+   },
+   "390": {
+    "faceHeightFraction": 0.4747,
+    "faceOver30pct": true,
+    "faceTouchesEdge": [],
+    "headroomPx": 66.7,
+    "headroomOk": true,
+    "centreCircleOverlap": true,
+    "pass": false
+   }
+  },
+  "overallPassStrict": false,
+  "cropOnly": true,
+  "noUpscale": true
+ },
+ "financialservices-hero-poster.jpg": {
+  "industry": "FinancialServices",
+  "sourceCrop": "finserv_full.png crop=(960, 0, 1920, 1010)",
+  "sourceDescription": "Financial_Services_1_Commercial_Lending.mp4 @43.83s (same scene as FH163, re-cropped only)",
+  "personaNote": "James Whitfield himself, re-cropped from the SAME funding/fist-pump moment (brief: keep this scene, recrop only)",
+  "cleanOfText": true,
+  "cleanOfCard": true,
+  "naturalSize": [
+   960,
+   1010
+  ],
+  "objectPosition": "50.0% 0.0%",
+  "faceBoxPx": [
+   268,
+   130,
+   334,
+   334
+  ],
+  "otherFaceBoxesPx": [
+   [
+    788,
+    748,
+    127,
+    127
+   ],
+   [
+    723,
+    822,
+    118,
+    118
+   ]
+  ],
+  "measurements": {
+   "1024": {
+    "faceHeightFraction": 0.7543,
+    "faceOver30pct": true,
+    "faceTouchesEdge": [
+     "bottom"
+    ],
+    "headroomPx": 129.2,
+    "headroomOk": true,
+    "centreCircleOverlap": true,
+    "pass": false
+   },
+   "1440": {
+    "faceHeightFraction": 0.5762,
+    "faceOver30pct": true,
+    "faceTouchesEdge": [],
+    "headroomPx": 56.1,
+    "headroomOk": true,
+    "centreCircleOverlap": true,
+    "pass": false
+   },
+   "1735": {
+    "faceHeightFraction": 0.5762,
+    "faceOver30pct": true,
+    "faceTouchesEdge": [],
+    "headroomPx": 56.1,
+    "headroomOk": true,
+    "centreCircleOverlap": true,
+    "pass": false
+   },
+   "390": {
+    "faceHeightFraction": 0.4453,
+    "faceOver30pct": true,
+    "faceTouchesEdge": [],
+    "headroomPx": 43.3,
+    "headroomOk": true,
+    "centreCircleOverlap": true,
+    "pass": false
+   }
+  },
+  "overallPassStrict": false,
+  "cropOnly": true,
+  "noUpscale": true
+ },
+ "retail-hero-poster.jpg": {
+  "industry": "Retail",
+  "sourceCrop": "retail_full.png crop=(850, 0, 1920, 1010)",
+  "sourceDescription": "Retail_Consumer_Goods_1_Stockout_to_Shelf.mp4 @28.0s (same scene as FH163, re-cropped only)",
+  "personaNote": "Luis Romero, Warehouse Supervisor, re-cropped from the SAME dock/pallets moment",
+  "cleanOfText": true,
+  "cleanOfCard": true,
+  "naturalSize": [
+   1070,
+   1010
+  ],
+  "objectPosition": "50.0% 0.0%",
+  "faceBoxPx": [
+   383,
+   137,
+   269,
+   269
+  ],
+  "otherFaceBoxesPx": [
+   [
+    279,
+    185,
+    133,
+    133
+   ],
+   [
+    781,
+    20,
+    93,
+    93
+   ]
+  ],
+  "measurements": {
+   "1024": {
+    "faceHeightFraction": 0.5451,
+    "faceOver30pct": true,
+    "faceTouchesEdge": [],
+    "headroomPx": 122.1,
+    "headroomOk": true,
+    "centreCircleOverlap": true,
+    "pass": false
+   },
+   "1440": {
+    "faceHeightFraction": 0.4163,
+    "faceOver30pct": true,
+    "faceTouchesEdge": [],
+    "headroomPx": 53.0,
+    "headroomOk": true,
+    "centreCircleOverlap": true,
+    "pass": false
+   },
+   "1735": {
+    "faceHeightFraction": 0.4163,
+    "faceOver30pct": true,
+    "faceTouchesEdge": [],
+    "headroomPx": 53.0,
+    "headroomOk": true,
+    "centreCircleOverlap": true,
+    "pass": false
+   },
+   "390": {
+    "faceHeightFraction": 0.3218,
+    "faceOver30pct": true,
+    "faceTouchesEdge": [],
+    "headroomPx": 41.0,
+    "headroomOk": true,
+    "centreCircleOverlap": true,
+    "pass": false
+   }
+  },
+  "overallPassStrict": false,
+  "cropOnly": true,
+  "noUpscale": true
+ },
+ "professionalservices-hero-poster.jpg": {
+  "industry": "ProfessionalServices",
+  "sourceCrop": "pservices_full.png crop=(950, 0, 1920, 910)",
+  "sourceDescription": "ProfessionalServices_1_Opportunity_to_Project_Setup.mp4 @19.1s",
+  "personaNote": "Ingrid Halvorsen, Engagement Director -- the page persona herself, a different moment than the banner",
+  "cleanOfText": true,
+  "cleanOfCard": true,
+  "naturalSize": [
+   970,
+   910
+  ],
+  "objectPosition": "50.0% 0.0%",
+  "faceBoxPx": [
+   326,
+   213,
+   275,
+   275
+  ],
+  "otherFaceBoxesPx": [],
+  "measurements": {
+   "1024": {
+    "faceHeightFraction": 0.6147,
+    "faceOver30pct": true,
+    "faceTouchesEdge": [
+     "bottom"
+    ],
+    "headroomPx": 209.5,
+    "headroomOk": true,
+    "centreCircleOverlap": true,
+    "pass": false
+   },
+   "1440": {
+    "faceHeightFraction": 0.4695,
+    "faceOver30pct": true,
+    "faceTouchesEdge": [],
+    "headroomPx": 90.9,
+    "headroomOk": true,
+    "centreCircleOverlap": true,
+    "pass": false
+   },
+   "1735": {
+    "faceHeightFraction": 0.4695,
+    "faceOver30pct": true,
+    "faceTouchesEdge": [],
+    "headroomPx": 90.9,
+    "headroomOk": true,
+    "centreCircleOverlap": true,
+    "pass": false
+   },
+   "390": {
+    "faceHeightFraction": 0.3629,
+    "faceOver30pct": true,
+    "faceTouchesEdge": [],
+    "headroomPx": 70.3,
+    "headroomOk": true,
+    "centreCircleOverlap": true,
+    "pass": false
+   }
+  },
+  "overallPassStrict": false,
+  "cropOnly": true,
+  "noUpscale": true
+ },
+ "education-hero-poster.jpg": {
+  "industry": "Education",
+  "sourceCrop": "education_full.png crop=(900, 0, 1920, 910)",
+  "sourceDescription": "Education_2_Campus_Facilities_Work_Orders.mp4 @17.8s",
+  "personaNote": "Odette Fournier, Director of Facilities Operations -- different named character, not Sunita Raghavan",
+  "cleanOfText": true,
+  "cleanOfCard": true,
+  "naturalSize": [
+   1020,
+   910
+  ],
+  "objectPosition": "50.0% 0.0%",
+  "faceBoxPx": [
+   263,
+   159,
+   358,
+   358
+  ],
+  "otherFaceBoxesPx": [
+   [
+    654,
+    178,
+    87,
+    87
+   ]
+  ],
+  "measurements": {
+   "1024": {
+    "faceHeightFraction": 0.761,
+    "faceOver30pct": true,
+    "faceTouchesEdge": [
+     "bottom"
+    ],
+    "headroomPx": 148.7,
+    "headroomOk": true,
+    "centreCircleOverlap": true,
+    "pass": false
+   },
+   "1440": {
+    "faceHeightFraction": 0.5812,
+    "faceOver30pct": true,
+    "faceTouchesEdge": [],
+    "headroomPx": 64.5,
+    "headroomOk": true,
+    "centreCircleOverlap": true,
+    "pass": false
+   },
+   "1735": {
+    "faceHeightFraction": 0.5812,
+    "faceOver30pct": true,
+    "faceTouchesEdge": [],
+    "headroomPx": 64.5,
+    "headroomOk": true,
+    "centreCircleOverlap": true,
+    "pass": false
+   },
+   "390": {
+    "faceHeightFraction": 0.4493,
+    "faceOver30pct": true,
+    "faceTouchesEdge": [],
+    "headroomPx": 49.9,
+    "headroomOk": true,
+    "centreCircleOverlap": true,
+    "pass": false
+   }
+  },
+  "overallPassStrict": false,
+  "cropOnly": true,
+  "noUpscale": true
+ }
+}

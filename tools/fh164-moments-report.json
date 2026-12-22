@@ -1,0 +1,446 @@
+{
+ "education-research-grant-to-spend": {
+  "moment1": {
+   "crop": "edu1_30.png person (980, 0, 1920, 820)",
+   "size": [
+    940,
+    820
+   ]
+  },
+  "moment2": {
+   "crop": "edu1_30.png card-header (90, 325, 845, 460)",
+   "size": [
+    755,
+    135
+   ]
+  },
+  "moment3": {
+   "crop": "edu1_30.png card-rows_top (90, 460, 845, 600)",
+   "size": [
+    755,
+    140
+   ]
+  },
+  "moment4": {
+   "crop": "edu1_30.png card-rows_bottom (90, 600, 845, 710)",
+   "size": [
+    755,
+    110
+   ]
+  },
+  "moment5": {
+   "crop": "edu1_30.png card-annotation (90, 705, 845, 800)",
+   "size": [
+    755,
+    95
+   ]
+  }
+ },
+ "education-campus-facilities-work-orders": {
+  "moment1": {
+   "crop": "edu2_30.png person (980, 0, 1920, 820)",
+   "size": [
+    940,
+    820
+   ]
+  },
+  "moment2": {
+   "crop": "edu2_30.png card-header (90, 325, 845, 460)",
+   "size": [
+    755,
+    135
+   ]
+  },
+  "moment3": {
+   "crop": "edu2_30.png card-rows_top (90, 460, 845, 600)",
+   "size": [
+    755,
+    140
+   ]
+  },
+  "moment4": {
+   "crop": "edu2_30.png card-rows_bottom (90, 600, 845, 710)",
+   "size": [
+    755,
+    110
+   ]
+  },
+  "moment5": {
+   "crop": "edu2_30.png card-annotation (90, 705, 845, 800)",
+   "size": [
+    755,
+    95
+   ]
+  }
+ },
+ "education-student-services-case-to-resolution": {
+  "moment1": {
+   "crop": "edu3_30.png person (980, 0, 1920, 820)",
+   "size": [
+    940,
+    820
+   ]
+  },
+  "moment2": {
+   "crop": "edu3_30.png card-header (90, 325, 845, 460)",
+   "size": [
+    755,
+    135
+   ]
+  },
+  "moment3": {
+   "crop": "edu3_30.png card-rows_top (90, 460, 845, 600)",
+   "size": [
+    755,
+    140
+   ]
+  },
+  "moment4": {
+   "crop": "edu3_30.png card-rows_bottom (90, 600, 845, 710)",
+   "size": [
+    755,
+    110
+   ]
+  },
+  "moment5": {
+   "crop": "edu3_30.png card-annotation (90, 705, 845, 800)",
+   "size": [
+    755,
+    95
+   ]
+  }
+ },
+ "energy-storm-response-and-restoration": {
+  "moment1": {
+   "crop": "en1_30.png person (980, 0, 1920, 820)",
+   "size": [
+    940,
+    820
+   ]
+  },
+  "moment2": {
+   "crop": "en1_30.png card-header (90, 325, 845, 460)",
+   "size": [
+    755,
+    135
+   ]
+  },
+  "moment3": {
+   "crop": "en1_30.png card-rows_top (90, 460, 845, 600)",
+   "size": [
+    755,
+    140
+   ]
+  },
+  "moment4": {
+   "crop": "en1_30.png card-rows_bottom (90, 600, 845, 710)",
+   "size": [
+    755,
+    110
+   ]
+  },
+  "moment5": {
+   "crop": "en1_30.png card-annotation (90, 705, 845, 800)",
+   "size": [
+    755,
+    95
+   ]
+  }
+ },
+ "energy-work-order-to-asset-maintenance": {
+  "moment1": {
+   "crop": "en2_30.png person (980, 0, 1920, 820)",
+   "size": [
+    940,
+    820
+   ]
+  },
+  "moment2": {
+   "crop": "en2_30.png card-header (90, 325, 845, 460)",
+   "size": [
+    755,
+    135
+   ]
+  },
+  "moment3": {
+   "crop": "en2_30.png card-rows_top (90, 460, 845, 600)",
+   "size": [
+    755,
+    140
+   ]
+  },
+  "moment4": {
+   "crop": "en2_30.png card-rows_bottom (90, 600, 845, 710)",
+   "size": [
+    755,
+    110
+   ]
+  },
+  "moment5": {
+   "crop": "en2_30.png card-annotation (90, 705, 845, 800)",
+   "size": [
+    755,
+    95
+   ]
+  }
+ },
+ "energy-field-materials-procure-to-pay": {
+  "moment1": {
+   "crop": "en3_30.png person (980, 0, 1920, 820)",
+   "size": [
+    940,
+    820
+   ]
+  },
+  "moment2": {
+   "crop": "en3_30.png card-header (90, 325, 845, 460)",
+   "size": [
+    755,
+    135
+   ]
+  },
+  "moment3": {
+   "crop": "en3_30.png card-rows_top (90, 460, 845, 600)",
+   "size": [
+    755,
+    140
+   ]
+  },
+  "moment4": {
+   "crop": "en3_30.png card-rows_bottom (90, 600, 845, 710)",
+   "size": [
+    755,
+    110
+   ]
+  },
+  "moment5": {
+   "crop": "en3_30.png card-annotation (90, 705, 845, 800)",
+   "size": [
+    755,
+    95
+   ]
+  }
+ },
+ "hightech-quote-to-cash-subscriptions": {
+  "moment1": {
+   "crop": "ht1_30.png person (980, 0, 1920, 820)",
+   "size": [
+    940,
+    820
+   ]
+  },
+  "moment2": {
+   "crop": "ht1_30.png card-header (90, 325, 845, 460)",
+   "size": [
+    755,
+    135
+   ]
+  },
+  "moment3": {
+   "crop": "ht1_30.png card-rows_top (90, 460, 845, 600)",
+   "size": [
+    755,
+    140
+   ]
+  },
+  "moment4": {
+   "crop": "ht1_30.png card-rows_bottom (90, 600, 845, 710)",
+   "size": [
+    755,
+    110
+   ]
+  },
+  "moment5": {
+   "crop": "ht1_30.png card-annotation (90, 705, 845, 800)",
+   "size": [
+    755,
+    95
+   ]
+  }
+ },
+ "hightech-returns-and-repairs": {
+  "moment1": {
+   "crop": "hightech_30.png person (980, 0, 1920, 820)",
+   "size": [
+    940,
+    820
+   ]
+  },
+  "moment2": {
+   "crop": "hightech_30.png card-header (90, 325, 845, 460)",
+   "size": [
+    755,
+    135
+   ]
+  },
+  "moment3": {
+   "crop": "hightech_30.png card-rows_top (90, 460, 845, 600)",
+   "size": [
+    755,
+    140
+   ]
+  },
+  "moment4": {
+   "crop": "hightech_30.png card-rows_bottom (90, 600, 845, 710)",
+   "size": [
+    755,
+    110
+   ]
+  },
+  "moment5": {
+   "crop": "hightech_30.png card-annotation (90, 705, 845, 800)",
+   "size": [
+    755,
+    95
+   ]
+  }
+ },
+ "hightech-partner-deal-to-order": {
+  "moment1": {
+   "crop": "ht3_30.png person (980, 0, 1920, 820)",
+   "size": [
+    940,
+    820
+   ]
+  },
+  "moment2": {
+   "crop": "ht3_30.png card-header (90, 325, 845, 460)",
+   "size": [
+    755,
+    135
+   ]
+  },
+  "moment3": {
+   "crop": "ht3_30.png card-rows_top (90, 460, 845, 600)",
+   "size": [
+    755,
+    140
+   ]
+  },
+  "moment4": {
+   "crop": "ht3_30.png card-rows_bottom (90, 600, 845, 710)",
+   "size": [
+    755,
+    110
+   ]
+  },
+  "moment5": {
+   "crop": "ht3_30.png card-annotation (90, 705, 845, 800)",
+   "size": [
+    755,
+    95
+   ]
+  }
+ },
+ "professionalservices-opportunity-to-project-setup": {
+  "moment1": {
+   "crop": "ps1_30.png person (980, 0, 1920, 820)",
+   "size": [
+    940,
+    820
+   ]
+  },
+  "moment2": {
+   "crop": "ps1_30.png card-header (90, 325, 845, 460)",
+   "size": [
+    755,
+    135
+   ]
+  },
+  "moment3": {
+   "crop": "ps1_30.png card-rows_top (90, 460, 845, 600)",
+   "size": [
+    755,
+    140
+   ]
+  },
+  "moment4": {
+   "crop": "ps1_30.png card-rows_bottom (90, 600, 845, 710)",
+   "size": [
+    755,
+    110
+   ]
+  },
+  "moment5": {
+   "crop": "ps1_30.png card-annotation (90, 705, 845, 800)",
+   "size": [
+    755,
+    95
+   ]
+  }
+ },
+ "professionalservices-time-and-expense-to-invoice": {
+  "moment1": {
+   "crop": "ps2_30.png person (980, 0, 1920, 820)",
+   "size": [
+    940,
+    820
+   ]
+  },
+  "moment2": {
+   "crop": "ps2_30.png card-header (90, 325, 845, 460)",
+   "size": [
+    755,
+    135
+   ]
+  },
+  "moment3": {
+   "crop": "ps2_30.png card-rows_top (90, 460, 845, 600)",
+   "size": [
+    755,
+    140
+   ]
+  },
+  "moment4": {
+   "crop": "ps2_30.png card-rows_bottom (90, 600, 845, 710)",
+   "size": [
+    755,
+    110
+   ]
+  },
+  "moment5": {
+   "crop": "ps2_30.png card-annotation (90, 705, 845, 800)",
+   "size": [
+    755,
+    95
+   ]
+  }
+ },
+ "professionalservices-resource-planning-and-staffing": {
+  "moment1": {
+   "crop": "ps3_30.png person (980, 0, 1920, 820)",
+   "size": [
+    940,
+    820
+   ]
+  },
+  "moment2": {
+   "crop": "ps3_30.png card-header (90, 325, 845, 460)",
+   "size": [
+    755,
+    135
+   ]
+  },
+  "moment3": {
+   "crop": "ps3_30.png card-rows_top (90, 460, 845, 600)",
+   "size": [
+    755,
+    140
+   ]
+  },
+  "moment4": {
+   "crop": "ps3_30.png card-rows_bottom (90, 600, 845, 710)",
+   "size": [
+    755,
+    110
+   ]
+  },
+  "moment5": {
+   "crop": "ps3_30.png card-annotation (90, 705, 845, 800)",
+   "size": [
+    755,
+    95
+   ]
+  }
+ }
+}

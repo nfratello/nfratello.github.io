@@ -136,15 +136,20 @@ h2{font-size:32px;line-height:1.2;font-weight:600}
 .lane:before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:var(--c)}
 .lane:hover,.lane.hov{transform:translateY(-4px);border-color:var(--c);box-shadow:0 0 0 1px var(--c),0 14px 34px color-mix(in srgb,var(--c) 35%,transparent)}
 .lane .st{display:flex;gap:10px;align-items:center;padding:5px 0;color:#e2e8f0}
-/* FH163 item 7: a flex item's default min-width:auto lets its content's
-   own preferred (max-content) line win over the column's available width
-   before the text ever gets a chance to wrap at a word boundary -- on long
-   product-name lines (e.g. "Supply Chain Management holds the asset
-   history") that pushed the rendered text past the card's right edge,
-   clipped invisibly by .lane's overflow:hidden. overflow-wrap:anywhere
-   plus min-width:0 let the text size to the column instead of its own
-   content, so every line wraps inside the card at any width. */
-.lane .st{overflow-wrap:anywhere;min-width:0}
+/* FH163 item 7 (and FH164 fix): a flex item's default min-width:auto lets
+   its content's own preferred (max-content) line win over the column's
+   available width before the text ever gets a chance to wrap at a word
+   boundary -- on long product-name lines (e.g. "Supply Chain Management
+   holds the asset history") that pushed the rendered text past the card's
+   right edge, clipped invisibly by .lane's overflow:hidden. min-width:0
+   lets the text size to the column instead of its own content, so it wraps
+   inside the card at any width. FH163 also added overflow-wrap:anywhere,
+   which stopped the clip but let long single words like "Management"
+   break mid-word ("Manage" / "ment") -- removed per FH164; words must only
+   wrap at normal space boundaries, and 1024px measurement (below) confirms
+   min-width:0 alone plus a 1px font-size trim is enough room for the
+   longest real product name to fit without a mid-word break. */
+.lane .st{min-width:0;font-size:13px}
 .lane .ck{width:20px;height:20px;border-radius:50%;background:var(--c);color:#fff;display:inline-flex;align-items:center;justify-content:center;flex:none}.lane .ck svg{width:12px;height:12px}
 .ev{border-bottom:1px dotted currentColor;cursor:help}
 .pop{position:absolute;z-index:30;background:#fff;color:#0f172a;border-radius:12px;padding:12px 14px;box-shadow:0 14px 34px rgba(2,8,23,.25);font-size:13px;width:270px;border:1px solid #e2e8f0}

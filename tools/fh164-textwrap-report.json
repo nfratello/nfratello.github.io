@@ -1,0 +1,35 @@
+{
+ "failures": [],
+ "sample": [
+  {
+   "slug": "Telecom/Outcomes/order-fallout-to-activation",
+   "w": 1024,
+   "text": "Order fallout agent checks orders against network inventory overnight",
+   "overflow": 0
+  },
+  {
+   "slug": "Telecom/Outcomes/order-fallout-to-activation",
+   "w": 1440,
+   "text": "Order fallout agent checks orders against network inventory overnight",
+   "overflow": 0
+  },
+  {
+   "slug": "Telecom/Outcomes/order-fallout-to-activation",
+   "w": 1735,
+   "text": "Order fallout agent checks orders against network inventory overnight",
+   "overflow": 0
+  },
+  {
+   "slug": "Telecom/Outcomes/order-fallout-to-activation",
+   "w": 390,
+   "text": "Order fallout agent checks orders against network inventory overnight",
+   "overflow": 0
+  },
+  {
+   "slug": "Health/Outcomes/clinical-trial-billing",
+   "w": 1024,
+   "text": "Project Operations holds the contract, budget and billable events",
+   "overflow": 0
+  }
+ ]
+}

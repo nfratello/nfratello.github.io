@@ -16,3 +16,6 @@ qa/.endcard-cache.json
 # FH162 scratch (frame dumps, working screenshots) -- not shipped
 tools/fh162_frames/
 tools/fh162_shots/
+tools/fh164_work/
+__pycache__/
+tools/__pycache__/
