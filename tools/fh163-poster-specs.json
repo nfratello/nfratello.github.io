@@ -1,0 +1,227 @@
+{
+ "manufacturing-hero-poster.jpg": {
+  "source": "manufacturing_final_src.jpg",
+  "sourceDescription": "Manufacturing_3_Predictive_Maintenance.mp4 @10s",
+  "clean": true,
+  "sameAsBanner": false,
+  "storyScene": true,
+  "naturalSize": [
+   1050,
+   1030
+  ],
+  "head": [
+   0.0133,
+   0.099,
+   0.3333,
+   0.5417
+  ],
+  "face": [
+   0.059,
+   0.2505,
+   0.2876,
+   0.4835
+  ],
+  "objectPosition": "50.0% 15.0%",
+  "cropOnly": true
+ },
+ "financialservices-hero-poster.jpg": {
+  "source": "financialservices_final_src.jpg",
+  "sourceDescription": "Financial_Services_1_Commercial_Lending.mp4 @43.83s",
+  "clean": true,
+  "sameAsBanner": false,
+  "storyScene": true,
+  "naturalSize": [
+   1070,
+   1080
+  ],
+  "head": [
+   0.3009,
+   0.0127,
+   0.6215,
+   0.4438
+  ],
+  "face": [
+   0.3467,
+   0.1602,
+   0.5757,
+   0.387
+  ],
+  "objectPosition": "50.0% 0.0%",
+  "cropOnly": true
+ },
+ "energy-hero-poster.jpg": {
+  "source": "energy_final_src.jpg",
+  "sourceDescription": "Energy_1_Storm_Response_and_Restoration.mp4 @19.5s",
+  "clean": true,
+  "sameAsBanner": false,
+  "storyScene": true,
+  "naturalSize": [
+   960,
+   930
+  ],
+  "head": [
+   0.2773,
+   0.0335,
+   0.7279,
+   0.6648
+  ],
+  "face": [
+   0.3417,
+   0.2495,
+   0.6635,
+   0.5817
+  ],
+  "objectPosition": "50.0% 0.0%",
+  "cropOnly": true
+ },
+ "hightech-hero-poster.jpg": {
+  "source": "hightech_final_src.jpg",
+  "sourceDescription": "HighTech_2_Returns_and_Repairs.mp4 @18.8s",
+  "clean": true,
+  "sameAsBanner": false,
+  "storyScene": true,
+  "naturalSize": [
+   960,
+   930
+  ],
+  "head": [
+   0.1877,
+   0.0348,
+   0.5727,
+   0.5742
+  ],
+  "face": [
+   0.2427,
+   0.2194,
+   0.5177,
+   0.5032
+  ],
+  "objectPosition": "50.0% 0.0%",
+  "cropOnly": true
+ },
+ "telecom-hero-poster.jpg": {
+  "source": "telecom_final_src.jpg",
+  "sourceDescription": "Telecommunications_Media_1_Order_Fallout_to_Activation.mp4 @13.1s",
+  "clean": true,
+  "sameAsBanner": false,
+  "storyScene": true,
+  "naturalSize": [
+   1050,
+   930
+  ],
+  "head": [
+   0.0,
+   0.0984,
+   0.2539,
+   0.5336
+  ],
+  "face": [
+   0.0105,
+   0.2473,
+   0.2133,
+   0.4763
+  ],
+  "objectPosition": "50.0% 10.0%",
+  "cropOnly": true
+ },
+ "health-hero-poster.jpg": {
+  "source": "health_final_src.jpg",
+  "sourceDescription": "Health_Life_Sciences_1_Medical_Supply_Recall.mp4 @40.35s",
+  "clean": true,
+  "sameAsBanner": false,
+  "storyScene": true,
+  "naturalSize": [
+   960,
+   930
+  ],
+  "head": [
+   0.1331,
+   0.0,
+   0.6742,
+   0.6513
+  ],
+  "face": [
+   0.2104,
+   0.1527,
+   0.5969,
+   0.5516
+  ],
+  "objectPosition": "50.0% 0.0%",
+  "cropOnly": true
+ },
+ "retail-hero-poster.jpg": {
+  "source": "retail_final_src.jpg",
+  "sourceDescription": "Retail_Consumer_Goods_1_Stockout_to_Shelf.mp4 @32.27s",
+  "clean": true,
+  "sameAsBanner": false,
+  "storyScene": true,
+  "naturalSize": [
+   960,
+   930
+  ],
+  "head": [
+   0.2294,
+   0.11,
+   0.629,
+   0.5145
+  ],
+  "face": [
+   0.2865,
+   0.1462,
+   0.5719,
+   0.4409
+  ],
+  "objectPosition": "50.0% 10.0%",
+  "cropOnly": true
+ },
+ "professionalservices-hero-poster.jpg": {
+  "source": "professionalservices_final_src.jpg",
+  "sourceDescription": "ProfessionalServices_1_Opportunity_to_Project_Setup.mp4 @19.1s",
+  "clean": true,
+  "sameAsBanner": false,
+  "storyScene": true,
+  "naturalSize": [
+   960,
+   930
+  ],
+  "head": [
+   0.2702,
+   0.0952,
+   0.5808,
+   0.5304
+  ],
+  "face": [
+   0.3146,
+   0.2441,
+   0.5365,
+   0.4731
+  ],
+  "objectPosition": "50.0% 0.0%",
+  "cropOnly": true
+ },
+ "education-hero-poster.jpg": {
+  "source": "education_final_src.jpg",
+  "sourceDescription": "Education_2_Campus_Facilities_Work_Orders.mp4 @17.8s",
+  "clean": true,
+  "sameAsBanner": false,
+  "storyScene": true,
+  "naturalSize": [
+   960,
+   930
+  ],
+  "head": [
+   0.2519,
+   0.0173,
+   0.669,
+   0.6016
+  ],
+  "face": [
+   0.3115,
+   0.2172,
+   0.6094,
+   0.5247
+  ],
+  "objectPosition": "50.0% 0.0%",
+  "cropOnly": true
+ }
+}

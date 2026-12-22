@@ -218,7 +218,7 @@ ${irowHtml(true, '../../../')}</div>
 
 <div class="sec dk"><div class="wrap"><div class="sh"><span class="num">3</span><h2>How the work gets done</h2></div><div class="sd">People direct it in Copilot, agents do the volume, Dynamics&nbsp;365 keeps the record.</div>
 <div class="body lanesgrid" style="display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1fr) minmax(0,1fr) minmax(0,1fr);gap:14px;align-items:stretch">
-<div><div style="display:flex;gap:10px;align-items:center;margin-bottom:10px"><img src="../../../assets/img/${o.cardImg}" style="width:40px;height:40px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px #081628,0 0 0 4px ${o.accent}"><div style="font-size:13px;color:#cbd5e1"><b style="color:#fff">${esc(o.askerLabel)}</b><br>in Copilot</div></div>
+<div><div style="display:flex;gap:10px;align-items:center;margin-bottom:10px"><img src="../../../assets/img/${o.faceImg}" style="width:40px;height:40px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px #081628,0 0 0 4px ${o.accent}"><div style="font-size:13px;color:#cbd5e1"><b style="color:#fff">${esc(o.askerLabel)}</b><br>in Copilot</div></div>
 <div style="background:linear-gradient(135deg,#c026d3,#8b5cf6);color:#fff;border-radius:16px 16px 16px 4px;padding:14px 16px;font-size:17px">${esc(o.askPrompt)}</div>
 <div style="margin-top:10px;padding:8px 12px;border-radius:999px;display:flex;gap:8px;align-items:center;color:#94a3b8;font-size:14px;border:1px solid #334155">${prodIcon('cowork', '', '../../../', 'width:18px;height:18px')}Ask Cowork</div></div>
 ${lanes}

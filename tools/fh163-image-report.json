@@ -1,0 +1,113 @@
+{
+ "Hospitality": {
+  "banner": "hubhome-80d3b09a3c121fa4.jpg",
+  "poster": "herounified-6b3c2b6ee5ea1eda.jpg",
+  "wholeImagePercentDifferent": 45.3,
+  "bannerReuseFail": false,
+  "personaCloseup": false,
+  "personaConfirmed": null,
+  "personaNote": "wide 2-person scene, not a persona closeup",
+  "faceRegionPercentDifferent": null,
+  "bannerFacePositionMatchFail": false,
+  "faceRegionNote": "no face detected in banner and/or poster -- test not applicable"
+ },
+ "Manufacturing": {
+  "banner": "manufacturing-outcome3-card.jpg",
+  "poster": "manufacturing-hero-poster.jpg",
+  "wholeImagePercentDifferent": 48.4,
+  "bannerReuseFail": false,
+  "personaCloseup": true,
+  "personaConfirmed": "different-character",
+  "personaNote": "a different named technician (Ana Souza) at the CNC window, not Marcus Bell -- a real story scene from the same film, never captioned or implied as Marcus (rule: poster can include the persona but does not have to)",
+  "faceRegionPercentDifferent": 49.6,
+  "bannerFacePositionMatchFail": false
+ },
+ "HighTech": {
+  "banner": "hightech-outcome1-card.jpg",
+  "poster": "hightech-hero-poster.jpg",
+  "wholeImagePercentDifferent": 48.8,
+  "bannerReuseFail": false,
+  "personaCloseup": true,
+  "personaConfirmed": "different-character",
+  "personaNote": "Fatima Noor (Returns Coordinator), a different named character in the same story, not Lucia Ferreira -- never captioned or implied as Lucia",
+  "faceRegionPercentDifferent": 40.2,
+  "bannerFacePositionMatchFail": false
+ },
+ "Telecom": {
+  "banner": "telecom-outcome1-card.jpg",
+  "poster": "telecom-hero-poster.jpg",
+  "wholeImagePercentDifferent": 44.9,
+  "bannerReuseFail": false,
+  "personaCloseup": false,
+  "personaConfirmed": null,
+  "personaNote": "wide 2-colleague scene, not a persona closeup",
+  "faceRegionPercentDifferent": 44.9,
+  "bannerFacePositionMatchFail": false
+ },
+ "Health": {
+  "banner": "health-outcome1-card.jpg",
+  "poster": "health-hero-poster.jpg",
+  "wholeImagePercentDifferent": 46.9,
+  "bannerReuseFail": false,
+  "personaCloseup": true,
+  "personaConfirmed": "different-character",
+  "personaNote": "a different named character in the same story, not the page persona -- never captioned or implied as the persona",
+  "faceRegionPercentDifferent": 43.0,
+  "bannerFacePositionMatchFail": false
+ },
+ "FinancialServices": {
+  "banner": "financialservices-outcome1-card.jpg",
+  "poster": "financialservices-hero-poster.jpg",
+  "wholeImagePercentDifferent": 57.4,
+  "bannerReuseFail": false,
+  "personaCloseup": true,
+  "personaConfirmed": true,
+  "personaNote": "James Whitfield (same man as the banner phone-call shot: dark hair, same build/face), different moment -- standing with a tablet",
+  "faceRegionPercentDifferent": 47.3,
+  "bannerFacePositionMatchFail": false
+ },
+ "Retail": {
+  "banner": "retail-outcome1-card.jpg",
+  "poster": "retail-hero-poster.jpg",
+  "wholeImagePercentDifferent": 48.4,
+  "bannerReuseFail": false,
+  "personaCloseup": true,
+  "personaConfirmed": "different-character",
+  "personaNote": "Luis Romero (Warehouse Supervisor), a different named character in the same story, not the page persona -- never captioned or implied as the persona",
+  "faceRegionPercentDifferent": 50.8,
+  "bannerFacePositionMatchFail": false
+ },
+ "Energy": {
+  "banner": "energy-hero-isaac.jpg",
+  "poster": "energy-hero-poster.jpg",
+  "wholeImagePercentDifferent": 50.0,
+  "bannerReuseFail": false,
+  "personaCloseup": true,
+  "personaConfirmed": "different-character",
+  "personaNote": "Nadia Haddad at the storm command centre, not Isaac Adeyemi -- never captioned or implied as Isaac",
+  "faceRegionPercentDifferent": 39.5,
+  "bannerFacePositionMatchFail": false
+ },
+ "ProfessionalServices": {
+  "banner": "professionalservices-hero-ingrid.jpg",
+  "poster": "professionalservices-hero-poster.jpg",
+  "wholeImagePercentDifferent": 53.1,
+  "bannerReuseFail": false,
+  "personaCloseup": true,
+  "personaConfirmed": "different-character",
+  "personaNote": "a different named character in the same story, not Ingrid Halvorsen -- never captioned or implied as Ingrid",
+  "faceRegionPercentDifferent": 39.1,
+  "bannerFacePositionMatchFail": false
+ },
+ "Education": {
+  "banner": "education-outcome1-card.jpg",
+  "poster": "education-hero-poster.jpg",
+  "wholeImagePercentDifferent": 45.7,
+  "bannerReuseFail": false,
+  "personaCloseup": true,
+  "personaConfirmed": "different-character",
+  "personaNote": "a facilities colleague in the server room, not Sunita Raghavan -- never captioned or implied as Sunita",
+  "faceRegionPercentDifferent": 42.6,
+  "bannerFacePositionMatchFail": false
+ }
+}
