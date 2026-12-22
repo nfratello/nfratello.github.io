@@ -12,3 +12,7 @@ tools/*-check-output.txt
 # delete any time, just forces the next run to re-measure from cold).
 qa/.shake-cache.json
 qa/.endcard-cache.json
+
+# FH162 scratch (frame dumps, working screenshots) -- not shipped
+tools/fh162_frames/
+tools/fh162_shots/

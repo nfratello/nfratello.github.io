@@ -181,8 +181,8 @@ function renderOutcome(o, idx) {
   const moments = o.moments.map((m) => `<div class="mc" style="--c:${m.color}"><span class="dt"></span><div class="cd"><img class="ph2" src="../../../assets/img/${m.photo}"><div class="tx">
 <div style="font-size:12px;font-weight:700;letter-spacing:.08em;color:#64748b">${esc(m.time)}</div><div style="font-weight:600;font-size:16px;line-height:1.25;margin:2px 0 4px">${esc(m.title)}</div><div style="color:#475569;font-size:14px;line-height:1.4;min-height:58px">${esc(m.body)}</div><div class="pillwrap"><span class="pill" style="--c:${m.color}">${prodIcon(m.icon, '', '../../../')}${esc(m.tag)}</span></div></div></div></div>`).join('');
 
-  const lanes = o.lanes.map((lane) => `<div class="lane" style="--c:${lane.color}"><div style="display:flex;gap:8px;align-items:center;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:${lane.color}">${prodIcon(lane.icon, '', '../../../')}${esc(lane.label)}</div>
-<div style="font-weight:600;font-size:18px;margin:8px 0 6px">${esc(lane.title)}</div>${lane.steps.map((s) => `<div class="st"><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg></span>${esc(s)}</div>`).join('')}<div style="color:#94a3b8;font-size:13px;margin-top:8px">${esc(lane.footer)}</div></div>`).join('');
+  const lanes = o.lanes.map((lane) => `<div class="lane" style="--c:${lane.color};display:flex;flex-direction:column;height:100%"><div style="display:flex;gap:8px;align-items:center;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:${lane.color}"><span class="lhicon">${prodIcon(lane.icon, '', '../../../')}</span>${esc(lane.label)}</div>
+<div style="font-weight:600;font-size:18px;margin:8px 0 6px">${esc(lane.title)}</div>${lane.steps.map((s) => `<div class="st"><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg></span>${esc(s)}</div>`).join('')}<div style="color:#94a3b8;font-size:13px;margin-top:auto;padding-top:8px">${esc(lane.footer)}</div></div>`).join('');
 
   const kpis = o.kpis.map((k, i) => `<div class="card" style="padding:16px;position:relative;overflow:hidden"><div style="position:absolute;left:0;right:0;top:0;height:3px;background:${k.color}"></div><div style="font-size:32px;font-weight:600;color:${k.color}"><span class="ev">${esc(k.big)}</span></div><div style="font-weight:600">${esc(k.label)}</div><div style="color:#64748b;font-size:13px">${esc(k.sub)}</div></div>`).join('');
 
@@ -192,7 +192,7 @@ function renderOutcome(o, idx) {
 <title>${esc(o.title)} (preview) | ${esc(data.displayName)} | The Hub</title>
 <link rel="stylesheet" href="../../../hub.css">
 </head><body><div class="top"><div class="brand"><span class="ms"><i style="background:#f25022"></i><i style="background:#7fba00"></i><i style="background:#00a4ef"></i><i style="background:#ffb900"></i></span><b>Microsoft</b>Becoming Frontier</div>
-<div class="nav"><span>The Brief</span><span class="on">The Hub</span><span>Demos</span><span>The Coach</span></div></div><div class="msbar"></div><div class="oh"><div class="ph"></div><div class="wrap in" style="padding:20px 32px 40px">
+<div class="nav"><span>The Brief</span><span class="on">The Hub</span><span>Demos</span><span>The Coach</span></div></div><div class="msbar"></div><div class="oh"><div class="ph" style="background-image:url(../../../assets/img/${o.cardImg});background-position:${esc(o.bannerPos || '50% 18%')}"></div><div class="wrap in" style="padding:20px 32px 40px">
 <div class="crumb"><a href="../../../">The Hub</a><span>/</span><a href="../../">${esc(data.displayName)}</a><span>/</span><b>${esc(o.title)}</b>
 <div class="pn"><span>Outcome ${n} of ${total}</span>${prev ? `<a href="${prev.href}">Previous</a>` : ''}${next ? `<a href="../${next.slug}/">Next: ${esc(next.title)}</a>` : ''}</div></div>
 <div class="ohgrid" style="display:grid;grid-template-columns:minmax(0,1fr) 440px;gap:40px;align-items:center;margin-top:26px;max-width:1010px">
@@ -217,7 +217,7 @@ ${irowHtml(true, '../../../')}</div>
 <div style="margin-top:8px;line-height:1.9">${o.after.join('<br>')}</div></div></div></div></div></div>
 
 <div class="sec dk"><div class="wrap"><div class="sh"><span class="num">3</span><h2>How the work gets done</h2></div><div class="sd">People direct it in Copilot, agents do the volume, Dynamics&nbsp;365 keeps the record.</div>
-<div class="body lanesgrid" style="display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1fr) minmax(0,1fr) minmax(0,1fr);gap:14px;align-items:start">
+<div class="body lanesgrid" style="display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1fr) minmax(0,1fr) minmax(0,1fr);gap:14px;align-items:stretch">
 <div><div style="display:flex;gap:10px;align-items:center;margin-bottom:10px"><img src="../../../assets/img/${o.cardImg}" style="width:40px;height:40px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px #081628,0 0 0 4px ${o.accent}"><div style="font-size:13px;color:#cbd5e1"><b style="color:#fff">${esc(o.askerLabel)}</b><br>in Copilot</div></div>
 <div style="background:linear-gradient(135deg,#c026d3,#8b5cf6);color:#fff;border-radius:16px 16px 16px 4px;padding:14px 16px;font-size:17px">${esc(o.askPrompt)}</div>
 <div style="margin-top:10px;padding:8px 12px;border-radius:999px;display:flex;gap:8px;align-items:center;color:#94a3b8;font-size:14px;border:1px solid #334155">${prodIcon('cowork', '', '../../../', 'width:18px;height:18px')}Ask Cowork</div></div>

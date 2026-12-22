@@ -1,0 +1,184 @@
+{
+ "energy-hero-poster.jpg": {
+  "source": "f_048.jpg",
+  "box": [
+   940,
+   0,
+   1920,
+   860
+  ],
+  "size": [
+   980,
+   860
+  ],
+  "note": "Isaac Adeyemi at the substation, different moment/framing than the banner headshot (tablet in hand, wider shot, hard hat with headroom to sky).",
+  "face": null
+ },
+ "financialservices-hero-poster.jpg": {
+  "source": "f_014.jpg",
+  "box": [
+   1130,
+   0,
+   1920,
+   940
+  ],
+  "size": [
+   790,
+   940
+  ],
+  "note": "A different real moment from the Financial Services hero film: reading a document at the desk (not on the phone, no notebook-in-hand pose as the banner shows).",
+  "face": [
+   103,
+   180,
+   299,
+   299
+  ]
+ },
+ "manufacturing-hero-poster.jpg": {
+  "source": "manufacturing-outcome3-card.jpg",
+  "box": [
+   0,
+   0,
+   1280,
+   720
+  ],
+  "size": [
+   1280,
+   720
+  ],
+  "note": "Same photo as banner (only pose of this persona found anywhere in the pipeline) -- re-cropped clean, no padding; Needs Nick for a true second moment.",
+  "face": [
+   704,
+   112,
+   186,
+   186
+  ],
+  "needsNickItem2": true
+ },
+ "hightech-hero-poster.jpg": {
+  "source": "hightech-outcome1-card.jpg",
+  "box": [
+   0,
+   0,
+   1360,
+   768
+  ],
+  "size": [
+   1360,
+   768
+  ],
+  "note": "Same photo as banner (only pose of this persona found anywhere in the pipeline) -- re-cropped clean, no padding; Needs Nick for a true second moment.",
+  "face": [
+   921,
+   149,
+   182,
+   182
+  ],
+  "needsNickItem2": true
+ },
+ "telecom-hero-poster.jpg": {
+  "source": "telecom-outcome1-card.jpg",
+  "box": [
+   0,
+   0,
+   1280,
+   720
+  ],
+  "size": [
+   1280,
+   720
+  ],
+  "note": "Same photo as banner (only pose of this persona found anywhere in the pipeline) -- re-cropped clean, no padding; Needs Nick for a true second moment.",
+  "face": [
+   546,
+   134,
+   190,
+   190
+  ],
+  "needsNickItem2": true
+ },
+ "health-hero-poster.jpg": {
+  "source": "health-outcome1-card.jpg",
+  "box": [
+   0,
+   0,
+   1280,
+   720
+  ],
+  "size": [
+   1280,
+   720
+  ],
+  "note": "Same photo as banner (only pose of this persona found anywhere in the pipeline) -- re-cropped clean, no padding; Needs Nick for a true second moment.",
+  "face": [
+   797,
+   139,
+   194,
+   194
+  ],
+  "needsNickItem2": true
+ },
+ "retail-hero-poster.jpg": {
+  "source": "retail-outcome1-card.jpg",
+  "box": [
+   0,
+   0,
+   1280,
+   720
+  ],
+  "size": [
+   1280,
+   720
+  ],
+  "note": "Same photo as banner (only pose of this persona found anywhere in the pipeline) -- re-cropped clean, no padding; Needs Nick for a true second moment.",
+  "face": [
+   706,
+   137,
+   197,
+   197
+  ],
+  "needsNickItem2": true
+ },
+ "education-hero-poster.jpg": {
+  "source": "education-outcome1-card.jpg",
+  "box": [
+   0,
+   0,
+   850,
+   720
+  ],
+  "size": [
+   850,
+   720
+  ],
+  "note": "Same photo as banner (only pose of this persona found anywhere in the pipeline) -- re-cropped clean, no padding; Needs Nick for a true second moment.",
+  "face": [
+   448,
+   139,
+   174,
+   174
+  ],
+  "needsNickItem2": true
+ },
+ "professionalservices-hero-poster.jpg": {
+  "source": "professionalservices-hero-ingrid.jpg",
+  "box": [
+   0,
+   0,
+   960,
+   864
+  ],
+  "size": [
+   960,
+   864
+  ],
+  "note": "Same photo as banner (only pose of this persona found anywhere in the pipeline) -- re-cropped clean, no padding; Needs Nick for a true second moment.",
+  "face": [
+   330,
+   210,
+   277,
+   277
+  ],
+  "needsNickItem2": true
+ }
+}

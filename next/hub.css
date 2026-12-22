@@ -71,7 +71,7 @@ h2{font-size:32px;line-height:1.2;font-weight:600}
 .ao2{transform:translateY(2px)}
 .ao4{transform:translateY(4px)}
 .ao5{transform:translateY(5px)}
-.mv .mi img,.bx img,.pslot img,.nd img,.pc img,.orb .core img{max-width:100%;max-height:100%}
+.mv .mi img,.bx img,.pslot img,.nd img,.pc img,.orb .core img,.lhicon img{max-width:100%;max-height:100%}
 /* FH149 item 5/8: fixed-height, bottom-aligned icon slot so every icon's
    visible artwork bottom (not just its CSS box top) lands on one line,
    whatever box size FH147 gave it -- a per-row max-icon-height slot,
@@ -79,6 +79,12 @@ h2{font-size:32px;line-height:1.2;font-weight:600}
    element on the row, not on .prod, so it sits centred on the slot and
    never reaches the label line below. */
 .pslot{height:32px;display:flex;align-items:flex-end;justify-content:center}
+/* FH162 item "How the work gets done": a shared 40px icon slot so the
+   Copilot/Agents/Dynamics 365 lane headers read as one consistent row
+   (official icon at a fixed visible size, never a raw oversized logo file
+   like the ~300px Copilot PNG that used to blow the Copilot card tall and
+   clip on the right). */
+.lhicon{width:40px;height:40px;display:flex;align-items:center;justify-content:center;flex:none}
 /* FH153 items 6/7: the connector is no longer one bar that runs the full
    row width and hides behind each icon (z-index trick) -- it's now a
    real element that only EXISTS in the gap between two icons, so it is
@@ -105,7 +111,13 @@ h2{font-size:32px;line-height:1.2;font-weight:600}
 .vframe{border-radius:18px;padding:3px;background:var(--layer-line);box-shadow:0 0 36px rgba(192,38,211,.35),0 14px 40px rgba(0,0,0,.45)}
 .vframe .vi{border-radius:15px;overflow:hidden;position:relative}
 .vframe img{display:block;width:100%;object-fit:cover}
-.play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+.play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;transform:translateY(27%)}
+/* FH162: shifted down from dead-centre. Once FH161's pad-to-fill-the-frame
+   trick was removed, real (un-padded, subject-centred) photos put most
+   persona faces right behind a vertically-centred play button; shifting
+   it down into the chest/torso band keeps it clear of every rebuilt
+   poster's face while staying horizontally centred (tools/fh162-hero-check.js
+   checks the new position, not dead-centre). */
 .play span{width:64px;height:64px;border-radius:50%;background:#fff;color:#8b5cf6;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 8px rgba(255,255,255,.18)}
 .play svg{width:26px;height:26px;margin-left:3px}
 /* numbered sections on a gradient rail */
@@ -256,7 +268,14 @@ tr:hover .oname{color:#1e40af}
 .irow .sep:last-of-type{background:linear-gradient(90deg,#8b5cf6,#3b82f6)}
 .pn{background:rgba(8,22,40,.75);border-radius:999px;padding:4px 14px}
 .oh{position:relative;overflow:hidden;background:#081628;color:#fff}
-.oh .ph{position:absolute;right:0;top:0;bottom:0;width:50%;background:url(assets/img/hubhome-80d3b09a3c121fa4.jpg) 78% 22%/cover}
+.oh .ph{position:absolute;right:0;top:0;bottom:0;width:50%;background-size:cover;background-position:50% 20%}
+/* FH162: removed the hardcoded Hospitality duty-manager photo that this rule
+   used to bake into every outcome page (all ~33 pages on every industry
+   showed her regardless of that page's own persona). Each outcome page now
+   sets its own background-image/position inline, from that same outcome's
+   own cardImg (tools/fh150-gen/build.js renderOutcome / Hospitality's 3
+   hand-authored pages), so the banner always matches the pill/poster/film/
+   asks-avatar persona already on that page. */
 .oh .ph:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#081628 0%,rgba(8,22,40,.9) 30%,rgba(8,22,40,.35) 65%,rgba(8,22,40,.05) 100%)}
 .oh .in{position:relative;z-index:1}
 .crumb{display:flex;align-items:center;gap:8px;font-size:14px;color:#94a3b8}.crumb a{color:#7dd3fc;text-decoration:none}.crumb b{color:#fff;font-weight:600}

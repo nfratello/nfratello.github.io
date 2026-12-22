@@ -1,0 +1,556 @@
+{
+ "Hospitality": [
+  {
+   "role": "Duty manager",
+   "image": "industry-4d77a72566053130.jpg",
+   "measure": {
+    "naturalSize": [
+     200,
+     200
+    ],
+    "face": [
+     18,
+     57,
+     121,
+     121
+    ],
+    "faceFractionOfCircle": 0.605,
+    "headroomPctOfDiameter": 3.1
+   }
+  },
+  {
+   "role": "Group sales manager",
+   "image": "hubhome-ce249d7cef120b54.jpg",
+   "measure": {
+    "naturalSize": [
+     200,
+     200
+    ],
+    "face": [
+     60,
+     58,
+     112,
+     112
+    ],
+    "faceFractionOfCircle": 0.56,
+    "headroomPctOfDiameter": 5.5
+   }
+  },
+  {
+   "role": "Director of food and beverage",
+   "image": "industry-e5702d90b64e998f.jpg",
+   "measure": null
+  }
+ ],
+ "Manufacturing": [
+  {
+   "role": "Order Management Lead",
+   "image": "manufacturing-outcome1-face.jpg",
+   "measure": {
+    "naturalSize": [
+     609,
+     609
+    ],
+    "face": [
+     166,
+     149,
+     278,
+     278
+    ],
+    "faceFractionOfCircle": 0.456,
+    "headroomPctOfDiameter": 5.3
+   }
+  },
+  {
+   "role": "Fulfillment Planner",
+   "image": "manufacturing-outcome2-face.jpg",
+   "measure": {
+    "naturalSize": [
+     403,
+     403
+    ],
+    "face": [
+     107,
+     97,
+     190,
+     190
+    ],
+    "faceFractionOfCircle": 0.471,
+    "headroomPctOfDiameter": 4.3
+   }
+  },
+  {
+   "role": "Maintenance Supervisor",
+   "image": "manufacturing-outcome3-face.jpg",
+   "measure": {
+    "naturalSize": [
+     414,
+     414
+    ],
+    "face": [
+     110,
+     107,
+     191,
+     191
+    ],
+    "faceFractionOfCircle": 0.461,
+    "headroomPctOfDiameter": 6.5
+   }
+  },
+  {
+   "role": "Quality Manager",
+   "image": "manufacturing-outcome4-face.jpg",
+   "measure": {
+    "naturalSize": [
+     437,
+     437
+    ],
+    "face": [
+     121,
+     108,
+     199,
+     199
+    ],
+    "faceFractionOfCircle": 0.455,
+    "headroomPctOfDiameter": 5.6
+   }
+  },
+  {
+   "role": "Service Operations Manager",
+   "image": "manufacturing-outcome5-face.jpg",
+   "measure": null
+  }
+ ],
+ "HighTech": [
+  {
+   "role": "Account Executive",
+   "image": "hightech-outcome1-face.jpg",
+   "measure": {
+    "naturalSize": [
+     384,
+     384
+    ],
+    "face": [
+     105,
+     95,
+     178,
+     178
+    ],
+    "faceFractionOfCircle": 0.464,
+    "headroomPctOfDiameter": 5.3
+   }
+  },
+  {
+   "role": "Customer Care Lead",
+   "image": "hightech-outcome2-face.jpg",
+   "measure": {
+    "naturalSize": [
+     365,
+     365
+    ],
+    "face": [
+     96,
+     88,
+     171,
+     171
+    ],
+    "faceFractionOfCircle": 0.468,
+    "headroomPctOfDiameter": 4.4
+   }
+  },
+  {
+   "role": "Channel Sales Manager",
+   "image": "hightech-outcome3-face.jpg",
+   "measure": {
+    "naturalSize": [
+     459,
+     459
+    ],
+    "face": [
+     123,
+     110,
+     217,
+     217
+    ],
+    "faceFractionOfCircle": 0.473,
+    "headroomPctOfDiameter": 4.1
+   }
+  }
+ ],
+ "Telecom": [
+  {
+   "role": "Order Operations Manager",
+   "image": "telecom-outcome1-face.jpg",
+   "measure": {
+    "naturalSize": [
+     396,
+     396
+    ],
+    "face": [
+     108,
+     98,
+     184,
+     184
+    ],
+    "faceFractionOfCircle": 0.465,
+    "headroomPctOfDiameter": 5.2
+   }
+  },
+  {
+   "role": "Customer Care Specialist",
+   "image": "telecom-outcome2-face.jpg",
+   "measure": {
+    "naturalSize": [
+     479,
+     479
+    ],
+    "face": [
+     127,
+     115,
+     227,
+     227
+    ],
+    "faceFractionOfCircle": 0.474,
+    "headroomPctOfDiameter": 4.1
+   }
+  },
+  {
+   "role": "Care Director",
+   "image": "telecom-outcome3-face.jpg",
+   "measure": {
+    "naturalSize": [
+     430,
+     430
+    ],
+    "face": [
+     110,
+     101,
+     209,
+     209
+    ],
+    "faceFractionOfCircle": 0.486,
+    "headroomPctOfDiameter": 3.1
+   }
+  },
+  {
+   "role": "Enterprise Account Executive",
+   "image": "telecom-outcome4-face.jpg",
+   "measure": {
+    "naturalSize": [
+     400,
+     400
+    ],
+    "face": [
+     102,
+     31,
+     188,
+     188
+    ],
+    "faceFractionOfCircle": 0.47,
+    "headroomPctOfDiameter": 0.0
+   }
+  },
+  {
+   "role": "Subscriber Retention Lead",
+   "image": "telecom-outcome5-face.jpg",
+   "measure": {
+    "naturalSize": [
+     402,
+     402
+    ],
+    "face": [
+     107,
+     97,
+     189,
+     189
+    ],
+    "faceFractionOfCircle": 0.47,
+    "headroomPctOfDiameter": 4.4
+   }
+  }
+ ],
+ "Health": [
+  {
+   "role": "Director of Supply Chain",
+   "image": "health-outcome1-face.jpg",
+   "measure": {
+    "naturalSize": [
+     410,
+     410
+    ],
+    "face": [
+     107,
+     97,
+     194,
+     194
+    ],
+    "faceFractionOfCircle": 0.473,
+    "headroomPctOfDiameter": 3.8
+   }
+  },
+  {
+   "role": "Patient Access Manager",
+   "image": "health-outcome2-face.jpg",
+   "measure": {
+    "naturalSize": [
+     396,
+     396
+    ],
+    "face": [
+     105,
+     98,
+     186,
+     186
+    ],
+    "faceFractionOfCircle": 0.47,
+    "headroomPctOfDiameter": 5.0
+   }
+  },
+  {
+   "role": "Research Finance Manager",
+   "image": "health-outcome3-face.jpg",
+   "measure": {
+    "naturalSize": [
+     455,
+     455
+    ],
+    "face": [
+     124,
+     107,
+     217,
+     217
+    ],
+    "faceFractionOfCircle": 0.477,
+    "headroomPctOfDiameter": 3.5
+   }
+  }
+ ],
+ "FinancialServices": [
+  {
+   "role": "Commercial Relationship Manager",
+   "image": "financialservices-outcome1-face.jpg",
+   "measure": {
+    "naturalSize": [
+     450,
+     450
+    ],
+    "face": [
+     115,
+     71,
+     176,
+     176
+    ],
+    "faceFractionOfCircle": 0.391,
+    "headroomPctOfDiameter": 0.0
+   }
+  },
+  {
+   "role": "Claims Adjuster",
+   "image": "financialservices-outcome2-face.jpg",
+   "measure": {
+    "naturalSize": [
+     378,
+     378
+    ],
+    "face": [
+     101,
+     91,
+     179,
+     179
+    ],
+    "faceFractionOfCircle": 0.474,
+    "headroomPctOfDiameter": 4.2
+   }
+  },
+  {
+   "role": "Client Onboarding Specialist",
+   "image": "financialservices-outcome3-face.jpg",
+   "measure": {
+    "naturalSize": [
+     410,
+     410
+    ],
+    "face": [
+     109,
+     97,
+     193,
+     193
+    ],
+    "faceFractionOfCircle": 0.471,
+    "headroomPctOfDiameter": 3.9
+   }
+  }
+ ],
+ "Retail": [
+  {
+   "role": "Replenishment Manager",
+   "image": "retail-outcome1-face.jpg",
+   "measure": {
+    "naturalSize": [
+     418,
+     418
+    ],
+    "face": [
+     111,
+     98,
+     203,
+     203
+    ],
+    "faceFractionOfCircle": 0.486,
+    "headroomPctOfDiameter": 3.0
+   }
+  },
+  {
+   "role": "Deductions Analyst",
+   "image": "retail-outcome2-face.jpg",
+   "measure": null
+  },
+  {
+   "role": "Customer Care Lead",
+   "image": "retail-outcome3-face.jpg",
+   "measure": {
+    "naturalSize": [
+     280,
+     280
+    ],
+    "face": [
+     26,
+     114,
+     149,
+     149
+    ],
+    "faceFractionOfCircle": 0.532,
+    "headroomPctOfDiameter": 18.4
+   }
+  }
+ ],
+ "Energy": [
+  {
+   "role": "Substation Maintenance Manager",
+   "image": "energy-outcome1-face.jpg",
+   "measure": null
+  },
+  {
+   "role": "Director of Customer Operations",
+   "image": "energy-outcome2-face.jpg",
+   "measure": null
+  },
+  {
+   "role": "Supply Chain Manager",
+   "image": "energy-outcome3-face.jpg",
+   "measure": {
+    "naturalSize": [
+     336,
+     336
+    ],
+    "face": [
+     89,
+     81,
+     158,
+     158
+    ],
+    "faceFractionOfCircle": 0.47,
+    "headroomPctOfDiameter": 4.4
+   }
+  }
+ ],
+ "ProfessionalServices": [
+  {
+   "role": "Engagement Director",
+   "image": "professionalservices-outcome1-face.jpg",
+   "measure": {
+    "naturalSize": [
+     317,
+     317
+    ],
+    "face": [
+     86,
+     78,
+     146,
+     146
+    ],
+    "faceFractionOfCircle": 0.461,
+    "headroomPctOfDiameter": 5.3
+   }
+  },
+  {
+   "role": "Project Controller",
+   "image": "professionalservices-outcome2-face.jpg",
+   "measure": {
+    "naturalSize": [
+     372,
+     372
+    ],
+    "face": [
+     94,
+     86,
+     182,
+     182
+    ],
+    "faceFractionOfCircle": 0.489,
+    "headroomPctOfDiameter": 2.6
+   }
+  },
+  {
+   "role": "Resource Manager",
+   "image": "professionalservices-outcome3-face.jpg",
+   "measure": null
+  }
+ ],
+ "Education": [
+  {
+   "role": "Director of Research Finance",
+   "image": "education-outcome1-face.jpg",
+   "measure": {
+    "naturalSize": [
+     360,
+     360
+    ],
+    "face": [
+     94,
+     85,
+     172,
+     172
+    ],
+    "faceFractionOfCircle": 0.478,
+    "headroomPctOfDiameter": 3.5
+   }
+  },
+  {
+   "role": "Director of Facilities Operations",
+   "image": "education-outcome2-face.jpg",
+   "measure": {
+    "naturalSize": [
+     373,
+     373
+    ],
+    "face": [
+     102,
+     92,
+     175,
+     175
+    ],
+    "faceFractionOfCircle": 0.469,
+    "headroomPctOfDiameter": 5.0
+   }
+  },
+  {
+   "role": "Director of Student Services",
+   "image": "education-outcome3-face.jpg",
+   "measure": {
+    "naturalSize": [
+     415,
+     415
+    ],
+    "face": [
+     109,
+     98,
+     200,
+     200
+    ],
+    "faceFractionOfCircle": 0.482,
+    "headroomPctOfDiameter": 3.4
+   }
+  }
+ ]
+}

@@ -55,7 +55,8 @@ const CHECKS = [
   ['logo-official (FH156)', 'logo-official-check.js'],
   ['hero-face-overlay (FH160)', 'fh160-hero-check.js'],
   ['salesforce-activate-pages (FH158)', 'fh158-pages-check.js'],
-  ['hero-poster+chips (FH161)', 'fh161-hero-poster-check.js'],
+  ['hero-poster+chips (FH162)', 'fh162-hero-check.js', { report: true }],
+  ['outcome-persona+moments (FH162)', 'fh162-outcome-check.js', { report: true }],
   ['logo-sizing (FH161)', 'fh161-logo-check.js', { report: true }],
 ];
 

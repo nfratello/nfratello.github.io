@@ -1,0 +1,472 @@
+{
+ "Hospitality": {
+  "banner": "hubhome-80d3b09a3c121fa4.jpg",
+  "poster": "herounified-6b3c2b6ee5ea1eda.jpg",
+  "phashPercentDifferent": 45.3,
+  "bannerReuseFail": false,
+  "needsNickBannerReuse": false,
+  "edgeSmear": {
+   "left": {
+    "variance": 2434.34,
+    "flat": false,
+    "lowRelativeToCentre": false
+   },
+   "right": {
+    "variance": 3290.46,
+    "flat": false,
+    "lowRelativeToCentre": false
+   },
+   "top": {
+    "variance": 1715.68,
+    "flat": false,
+    "lowRelativeToCentre": false
+   },
+   "bottom": {
+    "variance": 2938.84,
+    "flat": false,
+    "lowRelativeToCentre": false
+   },
+   "centreVariance": 1008.63
+  },
+  "sourceSize": {
+   "naturalSize": [
+    1100,
+    621
+   ],
+   "stackedBoxNeeded": [
+    1908,
+    880
+   ],
+   "stackedOk": false,
+   "wideBoxNeeded": [
+    828,
+    500
+   ],
+   "wideOk": true
+  },
+  "sourceSizeShortfall": true
+ },
+ "Manufacturing": {
+  "banner": "manufacturing-outcome3-card.jpg",
+  "poster": "manufacturing-hero-poster.jpg",
+  "phashPercentDifferent": 0.0,
+  "bannerReuseFail": true,
+  "needsNickBannerReuse": true,
+  "edgeSmear": {
+   "left": {
+    "variance": 4560.51,
+    "flat": false,
+    "lowRelativeToCentre": false
+   },
+   "right": {
+    "variance": 3933.05,
+    "flat": false,
+    "lowRelativeToCentre": false
+   },
+   "top": {
+    "variance": 4407.27,
+    "flat": false,
+    "lowRelativeToCentre": false
+   },
+   "bottom": {
+    "variance": 2337.58,
+    "flat": false,
+    "lowRelativeToCentre": false
+   },
+   "centreVariance": 2110.28
+  },
+  "sourceSize": {
+   "naturalSize": [
+    1280,
+    720
+   ],
+   "stackedBoxNeeded": [
+    1908,
+    880
+   ],
+   "stackedOk": false,
+   "wideBoxNeeded": [
+    828,
+    500
+   ],
+   "wideOk": true
+  },
+  "sourceSizeShortfall": true
+ },
+ "HighTech": {
+  "banner": "hightech-outcome1-card.jpg",
+  "poster": "hightech-hero-poster.jpg",
+  "phashPercentDifferent": 0.0,
+  "bannerReuseFail": true,
+  "needsNickBannerReuse": true,
+  "edgeSmear": {
+   "left": {
+    "variance": 1946.96,
+    "flat": false,
+    "lowRelativeToCentre": false
+   },
+   "right": {
+    "variance": 7593.6,
+    "flat": false,
+    "lowRelativeToCentre": false
+   },
+   "top": {
+    "variance": 6464.69,
+    "flat": false,
+    "lowRelativeToCentre": false
+   },
+   "bottom": {
+    "variance": 3285.19,
+    "flat": false,
+    "lowRelativeToCentre": false
+   },
+   "centreVariance": 3293.54
+  },
+  "sourceSize": {
+   "naturalSize": [
+    1360,
+    768
+   ],
+   "stackedBoxNeeded": [
+    1908,
+    880
+   ],
+   "stackedOk": false,
+   "wideBoxNeeded": [
+    828,
+    500
+   ],
+   "wideOk": true
+  },
+  "sourceSizeShortfall": true
+ },
+ "Telecom": {
+  "banner": "telecom-outcome1-card.jpg",
+  "poster": "telecom-hero-poster.jpg",
+  "phashPercentDifferent": 0.0,
+  "bannerReuseFail": true,
+  "needsNickBannerReuse": true,
+  "edgeSmear": {
+   "left": {
+    "variance": 4302.17,
+    "flat": false,
+    "lowRelativeToCentre": false
+   },
+   "right": {
+    "variance": 4175.0,
+    "flat": false,
+    "lowRelativeToCentre": false
+   },
+   "top": {
+    "variance": 3683.76,
+    "flat": false,
+    "lowRelativeToCentre": false
+   },
+   "bottom": {
+    "variance": 3278.12,
+    "flat": false,
+    "lowRelativeToCentre": false
+   },
+   "centreVariance": 3161.69
+  },
+  "sourceSize": {
+   "naturalSize": [
+    1280,
+    720
+   ],
+   "stackedBoxNeeded": [
+    1908,
+    880
+   ],
+   "stackedOk": false,
+   "wideBoxNeeded": [
+    828,
+    500
+   ],
+   "wideOk": true
+  },
+  "sourceSizeShortfall": true
+ },
+ "Health": {
+  "banner": "health-outcome1-card.jpg",
+  "poster": "health-hero-poster.jpg",
+  "phashPercentDifferent": 0.0,
+  "bannerReuseFail": true,
+  "needsNickBannerReuse": true,
+  "edgeSmear": {
+   "left": {
+    "variance": 2569.01,
+    "flat": false,
+    "lowRelativeToCentre": false
+   },
+   "right": {
+    "variance": 4932.61,
+    "flat": false,
+    "lowRelativeToCentre": false
+   },
+   "top": {
+    "variance": 3260.88,
+    "flat": false,
+    "lowRelativeToCentre": false
+   },
+   "bottom": {
+    "variance": 3134.13,
+    "flat": false,
+    "lowRelativeToCentre": false
+   },
+   "centreVariance": 1639.11
+  },
+  "sourceSize": {
+   "naturalSize": [
+    1280,
+    720
+   ],
+   "stackedBoxNeeded": [
+    1908,
+    880
+   ],
+   "stackedOk": false,
+   "wideBoxNeeded": [
+    828,
+    500
+   ],
+   "wideOk": true
+  },
+  "sourceSizeShortfall": true
+ },
+ "FinancialServices": {
+  "banner": "financialservices-outcome1-card.jpg",
+  "poster": "financialservices-hero-poster.jpg",
+  "phashPercentDifferent": 39.8,
+  "bannerReuseFail": false,
+  "needsNickBannerReuse": false,
+  "edgeSmear": {
+   "left": {
+    "variance": 2078.83,
+    "flat": false,
+    "lowRelativeToCentre": false
+   },
+   "right": {
+    "variance": 2314.02,
+    "flat": false,
+    "lowRelativeToCentre": false
+   },
+   "top": {
+    "variance": 867.49,
+    "flat": false,
+    "lowRelativeToCentre": false
+   },
+   "bottom": {
+    "variance": 2248.21,
+    "flat": false,
+    "lowRelativeToCentre": false
+   },
+   "centreVariance": 2211.33
+  },
+  "sourceSize": {
+   "naturalSize": [
+    790,
+    940
+   ],
+   "stackedBoxNeeded": [
+    960,
+    880
+   ],
+   "stackedOk": false,
+   "wideBoxNeeded": [
+    828,
+    500
+   ],
+   "wideOk": false
+  },
+  "sourceSizeShortfall": true
+ },
+ "Retail": {
+  "banner": "retail-outcome1-card.jpg",
+  "poster": "retail-hero-poster.jpg",
+  "phashPercentDifferent": 0.4,
+  "bannerReuseFail": true,
+  "needsNickBannerReuse": true,
+  "edgeSmear": {
+   "left": {
+    "variance": 2635.48,
+    "flat": false,
+    "lowRelativeToCentre": false
+   },
+   "right": {
+    "variance": 3808.43,
+    "flat": false,
+    "lowRelativeToCentre": false
+   },
+   "top": {
+    "variance": 4724.98,
+    "flat": false,
+    "lowRelativeToCentre": false
+   },
+   "bottom": {
+    "variance": 3904.26,
+    "flat": false,
+    "lowRelativeToCentre": false
+   },
+   "centreVariance": 2034.88
+  },
+  "sourceSize": {
+   "naturalSize": [
+    1280,
+    720
+   ],
+   "stackedBoxNeeded": [
+    1908,
+    880
+   ],
+   "stackedOk": false,
+   "wideBoxNeeded": [
+    828,
+    500
+   ],
+   "wideOk": true
+  },
+  "sourceSizeShortfall": true
+ },
+ "Energy": {
+  "banner": "energy-hero-isaac.jpg",
+  "poster": "energy-hero-poster.jpg",
+  "phashPercentDifferent": 21.5,
+  "bannerReuseFail": false,
+  "needsNickBannerReuse": false,
+  "edgeSmear": {
+   "left": {
+    "variance": 2646.79,
+    "flat": false,
+    "lowRelativeToCentre": false
+   },
+   "right": {
+    "variance": 1705.28,
+    "flat": false,
+    "lowRelativeToCentre": false
+   },
+   "top": {
+    "variance": 1288.27,
+    "flat": false,
+    "lowRelativeToCentre": false
+   },
+   "bottom": {
+    "variance": 2378.06,
+    "flat": false,
+    "lowRelativeToCentre": false
+   },
+   "centreVariance": 1718.88
+  },
+  "sourceSize": {
+   "naturalSize": [
+    980,
+    860
+   ],
+   "stackedBoxNeeded": [
+    960,
+    880
+   ],
+   "stackedOk": false,
+   "wideBoxNeeded": [
+    828,
+    500
+   ],
+   "wideOk": true
+  },
+  "sourceSizeShortfall": true
+ },
+ "ProfessionalServices": {
+  "banner": "professionalservices-hero-ingrid.jpg",
+  "poster": "professionalservices-hero-poster.jpg",
+  "phashPercentDifferent": 0.0,
+  "bannerReuseFail": true,
+  "needsNickBannerReuse": true,
+  "edgeSmear": {
+   "left": {
+    "variance": 2397.13,
+    "flat": false,
+    "lowRelativeToCentre": false
+   },
+   "right": {
+    "variance": 1546.47,
+    "flat": false,
+    "lowRelativeToCentre": false
+   },
+   "top": {
+    "variance": 2255.32,
+    "flat": false,
+    "lowRelativeToCentre": false
+   },
+   "bottom": {
+    "variance": 1419.94,
+    "flat": false,
+    "lowRelativeToCentre": false
+   },
+   "centreVariance": 1391.99
+  },
+  "sourceSize": {
+   "naturalSize": [
+    960,
+    864
+   ],
+   "stackedBoxNeeded": [
+    1908,
+    880
+   ],
+   "stackedOk": false,
+   "wideBoxNeeded": [
+    828,
+    500
+   ],
+   "wideOk": true
+  },
+  "sourceSizeShortfall": true
+ },
+ "Education": {
+  "banner": "education-outcome1-card.jpg",
+  "poster": "education-hero-poster.jpg",
+  "phashPercentDifferent": 53.5,
+  "bannerReuseFail": false,
+  "needsNickBannerReuse": true,
+  "edgeSmear": {
+   "left": {
+    "variance": 975.98,
+    "flat": false,
+    "lowRelativeToCentre": false
+   },
+   "right": {
+    "variance": 2181.53,
+    "flat": false,
+    "lowRelativeToCentre": false
+   },
+   "top": {
+    "variance": 4330.84,
+    "flat": false,
+    "lowRelativeToCentre": false
+   },
+   "bottom": {
+    "variance": 3234.16,
+    "flat": false,
+    "lowRelativeToCentre": false
+   },
+   "centreVariance": 4016.42
+  },
+  "sourceSize": {
+   "naturalSize": [
+    850,
+    720
+   ],
+   "stackedBoxNeeded": [
+    1908,
+    880
+   ],
+   "stackedOk": false,
+   "wideBoxNeeded": [
+    828,
+    500
+   ],
+   "wideOk": true
+  },
+  "sourceSizeShortfall": true
+ }
+}
