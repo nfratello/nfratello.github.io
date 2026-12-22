@@ -8,18 +8,6 @@
 @media (max-width:1199px){
   .herophoto{object-position:47% 19% !important}
 }
-/* FH160: the vision-poster play button (.play, shared by every page) is
-   centred over the whole .vi box by default. On this one still
-   (telecom-vision-poster.jpg) Rhea Banerjee's face sits close enough to
-   centre that the centred circle covers her mouth/chin. There is no
-   vertical crop room on this image (object-fit:cover's scale is bound by
-   the fixed 250px height, so the image already exactly fills the box
-   top-to-bottom -- no object-position value moves it), so the fix is the
-   button position, not the photo: move the circle into the clear
-   window/cell-tower area at the top right of the frame instead of centre.
-   Page-scoped only -- .play on every other page (including Hospitality)
-   is unaffected. */
-.vcard .vi .play{align-items:flex-start;justify-content:flex-end;padding:14px}
 </style>
 </head><body><div class="top"><div class="brand"><span class="ms"><i style="background:#f25022"></i><i style="background:#7fba00"></i><i style="background:#00a4ef"></i><i style="background:#ffb900"></i></span><b>Microsoft</b>Becoming Frontier</div>
 <div class="nav"><span>The Brief</span><span class="on">The Hub</span><span>Demos</span><span>The Coach</span></div></div><div class="sub"><b>The Hub</b><span class="sep">/</span><b>Telecom &amp; Media</b><span class="sep">|</span><span>Outcomes</span><span>Demo</span><span>Success stories</span><span>Why Microsoft</span></div><div class="msbar"></div>
@@ -30,7 +18,7 @@
 <div style="font-size:18px;color:#e2e8f0;line-height:1.5;margin-top:12px">Copilot sorts the overnight fallout, an agent fixes the stuck orders, and Dynamics 365 keeps the record.</div>
 <div class="irow"><div class="it"><span class="bx"><img class="ic27 ao4" src="../assets/img/hubhome-5d8b792c3b05cc6d.png"></span>Copilot</div><span class="sep"></span><div class="it"><span class="bx"><img src="../assets/img/hubhome-7d7988f5d29d3d3b.svg"></span>Agents</div><span class="sep"></span><div class="it"><span class="bx"><img src="../assets/img/hubhome-49b5b6959909a09a.svg"></span>Dynamics&nbsp;365</div></div>
 <div style="display:flex;gap:12px;margin-top:22px"><span class="chip" style="background:#fff;color:#0f172a;border:0;font-weight:600;padding:8px 16px;cursor:pointer" onclick="document.getElementById('outcomes').scrollIntoView({behavior:'smooth'})">Pick an outcome</span><span class="chip" style="background:transparent;color:#fff;border-color:#475569;padding:8px 16px;cursor:pointer" onclick="document.getElementById('demo').scrollIntoView({behavior:'smooth'})">Try the demo</span></div></div>
-<div class="vcard"><div class="vi"><img src="../assets/img/telecom-vision-poster.jpg" style="height:250px;object-position:62% 35%"><div class="play" style="cursor:pointer" onclick="playFilm('telecom_vision')"><span><svg viewBox="0 0 24 24" fill="currentColor"><polygon points="7 4 20 12 7 20 7 4"/></svg></span></div><div class="vlab">Watch the story <span>1:39</span></div></div></div><div></div></div>
+<div class="vcard"><div class="vi"><img src="../assets/img/telecom-hero-poster.jpg" style="height:250px;object-position:50% 0%"><div class="play" style="cursor:pointer" onclick="playFilm('telecom_vision')"><span><svg viewBox="0 0 24 24" fill="currentColor"><polygon points="7 4 20 12 7 20 7 4"/></svg></span></div><div class="vlab">Watch the story <span>1:38</span></div></div></div><div></div></div>
 <div style="color:#94a3b8;font-size:14px;margin-top:18px">Share it: aka.ms/BusinessProcessHub/Telecom</div></div>
 <div class="heropill" style="position:absolute;right:24px;bottom:16px;background:rgba(8,22,40,.75);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:5px 13px;font-size:13px;color:#e2e8f0">Order Operations Manager, Contoso Telecom</div><img class="herophoto" src="../assets/img/telecom-outcome1-card.jpg" alt="" style="width:46%;object-position:50% 15%"><div class="herofade" style="width:46%"></div></div>
 <div class="wrap" id="outcomes" style="padding:34px 32px 34px"><div class="eyebrow">Outcomes</div><h2 style="margin:6px 0 16px">Pick an outcome</h2>

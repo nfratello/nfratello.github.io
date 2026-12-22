@@ -1,0 +1,111 @@
+1
+00:00:00,150 --> 00:00:03,150
+One winter morning at
+Contoso Manufacturing:
+
+2
+00:00:03,450 --> 00:00:05,826
+a bearing on Line
+2 is about to fail.
+
+3
+00:00:07,526 --> 00:00:10,670
+Today, a failing bearing is
+found when the machine stops.
+
+4
+00:00:10,970 --> 00:00:14,930
+The sensor alerts go unread, and the
+part is found at the last minute.
+
+5
+00:00:15,230 --> 00:00:17,750
+Then it is overtime to
+catch up on the orders.
+
+6
+00:00:19,450 --> 00:00:23,050
+Overnight, a maintenance agent
+watches the sensors on Line 2.
+
+7
+00:00:23,350 --> 00:00:26,206
+Vibration on two pumps
+has started to drift,
+
+8
+00:00:26,506 --> 00:00:30,490
+and the bearing on pump P-204
+is likely to fail within a week.
+
+9
+00:00:32,190 --> 00:00:36,198
+At 9:40, Marcus asks Cowork which
+machines will fail this week,
+
+10
+00:00:36,498 --> 00:00:39,162
+and whether they can be fixed
+without missing an order.
+
+11
+00:00:39,462 --> 00:00:41,670
+Two pumps, and a window that fits.
+
+12
+00:00:43,370 --> 00:00:47,090
+Copilot plans the repair: the
+Thursday changeover window,
+
+13
+00:00:47,390 --> 00:00:50,462
+the bearing already in stock,
+and a technician on shift.
+
+14
+00:00:50,762 --> 00:00:52,658
+Marcus approves it in one step.
+
+15
+00:00:54,358 --> 00:00:57,550
+An agent books the work order
+around the production plan,
+
+16
+00:00:57,850 --> 00:01:00,682
+reserves the spare part,
+and updates the schedule.
+
+17
+00:01:00,982 --> 00:01:02,878
+No customer order is touched.
+
+18
+00:01:04,578 --> 00:01:08,418
+Thursday at 2:00, the technicians
+fit the bearing in the changeover.
+
+19
+00:01:08,718 --> 00:01:13,422
+Dynamics 365 keeps the record:
+the alert, the work order,
+
+20
+00:01:13,722 --> 00:01:18,258
+the part and the asset history. Six
+failures predicted, six prevented.
+
+21
+00:01:19,958 --> 00:01:24,062
+Copilot is where people direct the
+work. Agents watch every machine.
+
+22
+00:01:24,362 --> 00:01:29,618
+Dynamics 365 keeps every work order,
+part and asset record in one place.
+
+23
+00:01:29,918 --> 00:01:33,926
+See every Manufacturing outcome on
+the Intelligent Business Process Hub.

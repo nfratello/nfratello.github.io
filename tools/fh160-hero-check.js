@@ -34,7 +34,8 @@ const PAGES = [
   'next/Energy/index.html',
   'next/ProfessionalServices/index.html',
   'next/Education/index.html',
-  'next/Salesforce/index.html', // FH158: reuses the High Tech Lucia Ferreira photo/crop (face box registered for hightech-hero-wide.png)
+  'next/Salesforce/index.html', // FH158/FH161: Lucia Ferreira, the same banner photo and crop as High Tech (hightech-outcome1-card.jpg)
+  'next/Activate/index.html', // FH161: text-only hero (no persona photo): buttons/strip opacity and the 3-across stat cards
 ];
 // Widths the paste named explicitly, plus 390 for the stacked (<900px)
 // layout check.
@@ -69,10 +70,6 @@ async function main() {
             return { x: r.x, y: r.y, w: r.width, h: r.height };
           }
           const img = document.querySelector('.herophoto');
-          if (!img) return { noPhoto: true };
-          const r = img.getBoundingClientRect();
-          const cs = getComputedStyle(img);
-          const op = cs.objectPosition.split(' ').map((v) => parseFloat(v));
           const buttons = document.querySelectorAll('.hdgrid .chip');
           const btnBoxes = Array.from(buttons).map((b) => {
             const br = b.getBoundingClientRect();
@@ -98,6 +95,12 @@ async function main() {
               unoccluded: !!top && (top === strip || strip.contains(top)),
             };
           }
+          // FH161: stat cards ("kpi") sit just under / beside the hero on Salesforce and Activate; none may cover the persona's face.
+          const cards = Array.from(document.querySelectorAll('.kpi')).map(rect);
+          if (!img) return { noPhoto: true, strip: stripCheck, buttons: btnBoxes, cards };
+          const r = img.getBoundingClientRect();
+          const cs = getComputedStyle(img);
+          const op = cs.objectPosition.split(' ').map((v) => parseFloat(v));
           return {
             src: img.getAttribute('src').split('/').pop(),
             box: { x: r.x, y: r.y, w: r.width, h: r.height },
@@ -108,11 +111,26 @@ async function main() {
             sentence: rect(document.querySelector('.hdgrid > div > div[style*="line-height:1.5"]')),
             strip: stripCheck,
             buttons: btnBoxes,
+            cards,
           };
         });
         await page.close();
 
         if (data.noPhoto) {
+          // Activate: a text-only hero (no persona photo, so no face to protect). Its stat cards must lay out 3 across from 900px
+          // and stack below it (FH161 item 4); buttons and the product strip must render at full opacity, unoccluded.
+          if (/Activate/.test(p)) {
+            const okStrip = !data.strip || (data.strip.opacity === 1 && data.strip.unoccluded);
+            const okBtn = data.buttons.every((b) => b.opacity === 1 && b.unoccluded);
+            const c = data.cards;
+            const sameRow = c.length === 3 && Math.abs(c[0].y - c[1].y) < 2 && Math.abs(c[1].y - c[2].y) < 2;
+            const stacked = c.length === 3 && c[1].y > c[0].y + c[0].h - 1 && c[2].y > c[1].y + c[1].h - 1;
+            const layoutOk = w >= 900 ? sameRow : stacked;
+            const fail = !okStrip || !okBtn || !layoutOk;
+            if (fail) failures++;
+            rows.push({ page: p, width: w, result: fail ? `FAIL (${[okStrip ? null : 'strip-opacity/occlusion', okBtn ? null : 'button-opacity/occlusion', layoutOk ? null : (w >= 900 ? 'stat-cards-not-3-across' : 'stat-cards-not-stacked')].filter(Boolean).join(',')})` : 'PASS (text hero: no photo, cards ' + (w >= 900 ? '3 across' : 'stacked') + ')', fail });
+            continue;
+          }
           rows.push({ page: p, width: w, result: 'FAIL (no .herophoto found)', fail: true });
           failures++;
           continue;
@@ -163,11 +181,13 @@ async function main() {
         const stripHit = data.strip && rectsOverlap(faceViewport, data.strip.rect);
         const buttonHits = data.buttons.map((b) => rectsOverlap(faceViewport, b.rect));
         const anyButtonHit = buttonHits.some(Boolean);
+        // 24px of clear space between the face and any stat card below it (FH161 item 3)
+        const cardHit = (data.cards || []).some((c) => rectsOverlap({ x: faceViewport.x, y: faceViewport.y, w: faceViewport.w, h: faceViewport.h + 24 }, c));
 
         const stripOpacityOk = !data.strip || (data.strip.opacity === 1 && data.strip.unoccluded);
         const buttonsOpacityOk = data.buttons.length === 0 || data.buttons.every((b) => b.opacity === 1 && b.unoccluded);
 
-        const fail = !faceClearance || headlineHit || sentenceHit || stripHit || anyButtonHit || !stripOpacityOk || !buttonsOpacityOk;
+        const fail = !faceClearance || headlineHit || sentenceHit || stripHit || anyButtonHit || cardHit || !stripOpacityOk || !buttonsOpacityOk;
         if (fail) failures++;
         const detail = [
           faceClearance ? null : 'face-clearance',
@@ -175,6 +195,7 @@ async function main() {
           sentenceHit ? 'sentence-over-face' : null,
           stripHit ? 'strip-over-face' : null,
           anyButtonHit ? 'button-over-face' : null,
+          cardHit ? 'stat-card-over-face' : null,
           stripOpacityOk ? null : 'strip-opacity/occlusion',
           buttonsOpacityOk ? null : 'button-opacity/occlusion',
         ].filter(Boolean).join(',');

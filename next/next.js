@@ -28,8 +28,13 @@
       label: 'Health: the story',
     },
     manufacturing_vision: {
-      src: '/Intelligent_Business_Process_Hub/Manufacturing/Manufacturing_Industry_Film_v1.mp4',
+      src: '/Intelligent_Business_Process_Hub/Manufacturing/Manufacturing_Industry_Film_v2.mp4',
       label: 'Manufacturing: the story',
+    },
+    // FH161 item 9: Sunita Raghavan's hero film (Education had none).
+    education_vision: {
+      src: '/Intelligent_Business_Process_Hub/Education/Education_Industry_Film_v1.mp4',
+      label: 'State, local and education: the story',
     },
     professionalservices_vision: {
       src: '/Intelligent_Business_Process_Hub/ProfessionalServices/ProfessionalServices_Industry_Film_v1.mp4',
@@ -49,7 +54,7 @@
     },
     outcome2: {
       src: '/Intelligent_Business_Process_Hub/Hospitality/Outcomes/Hospitality_2_Group_and_Events_Sales.mp4',
-      label: 'Group and events sales: 1:08',
+      label: 'Group and events sales: 1:07',
     },
     outcome3: {
       src: '/Intelligent_Business_Process_Hub/Hospitality/Outcomes/Hospitality_3_Procure_to_Pay.mp4',

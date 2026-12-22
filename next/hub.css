@@ -447,3 +447,11 @@ tr:hover .oname{color:#1e40af}
 @media (max-width:420px){
   .indgrid{grid-template-columns:minmax(0,1fr)!important}
 }
+
+/* FH161: hero film poster. Below 1200px the hero stacks and the poster box widens to 500-960px; at the
+   fixed 250px height that is a 2:1 to 4:1 letterbox, which cannot hold a whole head with space above the
+   hair and still clear the centred play button. Give it room (440px) from 621 to 1199px; phones and the
+   >=1200px side-by-side card keep the original 250px. The play button stays centred (.play inset:0) everywhere. */
+@media (min-width:621px) and (max-width:1199px){
+  .vcard .vi>img{height:440px!important}
+}

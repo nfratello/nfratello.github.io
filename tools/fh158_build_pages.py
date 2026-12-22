@@ -47,7 +47,7 @@ SWITCH = [
     dict(name='FRP Advisory', place='UK', badge='sw', fig='34%', figl='lower licensing costs; CRM adoption 42% to 62%',
          frm='Salesforce', to='Dynamics 365 Sales and Customer Insights - Journeys', time='3 months'),
     dict(name='Barona', place='Finland', badge='sw', fig='Under 5 months', figl='for every business unit to go live on one CRM',
-         frm='Salesforce, used since 2009', to='Dynamics 365 Sales and Customer Service', time='Under 5 months'),
+         frm='Salesforce, used since 2009', to='Dynamics 365 Sales and Customer Service', time=None),
     dict(name='Eide Bailly', place='US', badge='sw', fig='6 months', figl='to complete the move from Salesforce to Dynamics 365',
          frm='Salesforce', to='Dynamics 365 Customer Service', time='6 months'),
     dict(name='RWDI', place='Engineering', badge='sw', fig='2,000 to 3,000', figl='hours saved a year in project management',
@@ -167,13 +167,33 @@ def art_box(file):
 
 
 
-def logo_window(c, h=LOGO_H):
+def logo_class(aspect):
+    """FH161 optical size class, from the visible-artwork aspect ratio (width / height)."""
+    if aspect > 3.0:
+        return 'w'   # wide wordmark: fit to width, at most 70% of the tile (and inside the 56% height safe box)
+    if aspect >= 1.5:
+        return 'm'   # medium: about 34px tall at 1024px
+    return 's'       # square or crest: about 44px tall
+
+
+def logo_window(c):
+    """FH161: each logo is shown through a window cut to its measured visible artwork (empty padding is
+    never drawn, the file itself is untouched), sized by class so equal-class marks read at equal size:
+    wide wordmarks one shared width (<=70% of the tile), medium marks 34px tall, square marks and crests 44px tall.
+    Sizes are CSS (percent insets), so the same markup holds at every viewport width."""
     (cw, ch), (x0, y0, x1, y1) = art_box(c['logo_file'])
-    s = h / float(y1 - y0)
-    assert s <= 1.0, 'would upscale %s' % c['name']
-    return ('<span class="lg" style="width:%.2fpx;height:%dpx"><img src="../logos/%s" alt="%s logo" loading="lazy" '
-            'style="width:%.2fpx;height:%.2fpx;left:%.2fpx;top:%.2fpx"></span>'
-            % ((x1 - x0) * s, h, c['logo_file'], esc(c['name']), cw * s, ch * s, -x0 * s, -y0 * s))
+    aw, ah = float(x1 - x0), float(y1 - y0)
+    k = logo_class(aw / ah)
+    return ('<span class="lg lg-%s" style="--ar:%.4f"><img src="../logos/%s" alt="%s logo" loading="lazy" '
+            'style="width:%.4f%%;height:%.4f%%;left:%.4f%%;top:%.4f%%"></span>'
+            % (k, aw / ah, c['logo_file'], esc(c['name']), cw / aw * 100, ch / ah * 100, -x0 / aw * 100, -y0 / ah * 100))
+
+
+def logo_tile(c):
+    """Wall/switch-card tile content: the sized logo, or the customer's name when its only official file cannot be read at tile size."""
+    if c.get('wall_display') == 'name' or not c.get('logo_file'):
+        return '<span class="lgn">%s</span>' % esc(c['name'])
+    return logo_window(c)
 
 
 # ---------------------------------------------------------------- Salesforce page
@@ -181,7 +201,7 @@ def build_salesforce():
     head_style = '''<style>
 /* FH160: narrow-width (<900px) stacked hero photo band crop, tuned to keep the whole face in frame. */
 @media (max-width:1199px){
-  .herophoto{object-position:99% 100% !important}
+  .herophoto{object-position:90% 20% !important}
 }
 /* FH158 */
 .kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
@@ -223,7 +243,7 @@ def build_salesforce():
 <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:20px"><img src="../logos/lockup-copilot-salesforce.png" alt="Copilot and Salesforce" width="271" height="40" style="height:40px;width:auto;display:block"><img src="../logos/lockup-copilot-dynamics365.png" alt="Copilot and Dynamics 365" width="271" height="40" style="height:40px;width:auto;display:block"></div>
 <div style="display:flex;gap:12px;margin-top:22px;flex-wrap:wrap">%s%s</div></div></div>
 </div>
-<div class="heropill" style="position:absolute;right:24px;bottom:16px;background:rgba(8,22,40,.75);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:5px 13px;font-size:13px;color:#e2e8f0">Account Executive, Contoso Software</div><img class="herophoto" src="../assets/img/hightech-hero-wide.png" alt="" style="width:46%%;object-position:98%% 99%%"><div class="herofade" style="width:46%%"></div></div>
+<div class="heropill" style="position:absolute;right:24px;bottom:16px;background:rgba(8,22,40,.75);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:5px 13px;font-size:13px;color:#e2e8f0">Account Executive, Contoso Software</div><img class="herophoto" src="../assets/img/hightech-outcome1-card.jpg" alt="" style="width:46%%;object-position:80%% 20%%"><div class="herofade" style="width:46%%"></div></div>
 <div class="dark" style="padding:0 0 34px"><div class="wrap"><div class="kpis">%s%s%s</div></div></div>
 ''' % (chip_primary('See your two paths', '#paths'),
        chip_ghost('Join the Activate public preview', SIGNUP, True),
@@ -257,7 +277,7 @@ def build_salesforce():
        p2, chip_dark('Join the Activate public preview', SIGNUP, True))
 
     out += '''<div id="compare" class="wrap" style="padding:38px 32px 34px"><div class="eyebrow">Side by side</div><h2 style="margin:6px 0 16px">What changes between the two paths</h2>
-<div class="card tablewrap" style="overflow:hidden;position:relative"><div class="gline" style="border-radius:0"></div><table class="cmp"><thead><tr><th></th><th>Salesforce in Copilot</th><th><div class="hd2"><img src="../assets/img/hubhome-49b5b6959909a09a.svg" alt="">Dynamics&nbsp;365 in Copilot</div></th></tr></thead><tbody>
+<div class="card tablewrap" style="overflow:hidden;position:relative"><div class="gline" style="border-radius:0"></div><table class="cmp"><thead><tr><th></th><th>Salesforce in Copilot</th><th>Dynamics&nbsp;365 in Copilot</th></tr></thead><tbody>
 <tr><td>Status</td><td>Public preview</td><td>Generally available</td></tr>
 <tr><td>Prebuilt skills</td><td>38+ sales skills</td><td>57+ sales and service skills, plus 39+ finance and operations skills</td></tr>
 <tr><td>How CRM data reaches Copilot</td><td>Authenticated Salesforce MCP access through the connector</td><td>Dynamics&nbsp;365 data natively integrated with Work IQ</td></tr>
@@ -278,7 +298,8 @@ def build_activate():
     head_style = '''<style>
 /* FH158 */
 [hidden]{display:none!important}
-.akpis{display:grid;gap:14px}
+.akpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:26px}
+@media (max-width:899px){.akpis{grid-template-columns:minmax(0,1fr);gap:14px}}
 .kpi{padding:16px 20px;display:flex;flex-direction:column;gap:4px}
 .kpi b{font-size:30px;font-weight:600;color:#0f172a;line-height:1.1}
 .kpi span{color:#475569;font-size:14px}
@@ -303,18 +324,27 @@ def build_activate():
 .fchip{font:inherit;font-size:13px;cursor:pointer}
 .fchip.on{background:#0f172a;color:#fff;border-color:#0f172a}
 .fchip .n{color:#64748b;margin-left:2px}.fchip.on .n{color:#cbd5e1}
-.sws{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:18px}
-.sw{padding:18px 20px;display:flex;flex-direction:column;gap:8px}
-.lt{display:flex;align-items:center;justify-content:center;height:64px;border:1px solid #e2e8f0;border-radius:12px;background:#fff;overflow:hidden}
+.sws{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 16px;margin-top:18px}
+/* FH161: each card is a subgrid of 7 rows (logo tile, place, badge, figure, figure label, footer, link), so in a row of cards
+   the dividers, the "From ... to ..." blocks and the links all line up whatever the text length. */
+.sw{padding:18px 20px;display:grid;grid-row:span 7;grid-template-rows:subgrid;row-gap:8px;margin-bottom:16px}
+.sw>.ft{align-self:start}
+.lt{display:flex;align-items:center;justify-content:center;height:80px;border:1px solid #e2e8f0;border-radius:12px;background:#fff;overflow:hidden}
 .lt .lgn{font-weight:700;font-size:18px;color:#334155;text-align:center;padding:0 8px}
-.lg{position:relative;display:block;overflow:hidden;flex:none}
+/* FH161 optical sizing: tile safe box = 70% of tile width x 56% of tile height (80px tile -> 44.8px tall). Wide wordmarks
+   (aspect > 3:1) share one width (137px = 44.8px x the narrowest wide mark's 3.06 ratio, always <= 70% of the tile),
+   medium marks (1.5:1 to 3:1) are 34px tall, square marks and crests (< 1.5:1) 44px tall. --ar = visible-artwork aspect ratio. */
+.lg{position:relative;display:block;overflow:hidden;flex:none;aspect-ratio:var(--ar)}
 .lg img{position:absolute;max-width:none;display:block}
+.lg-w{width:min(70%,137px)}
+.lg-m{height:34px}
+.lg-s{height:44px}
 .kk{font-size:12px;letter-spacing:.06em;font-weight:700;text-transform:uppercase;color:#0e7490;display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center}
 .badge{font-size:11px;font-weight:700;letter-spacing:.02em;padding:2px 8px;border-radius:999px;text-transform:none}
 .b-ok{background:#dcfce7;color:#166534}.b-am{background:#fef9c3;color:#854d0e}
 .fig{font-size:32px;font-weight:600;line-height:1.1;color:#0f172a}
 .figl{font-size:14px;color:#475569}
-.ft{font-size:13px;color:#475569;border-top:1px solid #e2e8f0;padding-top:8px;margin-top:auto}
+.ft{font-size:13px;color:#475569;border-top:1px solid #e2e8f0;padding-top:8px}
 .ft b{color:#0f172a}
 .empty{margin-top:18px;padding:18px 22px;color:#334155}
 .ind{margin-top:22px}
@@ -341,7 +371,7 @@ def build_activate():
 
     out += '''<div class="hd"><div class="wrap" style="padding:30px 32px 44px;position:relative">
 <div class="eyebrow"><span class="dot" style="background:#0e7490;box-shadow:0 0 0 3px color-mix(in srgb,#0e7490 35%%,transparent)"></span>Dynamics 365 Activate · Salesforce to Dynamics 365</div>
-<div class="hdgrid" style="display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:36px;align-items:center;margin-top:14px"><div>
+<div class="hdgrid" style="display:grid;grid-template-columns:minmax(0,1fr);gap:0;align-items:center;margin-top:14px"><div>
 <h1 style="font-size:42px">Move to Dynamics&nbsp;365 in months, not years</h1>
 <div style="font-size:18px;color:#e2e8f0;line-height:1.5;margin-top:12px">Activate is Microsoft's AI-assisted way to understand what you run today, decide what to keep, simplify or redesign, and move it to Dynamics&nbsp;365 with guardrails. It starts with Salesforce CRM; SAP ECC is in private preview.</div>
 <div class="irow">%s<span class="sep"></span>%s<span class="sep"></span>%s</div>
@@ -390,7 +420,7 @@ def build_activate():
             slugs.append(SLUG_BY_JSON[c['industry_secondary']])
         for s in slugs:
             counts[s] += 1
-        tile = logo_window(c) if c['logo_file'] else '<span class="lgn">%s</span>' % esc(c['name'])
+        tile = logo_tile(c)
         label, bcls = BADGE[d['badge']]
         kk = esc(LABEL_BY_SLUG[slugs[0]])
         if d['place']:
@@ -405,6 +435,8 @@ def build_activate():
             % (' '.join(slugs), tile, kk, bcls, esc(label), esc(d['fig']), esc(d['figl']), ft, c['story_url']))
     chips = ['<button type="button" class="chip fchip on" data-ind="all" aria-pressed="true">All <span class="n">%d</span></button>' % len(cards)]
     for s, label, _, _ in INDUSTRIES:
+        if counts[s] == 0:
+            continue  # FH161: an industry with no published switch story gets no filter chip (it would lead to an empty grid)
         chips.append('<button type="button" class="chip fchip" data-ind="%s" aria-pressed="false">%s <span class="n">%d</span></button>' % (s, label, counts[s]))
     out += '''<div id="who" style="background:#f4f7fb;padding:40px 0 44px"><div class="wrap"><div class="eyebrow">They made the switch</div><h2 style="margin-top:6px">Companies that moved from Salesforce to Dynamics&nbsp;365</h2>
 <div style="color:#475569;margin-top:4px">Each card is a public Microsoft customer story or post. Filter by industry.</div>
@@ -419,12 +451,13 @@ def build_activate():
     total = 0
     blocks = []
     for s, label, jname, _ in INDUSTRIES:
-        ents = [c for c in LOGOS if c['industry'] == jname and c['logo_file']]
+        ents = [c for c in LOGOS if c['industry'] == jname and c['logo_file'] and not c.get('wall_exclude')]
         total += len(ents)
-        tiles = ''.join('<a class="lt" href="%s" target="_blank" rel="noopener" title="%s">%s</a>' % (c['story_url'], esc(c['name']), logo_window(c)) for c in ents)
+        tiles = ''.join('<a class="lt" href="%s" target="_blank" rel="noopener" title="%s">%s</a>' % (c['story_url'], esc(c['name']), logo_tile(c)) for c in ents)
         blocks.append('<div class="ind" id="wall-%s"><h3>%s <span class="n">%d</span></h3><div class="lw">%s</div></div>' % (s, label, len(ents), tiles))
     out += '<div style="color:#475569;margin-top:4px">%d public customer stories across all ten industries. Each logo links to its Microsoft customer story.</div>' % total
-    out += ''.join(blocks) + '</div>\n'
+    out += ''.join(blocks)
+    out += '<div style="color:#64748b;font-size:13px;margin-top:14px">Weetabix and Ooredoo Qatar show the name only: the only logo file published on their Microsoft story pages is too detailed to read at this size.</div></div>\n'
 
     out += '''<div id="join" class="dark" style="padding:0"><div class="gline" style="border-radius:0"></div><div class="wrap" style="padding:28px 32px;display:flex;align-items:center;gap:24px;flex-wrap:wrap">
 <div><div class="eyebrow">Ready to see your own Salesforce org mapped?</div><div style="font-weight:600;font-size:20px;margin-top:2px">Join the public preview, or talk to your Microsoft account team or partner about an Activate project.</div></div>

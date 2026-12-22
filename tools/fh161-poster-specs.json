@@ -1,0 +1,276 @@
+{
+ "manufacturing-hero-poster.jpg": {
+  "source": "manufacturing-outcome3-card.jpg",
+  "window": [
+   0,
+   0,
+   1280,
+   720
+  ],
+  "clean": true,
+  "heads": [
+   [
+    0.6828,
+    0.1296,
+    0.9018,
+    0.6062
+   ]
+  ],
+  "faces": [
+   [
+    0.695,
+    0.1907,
+    0.8906,
+    0.5986
+   ]
+  ],
+  "objectPosition": "75% 0%",
+  "solvedMarginPx": 7.1,
+  "extendedFraction": 0.125
+ },
+ "hightech-hero-poster.jpg": {
+  "source": "hightech-outcome1-card.jpg",
+  "window": [
+   0,
+   0,
+   1360,
+   768
+  ],
+  "clean": true,
+  "heads": [
+   [
+    0.6254,
+    0.3501,
+    0.8533,
+    0.6053
+   ]
+  ],
+  "faces": [
+   [
+    0.6394,
+    0.3911,
+    0.7804,
+    0.6217
+   ]
+  ],
+  "objectPosition": "50% 0%",
+  "solvedMarginPx": 8.3,
+  "extendedFraction": 0.422
+ },
+ "telecom-hero-poster.jpg": {
+  "source": "telecom-outcome1-card.jpg",
+  "window": [
+   448,
+   0,
+   1100,
+   720
+  ],
+  "clean": true,
+  "heads": [
+   [
+    0.0939,
+    0.1104,
+    0.4559,
+    0.6215
+   ],
+   [
+    0.5922,
+    0.2989,
+    0.7455,
+    0.5497
+   ]
+  ],
+  "faces": [
+   [
+    0.1599,
+    0.1999,
+    0.392,
+    0.5449
+   ],
+   [
+    0.5996,
+    0.334,
+    0.7327,
+    0.5417
+   ]
+  ],
+  "objectPosition": "50% 0%",
+  "solvedMarginPx": -8.6,
+  "extendedFraction": 0.349,
+  "edgeClearancePx": 6
+ },
+ "health-hero-poster.jpg": {
+  "source": "health-outcome1-card.jpg",
+  "window": [
+   0,
+   0,
+   1280,
+   720
+  ],
+  "clean": true,
+  "heads": [
+   [
+    0.6889,
+    0.3146,
+    0.8911,
+    0.6354
+   ]
+  ],
+  "faces": [
+   [
+    0.685,
+    0.37,
+    0.8425,
+    0.6014
+   ]
+  ],
+  "objectPosition": "75% 20%",
+  "solvedMarginPx": 11.1,
+  "extendedFraction": 0.419
+ },
+ "financialservices-hero-poster.jpg": {
+  "source": "financialservices-outcome1-card.jpg",
+  "window": [
+   0,
+   0,
+   1280,
+   720
+  ],
+  "clean": true,
+  "heads": [
+   [
+    0.6778,
+    0.2167,
+    0.8407,
+    0.5578
+   ]
+  ],
+  "faces": [
+   [
+    0.6681,
+    0.2722,
+    0.8296,
+    0.56
+   ]
+  ],
+  "objectPosition": "50% 0%",
+  "solvedMarginPx": 16.2,
+  "extendedFraction": 0.241
+ },
+ "retail-hero-poster.jpg": {
+  "source": "retail-outcome1-card.jpg",
+  "window": [
+   0,
+   0,
+   1280,
+   720
+  ],
+  "clean": true,
+  "heads": [
+   [
+    0.6422,
+    0.3078,
+    0.8043,
+    0.6033
+   ]
+  ],
+  "faces": [
+   [
+    0.6513,
+    0.3486,
+    0.7926,
+    0.6082
+   ]
+  ],
+  "objectPosition": "25% 0%",
+  "solvedMarginPx": 12.8,
+  "extendedFraction": 0.419
+ },
+ "energy-hero-poster.jpg": {
+  "source": "energy-hero-isaac.jpg",
+  "window": [
+   0,
+   0,
+   1020,
+   864
+  ],
+  "clean": true,
+  "heads": [
+   [
+    0.6246,
+    0.3162,
+    0.8218,
+    0.7294
+   ]
+  ],
+  "faces": [
+   [
+    0.6311,
+    0.5098,
+    0.8018,
+    0.7618
+   ]
+  ],
+  "objectPosition": "25% 40%",
+  "solvedMarginPx": 9.6,
+  "extendedFraction": 0.614
+ },
+ "professionalservices-hero-poster.jpg": {
+  "source": "professionalservices-hero-ingrid.jpg",
+  "window": [
+   0,
+   0,
+   960,
+   864
+  ],
+  "clean": true,
+  "heads": [
+   [
+    0.6181,
+    0.4208,
+    0.8588,
+    0.7542
+   ]
+  ],
+  "faces": [
+   [
+    0.6889,
+    0.5083,
+    0.8222,
+    0.7361
+   ]
+  ],
+  "objectPosition": "50% 60%",
+  "solvedMarginPx": 9.5,
+  "extendedFraction": 0.733
+ },
+ "education-hero-poster.jpg": {
+  "source": "education-outcome1-card.jpg",
+  "window": [
+   0,
+   0,
+   1280,
+   720
+  ],
+  "clean": true,
+  "heads": [
+   [
+    0.6296,
+    0.24,
+    0.8607,
+    0.5722
+   ]
+  ],
+  "faces": [
+   [
+    0.64,
+    0.3044,
+    0.8385,
+    0.6
+   ]
+  ],
+  "objectPosition": "50% 0%",
+  "solvedMarginPx": 8.5,
+  "extendedFraction": 0.241
+ }
+}

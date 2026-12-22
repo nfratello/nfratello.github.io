@@ -87,7 +87,7 @@ async function main() {
             if (255 - d[i] > 24 || 255 - d[i + 1] > 24 || 255 - d[i + 2] > 24) { if (y < minY) minY = y; if (y > maxY) maxY = y; }
           }
           out.push({
-            alt: img.alt, w: tr.width, h: tr.height, artH: maxY - minY + 1,
+            alt: img.alt, w: tr.width, h: tr.height, artH: maxY - minY + 1, artW: lr.width, cls: lg.className.replace('lg lg-', ''),
             centerOff: (lr.top + minY + (maxY - minY + 1) / 2) - (tr.top + tr.height / 2),
             upscaled: ir.width > img.naturalWidth + 0.5 || ir.height > img.naturalHeight + 0.5,
           });
@@ -96,9 +96,14 @@ async function main() {
       });
       if (tiles.length) {
         const logos = tiles.filter((t) => !t.text);
-        const hs = logos.map((t) => t.artH);
-        const spread = Math.max(...hs) - Math.min(...hs);
-        log(spread <= 2, `${p}: ${logos.length} logo tiles, visible artwork height ${Math.min(...hs)}-${Math.max(...hs)}px (spread ${spread}px, limit 2)`);
+        // FH161: optical sizing by class replaces FH158's single-height rule. Within a class the controlled dimension
+        // (wide: width; medium and square: height) must match within 4px (the full class report is tools/fh161-logo-check.js).
+        for (const [k, dim] of [['w', 'artW'], ['m', 'artH'], ['s', 'artH']]) {
+          const vs = logos.filter((t) => t.cls === k).map((t) => t[dim]);
+          if (!vs.length) continue;
+          const spread = Math.max(...vs) - Math.min(...vs);
+          log(spread <= 4, `${p}: ${vs.length} ${k === 'w' ? 'wide' : k === 'm' ? 'medium' : 'square'} logos, ${dim === 'artW' ? 'width' : 'height'} ${Math.min(...vs).toFixed(0)}-${Math.max(...vs).toFixed(0)}px (spread ${spread.toFixed(1)}px, limit 4)`);
+        }
         const off = logos.filter((t) => Math.abs(t.centerOff) > 2);
         log(off.length === 0, `${p}: logos vertically centred within 2px (${off.length} off: ${off.map((o) => o.alt + ' ' + o.centerOff.toFixed(1)).join(', ')})`);
         log(!logos.some((t) => t.upscaled), `${p}: no logo upscaled beyond its natural pixels`);

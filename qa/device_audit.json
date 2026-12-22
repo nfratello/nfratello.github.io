@@ -3913,5 +3913,126 @@
     "screenFacesUser": true,
     "gazeOnScreen": true,
     "action": "Role photo at a laptop, screen facing him, back to camera, gaze on screen."
+  },
+  {
+    "file": "next/assets/img/manufacturing-hero-poster.jpg",
+    "industry": "manufacturing",
+    "scene": "hero poster (FH161)",
+    "device": "tablet",
+    "source": "manufacturing-outcome3-card.jpg",
+    "method": "poster is the approved banner photo manufacturing-outcome3-card.jpg plus a blurred navy edge extension; reviewed by eye and by tools/fh161-hero-poster-check.js",
+    "screenFacesUser": true,
+    "gazeOnScreen": true,
+    "action": "Pass: Marcus Bell holds a tablet whose screen faces him; the camera sees its back and edge."
+  },
+  {
+    "file": "next/assets/img/hightech-hero-poster.jpg",
+    "industry": "hightech",
+    "scene": "hero poster (FH161)",
+    "device": "laptop",
+    "source": "hightech-outcome1-card.jpg",
+    "method": "poster is the approved banner photo hightech-outcome1-card.jpg plus a blurred navy edge extension; reviewed by eye and by tools/fh161-hero-poster-check.js",
+    "screenFacesUser": true,
+    "gazeOnScreen": true,
+    "action": "Pass: Lucia Ferreira: laptop back to the camera (screen faces her), she looks to camera; no screen visible."
+  },
+  {
+    "file": "next/assets/img/telecom-hero-poster.jpg",
+    "industry": "telecom",
+    "scene": "hero poster (FH161)",
+    "device": "laptop",
+    "source": "telecom-outcome1-card.jpg",
+    "method": "poster is the approved banner photo telecom-outcome1-card.jpg plus a blurred navy edge extension; reviewed by eye and by tools/fh161-hero-poster-check.js",
+    "screenFacesUser": true,
+    "gazeOnScreen": true,
+    "action": "Pass: Rhea Banerjee types on a laptop whose back faces the camera; screen faces her."
+  },
+  {
+    "file": "next/assets/img/health-hero-poster.jpg",
+    "industry": "health",
+    "scene": "hero poster (FH161)",
+    "device": "laptop",
+    "source": "health-outcome1-card.jpg",
+    "method": "poster is the approved banner photo health-outcome1-card.jpg plus a blurred navy edge extension; reviewed by eye and by tools/fh161-hero-poster-check.js",
+    "screenFacesUser": true,
+    "gazeOnScreen": true,
+    "action": "Pass: Angela Ruiz looks at a laptop whose back faces the camera; screen faces her."
+  },
+  {
+    "file": "next/assets/img/financialservices-hero-poster.jpg",
+    "industry": "financialservices",
+    "scene": "hero poster (FH161)",
+    "device": "phone and laptop",
+    "source": "financialservices-outcome1-card.jpg",
+    "method": "poster is the approved banner photo financialservices-outcome1-card.jpg plus a blurred navy edge extension; reviewed by eye and by tools/fh161-hero-poster-check.js",
+    "screenFacesUser": true,
+    "gazeOnScreen": true,
+    "action": "Pass: James Whitfield: phone at his ear, laptop back to the camera; screen faces him."
+  },
+  {
+    "file": "next/assets/img/retail-hero-poster.jpg",
+    "industry": "retail",
+    "scene": "hero poster (FH161)",
+    "device": "laptop",
+    "source": "retail-outcome1-card.jpg",
+    "method": "poster is the approved banner photo retail-outcome1-card.jpg plus a blurred navy edge extension; reviewed by eye and by tools/fh161-hero-poster-check.js",
+    "screenFacesUser": true,
+    "gazeOnScreen": true,
+    "action": "Pass: Maya Thompson looks at a laptop whose back faces the camera; screen faces her."
+  },
+  {
+    "file": "next/assets/img/energy-hero-poster.jpg",
+    "industry": "energy",
+    "scene": "hero poster (FH161)",
+    "device": "tablet",
+    "source": "energy-hero-isaac.jpg",
+    "method": "poster is the approved banner photo energy-hero-isaac.jpg plus a blurred navy edge extension; reviewed by eye and by tools/fh161-hero-poster-check.js",
+    "screenFacesUser": true,
+    "gazeOnScreen": true,
+    "action": "Pass: Isaac Adeyemi holds a rugged tablet; the camera sees its back and edge, screen faces him."
+  },
+  {
+    "file": "next/assets/img/professionalservices-hero-poster.jpg",
+    "industry": "professionalservices",
+    "scene": "hero poster (FH161)",
+    "device": "laptop",
+    "source": "professionalservices-hero-ingrid.jpg",
+    "method": "poster is the approved banner photo professionalservices-hero-ingrid.jpg plus a blurred navy edge extension; reviewed by eye and by tools/fh161-hero-poster-check.js",
+    "screenFacesUser": true,
+    "gazeOnScreen": true,
+    "action": "Pass: Ingrid Halvorsen: laptop top edge only, back to the camera; screen faces her."
+  },
+  {
+    "file": "next/assets/img/education-hero-poster.jpg",
+    "industry": "education",
+    "scene": "hero poster (FH161)",
+    "device": "laptop",
+    "source": "education-outcome1-card.jpg",
+    "method": "poster is the approved banner photo education-outcome1-card.jpg plus a blurred navy edge extension; reviewed by eye and by tools/fh161-hero-poster-check.js",
+    "screenFacesUser": true,
+    "gazeOnScreen": true,
+    "action": "Pass: Sunita Raghavan types on a laptop whose back faces the camera; screen faces her."
+  },
+  {
+    "file": "Intelligent_Business_Process_Hub/Manufacturing/Manufacturing_Industry_Film_v2.mp4",
+    "industry": "Manufacturing",
+    "video": "Intelligent_Business_Process_Hub/Manufacturing/Manufacturing_Industry_Film_v2.mp4",
+    "scene": "all scenes (FH161 hero film)",
+    "device": "tablet",
+    "method": "contact sheet review of every scene (frames are frozen stills of one approved photo)",
+    "screenFacesUser": true,
+    "gazeOnScreen": true,
+    "action": "Pass: Marcus Bell: every scene is a frozen still of the same approved photo; tablet screen faces him, camera sees its back/edge, he looks at it."
+  },
+  {
+    "file": "Intelligent_Business_Process_Hub/Education/Education_Industry_Film_v1.mp4",
+    "industry": "Education",
+    "video": "Intelligent_Business_Process_Hub/Education/Education_Industry_Film_v1.mp4",
+    "scene": "all scenes (FH161 hero film)",
+    "device": "laptop",
+    "method": "contact sheet review of every scene (frames are frozen stills of one approved photo)",
+    "screenFacesUser": true,
+    "gazeOnScreen": true,
+    "action": "Pass: Sunita Raghavan: every scene is a frozen still of the same approved photo; laptop back to the camera, screen faces her, she looks at it."
   }
 ]

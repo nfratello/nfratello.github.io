@@ -14,6 +14,8 @@ const { launchBrowser } = require('./lib');
   for (const f of fs.readdirSync(dir).filter((n) => n.endsWith('.html'))) {
     await page.goto('file:///' + path.join(dir, f).replace(/\\/g, '/'));
     await page.evaluate(() => document.fonts.ready);
+    // FH161: wait for every image to decode before the screenshot (a large photo could still be loading on the first frame)
+    await page.evaluate(() => Promise.all(Array.from(document.images).map((i) => (i.decode ? i.decode().catch(() => {}) : null))));
     await page.waitForTimeout(150);
     await page.screenshot({ path: path.join(dir, f.replace(/\.html$/, '.png')) });
   }

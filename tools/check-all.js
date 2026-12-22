@@ -55,6 +55,8 @@ const CHECKS = [
   ['logo-official (FH156)', 'logo-official-check.js'],
   ['hero-face-overlay (FH160)', 'fh160-hero-check.js'],
   ['salesforce-activate-pages (FH158)', 'fh158-pages-check.js'],
+  ['hero-poster+chips (FH161)', 'fh161-hero-poster-check.js'],
+  ['logo-sizing (FH161)', 'fh161-logo-check.js', { report: true }],
 ];
 
 // How many check scripts run at once. Each may itself open several browser
@@ -70,7 +72,7 @@ function runCheck(script, env) {
   return new Promise((resolve) => {
     execFile('node', [path.join(__dirname, script)], { encoding: 'utf8', maxBuffer: 1024 * 1024 * 64, env }, (err, stdout) => {
       const tail = stdout.trim().split('\n').slice(-1)[0];
-      resolve({ pass: !err, tail: tail || (err && err.message) });
+      resolve({ pass: !err, tail: tail || (err && err.message), out: stdout });
     });
   });
 }
@@ -88,12 +90,12 @@ async function main() {
   }
   const env = Object.assign({}, process.env, wsEndpoint ? { CHECK_ALL_WS_ENDPOINT: wsEndpoint } : {});
 
-  const outcomes = await runPool(CHECKS, CONCURRENCY, async ([label, script]) => {
+  const outcomes = await runPool(CHECKS, CONCURRENCY, async ([label, script, opts]) => {
     const t0 = Date.now();
     process.stderr.write(`[start] ${label}\n`);
     const r = await runCheck(script, env);
     process.stderr.write(`[done]  ${label} (${Math.round((Date.now() - t0) / 1000)}s) ${r.pass ? 'PASS' : 'FAIL'}\n`);
-    return { label, pass: r.pass, tail: r.tail };
+    return { label, pass: r.pass, tail: r.tail, report: opts && opts.report ? r.out : null };
   });
 
   if (browserServer) await browserServer.close();
@@ -103,6 +105,8 @@ async function main() {
   for (const r of outcomes) {
     console.log(`${r.label.padEnd(32)} | ${(r.pass ? 'PASS' : 'FAIL').padEnd(6)} | ${r.tail}`);
   }
+  // FH161: the logo measurement report (min and max visible-artwork width and height per size class at 1024 px)
+  for (const r of outcomes) if (r.report) console.log(`\n${r.label} report\n${r.report.trim()}`);
   const hardFailures = outcomes.filter((r) => !r.pass && !r.label.includes('(advisory)'));
   const elapsedS = Math.round((Date.now() - start) / 1000);
   console.log(`\n${hardFailures.length === 0 ? 'ALL CHECKS PASS' : hardFailures.length + ' CHECK(S) FAILED'} — ${CHECKS.length} checks in ${elapsedS}s (concurrency ${CONCURRENCY}${wsEndpoint ? ', shared browser' : ''})`);

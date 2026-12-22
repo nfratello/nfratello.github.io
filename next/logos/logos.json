@@ -262,7 +262,9 @@
       "width": 640,
       "height": 640,
       "retrieved_date": "2026-12-21",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-21",
+      "wall_display": "name",
+      "wall_note": "FH161: the only published logo is a detailed roundel whose lettering cannot be read at tile size; no other asset on the story page, so the wall shows the name."
     },
     {
       "name": "Siemens Smart Infrastructure",
@@ -581,7 +583,9 @@
       "width": 640,
       "height": 640,
       "retrieved_date": "2026-12-21",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-21",
+      "wall_display": "name",
+      "wall_note": "FH161: the only published logo is a red square with a small wordmark that cannot be read at tile size; no other asset on the story page, so the wall shows the name."
     },
     {
       "name": "TalkTalk Group",
@@ -793,7 +797,29 @@
       "width": 640,
       "height": 640,
       "retrieved_date": "2026-12-21",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-21",
+      "wall_exclude": true,
+      "wall_note": "FH161: its only published logo file carries a dark box around the VitruCare 365 product mark (not transparent, no alternative asset on the story page), so it is replaced on the wall by Navigate BioPharma. Kept here for provenance."
+    },
+    {
+      "name": "Navigate BioPharma",
+      "industry": "Health and Life Sciences",
+      "story_url": "https://www.microsoft.com/en/customers/story/24345-navigate-biopharma-dynamics-365-project-operations",
+      "story_title": "Navigate BioPharma streamlines drug development with Dynamics 365",
+      "story_date": null,
+      "products": [
+        "Dynamics 365 Project Operations",
+        "Dynamics 365 Sales"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": "navigate-biopharma.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/24345_Navigate%20BioPharma%20Logo",
+      "format": "png",
+      "width": 640,
+      "height": 640,
+      "retrieved_date": "2026-12-22",
+      "last_checked": "2026-12-22",
+      "added_note": "FH161 replacement for Dynamic Health Systems (Dynamics 365 customer story with its own on-page logo, transparent background)."
     },
     {
       "name": "ABN AMRO",
