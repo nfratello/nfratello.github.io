@@ -14,6 +14,35 @@
       src: '/Intelligent_Business_Process_Hub/Hospitality/Hospitality_Industry_Film_v1.1.mp4',
       label: "Hospitality and travel: the story",
     },
+    // FH159: per-industry hero films (bare 'vision' stays Hospitality's).
+    energy_vision: {
+      src: '/Intelligent_Business_Process_Hub/Energy/Energy_Industry_Film_v1.mp4',
+      label: 'Energy: the story',
+    },
+    financialservices_vision: {
+      src: '/Intelligent_Business_Process_Hub/FinancialServices/FinancialServices_Industry_Film_v1.mp4',
+      label: 'Financial services: the story',
+    },
+    health_vision: {
+      src: '/Intelligent_Business_Process_Hub/Health/Health_Industry_Film_v1.mp4',
+      label: 'Health: the story',
+    },
+    manufacturing_vision: {
+      src: '/Intelligent_Business_Process_Hub/Manufacturing/Manufacturing_Industry_Film_v1.mp4',
+      label: 'Manufacturing: the story',
+    },
+    professionalservices_vision: {
+      src: '/Intelligent_Business_Process_Hub/ProfessionalServices/ProfessionalServices_Industry_Film_v1.mp4',
+      label: 'Professional services: the story',
+    },
+    retail_vision: {
+      src: '/Intelligent_Business_Process_Hub/Retail/Retail_Industry_Film_v1.mp4',
+      label: 'Retail: the story',
+    },
+    telecom_vision: {
+      src: '/Intelligent_Business_Process_Hub/Telecom/Telecom_Industry_Film_v1.mp4',
+      label: 'Telecom: the story',
+    },
     outcome1: {
       src: '/Intelligent_Business_Process_Hub/Hospitality/Outcomes/Hospitality_1_Disruption_Recovery.mp4',
       label: 'Disruption recovery: 1:05',
@@ -51,6 +80,10 @@
     manufacturing_outcome5: {
       src: '/Intelligent_Business_Process_Hub/Manufacturing/Outcomes/Manufacturing_5_Installed_Equipment_Service.mp4',
       label: 'Installed equipment service: 1:00',
+    },
+    hightech_vision: {
+      src: '/Intelligent_Business_Process_Hub/HighTech/HighTech_Industry_Film_v2.mp4',
+      label: 'Contoso Software: the story',
     },
     hightech_outcome1: {
       src: '/Intelligent_Business_Process_Hub/HighTech/Outcomes/HighTech_1_Quote_to_Cash_for_Subscriptions.mp4',
