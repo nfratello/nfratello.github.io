@@ -25,12 +25,12 @@
  "HighTech": {
   "banner": "hightech-outcome1-card.jpg",
   "poster": "hightech-hero-poster.jpg",
-  "wholeImagePercentDifferent": 49.6,
+  "wholeImagePercentDifferent": 50.0,
   "bannerReuseFail": false,
   "personaCloseup": true,
   "personaConfirmed": "different-character",
   "personaNote": "Fatima Noor (Returns Coordinator), a different named character in the same story, not Lucia Ferreira -- never captioned or implied as Lucia",
-  "faceRegionPercentDifferent": 39.8,
+  "faceRegionPercentDifferent": 50.4,
   "bannerFacePositionMatchFail": false
  },
  "Telecom": {
@@ -47,12 +47,12 @@
  "Health": {
   "banner": "health-outcome1-card.jpg",
   "poster": "health-hero-poster.jpg",
-  "wholeImagePercentDifferent": 44.5,
+  "wholeImagePercentDifferent": 59.8,
   "bannerReuseFail": false,
   "personaCloseup": true,
   "personaConfirmed": "different-character",
   "personaNote": "a different named character in the same story, not the page persona -- never captioned or implied as the persona",
-  "faceRegionPercentDifferent": 47.3,
+  "faceRegionPercentDifferent": 46.5,
   "bannerFacePositionMatchFail": false
  },
  "FinancialServices": {
@@ -80,34 +80,34 @@
  "Energy": {
   "banner": "energy-hero-isaac.jpg",
   "poster": "energy-hero-poster.jpg",
-  "wholeImagePercentDifferent": 50.0,
+  "wholeImagePercentDifferent": 48.8,
   "bannerReuseFail": false,
   "personaCloseup": true,
   "personaConfirmed": "different-character",
   "personaNote": "Nadia Haddad at the storm command centre, not Isaac Adeyemi -- never captioned or implied as Isaac",
-  "faceRegionPercentDifferent": 42.2,
+  "faceRegionPercentDifferent": 48.8,
   "bannerFacePositionMatchFail": false
  },
  "ProfessionalServices": {
   "banner": "professionalservices-hero-ingrid.jpg",
   "poster": "professionalservices-hero-poster.jpg",
-  "wholeImagePercentDifferent": 26.6,
+  "wholeImagePercentDifferent": 54.7,
   "bannerReuseFail": false,
   "personaCloseup": true,
   "personaConfirmed": "different-character",
   "personaNote": "a different named character in the same story, not Ingrid Halvorsen -- never captioned or implied as Ingrid",
-  "faceRegionPercentDifferent": 53.1,
+  "faceRegionPercentDifferent": 42.6,
   "bannerFacePositionMatchFail": false
  },
  "Education": {
   "banner": "education-outcome1-card.jpg",
   "poster": "education-hero-poster.jpg",
-  "wholeImagePercentDifferent": 47.3,
+  "wholeImagePercentDifferent": 48.8,
   "bannerReuseFail": false,
   "personaCloseup": true,
   "personaConfirmed": "different-character",
   "personaNote": "a facilities colleague in the server room, not Sunita Raghavan -- never captioned or implied as Sunita",
-  "faceRegionPercentDifferent": 44.5,
+  "faceRegionPercentDifferent": 47.7,
   "bannerFacePositionMatchFail": false
  }
 }

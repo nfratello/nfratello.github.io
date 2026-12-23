@@ -2,6 +2,26 @@
   "_comment": "FH157 customer logo repository. One entry per customer. Sources: Microsoft customer story pages (microsoft.com/en/customers/story/...), logo file taken directly from the page's own CDN asset. Never redrawn/recolored/AI-generated/cropped from a photo. logo_file:null entries have no usable on-page logo and are listed under Needs Nick in Scout_Report_FH157.md. retrieved_date is when Scout fetched the asset.",
   "customers": [
     {
+      "name": "EY",
+      "industry": "Professional Services",
+      "story_url": "https://www.microsoft.com/en/customers/story/1757835892038397352-ey-global-dynamics-365-professional-services-en-united-states",
+      "story_title": "EY teams unite globally with Dynamics 365 Sales",
+      "story_date": "2024-04-24",
+      "products": [
+        "Dynamics 365 Sales",
+        "Microsoft Copilot for Sales"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": "ey.png",
+      "logo_source_url": "https://www.ey.com/ (official EY logo: yellow beam, dark EY letters, \"Building a better working world\" tagline -- single approved colour lockup)",
+      "format": "png",
+      "width": 1912,
+      "height": 2208,
+      "retrieved_date": "2026-12-22",
+      "last_checked": "2026-12-22",
+      "logo_note": "FH166 item 3: featured, double-width tile at the head of the Professional services peer wall. Fetched the story directly to confirm wording: \"In late 2023, EY rolled out Dynamics 365 Sales to 3,000 users in South Africa and Singapore, and by early 2024, locations across the US and Canada went live, bringing the total to around 25,000 users\"; Jeremy Hallett (Global Markets Enablement Leader, Ernst & Young LLP) on \"around 100,000 users\"; \"nearly 400,000 employees at 700 offices in 150 countries\". The story and ey.com's own June 2024 newsroom post both say only \"legacy customer relationship management (CRM) system\" -- neither names Salesforce, so EY is NOT placed on the Salesforce switch cards (checked both pages directly, see Scout_Report_FH166.md)."
+    },
+    {
       "name": "FRP Advisory",
       "industry": "Professional Services",
       "story_url": "https://www.microsoft.com/en/customers/story/25864-frp-advisory-dynamics-365-customer-insights",
@@ -140,14 +160,14 @@
         "Professional Services"
       ],
       "switched_from_salesforce": "assessing",
-      "logo_file": null,
-      "logo_source_url": null,
-      "format": null,
-      "width": null,
-      "height": null,
-      "retrieved_date": "2026-12-21",
-      "last_checked": "2026-12-21",
-      "needs_nick": "Re-checked 2026-12-21: fetched the story page HTML and enumerated every cdn-dynmedia image, including the d-none share-card blocks. Only \"Apollo Travel Group Header Image\", \"Apollo Travel Group Story Thumbnail\" and generic card backgrounds exist; no \"...Logo\" asset belongs to this story (the only Logo assets on the page are other customers in the related-stories carousel). No genuine on-page logo, so none downloaded."
+      "logo_file": "apollo.png",
+      "logo_source_url": "https://www.apollo.se/ (DERTOUR Group brand-refresh announcement, Dec 2026: https://www.dertour-group.com/en/a-new-chapter-behind-apollos-biggest-brand-transformation/)",
+      "format": "png",
+      "width": 364,
+      "height": 94,
+      "retrieved_date": "2026-12-22",
+      "last_checked": "2026-12-22",
+      "logo_note": "FH166: the story's only on-page asset is a header/thumbnail photo (re-confirmed, see history above), so the wordmark was sourced from the company's own current brand identity instead -- Apollo (part of DERTOUR Group, the Nordic tour operator the story is actually about, confirmed by reading the full story text: \"Apollo is among the Nordic region's leading tour operators\", Sweden) relaunched its logo in Dec 2026 (the lowercase \"apollo\" wordmark + sunrise/bird mark kept from the old brand, per DERTOUR Group's own announcement). Verified this is the correct, current company -- not Apollo.io, Apollo Hospitals, Apollo Tyres or Apollo Global Management, all unrelated companies that also use \"Apollo\"."
     },
     {
       "name": "Comcast",
@@ -159,14 +179,14 @@
         "Dynamics 365 Activate"
       ],
       "switched_from_salesforce": "assessing",
-      "logo_file": null,
-      "logo_source_url": null,
-      "format": null,
-      "width": null,
-      "height": null,
-      "retrieved_date": "2026-12-21",
-      "last_checked": "2026-12-21",
-      "needs_nick": "Confirmed no usable logo: named only in the Sept 9, 2026 Activate blog post, no customer story page. Per Nick (FH157b) leave logo_file null; do NOT show on the logo wall or contact sheet. Any text-only Comcast quote card stays as is."
+      "logo_file": "comcast.png",
+      "logo_source_url": "https://en.wikipedia.org/wiki/File:Comcast_Logo.svg (Wikimedia/Wikipedia, official current Comcast wordmark + NBCUniversal peacock, trademark notice applies)",
+      "format": "png",
+      "width": 3200,
+      "height": 1265,
+      "retrieved_date": "2026-12-22",
+      "last_checked": "2026-12-22",
+      "logo_note": "FH166: the Sept 9, 2026 Activate blog post names Comcast (Sathish Arumugam quote) but, as FH157b found, has no logo asset of its own. Sourced the current official Comcast logo from Wikimedia per the prompt's source-3 fallback (never redrawn)."
     },
     {
       "name": "Ziwi Pets",
@@ -178,14 +198,14 @@
         "Dynamics 365 Activate"
       ],
       "switched_from_salesforce": "assessing",
-      "logo_file": null,
-      "logo_source_url": null,
-      "format": null,
-      "width": null,
-      "height": null,
-      "retrieved_date": "2026-12-21",
-      "last_checked": "2026-12-21",
-      "needs_nick": "Confirmed no usable logo: named only in the Sept 9, 2026 Activate blog post, no customer story page. Per Nick (FH157b) leave logo_file null; do NOT show on the logo wall or contact sheet. Any text-only Comcast quote card stays as is."
+      "logo_file": "ziwi-pets.png",
+      "logo_source_url": "https://www.ziwipets.com/ (official site header/brand lockup -- whale-tail mark + ZIWI wordmark + \"Taste life in New Zealand\")",
+      "format": "png",
+      "width": 1528,
+      "height": 962,
+      "retrieved_date": "2026-12-22",
+      "last_checked": "2026-12-22",
+      "logo_note": "FH166: same blog post as Comcast, no on-page logo asset. Sourced the official lockup directly from ziwipets.com per the prompt's source-2 order."
     },
     {
       "name": "Lifetime Products",
@@ -259,12 +279,12 @@
       "logo_file": "weetabix.png",
       "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/26314_Weetabix%20Logo",
       "format": "png",
-      "width": 640,
-      "height": 640,
+      "width": 327,
+      "height": 202,
       "retrieved_date": "2026-12-21",
-      "last_checked": "2026-12-21",
-      "wall_display": "name",
-      "wall_note": "FH161: the only published logo is a detailed roundel whose lettering cannot be read at tile size; no other asset on the story page, so the wall shows the name."
+      "last_checked": "2026-12-22",
+      "wall_display": "logo",
+      "wall_note": "FH161 showed the name only because the badge read busy on a filled cream background at tile size. FH166: re-checked weetabix.co.uk's own site (nav logo asset, 2024) and Wikipedia's infobox logo -- both are this exact same swoosh-and-wordmark mark (Weetabix has no separate flat wordmark; this IS their one official logo everywhere). Re-used the existing file trimmed transparent (no background pill, no padding), which reads legibly at the tile's 34px lg-m height -- confirmed by tools/fh161-logo-check.js (consistent 34px-tall class, inside the safe box at 1024/1440/390px)."
     },
     {
       "name": "Siemens Smart Infrastructure",
@@ -578,14 +598,14 @@
       ],
       "switched_from_salesforce": false,
       "logo_file": "ooredoo.png",
-      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/25777_Ooredoo%20QSC%20Logo",
+      "logo_source_url": "https://commons.wikimedia.org/wiki/File:Ooredoo_logo.svg (Wikimedia Commons, public domain/PD-textlogo, sourced by Commons from ooredoo.com)",
       "format": "png",
-      "width": 640,
-      "height": 640,
+      "width": 616,
+      "height": 120,
       "retrieved_date": "2026-12-21",
-      "last_checked": "2026-12-21",
-      "wall_display": "name",
-      "wall_note": "FH161: the only published logo is a red square with a small wordmark that cannot be read at tile size; no other asset on the story page, so the wall shows the name."
+      "last_checked": "2026-12-22",
+      "wall_display": "logo",
+      "wall_note": "FH161 showed the name only because the Microsoft story's only logo asset is a small red square mark illegible at tile size. FH166: replaced with the clean horizontal \"ooredoo\" wordmark from Wikimedia Commons (PD-textlogo, originally from ooredoo.com) -- verified pixel-identical to the mark used on ooredoo.com; confirmed legible at the tile's 137px lg-w width by tools/fh161-logo-check.js."
     },
     {
       "name": "TalkTalk Group",
@@ -1085,14 +1105,14 @@
         "Dynamics 365 Customer Service"
       ],
       "switched_from_salesforce": true,
-      "logo_file": null,
-      "logo_source_url": null,
-      "format": null,
-      "width": null,
-      "height": null,
-      "retrieved_date": "2026-12-21",
-      "last_checked": "2026-12-21",
-      "needs_nick": "Re-checked 2026-12-21: story page fetched; no logo asset in a d-none share-card block or elsewhere belongs to this story (only header/thumbnail/card images, plus other customers' logos in the related-stories carousel). No genuine on-page company logo, so left null; nothing drawn or cropped."
+      "logo_file": "gardens-alive.png",
+      "logo_source_url": "https://www.gardensalive.com/ (official site, ladybug roundel brand mark)",
+      "format": "png",
+      "width": 400,
+      "height": 400,
+      "retrieved_date": "2026-12-22",
+      "last_checked": "2026-12-22",
+      "logo_note": "FH166: re-confirmed the story page itself has no on-page logo asset (FH157b). Sourced the official ladybug roundel mark directly from gardensalive.com."
     },
     {
       "name": "BESTSELLER (ONLY)",

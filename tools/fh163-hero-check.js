@@ -85,7 +85,7 @@ async function main() {
           const out = { chips };
           if (img) {
             out.poster = {
-              src: img.getAttribute('src').split('/').pop(),
+              src: img.getAttribute('src').split('/').pop().split('?')[0],
               box: R(img), nw: img.naturalWidth, nh: img.naturalHeight,
               play: R(document.querySelector('.vcard .play span')),
               frame: R(document.querySelector('.vcard .vi')),
