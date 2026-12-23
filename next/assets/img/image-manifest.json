@@ -117,9 +117,9 @@
    "objectPosition": "56% 50%",
    "focalBox": [
     0.32,
-    0.0,
+    0,
     0.4,
-    1.0
+    1
    ],
    "faceBoxes": [
     [
@@ -346,9 +346,9 @@
    "box": "card",
    "focalBox": [
     0.05,
-    0.0,
+    0,
     0.9,
-    1.0
+    1
    ],
    "faceBoxes": [
     [
@@ -434,9 +434,9 @@
    "slot": "story-card",
    "box": "card",
    "focalBox": [
-    0.0,
+    0,
     0.05,
-    1.0,
+    1,
     0.9
    ],
    "faceBoxes": [],
@@ -455,9 +455,9 @@
    "box": "hero",
    "focalBox": [
     0.33,
-    0.0,
+    0,
     0.33,
-    1.0
+    1
    ],
    "faceBoxes": [],
    "source": "Microsoft customer story: ADNOC",
@@ -495,9 +495,9 @@
    "box": "card",
    "focalBox": [
     0.05,
-    0.0,
+    0,
     0.9,
-    1.0
+    1
    ],
    "faceBoxes": [],
    "source": "Microsoft customer story: E.ON UK",
@@ -631,231 +631,6 @@
    "objectPosition": "50% 50%",
    "focalBoxSource": "reviewed-fh166d-not-pixel-measured",
    "approvedBy": null
-  },
-  {
-   "file": "education-hero-poster.jpg",
-   "pages": [
-    "Education"
-   ],
-   "slot": "hero-thumb",
-   "objectPosition": "50.0% 0.0%",
-   "focalBox": [
-    0.3115,
-    0.2172,
-    0.6094,
-    0.5247
-   ],
-   "faceBoxes": [
-    [
-     0.3115,
-     0.2172,
-     0.6094,
-     0.5247
-    ]
-   ],
-   "focalBoxSource": "inherited-fh163-poster-specs",
-   "approvedBy": null,
-   "notes": "not touched this run; Copilot is preparing new hero thumbnails for Nick's review (FH167) -- failures reported, not fixed, this run."
-  },
-  {
-   "file": "energy-hero-poster.jpg",
-   "pages": [
-    "Energy"
-   ],
-   "slot": "hero-thumb",
-   "objectPosition": "50.0% 0.0%",
-   "focalBox": [
-    0.3417,
-    0.2495,
-    0.6635,
-    0.5817
-   ],
-   "faceBoxes": [
-    [
-     0.3417,
-     0.2495,
-     0.6635,
-     0.5817
-    ]
-   ],
-   "focalBoxSource": "inherited-fh163-poster-specs",
-   "approvedBy": null,
-   "notes": "not touched this run; Copilot is preparing new hero thumbnails for Nick's review (FH167) -- failures reported, not fixed, this run."
-  },
-  {
-   "file": "financialservices-hero-poster.jpg",
-   "pages": [
-    "FinancialServices"
-   ],
-   "slot": "hero-thumb",
-   "objectPosition": "50.0% 0.0%",
-   "focalBox": [
-    0.3467,
-    0.1602,
-    0.5757,
-    0.387
-   ],
-   "faceBoxes": [
-    [
-     0.3467,
-     0.1602,
-     0.5757,
-     0.387
-    ]
-   ],
-   "focalBoxSource": "inherited-fh163-poster-specs",
-   "approvedBy": null,
-   "notes": "not touched this run; Copilot is preparing new hero thumbnails for Nick's review (FH167) -- failures reported, not fixed, this run."
-  },
-  {
-   "file": "health-hero-poster.jpg",
-   "pages": [
-    "Health"
-   ],
-   "slot": "hero-thumb",
-   "objectPosition": "50.0% 0.0%",
-   "focalBox": [
-    0.2104,
-    0.1527,
-    0.5969,
-    0.5516
-   ],
-   "faceBoxes": [
-    [
-     0.2104,
-     0.1527,
-     0.5969,
-     0.5516
-    ]
-   ],
-   "focalBoxSource": "inherited-fh163-poster-specs",
-   "approvedBy": null,
-   "notes": "not touched this run; Copilot is preparing new hero thumbnails for Nick's review (FH167) -- failures reported, not fixed, this run."
-  },
-  {
-   "file": "hightech-hero-poster.jpg",
-   "pages": [
-    "HighTech"
-   ],
-   "slot": "hero-thumb",
-   "objectPosition": "50.0% 0.0%",
-   "focalBox": [
-    0.2427,
-    0.2194,
-    0.5177,
-    0.5032
-   ],
-   "faceBoxes": [
-    [
-     0.2427,
-     0.2194,
-     0.5177,
-     0.5032
-    ]
-   ],
-   "focalBoxSource": "inherited-fh163-poster-specs",
-   "approvedBy": null,
-   "notes": "not touched this run; Copilot is preparing new hero thumbnails for Nick's review (FH167) -- failures reported, not fixed, this run."
-  },
-  {
-   "file": "manufacturing-hero-poster.jpg",
-   "pages": [
-    "Manufacturing"
-   ],
-   "slot": "hero-thumb",
-   "objectPosition": "50.0% 15.0%",
-   "focalBox": [
-    0.059,
-    0.2505,
-    0.2876,
-    0.4835
-   ],
-   "faceBoxes": [
-    [
-     0.059,
-     0.2505,
-     0.2876,
-     0.4835
-    ]
-   ],
-   "focalBoxSource": "inherited-fh163-poster-specs",
-   "approvedBy": null,
-   "notes": "not touched this run; Copilot is preparing new hero thumbnails for Nick's review (FH167) -- failures reported, not fixed, this run."
-  },
-  {
-   "file": "professionalservices-hero-poster.jpg",
-   "pages": [
-    "ProfessionalServices"
-   ],
-   "slot": "hero-thumb",
-   "objectPosition": "50.0% 0.0%",
-   "focalBox": [
-    0.3146,
-    0.2441,
-    0.5365,
-    0.4731
-   ],
-   "faceBoxes": [
-    [
-     0.3146,
-     0.2441,
-     0.5365,
-     0.4731
-    ]
-   ],
-   "focalBoxSource": "inherited-fh163-poster-specs",
-   "approvedBy": null,
-   "notes": "not touched this run; Copilot is preparing new hero thumbnails for Nick's review (FH167) -- failures reported, not fixed, this run."
-  },
-  {
-   "file": "retail-hero-poster.jpg",
-   "pages": [
-    "Retail"
-   ],
-   "slot": "hero-thumb",
-   "objectPosition": "50.0% 10.0%",
-   "focalBox": [
-    0.2865,
-    0.1462,
-    0.5719,
-    0.4409
-   ],
-   "faceBoxes": [
-    [
-     0.2865,
-     0.1462,
-     0.5719,
-     0.4409
-    ]
-   ],
-   "focalBoxSource": "inherited-fh163-poster-specs",
-   "approvedBy": null,
-   "notes": "not touched this run; Copilot is preparing new hero thumbnails for Nick's review (FH167) -- failures reported, not fixed, this run."
-  },
-  {
-   "file": "telecom-hero-poster.jpg",
-   "pages": [
-    "Telecom"
-   ],
-   "slot": "hero-thumb",
-   "objectPosition": "50.0% 10.0%",
-   "focalBox": [
-    0.0105,
-    0.2473,
-    0.2133,
-    0.4763
-   ],
-   "faceBoxes": [
-    [
-     0.0105,
-     0.2473,
-     0.2133,
-     0.4763
-    ]
-   ],
-   "focalBoxSource": "inherited-fh163-poster-specs",
-   "approvedBy": null,
-   "notes": "not touched this run; Copilot is preparing new hero thumbnails for Nick's review (FH167) -- failures reported, not fixed, this run."
   },
   {
    "file": "herounified-6b3c2b6ee5ea1eda.jpg",
@@ -3353,32 +3128,6 @@
    "notes": "not touched this run; Copilot is preparing two new persona banners for Nick's review (FH167) -- failures reported, not fixed, this run."
   },
   {
-   "file": "energy-hero-wide.png",
-   "pages": [
-    "Energy"
-   ],
-   "slot": "hero-banner",
-   "objectPosition": "50% 0%",
-   "focalBox": null,
-   "faceBoxes": [],
-   "focalBoxSource": "not-reaudited-fh166d",
-   "approvedBy": null,
-   "notes": "not touched this run; Copilot is preparing two new persona banners for Nick's review (FH167) -- failures reported, not fixed, this run."
-  },
-  {
-   "file": "energy-hero.png",
-   "pages": [
-    "Energy"
-   ],
-   "slot": "hero-banner",
-   "objectPosition": "50% 0%",
-   "focalBox": null,
-   "faceBoxes": [],
-   "focalBoxSource": "not-reaudited-fh166d",
-   "approvedBy": null,
-   "notes": "not touched this run; Copilot is preparing two new persona banners for Nick's review (FH167) -- failures reported, not fixed, this run."
-  },
-  {
    "file": "financialservices-hero-wide.png",
    "pages": [
     "FinancialServices"
@@ -3470,32 +3219,6 @@
    "notes": "not touched this run; Copilot is preparing two new persona banners for Nick's review (FH167) -- failures reported, not fixed, this run."
   },
   {
-   "file": "professionalservices-hero-wide.png",
-   "pages": [
-    "ProfessionalServices"
-   ],
-   "slot": "hero-banner",
-   "objectPosition": "50% 0%",
-   "focalBox": null,
-   "faceBoxes": [],
-   "focalBoxSource": "not-reaudited-fh166d",
-   "approvedBy": null,
-   "notes": "not touched this run; Copilot is preparing two new persona banners for Nick's review (FH167) -- failures reported, not fixed, this run."
-  },
-  {
-   "file": "professionalservices-hero.png",
-   "pages": [
-    "ProfessionalServices"
-   ],
-   "slot": "hero-banner",
-   "objectPosition": "50% 0%",
-   "focalBox": null,
-   "faceBoxes": [],
-   "focalBoxSource": "not-reaudited-fh166d",
-   "approvedBy": null,
-   "notes": "not touched this run; Copilot is preparing two new persona banners for Nick's review (FH167) -- failures reported, not fixed, this run."
-  },
-  {
    "file": "retail-hero-wide.png",
    "pages": [
     "Retail"
@@ -3533,6 +3256,357 @@
    "focalBoxSource": "not-reaudited-fh166d",
    "approvedBy": null,
    "notes": "not touched this run; Copilot is preparing two new persona banners for Nick's review (FH167) -- failures reported, not fixed, this run."
+  },
+  {
+   "file": "manufacturing-story-thumb.jpg",
+   "pages": [
+    "Manufacturing"
+   ],
+   "slot": "hero-thumb",
+   "objectPosition": "55.0% 40.0%",
+   "focalBox": [
+    0.7173,
+    0.1896,
+    0.8268,
+    0.3845
+   ],
+   "faceBoxes": [
+    [
+     0.7173,
+     0.1896,
+     0.8268,
+     0.3845
+    ],
+    [
+     0.2649,
+     0.1472,
+     0.3607,
+     0.3178
+    ]
+   ],
+   "focalBoxSource": "fh167-poster-specs.json (tools/fh167_compute_specs.py: Haar face detection + manual curation, visually verified via tools/fh167_contact_sheet.py)",
+   "source": "generated, approved by Nick Dec 22 2026",
+   "approvedBy": "Nick, Dec 22 2026",
+   "sha256": "8bb18f2ee2e0e907222eb2646ca43e1b107d38519fba60724828246f68bbf3cf",
+   "notes": "FH167: Hospitality-model two-person story-moment hero video thumbnail, replaces the old single-persona-closeup/wide-establishing-shot poster"
+  },
+  {
+   "file": "hightech-story-thumb.jpg",
+   "pages": [
+    "HighTech"
+   ],
+   "slot": "hero-thumb",
+   "objectPosition": "55.0% 40.0%",
+   "focalBox": [
+    0.7006,
+    0.196,
+    0.797,
+    0.3676
+   ],
+   "faceBoxes": [
+    [
+     0.7006,
+     0.196,
+     0.797,
+     0.3676
+    ],
+    [
+     0.3506,
+     0.1102,
+     0.4113,
+     0.2182
+    ]
+   ],
+   "focalBoxSource": "fh167-poster-specs.json (tools/fh167_compute_specs.py: Haar face detection + manual curation, visually verified via tools/fh167_contact_sheet.py)",
+   "source": "generated, approved by Nick Dec 22 2026",
+   "approvedBy": "Nick, Dec 22 2026",
+   "sha256": "96db707c610c442dcdd15ecef9d94339bd1a592ed1191d99c36d47d19dc6e7ba",
+   "notes": "FH167: Hospitality-model two-person story-moment hero video thumbnail, replaces the old single-persona-closeup/wide-establishing-shot poster"
+  },
+  {
+   "file": "telecom-story-thumb.jpg",
+   "pages": [
+    "Telecom"
+   ],
+   "slot": "hero-thumb",
+   "objectPosition": "55.0% 40.0%",
+   "focalBox": [
+    0.18,
+    0.09,
+    0.335,
+    0.34
+   ],
+   "faceBoxes": [
+    [
+     0.18,
+     0.09,
+     0.335,
+     0.34
+    ],
+    [
+     0.705,
+     0.135,
+     0.845,
+     0.355
+    ]
+   ],
+   "focalBoxSource": "fh167-poster-specs.json (tools/fh167_compute_specs.py: Haar face detection + manual curation, visually verified via tools/fh167_contact_sheet.py)",
+   "source": "generated, approved by Nick Dec 22 2026",
+   "approvedBy": "Nick, Dec 22 2026",
+   "sha256": "d162263a98e86e5fd75070b38c74f54c50cc75a2fed7125d1212fe18a72e5bbb",
+   "notes": "FH167: Hospitality-model two-person story-moment hero video thumbnail, replaces the old single-persona-closeup/wide-establishing-shot poster"
+  },
+  {
+   "file": "health-story-thumb.jpg",
+   "pages": [
+    "Health"
+   ],
+   "slot": "hero-thumb",
+   "objectPosition": "55.0% 40.0%",
+   "focalBox": [
+    0.672,
+    0.1494,
+    0.7935,
+    0.3655
+   ],
+   "faceBoxes": [
+    [
+     0.672,
+     0.1494,
+     0.7935,
+     0.3655
+    ],
+    [
+     0.2226,
+     0.1578,
+     0.319,
+     0.3294
+    ]
+   ],
+   "focalBoxSource": "fh167-poster-specs.json (tools/fh167_compute_specs.py: Haar face detection + manual curation, visually verified via tools/fh167_contact_sheet.py)",
+   "source": "generated, approved by Nick Dec 22 2026",
+   "approvedBy": "Nick, Dec 22 2026",
+   "sha256": "e5779d921f02bcf65b9c82917358bceead21e8187a102eae9eaed27eef8011cb",
+   "notes": "FH167: Hospitality-model two-person story-moment hero video thumbnail, replaces the old single-persona-closeup/wide-establishing-shot poster"
+  },
+  {
+   "file": "financialservices-story-thumb.jpg",
+   "pages": [
+    "FinancialServices"
+   ],
+   "slot": "hero-thumb",
+   "objectPosition": "55.0% 40.0%",
+   "focalBox": [
+    0.6821,
+    0.1239,
+    0.8179,
+    0.3655
+   ],
+   "faceBoxes": [
+    [
+     0.6821,
+     0.1239,
+     0.8179,
+     0.3655
+    ],
+    [
+     0.2762,
+     0.1758,
+     0.3905,
+     0.3792
+    ]
+   ],
+   "focalBoxSource": "fh167-poster-specs.json (tools/fh167_compute_specs.py: Haar face detection + manual curation, visually verified via tools/fh167_contact_sheet.py)",
+   "source": "generated, approved by Nick Dec 22 2026",
+   "approvedBy": "Nick, Dec 22 2026",
+   "sha256": "27ab334324483686861c24a842213845085dc5e96dfb4306bfdcb2f4ee5a40cf",
+   "notes": "FH167: Hospitality-model two-person story-moment hero video thumbnail, replaces the old single-persona-closeup/wide-establishing-shot poster"
+  },
+  {
+   "file": "retail-story-thumb.jpg",
+   "pages": [
+    "Retail"
+   ],
+   "slot": "hero-thumb",
+   "objectPosition": "55.0% 40.0%",
+   "focalBox": [
+    0.2262,
+    0.1335,
+    0.3179,
+    0.2966
+   ],
+   "faceBoxes": [
+    [
+     0.2262,
+     0.1335,
+     0.3179,
+     0.2966
+    ],
+    [
+     0.7036,
+     0.1917,
+     0.769,
+     0.3083
+    ]
+   ],
+   "focalBoxSource": "fh167-poster-specs.json (tools/fh167_compute_specs.py: Haar face detection + manual curation, visually verified via tools/fh167_contact_sheet.py)",
+   "source": "generated, approved by Nick Dec 22 2026",
+   "approvedBy": "Nick, Dec 22 2026",
+   "sha256": "4f996d0ba1076124fa62d08dc0faac01e787c2278a5f37c2861fb10ac0934646",
+   "notes": "FH167: Hospitality-model two-person story-moment hero video thumbnail, replaces the old single-persona-closeup/wide-establishing-shot poster"
+  },
+  {
+   "file": "energy-story-thumb.jpg",
+   "pages": [
+    "Energy"
+   ],
+   "slot": "hero-thumb",
+   "objectPosition": "55.0% 40.0%",
+   "focalBox": [
+    0.731,
+    0.2945,
+    0.8268,
+    0.465
+   ],
+   "faceBoxes": [
+    [
+     0.731,
+     0.2945,
+     0.8268,
+     0.465
+    ],
+    [
+     0.2768,
+     0.2013,
+     0.3381,
+     0.3104
+    ]
+   ],
+   "focalBoxSource": "fh167-poster-specs.json (tools/fh167_compute_specs.py: Haar face detection + manual curation, visually verified via tools/fh167_contact_sheet.py)",
+   "source": "generated, approved by Nick Dec 22 2026",
+   "approvedBy": "Nick, Dec 22 2026",
+   "sha256": "9379707ce8be85d31a4a759860ba6b4b2e385d86cc186542b4a56a09f2a77cb6",
+   "notes": "FH167: Hospitality-model two-person story-moment hero video thumbnail, replaces the old single-persona-closeup/wide-establishing-shot poster"
+  },
+  {
+   "file": "professionalservices-story-thumb.jpg",
+   "pages": [
+    "ProfessionalServices"
+   ],
+   "slot": "hero-thumb",
+   "objectPosition": "55.0% 40.0%",
+   "focalBox": [
+    0.2274,
+    0.107,
+    0.3768,
+    0.3729
+   ],
+   "faceBoxes": [
+    [
+     0.2274,
+     0.107,
+     0.3768,
+     0.3729
+    ],
+    [
+     0.6857,
+     0.179,
+     0.8131,
+     0.4057
+    ]
+   ],
+   "focalBoxSource": "fh167-poster-specs.json (tools/fh167_compute_specs.py: Haar face detection + manual curation, visually verified via tools/fh167_contact_sheet.py)",
+   "source": "generated, approved by Nick Dec 22 2026",
+   "approvedBy": "Nick, Dec 22 2026",
+   "sha256": "1958ae1363294b1f71f2161f6af3d5e270ef0e33d638402a3c1b6507e0f16aed",
+   "notes": "FH167: Hospitality-model two-person story-moment hero video thumbnail, replaces the old single-persona-closeup/wide-establishing-shot poster"
+  },
+  {
+   "file": "education-story-thumb.jpg",
+   "pages": [
+    "Education"
+   ],
+   "slot": "hero-thumb",
+   "objectPosition": "55.0% 40.0%",
+   "focalBox": [
+    0.2518,
+    0.1504,
+    0.3601,
+    0.3432
+   ],
+   "faceBoxes": [
+    [
+     0.2518,
+     0.1504,
+     0.3601,
+     0.3432
+    ],
+    [
+     0.6923,
+     0.1462,
+     0.7946,
+     0.3284
+    ]
+   ],
+   "focalBoxSource": "fh167-poster-specs.json (tools/fh167_compute_specs.py: Haar face detection + manual curation, visually verified via tools/fh167_contact_sheet.py)",
+   "source": "generated, approved by Nick Dec 22 2026",
+   "approvedBy": "Nick, Dec 22 2026",
+   "sha256": "29a55a2a9249a8f71ce079f2fbd54c3a887d78cc866f8893db5738f70e26a3f8",
+   "notes": "FH167: Hospitality-model two-person story-moment hero video thumbnail, replaces the old single-persona-closeup/wide-establishing-shot poster"
+  },
+  {
+   "file": "energy-persona-hero.jpg",
+   "pages": [
+    "Energy"
+   ],
+   "slot": "hero-banner",
+   "objectPosition": "50% 47%",
+   "focalBox": [
+    0.601,
+    0.233,
+    0.768,
+    0.36
+   ],
+   "faceBoxes": [
+    [
+     0.601,
+     0.233,
+     0.768,
+     0.36
+    ]
+   ],
+   "focalBoxSource": "fh167-poster-specs.json (tools/fh167_compute_specs.py: Haar face detection + manual curation, visually verified via tools/fh167_contact_sheet.py)",
+   "source": "generated, approved by Nick Dec 22 2026",
+   "approvedBy": "Nick, Dec 22 2026",
+   "sha256": "fe5835338d991a1dd3794b97ec3fdb58cb7af6c96b076159857ac524d858b106",
+   "notes": "FH167: new Hospitality-model generated persona hero background photo, replaces the pre-FH167 banner photo"
+  },
+  {
+   "file": "professionalservices-persona-hero.jpg",
+   "pages": [
+    "ProfessionalServices"
+   ],
+   "slot": "hero-banner",
+   "objectPosition": "50% 26%",
+   "focalBox": [
+    0.6458,
+    0.2108,
+    0.7768,
+    0.4439
+   ],
+   "faceBoxes": [
+    [
+     0.6458,
+     0.2108,
+     0.7768,
+     0.4439
+    ]
+   ],
+   "focalBoxSource": "fh167-poster-specs.json (tools/fh167_compute_specs.py: Haar face detection + manual curation, visually verified via tools/fh167_contact_sheet.py)",
+   "source": "generated, approved by Nick Dec 22 2026",
+   "approvedBy": "Nick, Dec 22 2026",
+   "sha256": "f328e09c1029b2283122ad925c93b09d16d8f0884b74de20abd50f43546e9005",
+   "notes": "FH167: new Hospitality-model generated persona hero background photo, replaces the pre-FH167 banner photo"
   }
  ]
 }

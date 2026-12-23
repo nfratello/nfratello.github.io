@@ -162,18 +162,24 @@ def cover_crop_window(src_w, src_h, box_w, box_h, pos_x_pct, pos_y_pct):
     return (crop_x0, crop_y0, crop_x0 + vis_w_src, crop_y0 + vis_h_src), scale
 
 
-def evaluate_poster(src_w, src_h, face_box, pos_x_pct, pos_y_pct, extra_boxes=None):
+def evaluate_poster(src_w, src_h, face_box, pos_x_pct, pos_y_pct, extra_boxes=None, pos_overrides=None):
     """Evaluate one (source image, object-position) choice against the
     FH164 composition rules at all 4 check widths. face_box is (x,y,w,h)
     in SOURCE pixel coords for the LARGEST registered face.
     extra_boxes: list of (x,y,w,h) source-px boxes (e.g. other faces or
     hands) also checked against the centre-circle rule.
+    pos_overrides: optional {width_key: (pos_x_pct, pos_y_pct)} -- FH167:
+    the 621-1199px breakpoint applies a width-specific CSS override
+    (.hthumb in hub.css) on top of the default object-position for the 9
+    new story-thumb images, so the live rendered crop at 1024px differs
+    from the default used at 1440/1735/390px.
     Returns dict of per-width measurements + an overall pass bool."""
     out = {}
     overall_pass = True
     all_boxes = [face_box] + (extra_boxes or [])
     for width, (box_w, box_h) in BOXES.items():
-        (cx0, cy0, cx1, cy1), scale = cover_crop_window(src_w, src_h, box_w, box_h, pos_x_pct, pos_y_pct)
+        wpos_x, wpos_y = (pos_overrides or {}).get(width, (pos_x_pct, pos_y_pct))
+        (cx0, cy0, cx1, cy1), scale = cover_crop_window(src_w, src_h, box_w, box_h, wpos_x, wpos_y)
         row = {}
         # map face box (largest) into rendered coords
         fx, fy, fw, fh = face_box

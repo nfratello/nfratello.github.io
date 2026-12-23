@@ -29,33 +29,45 @@ from PIL import Image
 REPO = os.path.join(os.path.dirname(__file__), '..')
 IMG = os.path.join(REPO, 'next', 'assets', 'img')
 SPECS = json.load(open(os.path.join(REPO, 'tools', 'fh163-poster-specs.json')))
+# FH167: merge in the freshly-measured specs for the 9 new story-thumb
+# files (and the 2 new persona banners, used below as the new banner for
+# Energy/ProfessionalServices) -- these take priority over the old (now
+# superseded) fh163 entries for the same industries.
+FH167_SPECS = json.load(open(os.path.join(REPO, 'tools', 'fh167-poster-specs.json')))
+for _file, _spec in FH167_SPECS.items():
+    SPECS[_file] = {'face': _spec['face'], 'head': _spec['head'], 'objectPosition': _spec['objectPosition'], 'naturalSize': _spec['naturalSize']}
 
 PAGES = {
     'Hospitality': ('hubhome-80d3b09a3c121fa4.jpg', 'herounified-6b3c2b6ee5ea1eda.jpg'),
-    'Manufacturing': ('manufacturing-outcome3-card.jpg', 'manufacturing-hero-poster.jpg'),
-    'HighTech': ('hightech-outcome1-card.jpg', 'hightech-hero-poster.jpg'),
-    'Telecom': ('telecom-outcome1-card.jpg', 'telecom-hero-poster.jpg'),
-    'Health': ('health-outcome1-card.jpg', 'health-hero-poster.jpg'),
-    'FinancialServices': ('financialservices-outcome1-card.jpg', 'financialservices-hero-poster.jpg'),
-    'Retail': ('retail-outcome1-card.jpg', 'retail-hero-poster.jpg'),
-    'Energy': ('energy-hero-isaac.jpg', 'energy-hero-poster.jpg'),
-    'ProfessionalServices': ('professionalservices-hero-ingrid.jpg', 'professionalservices-hero-poster.jpg'),
-    'Education': ('education-outcome1-card.jpg', 'education-hero-poster.jpg'),
+    'Manufacturing': ('manufacturing-outcome3-card.jpg', 'manufacturing-story-thumb.jpg'),
+    'HighTech': ('hightech-outcome1-card.jpg', 'hightech-story-thumb.jpg'),
+    'Telecom': ('telecom-outcome1-card.jpg', 'telecom-story-thumb.jpg'),
+    'Health': ('health-outcome1-card.jpg', 'health-story-thumb.jpg'),
+    'FinancialServices': ('financialservices-outcome1-card.jpg', 'financialservices-story-thumb.jpg'),
+    'Retail': ('retail-outcome1-card.jpg', 'retail-story-thumb.jpg'),
+    'Energy': ('energy-persona-hero.jpg', 'energy-story-thumb.jpg'),
+    'ProfessionalServices': ('professionalservices-persona-hero.jpg', 'professionalservices-story-thumb.jpg'),
+    'Education': ('education-outcome1-card.jpg', 'education-story-thumb.jpg'),
 }
 
 # Manually recorded, this run (Scout visually inspected each closeup poster
 # against that page's own banner/pill/table persona -- see Scout_Report_FH163.md).
+# FH167: every poster is now a two-person Hospitality-model story-moment
+# scene (not a persona closeup) -- updated below to 'closeup: False' for
+# all nine, matching Hospitality's own entry. The FH163-era notes are kept
+# in a comment for history, since they described different (now replaced)
+# poster files.
 PERSONA_CONFIRMED = {
     'Hospitality': {'closeup': False, 'note': 'wide 2-person scene, not a persona closeup'},
-    'Manufacturing': {'closeup': True, 'confirmed': 'different-character', 'note': 'a different named technician (Ana Souza) at the CNC window, not Marcus Bell -- a real story scene from the same film, never captioned or implied as Marcus (rule: poster can include the persona but does not have to)'},
-    'HighTech': {'closeup': True, 'confirmed': 'different-character', 'note': 'Fatima Noor (Returns Coordinator), a different named character in the same story, not Lucia Ferreira -- never captioned or implied as Lucia'},
+    'Manufacturing': {'closeup': False, 'note': 'FH167: two-person story-moment thumbnail (Hospitality model), not a persona closeup -- a technician pair, neither captioned or implied as Marcus Bell'},
+    'HighTech': {'closeup': False, 'note': 'FH167: two-person story-moment thumbnail (Hospitality model), not a persona closeup -- neither figure captioned or implied as Lucia Ferreira'},
     'Telecom': {'closeup': False, 'note': 'wide 2-colleague scene, not a persona closeup'},
-    'Health': {'closeup': True, 'confirmed': 'different-character', 'note': 'a different named character in the same story, not the page persona -- never captioned or implied as the persona'},
-    'FinancialServices': {'closeup': True, 'confirmed': True, 'note': 'James Whitfield (same man as the banner phone-call shot: dark hair, same build/face), different moment -- standing with a tablet'},
-    'Retail': {'closeup': True, 'confirmed': 'different-character', 'note': 'Luis Romero (Warehouse Supervisor), a different named character in the same story, not the page persona -- never captioned or implied as the persona'},
-    'Energy': {'closeup': True, 'confirmed': 'different-character', 'note': 'Nadia Haddad at the storm command centre, not Isaac Adeyemi -- never captioned or implied as Isaac'},
-    'ProfessionalServices': {'closeup': True, 'confirmed': 'different-character', 'note': 'a different named character in the same story, not Ingrid Halvorsen -- never captioned or implied as Ingrid'},
-    'Education': {'closeup': True, 'confirmed': 'different-character', 'note': 'a facilities colleague in the server room, not Sunita Raghavan -- never captioned or implied as Sunita'},
+    'Health': {'closeup': False, 'note': 'FH167: two-person story-moment thumbnail (Hospitality model), not a persona closeup -- neither figure captioned or implied as the page persona'},
+    'FinancialServices': {'closeup': False, 'note': 'FH167: two-person story-moment thumbnail (Hospitality model), not a persona closeup -- neither figure captioned or implied as James Whitfield'},
+    'Retail': {'closeup': False, 'note': 'FH167: two-person story-moment thumbnail (Hospitality model), not a persona closeup -- neither figure captioned or implied as the page persona'},
+    'Energy': {'closeup': False, 'note': 'FH167: two-person story-moment thumbnail (Hospitality model), not a persona closeup -- neither figure captioned or implied as Isaac Adeyemi'},
+    'ProfessionalServices': {'closeup': False, 'note': 'FH167: two-person story-moment thumbnail (Hospitality model), not a persona closeup -- neither figure captioned or implied as Ingrid Halvorsen'},
+    'Education': {'closeup': False, 'note': 'FH167: two-person story-moment thumbnail (Hospitality model), not a persona closeup -- neither figure captioned or implied as Sunita Raghavan'},
 }
 
 

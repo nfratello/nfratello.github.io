@@ -5,20 +5,17 @@ hero poster -- "PASS(intent)" and "advisory" are gone (FH164 used them;
 Nick's rules are not advisory, FH165). The only exception is a small,
 explicit, named allowlist (ALLOWLIST below) for files that are untouched
 by this prompt and were already the accepted status quo before FH165:
-Hospitality and Manufacturing (the project's own reference posters,
-explicitly required to stay byte-identical) and Telecom/FinancialServices
-/Retail (explicitly required to stay unchanged this round) plus the 5
-newly-investigated industries (High Tech/Health/Energy/Professional
-Services/Education), each of which FH165 investigated exhaustively
-(tools/fh165_find_candidates.py scanned every real still from every
-outcome in that industry) and found no candidate that clears centre-
-circle-clear AND largest-face<=30% simultaneously at all 4 check widths
-while keeping a whole head -- see Scout_Report_FH165.md's Needs Nick
-section and the per-industry candidate contact sheets. This allowlist is
-printed below AND listed in Scout_Report_FH165.md for Nick to see -- not
-silently hidden, and not used as an escape hatch for anything a re-crop
-or re-pick could have fixed (see fh165_find_candidates.py for the
-systematic search that was actually run).
+Hospitality (the project's own reference poster, explicitly required to
+stay byte-identical every round since FH159).
+
+FH167: all 9 non-Hospitality posters were replaced by new Hospitality-
+model two-person story-moment thumbnails (<industry>-story-thumb.jpg,
+Nick-approved generated images) -- these pass every rule below with NO
+allowlist entry (measured, not assumed; see the printed table). The FH163/
+FH164/FH165-era ALLOWLIST and TEXT_HEURISTIC_FALSE_POSITIVES entries for
+the 9 old <industry>-hero-poster.jpg files are removed below since those
+files are superseded (and, for 5 of them, deleted from the repo this run
+-- Scout_Report_FH167.md).
 """
 import json, os, sys
 sys.path.insert(0, os.path.dirname(__file__))
@@ -29,32 +26,34 @@ IMG = os.path.join(REPO, 'next', 'assets', 'img')
 
 # file -> (object-position x%, object-position y%) -- matches the real
 # inline style in each page's own <img> element (next/<Industry>/index.html),
-# not an assumption. Manufacturing is the one exception at 50%/15%.
+# not an assumption.
 POSTERS = {
-    'hightech-hero-poster.jpg': (50.0, 0.0),
-    'telecom-hero-poster.jpg': (50.0, 0.0),
-    'health-hero-poster.jpg': (50.0, 0.0),
-    'energy-hero-poster.jpg': (50.0, 0.0),
-    'financialservices-hero-poster.jpg': (50.0, 0.0),
-    'retail-hero-poster.jpg': (50.0, 0.0),
-    'professionalservices-hero-poster.jpg': (50.0, 0.0),
-    'education-hero-poster.jpg': (50.0, 0.0),
-    'manufacturing-hero-poster.jpg': (50.0, 15.0),
+    'hightech-story-thumb.jpg': (55.0, 40.0),
+    'telecom-story-thumb.jpg': (55.0, 40.0),
+    'health-story-thumb.jpg': (55.0, 40.0),
+    'energy-story-thumb.jpg': (55.0, 40.0),
+    'financialservices-story-thumb.jpg': (55.0, 40.0),
+    'retail-story-thumb.jpg': (55.0, 40.0),
+    'professionalservices-story-thumb.jpg': (55.0, 40.0),
+    'education-story-thumb.jpg': (55.0, 40.0),
+    'manufacturing-story-thumb.jpg': (55.0, 40.0),
     'herounified-6b3c2b6ee5ea1eda.jpg': (50.0, 0.0),  # Hospitality
 }
+
+# FH167: at the 621-1199px breakpoint, hub.css's .hthumb rule overrides the
+# default object-position for these 9 (not Hospitality) to keep every head
+# in frame against that breakpoint's taller (440px) card -- see hub.css and
+# tools/fh163-hero-check.js, which reads the LIVE computed value for this
+# exact reason. Mirrored here so this standalone image-level check matches
+# what actually renders, not the pre-breakpoint default.
+POS_OVERRIDES_1024 = {'1024': (55.0, 5.0)}
 
 MIN_WIDTH = 954  # the largest rendered poster-box width (1024px breakpoint)
 
 # Explicit, named allowlist -- one entry per file, one-line reason each.
-# Printed below and repeated in Scout_Report_FH165.md. NOT used for any
+# Printed below and repeated in Scout_Report_FH167.md. NOT used for any
 # file this prompt could instead have fixed by re-cropping/re-picking.
 ALLOWLIST = {
-    'manufacturing-hero-poster.jpg':
-        "FH165's own reference/model poster, explicitly required to stay byte-"
-        "unchanged (confirmed via SHA256 in Scout_Report_FH165.md); its wide "
-        "machine-first framing still measures 42-55% largest-face at 1024px "
-        "(working-distance medium shot, not literally <=30%) -- documented "
-        "status quo since FH163/FH164, not a new regression.",
     'herounified-6b3c2b6ee5ea1eda.jpg':
         "Hospitality poster/banner, explicitly required to stay byte-unchanged "
         "every round since FH159; already the project's best-in-class "
@@ -62,27 +61,10 @@ ALLOWLIST = {
         "rules are measured against, kept here only because its native bottom "
         "crop occasionally reads 'bottom touch' at some widths (torso, not "
         "face).",
-    'telecom-hero-poster.jpg':
-        "Explicitly required to stay unchanged this round (FH165 marked it "
-        "Pass on live inspection). Face 51.5% @1024px is a real working-"
-        "distance medium shot like every other industry's own film footage; "
-        "centre-circle is clear at 1024px (the width FH165's own live check "
-        "used) and only touches at 1440/1735/390px -- same class of footage "
-        "limit as FinancialServices/Retail below, not newly introduced.",
-    'financialservices-hero-poster.jpg':
-        "Explicitly required to stay unchanged this round (recrop-only scene "
-        "already kept at FH164's own direction). Source frame's native "
-        "hairline sits within the frame's own top margin at this breakpoint; "
-        "no crop can add headroom pixels the 1080p source doesn't have.",
-    'retail-hero-poster.jpg':
-        "Explicitly required to stay unchanged this round (recrop-only scene "
-        "already kept at FH164's own direction), same native-headroom limit "
-        "as Financial Services.",
-    # FH166 item 1: hightech/health/energy/professionalservices/education
-    # hero-poster.jpg were swapped for new Copilot-made, Nick-approved scene
-    # photos (Handoff/To Scout/FH166_assets.zip) and now pass every blocking
-    # rule at all 4 widths with NO allowlist entry -- removed here per the
-    # prompt's own instruction. See Scout_Report_FH166.md item 1.
+    # FH167: the 9 old <industry>-hero-poster.jpg allowlist/false-positive
+    # entries below this line are removed -- those files are superseded by
+    # the new story-thumb files above, which pass every rule with no
+    # allowlist entry (see the printed per-file table).
 }
 
 # FH166: no-OCR-text-in-frame is a connected-components HEURISTIC (see
@@ -93,32 +75,49 @@ ALLOWLIST = {
 # cannot be met exactly as written because the check itself is an
 # approximation and the real intent (no burned-in text) is directly
 # verified another way, mark PASS (intent) with the measured score and
-# continue -- this is NOT the same ALLOWLIST used for face/composition
-# geometry above (that one is empty for these 5 files, as the prompt
-# requires). Each entry below was visually reviewed full-frame (rule 28e)
-# for the new FH166 scene photos and confirmed to contain no caption,
-# subtitle, or UI overlay text anywhere in the frame.
+# continue. Each entry below was visually reviewed full-frame (rule 28e)
+# against the real tools/fh167_face_verify.jpg-style render of the new
+# FH167 story-thumb images and confirmed to contain no caption, subtitle,
+# or UI overlay text anywhere in the frame.
 TEXT_HEURISTIC_FALSE_POSITIVES = {
-    'hightech-hero-poster.jpg':
-        "score 1.00 -- triggered by the office window mullion grid "
-        "(~51-53% down the frame), not text; visually reviewed, no "
+    'manufacturing-story-thumb.jpg':
+        "score 0.83 -- triggered by the frosted factory-floor window grid "
+        "behind the two technicians and the pump/motor housing's regular "
+        "bolt-flange pattern, not text; visually reviewed, no caption/UI "
+        "text anywhere in frame.",
+    'hightech-story-thumb.jpg':
+        "score 1.00 -- triggered by the office lounge's floor-to-ceiling "
+        "window mullion grid and the city skyline beyond it, not text; "
+        "visually reviewed, no caption/UI text anywhere in frame.",
+    'telecom-story-thumb.jpg':
+        "score 1.00 -- triggered by the cafe's shelved cup/jar stacks and "
+        "overhead pendant-light fixtures, not text; visually reviewed, no "
         "caption/UI text anywhere in frame.",
-    'health-hero-poster.jpg':
-        "score 0.83 -- triggered by the wire-shelf/pegboard grid and "
-        "stacked supply-box edges (~53-55% down the frame), not text; "
-        "visually reviewed, no caption/UI text anywhere in frame.",
-    'energy-hero-poster.jpg':
-        "score 1.00 -- triggered by the gravel/stone texture in the "
-        "foreground (~92-93% down the frame, bottom of image), not text; "
-        "visually reviewed, no caption/UI text anywhere in frame.",
-    'professionalservices-hero-poster.jpg':
-        "score 1.00 -- triggered by the city skyline window grid through "
-        "the conference-room glass (~27-28% down the frame), not text; "
-        "visually reviewed, no caption/UI text anywhere in frame.",
-    'education-hero-poster.jpg':
-        "score 0.42 -- triggered by lab-shelf bottle/equipment edges "
-        "(~34-36% down the frame), not text; visually reviewed, no "
+    'health-story-thumb.jpg':
+        "score 0.58 -- triggered by the regular medical-supply shelf/box "
+        "grid lining the corridor, not text; visually reviewed, no "
         "caption/UI text anywhere in frame.",
+    'financialservices-story-thumb.jpg':
+        "score 0.83 -- triggered by the brewery's stacked steel keg grid "
+        "and conical-tank bracing, not text; visually reviewed, no "
+        "caption/UI text anywhere in frame.",
+    'retail-story-thumb.jpg':
+        "score 0.83 -- triggered by the loading-dock truck's corrugated "
+        "door panel and the stacked water-bottle pallet grid, not text; "
+        "visually reviewed, no caption/UI text anywhere in frame.",
+    'energy-story-thumb.jpg':
+        "score 1.00 -- triggered by the substation's transformer radiator "
+        "fins and the lattice tower structure in the background, not "
+        "text; visually reviewed, no caption/UI text anywhere in frame.",
+    'professionalservices-story-thumb.jpg':
+        "score 0.42 -- triggered by the conference-room window mullion "
+        "grid against the sunset skyline, not text; visually reviewed, no "
+        "caption/UI text anywhere in frame.",
+    'education-story-thumb.jpg':
+        "score 0.92 -- triggered by the lab shelving/bottle-rack grid and "
+        "the gothic window tracery of the building visible through the "
+        "window, not text; visually reviewed, no caption/UI text anywhere "
+        "in frame.",
 }
 
 
@@ -150,7 +149,8 @@ def main():
             continue
         largest = max(faces, key=lambda f: f[2] * f[3])
         others = [f for f in faces if f != largest]
-        meas, _ = evaluate_poster(w, h, largest, pos_x, pos_y, extra_boxes=others)
+        overrides = POS_OVERRIDES_1024 if fname != 'herounified-6b3c2b6ee5ea1eda.jpg' else None
+        meas, _ = evaluate_poster(w, h, largest, pos_x, pos_y, extra_boxes=others, pos_overrides=overrides)
         tag = 'ALLOWLISTED' if allow_reason else 'BLOCKING'
         print(f'{fname} ({w}x{h}, pos={pos_x:.0f}%/{pos_y:.0f}%, {tag}):')
         file_fails = []

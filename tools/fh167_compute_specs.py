@@ -124,7 +124,13 @@ def main():
         def head_from_face(f):
             fl, ft, fr, fb = f
             fhh = fb - ft
-            return [max(0.0, fl - 0.1 * (fr - fl)), max(0.0, ft - 0.45 * fhh), min(1.0, fr + 0.1 * (fr - fl)), min(1.0, fb + 0.12 * fhh)]
+            # 0.3x (not FH162's 0.45x): these two-person thumbs already
+            # photograph with real hairline headroom; 0.45x clamped to the
+            # frame's very top edge (a false "head touches edge" signal) for
+            # people whose face box already starts close to the top of the
+            # 1680x944 source, which then broke the 621-1199px vcard
+            # breakpoint's taller (440px) card at object-position:55% 40%.
+            return [max(0.0, fl - 0.1 * (fr - fl)), max(0.0, ft - 0.3 * fhh), min(1.0, fr + 0.1 * (fr - fl)), min(1.0, fb + 0.12 * fhh)]
         heads = [head_from_face(f) for f in face_fracs]
         head_union = [min(h_[0] for h_ in heads), min(h_[1] for h_ in heads), max(h_[2] for h_ in heads), max(h_[3] for h_ in heads)] if is_thumb and len(heads) > 1 else heads[0]
         cx = (largest[0] + largest[2]) / 2

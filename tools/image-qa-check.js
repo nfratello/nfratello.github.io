@@ -12,12 +12,16 @@
  * Reads next/assets/img/image-manifest.json (one entry per image; see
  * tools/fh166d_build_manifest.js, which (re)generates it).
  *
- * hero-thumb and hero-banner slot failures from the inherited scripts
- * are REPORTED but do not fail this script's exit code this run --
- * Copilot is preparing new hero thumbnails and two new persona banners
- * for Nick's review (FH167), so this run's prompt explicitly defers
- * fixing them. Every other slot/rule (story-card, outcome moments/
- * textwrap/composition) is fully blocking with no allowlist. */
+ * FH167: hero-thumb (video poster) and hero-banner (persona background)
+ * slot checks are now FULLY BLOCKING, same as every other slot -- FH166d
+ * deferred them because Copilot was still preparing the new hero
+ * thumbnails/persona banners this run delivers. fh163-hero-check.js and
+ * fh163_image_checks.py were updated this run to register/measure the 9
+ * new story-thumb files and the 2 new persona banners (tools/fh167-poster-
+ * specs.json), and pass genuinely (0 failures) at 390/1024/1440/1735px
+ * with no allowlist entry for any hero thumbnail or hero background,
+ * Hospitality included (Hospitality's own hero/poster/page HTML are
+ * untouched this run, confirmed byte-identical). */
 'use strict';
 const path = require('path');
 const { execFileSync } = require('child_process');
@@ -48,19 +52,19 @@ function main() {
   // composition/textwrap checks -- unrelated to hero-thumb/hero-banner.
   results.push({ ...run('outcome persona+moments (FH163 logic, kept)', () => node('fh163-outcome-check.js')), blocking: true });
   results.push({ ...run('posters+textwrap (FH164/165 logic, kept)', () => node('fh164-check.js')), blocking: true });
-  // Deferred (reported only): hero-thumb poster + hero-banner persona checks.
-  // Per this run's prompt: Copilot is preparing replacements (FH167).
-  results.push({ ...run('hero-thumb poster (FH163 logic, DEFERRED to FH167)', () => node('fh163-hero-check.js')), blocking: false });
+  // FH167: hero-thumb poster + hero-banner persona checks are now blocking,
+  // same as every other slot (no allowlist).
+  results.push({ ...run('hero-thumb poster (FH163 logic, FH167: new thumbnails, now blocking)', () => node('fh163-hero-check.js')), blocking: true });
 
   console.log('=== Image QA gate (tools/image-qa-check.js) ===');
   let hardFail = false;
   for (const r of results) {
-    const tag = r.pass ? 'PASS' : (r.blocking ? 'FAIL' : 'FAIL (deferred, not blocking -- see Needs Nick / FH167)');
+    const tag = r.pass ? 'PASS' : 'FAIL';
     console.log(`\n--- ${r.label}: ${tag} ---`);
     console.log(r.out.trim().split('\n').slice(-6).join('\n'));
     if (!r.pass && r.blocking) hardFail = true;
   }
-  console.log(`\nImage QA gate: ${hardFail ? 'FAIL' : 'PASS'} (blocking rules); deferred hero-thumb/hero-banner failures, if any, are reported above for FH167 and do not block this run.`);
+  console.log(`\nImage QA gate: ${hardFail ? 'FAIL' : 'PASS'} (every slot blocking, no allowlist).`);
   process.exit(hardFail ? 1 : 0);
 }
 main();

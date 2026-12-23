@@ -29,6 +29,16 @@ const PAGES = [
 const WIDTHS = [1024, 1440, 1735, 390];
 
 const SPECS = JSON.parse(fs.readFileSync(path.join(__dirname, 'fh163-poster-specs.json'), 'utf8'));
+// FH167: the 9 non-Hospitality posters were replaced by new Hospitality-
+// model two-person story-moment thumbnails this run (story-thumb files) --
+// merge in their freshly-measured head/face boxes (tools/fh167-poster-
+// specs.json, tools/fh167_compute_specs.py), which take priority over the
+// old (now unused) fh163-poster-specs.json entries for the same industries.
+const FH167_SPECS = JSON.parse(fs.readFileSync(path.join(__dirname, 'fh167-poster-specs.json'), 'utf8'));
+for (const [file, spec] of Object.entries(FH167_SPECS)) {
+  if (spec.slot !== 'hero-thumb') continue; // hero-banner entries belong to fh160-hero-check.js, not this script
+  SPECS[file] = { head: spec.head, face: spec.face, objectPosition: spec.objectPosition, naturalSize: spec.naturalSize, clean: true, storyScene: true, source: spec.source };
+}
 SPECS['herounified-6b3c2b6ee5ea1eda.jpg'] = {
   head: [0.43, 0.084, 0.83, 0.33], face: [0.435, 0.13, 0.825, 0.33],
   objectPosition: '50% 0%',
@@ -89,6 +99,12 @@ async function main() {
               box: R(img), nw: img.naturalWidth, nh: img.naturalHeight,
               play: R(document.querySelector('.vcard .play span')),
               frame: R(document.querySelector('.vcard .vi')),
+              // FH167: read the LIVE computed object-position, not a static
+              // registered value -- the 621-1199px breakpoint now applies a
+              // width-specific override (.hthumb, hub.css) on top of the
+              // inline style for the 9 new story-thumb images, so the value
+              // that actually matters varies by width.
+              objectPosition: getComputedStyle(img).objectPosition,
             };
           }
           return out;
@@ -112,7 +128,7 @@ async function main() {
           } else {
             const scale = Math.max(P.box.w / P.nw, P.box.h / P.nh);
             const sw = P.nw * scale, sh = P.nh * scale;
-            const posParts = (spec.objectPosition || '50% 50%').split(' ').map((s) => parseFloat(s));
+            const posParts = (P.objectPosition || spec.objectPosition || '50% 50%').split(' ').map((s) => parseFloat(s));
             const ox = (sw - P.box.w) * (posParts[0] / 100);
             const oy = (sh - P.box.h) * (posParts[1] / 100);
             const map = (b) => ({ x: P.box.x + b[0] * sw - ox, y: P.box.y + b[1] * sh - oy, w: (b[2] - b[0]) * sw, h: (b[3] - b[1]) * sh });

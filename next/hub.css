@@ -531,3 +531,16 @@ tr:hover .oname{color:#1e40af}
 @media (min-width:621px) and (max-width:1199px){
   .vcard .vi>img{height:440px!important}
 }
+/* FH167: at this same 621-1199px breakpoint, the 440px-tall card paired with
+   the 9 new Hospitality-model story-thumb images' wide (1680x944) source and
+   a 420-ish px-wide card is cropped much more aggressively on the vertical
+   axis than at 250px heights (the >=1200 and <621 breakpoints) -- the
+   object-position:55% 40% that places the two-person scene correctly
+   everywhere else pushes some of the nine images' head headroom negative
+   only in this one band (measured, tools/fh163-hero-check.js). Scoped to
+   .hthumb only (Hospitality's own poster is untouched) and only at this
+   breakpoint: keep the horizontal frame (55%) but reduce the vertical
+   offset so every head stays in frame here too. */
+@media (min-width:621px) and (max-width:1199px){
+  .vcard .vi>img.hthumb{object-position:55% 5%!important}
+}
