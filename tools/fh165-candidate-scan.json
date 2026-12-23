@@ -1,0 +1,492 @@
+{
+ "HighTech": [
+  {
+   "file": "hightech_30.png",
+   "pos": [
+    20.0,
+    0.0
+   ],
+   "fails": [
+    "text-score 1.00"
+   ],
+   "nfails": 1,
+   "faceBox": [
+    1195,
+    204,
+    262,
+    262
+   ],
+   "size": [
+    1920,
+    1080
+   ]
+  },
+  {
+   "file": "hightech_18.8.png",
+   "pos": [
+    20.0,
+    0.0
+   ],
+   "fails": [
+    "text-score 1.00"
+   ],
+   "nfails": 1,
+   "faceBox": [
+    1195,
+    204,
+    262,
+    262
+   ],
+   "size": [
+    1920,
+    1080
+   ]
+  },
+  {
+   "file": "ht1_30.png",
+   "pos": [
+    20.0,
+    45.0
+   ],
+   "fails": [
+    "face 34.4%>30%",
+    "text-score 1.00",
+    "1440px-fail",
+    "1735px-fail",
+    "390px-fail"
+   ],
+   "nfails": 5,
+   "faceBox": [
+    1229,
+    222,
+    305,
+    305
+   ],
+   "size": [
+    1920,
+    1080
+   ]
+  },
+  {
+   "file": "ht3_30.png",
+   "pos": [
+    20.0,
+    15.0
+   ],
+   "fails": [
+    "face 33.3%>30%",
+    "text-score 1.00",
+    "1440px-fail",
+    "1735px-fail",
+    "390px-fail"
+   ],
+   "nfails": 5,
+   "faceBox": [
+    1210,
+    186,
+    295,
+    295
+   ],
+   "size": [
+    1920,
+    1080
+   ]
+  }
+ ],
+ "Health": [
+  {
+   "file": "health_6.5.png",
+   "pos": [
+    20.0,
+    0.0
+   ],
+   "fails": [
+    "face 42.8%>30%",
+    "text-score 1.00",
+    "1440px-fail",
+    "1735px-fail",
+    "390px-fail"
+   ],
+   "nfails": 5,
+   "faceBox": [
+    1220,
+    154,
+    379,
+    379
+   ],
+   "size": [
+    1920,
+    1080
+   ]
+  },
+  {
+   "file": "health_40.35.png",
+   "pos": [
+    20.0,
+    0.0
+   ],
+   "fails": [
+    "face 41.9%>30%",
+    "text-score 1.00",
+    "1440px-fail",
+    "1735px-fail",
+    "390px-fail"
+   ],
+   "nfails": 5,
+   "faceBox": [
+    1179,
+    143,
+    371,
+    371
+   ],
+   "size": [
+    1920,
+    1080
+   ]
+  },
+  {
+   "file": "health_referral_15.png",
+   "pos": [
+    20.0,
+    0.0
+   ],
+   "fails": [
+    "face 42.7%>30%",
+    "text-score 1.00",
+    "1440px-fail",
+    "1735px-fail",
+    "390px-fail"
+   ],
+   "nfails": 5,
+   "faceBox": [
+    1219,
+    148,
+    378,
+    378
+   ],
+   "size": [
+    1920,
+    1080
+   ]
+  },
+  {
+   "file": "health_billing_15.png",
+   "pos": [
+    20.0,
+    0.0
+   ],
+   "fails": [
+    "face 36.8%>30%",
+    "text-score 1.00",
+    "1440px-fail",
+    "1735px-fail",
+    "390px-fail"
+   ],
+   "nfails": 5,
+   "faceBox": [
+    1206,
+    205,
+    326,
+    326
+   ],
+   "size": [
+    1920,
+    1080
+   ]
+  },
+  {
+   "file": "health_12.png",
+   "pos": [
+    20.0,
+    0.0
+   ],
+   "fails": [
+    "face 45.6%>30%",
+    "circle-overlap",
+    "text-score 1.00",
+    "1440px-fail",
+    "1735px-fail",
+    "390px-fail"
+   ],
+   "nfails": 6,
+   "faceBox": [
+    1211,
+    142,
+    404,
+    404
+   ],
+   "size": [
+    1920,
+    1080
+   ]
+  }
+ ],
+ "Energy": [
+  {
+   "file": "en3_30.png",
+   "pos": [
+    35.0,
+    0.0
+   ],
+   "fails": [
+    "face 31.9%>30%",
+    "text-score 1.00"
+   ],
+   "nfails": 2,
+   "faceBox": [
+    1243,
+    207,
+    282,
+    282
+   ],
+   "size": [
+    1920,
+    1080
+   ]
+  },
+  {
+   "file": "en1_30.png",
+   "pos": [
+    20.0,
+    0.0
+   ],
+   "fails": [
+    "face 40.8%>30%",
+    "text-score 1.00",
+    "1440px-fail",
+    "1735px-fail",
+    "390px-fail"
+   ],
+   "nfails": 5,
+   "faceBox": [
+    1201,
+    202,
+    361,
+    361
+   ],
+   "size": [
+    1920,
+    1080
+   ]
+  },
+  {
+   "file": "energy_19.5.png",
+   "pos": [
+    20.0,
+    0.0
+   ],
+   "fails": [
+    "face 39.5%>30%",
+    "text-score 1.00",
+    "1440px-fail",
+    "1735px-fail",
+    "390px-fail"
+   ],
+   "nfails": 5,
+   "faceBox": [
+    1206,
+    208,
+    350,
+    350
+   ],
+   "size": [
+    1920,
+    1080
+   ]
+  },
+  {
+   "file": "energy_35.png",
+   "pos": [
+    20.0,
+    0.0
+   ],
+   "fails": [
+    "face 40.8%>30%",
+    "text-score 1.00",
+    "1440px-fail",
+    "1735px-fail",
+    "390px-fail"
+   ],
+   "nfails": 5,
+   "faceBox": [
+    1201,
+    202,
+    361,
+    361
+   ],
+   "size": [
+    1920,
+    1080
+   ]
+  }
+ ],
+ "ProfessionalServices": [
+  {
+   "file": "ps1_30.png",
+   "pos": [
+    35.0,
+    0.0
+   ],
+   "fails": [
+    "face 30.6%>30%",
+    "text-score 1.00"
+   ],
+   "nfails": 2,
+   "faceBox": [
+    1278,
+    213,
+    271,
+    271
+   ],
+   "size": [
+    1920,
+    1080
+   ]
+  },
+  {
+   "file": "pservices_19.1.png",
+   "pos": [
+    35.0,
+    0.0
+   ],
+   "fails": [
+    "face 30.5%>30%",
+    "text-score 1.00"
+   ],
+   "nfails": 2,
+   "faceBox": [
+    1278,
+    214,
+    270,
+    270
+   ],
+   "size": [
+    1920,
+    1080
+   ]
+  },
+  {
+   "file": "ps2_30.png",
+   "pos": [
+    20.0,
+    0.0
+   ],
+   "fails": [
+    "text-score 1.00",
+    "1440px-fail",
+    "1735px-fail"
+   ],
+   "nfails": 3,
+   "faceBox": [
+    1201,
+    247,
+    248,
+    248
+   ],
+   "size": [
+    1920,
+    1080
+   ]
+  },
+  {
+   "file": "ps3_30.png",
+   "pos": [
+    20.0,
+    0.0
+   ],
+   "fails": [
+    "face 39.5%>30%",
+    "text-score 1.00",
+    "1440px-fail",
+    "1735px-fail",
+    "390px-fail"
+   ],
+   "nfails": 5,
+   "faceBox": [
+    1141,
+    144,
+    350,
+    350
+   ],
+   "size": [
+    1920,
+    1080
+   ]
+  }
+ ],
+ "Education": [
+  {
+   "file": "education_17.8.png",
+   "pos": [
+    35.0,
+    0.0
+   ],
+   "fails": [
+    "face 32.1%>30%",
+    "text-score 1.00"
+   ],
+   "nfails": 2,
+   "faceBox": [
+    1258,
+    201,
+    284,
+    284
+   ],
+   "size": [
+    1920,
+    1080
+   ]
+  },
+  {
+   "file": "edu2_30.png",
+   "pos": [
+    20.0,
+    0.0
+   ],
+   "fails": [
+    "face 41.7%>30%",
+    "text-score 1.00",
+    "1440px-fail",
+    "1735px-fail",
+    "390px-fail"
+   ],
+   "nfails": 5,
+   "faceBox": [
+    1138,
+    156,
+    369,
+    369
+   ],
+   "size": [
+    1920,
+    1080
+   ]
+  },
+  {
+   "file": "edu1_30.png",
+   "pos": [
+    20.0,
+    0.0
+   ],
+   "fails": [
+    "face 31.6%>30%",
+    "circle-overlap",
+    "text-score 1.00",
+    "1440px-fail",
+    "1735px-fail",
+    "390px-fail"
+   ],
+   "nfails": 6,
+   "faceBox": [
+    1271,
+    114,
+    280,
+    280
+   ],
+   "size": [
+    1920,
+    1080
+   ]
+  }
+ ]
+}

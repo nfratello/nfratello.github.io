@@ -1,12 +1,17 @@
 #!/usr/bin/env node
-/* tools/fh164-check.js — FH164 wrapper wiring the new checks into
- * check-all.js: poster composition (largest-face-30%, centre-circle-clear
- * advisory, no-OCR-text-in-frame, no-face-touching-edge) via
- * fh164_composition_check.py, text-wrap-only-at-spaces via
- * fh164-textwrap-check.js, and the site-wide five-moment face-edge audit
- * via fh163_moment_facecut_audit.py (both known pre-existing false-
- * positive candidates are documented in Scout_Report_FH164.md, not
- * silently hidden). Exits 1 if either sub-check fails.
+/* tools/fh164-check.js — FH165 update: wires the composition checks
+ * (largest-face-30%, centre-circle-clear, no-OCR-text-in-frame,
+ * no-face-touching-edge) via tools/fh165_composition_check.py, text-wrap-
+ * only-at-spaces via fh164-textwrap-check.js, and the site-wide five-
+ * moment face-edge audit via tools/fh165_moment_audit_check.py.
+ *
+ * FH165 item 3: all four checks are now HARD BLOCKING. "advisory" and
+ * "PASS(intent)" are gone (removed per FH165 -- Nick's rules are not
+ * advisory). Each sub-check has its own small, explicit, printed
+ * allowlist (see fh165_composition_check.py / fh165_moment_audit_check.py)
+ * for the handful of documented, investigated, genuinely-unfixable cases;
+ * every other failure gates this script's (and therefore check-all.js's)
+ * exit code.
  */
 'use strict';
 const { execFileSync } = require('child_process');
@@ -21,14 +26,16 @@ function run(cmd, args) {
   }
 }
 
-const composition = run('python', [path.join(__dirname, 'fh164_composition_check.py')]);
+const composition = run('python', [path.join(__dirname, 'fh165_composition_check.py')]);
 const textwrap = run('node', [path.join(__dirname, 'fh164-textwrap-check.js')]);
-const momentAudit = run('python', [path.join(__dirname, 'fh163_moment_facecut_audit.py')]);
+const momentAudit = run('python', [path.join(__dirname, 'fh165_moment_audit_check.py')]);
 
-console.log('=== FH164 poster composition ===\n' + composition.out);
-console.log('=== FH164 text-wrap-only-at-spaces ===\n' + textwrap.out);
-console.log('=== FH164 five-moment face-edge audit (all 34 outcome pages, advisory -- 2 known reviewed false positives) ===\n' + momentAudit.out);
+console.log('=== FH165 poster composition (BLOCKING) ===\n' + composition.out);
+console.log('=== FH164/165 text-wrap-only-at-spaces (BLOCKING) ===\n' + textwrap.out);
+console.log('=== FH165 five-moment face-edge audit, all 34 outcome pages (BLOCKING) ===\n' + momentAudit.out);
 
-const pass = composition.pass && textwrap.pass;
-console.log(`\nFH164 checks: ${pass ? 'PASS' : 'FAIL'} (composition ${composition.pass ? 'PASS' : 'FAIL'}, text-wrap ${textwrap.pass ? 'PASS' : 'FAIL'}; moment face-edge audit is advisory, see report)`);
+const pass = composition.pass && textwrap.pass && momentAudit.pass;
+console.log(`\nFH165 checks: ${pass ? 'PASS' : 'FAIL'} (composition ${composition.pass ? 'PASS' : 'FAIL'}, `
+  + `text-wrap ${textwrap.pass ? 'PASS' : 'FAIL'}, moment face-edge audit ${momentAudit.pass ? 'PASS' : 'FAIL'} -- `
+  + `all three blocking, allowlists printed above and in Scout_Report_FH165.md)`);
 process.exit(pass ? 0 : 1);
