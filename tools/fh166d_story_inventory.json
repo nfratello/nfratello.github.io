@@ -1,0 +1,152 @@
+[
+ {
+  "industry": "Hospitality",
+  "hero": "../assets/img/hospitality-ss-hero-photo.jpg",
+  "heroKk": "<div class=\"ss-kk\">FROM THE FIELD · AIR INDIA · TRAVEL</div>",
+  "cards": [
+   {
+    "src": "../assets/img/hospitality-ss-card1-photo.webp",
+    "kk": "SNÖ HOTELS · SPAIN"
+   },
+   {
+    "src": "../assets/img/hospitality-ss-card2-photo.jpg",
+    "kk": "WHITBREAD · PREMIER INN"
+   }
+  ]
+ },
+ {
+  "industry": "Manufacturing",
+  "hero": "../assets/img/manufacturing-ss-hero-photo.webp",
+  "heroKk": "<div class=\"ss-kk\">FROM THE FIELD · LIFETIME PRODUCTS · CONSUMER PRODUCTS</div>",
+  "cards": [
+   {
+    "src": "../assets/img/manufacturing-ss-card1-photo.webp",
+    "kk": "PAMARCO · MANUFACTURING"
+   },
+   {
+    "src": "../assets/img/manufacturing-ss-card2-photo.webp",
+    "kk": "SIEMENS SMART INFRASTRUCTURE · GLOBAL"
+   }
+  ]
+ },
+ {
+  "industry": "HighTech",
+  "hero": "../assets/img/hightech-ss-hero-photo.webp",
+  "heroKk": "<div class=\"ss-kk\">FROM THE FIELD · MICROSOFT · DEVICES</div>",
+  "cards": [
+   {
+    "src": "../assets/img/hightech-ss-card1-photo.webp",
+    "kk": "LENOVO · DEVICES"
+   },
+   {
+    "src": "../assets/img/hightech-ss-card2-photo.webp",
+    "kk": "LTM · TECHNOLOGY CONSULTING"
+   }
+  ]
+ },
+ {
+  "industry": "Telecom",
+  "hero": "../assets/img/telecom-ss-hero-photo.webp",
+  "heroKk": "<div class=\"ss-kk\">FROM THE FIELD · TELEKOM SRBIJA · SERBIA</div>",
+  "cards": [
+   {
+    "src": "../assets/img/telecom-ss-card1-photo.webp",
+    "kk": "MOBILEZONE · TELECOM RETAIL"
+   },
+   {
+    "src": "../assets/img/telecom-ss-card2-photo.webp",
+    "kk": "VODAFONE · LEGAL DEPARTMENT"
+   }
+  ]
+ },
+ {
+  "industry": "Health",
+  "hero": "../assets/img/health-ss-hero-photo.webp",
+  "heroKk": "<div class=\"ss-kk\">FROM THE FIELD · HEALTHEQUITY</div>",
+  "cards": [
+   {
+    "src": "../assets/img/health-ss-card1-photo.webp",
+    "kk": "BROWN UNIVERSITY HEALTH"
+   },
+   {
+    "src": "../assets/img/health-ss-card2-photo.webp",
+    "kk": "BRISTOL MYERS SQUIBB"
+   }
+  ]
+ },
+ {
+  "industry": "FinancialServices",
+  "hero": "../assets/img/financialservices-ss-hero-photo.webp",
+  "heroKk": "<div class=\"ss-kk\">FROM THE FIELD · GENERALI FRANCE</div>",
+  "cards": [
+   {
+    "src": "../assets/img/financialservices-ss-card1-photo.webp?v=fh166d",
+    "kk": "ZURICH INSURANCE GROUP"
+   },
+   {
+    "src": "../assets/img/financialservices-ss-card2-photo.webp?v=fh166d",
+    "kk": "VIRGIN MONEY"
+   }
+  ]
+ },
+ {
+  "industry": "Retail",
+  "hero": "../assets/img/retail-ss-hero-photo.webp?v=fh166d",
+  "heroKk": "<div class=\"ss-kk\">FROM THE FIELD · TIENDAS CUADRA</div>",
+  "cards": [
+   {
+    "src": "../assets/img/retail-ss-card1-photo.webp",
+    "kk": "VERA BRADLEY"
+   },
+   {
+    "src": "../assets/img/retail-ss-card2-photo.webp?v=fh166d",
+    "kk": "LC WAIKIKI"
+   }
+  ]
+ },
+ {
+  "industry": "Energy",
+  "hero": "../assets/img/energy-ss-hero-photo.webp?v=fh166d",
+  "heroKk": "<div class=\"ss-kk\">FROM THE FIELD · ADNOC</div>",
+  "cards": [
+   {
+    "src": "../assets/img/energy-ss-card1-photo.webp?v=fh166d",
+    "kk": "REGIONAL WATER AUTHORITY"
+   },
+   {
+    "src": "../assets/img/energy-ss-card2-photo.webp?v=fh166d",
+    "kk": "E.ON UK"
+   }
+  ]
+ },
+ {
+  "industry": "ProfessionalServices",
+  "hero": "../assets/img/professionalservices-ss-hero-photo.webp",
+  "heroKk": "<div class=\"ss-kk\">FROM THE FIELD · COSMO CONSULT</div>",
+  "cards": [
+   {
+    "src": "../assets/img/professionalservices-ss-card1-photo.webp",
+    "kk": "MARLABS"
+   },
+   {
+    "src": "../assets/img/professionalservices-ss-card2-photo.webp",
+    "kk": "BDO USA"
+   }
+  ]
+ },
+ {
+  "industry": "Education",
+  "hero": "../assets/img/education-ss-hero-photo.webp",
+  "heroKk": "<div class=\"ss-kk\">FROM THE FIELD · UNIVERSITY OF SOUTH CAROLINA</div>",
+  "cards": [
+   {
+    "src": "../assets/img/education-ss-card1-photo.webp",
+    "kk": "CALIFORNIA STATE UNIVERSITY SAN MARCOS"
+   },
+   {
+    "src": "../assets/img/education-ss-card2-photo.webp",
+    "kk": "UNIVERSITY OF LEICESTER"
+   }
+  ]
+ }
+]
