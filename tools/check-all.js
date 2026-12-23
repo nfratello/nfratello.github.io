@@ -60,6 +60,7 @@ const CHECKS = [
   ['logo-sizing (FH161)', 'fh161-logo-check.js', { report: true }],
   ['fh164-posters+textwrap (FH164)', 'fh164-check.js', { report: true }],
   ['activate-logo (FH166)', 'activate-logo-check.js'],
+  ['activate-links (FH166b)', 'activate-links-check.js'],
 ];
 
 // How many check scripts run at once. Each may itself open several browser
