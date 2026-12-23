@@ -17,5 +17,9 @@ qa/.endcard-cache.json
 tools/fh162_frames/
 tools/fh162_shots/
 tools/fh164_work/
+# FH167 scratch (live screenshots, rendered mockup PDF pages) -- not
+# shipped; report deliverables go to Handoff/From Scout/, not the repo.
+tools/fh167_shots/
+tools/fh167_mockup_pages/
 __pycache__/
 tools/__pycache__/
