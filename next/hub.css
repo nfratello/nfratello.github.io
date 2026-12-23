@@ -59,6 +59,13 @@ h2{font-size:32px;line-height:1.2;font-weight:600}
 .ic32{width:32px!important;height:32px!important}
 .ic27{width:27px!important;height:27px!important}
 .ic18{width:18px!important;height:18px!important}
+/* FH166c: the .irow hero/outcome-hero pill row (Sales/Customer Service/
+   Dataverse on Activate; Copilot/Agents/Dynamics 365 everywhere else)
+   needed two icons upsized so all three show the same visible-artwork
+   height as the fullest icon in their own row, same FH147 box-not-file
+   method as .ic27/.ic32 above. */
+.ic22{width:22px!important;height:22px!important}
+.ic26{width:26px!important;height:26px!important}
 /* FH153 item 6/7: measured per-icon visible-artwork offsets (icons.json
    has the source measurements) -- some icon files carry more internal
    transparent padding below the drawn glyph than others, so even after
@@ -263,13 +270,27 @@ tr:hover .oname{color:#1e40af}
 
 .irow{display:flex;align-items:center;margin-top:22px;height:44px;border:1px solid rgba(255,255,255,.16);border-radius:999px;padding:0 6px;width:max-content;background:rgba(255,255,255,.04)}
 .irow .it{display:flex;align-items:center;gap:9px;padding:0 16px;height:44px;font-size:15px;font-weight:600}
-.irow .bx{width:28px;height:28px;display:flex;align-items:flex-end;justify-content:center}
+/* FH166c: align-items was flex-end (every icon's CSS box bottom pinned
+   to one line), which reliably matched icon BOXES to each other but had
+   nothing to do with where the label text's cap-height sits -- the
+   label's own line box centres on the row's cross axis, so a bottom-
+   pinned icon row always read 3-5px low versus the label's cap middle.
+   Centering the icon slot on the same cross axis as the label (both are
+   flex items of the same .it, both governed by one align-items rule)
+   puts the icon box's own centre within a quarter pixel of the label's
+   cap middle -- measured, not eyeballed: see icons.json and
+   tools/icon-row-alignment-check.js. */
+.irow .bx{width:28px;height:28px;display:flex;align-items:center;justify-content:center}
 /* FH149 item 5/9: the irow icons (hero + outcome-hero product strip)
    were copied from the reference with hand-picked per-icon px sizes
    (26/19/20) that were never run through the FH147 visible-size math --
    same bug class, new row. Copilot 0.75 visible fraction, Agent 365 and
    Dynamics 365 both 1.0 -- 20px visible target gives Copilot a 27px box,
-   the other two a 20px box. */
+   the other two a 20px box. FH166c: the Activate row (Sales/Customer
+   Service/Dataverse) needed the same math -- Customer Service and
+   Dataverse's own artwork fills less of a 20px box than Sales's does,
+   so they get .ic22/.ic26 (see icons.json) to read as the same visible
+   height as Sales, the row's fullest icon. */
 .irow .bx img{width:20px;height:20px}
 /* FH153 item 6/7: two-stop legs instead of one shared gradient on both
    segments -- each .sep already only exists in the gap (it's a real
@@ -280,7 +301,11 @@ tr:hover .oname{color:#1e40af}
    second violet->blue means the colour at the shared midpoint (violet)
    matches on both sides of the middle icon, so the two real segments
    still read as one continuous line. */
-.irow .sep{align-self:center;width:24px;height:2px;margin-top:8px}
+/* FH166c: dropped the margin-top:8px that used to push the connector
+   down to meet the old bottom-pinned icons -- align-self:center alone
+   (no margin) now centres it on the same cross axis as the label and
+   the recentred icon slot above. */
+.irow .sep{align-self:center;width:24px;height:2px}
 .irow .sep:first-of-type{background:linear-gradient(90deg,#e879f9,#8b5cf6)}
 .irow .sep:last-of-type{background:linear-gradient(90deg,#8b5cf6,#3b82f6)}
 .pn{background:rgba(8,22,40,.75);border-radius:999px;padding:4px 14px}
