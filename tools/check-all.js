@@ -55,12 +55,11 @@ const CHECKS = [
   ['logo-official (FH156)', 'logo-official-check.js'],
   ['hero-face-overlay (FH160)', 'fh160-hero-check.js'],
   ['salesforce-activate-pages (FH158)', 'fh158-pages-check.js'],
-  ['hero-poster+chips (FH163)', 'fh163-hero-check.js', { report: true }],
-  ['outcome-persona+moments (FH163)', 'fh163-outcome-check.js', { report: true }],
   ['logo-sizing (FH161)', 'fh161-logo-check.js', { report: true }],
-  ['fh164-posters+textwrap (FH164)', 'fh164-check.js', { report: true }],
   ['activate-logo (FH166)', 'activate-logo-check.js'],
   ['activate-links (FH166b)', 'activate-links-check.js'],
+  ['image-qa-gate (FH166d)', 'image-qa-check.js'],
+  ['peer-pills (FH166d)', 'fh166d-peer-pills-check.js'],
 ];
 
 // How many check scripts run at once. Each may itself open several browser

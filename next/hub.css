@@ -268,6 +268,21 @@ tr:hover .oname{color:#1e40af}
   .ss-two{grid-template-columns:1fr}
 }
 
+/* FH166d: "See who switched / See all Dynamics 365 stories" pill row
+   beside the "Your peers, already doing it" heading. Same outline-pill
+   shape/padding as the hero's secondary "Try the demo" button (.chip
+   with a transparent background); this row sits on the white success-
+   stories section, so it uses navy border/text instead of the hero's
+   white-on-navy. Two independent pills (not one run-on sentence) with a
+   clear gap, right-aligned on the heading row; wraps left-aligned under
+   the intro line on narrow screens. */
+.peer-pills{display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end}
+.peer-pill{display:inline-flex;align-items:center;gap:6px;border:1px solid #0f172a;border-radius:999px;padding:8px 16px;font-size:14px;font-weight:600;color:#0f172a;background:transparent;text-decoration:none;white-space:nowrap;cursor:pointer}
+.peer-pill svg{width:14px;height:14px;flex:none}
+@media (max-width:700px){
+  .peer-pills{justify-content:flex-start;width:100%}
+}
+
 .irow{display:flex;align-items:center;margin-top:22px;height:44px;border:1px solid rgba(255,255,255,.16);border-radius:999px;padding:0 6px;width:max-content;background:rgba(255,255,255,.04)}
 .irow .it{display:flex;align-items:center;gap:9px;padding:0 16px;height:44px;font-size:15px;font-weight:600}
 /* FH166c: align-items was flex-end (every icon's CSS box bottom pinned
