@@ -53,6 +53,30 @@ async function main() {
         if (result.frameOpen && (result.posterVisible || result.btnTextVisible)) {
           fails.push(`${ind} @${width}px: poster/button still visible over the open demo frame`);
         }
+
+        // FH170 item 4: the "Full screen" button used to float absolutely
+        // over the preview frame (right:14px;bottom:14px), which collided
+        // with the embedded demo's own bottom-right controls (prev/next
+        // pill + "Concept mockup" footnote) on all 9 click-to-open pages.
+        // Fixed by moving it out of the overlay into the normal top
+        // controls row. This check confirms #dEx no longer sits inside the
+        // #dPv/.dpv preview box (which would risk re-introducing the
+        // overlap) at any width.
+        const dexResult = await page.evaluate(() => {
+          const dex = document.getElementById('dEx');
+          const pv = document.getElementById('dPv') || document.querySelector('.dpv');
+          if (!dex || !pv) return { present: !!dex };
+          const dexR = dex.getBoundingClientRect();
+          const pvR = pv.getBoundingClientRect();
+          const visible = !!(dexR.width || dexR.height) && getComputedStyle(dex).display !== 'none';
+          const overlapsFrame = visible && !(dexR.right <= pvR.left || dexR.left >= pvR.right || dexR.bottom <= pvR.top || dexR.top >= pvR.bottom);
+          return { present: true, visible, overlapsFrame };
+        });
+        if (dexResult.present === false) {
+          fails.push(`${ind} @${width}px: "Full screen" button (#dEx) missing`);
+        } else if (dexResult.overlapsFrame) {
+          fails.push(`${ind} @${width}px: "Full screen" button overlaps the preview frame`);
+        }
         await page.close();
       }
     }
@@ -65,7 +89,7 @@ async function main() {
     console.log(`${fails.length} failure(s):`);
     for (const f of fails) console.log(' -', f);
   } else if (!quiet) {
-    console.log('PASS: no page shows poster/button text over an open demo frame at any width.');
+    console.log('PASS: no page shows poster/button text over an open demo frame, and "Full screen" never overlaps the preview frame, at any width.');
   }
   process.exit(fails.length ? 1 : 0);
 }

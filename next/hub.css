@@ -395,13 +395,23 @@ tr:hover .oname{color:#1e40af}
 .dposter{position:absolute;inset:0}
 .dposter img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .dposebtn{position:absolute;inset:0;width:100%;height:100%;background:rgba(6,16,31,.28);border:0;color:#fff;font:inherit;font-weight:600;font-size:15px;cursor:pointer;display:flex;align-items:center;justify-content:center}
-.dex{position:absolute;right:14px;bottom:14px;z-index:2;background:#fff;color:#0b1f3f;border:0;border-radius:999px;font:inherit;font-size:13px;font-weight:700;padding:9px 16px;cursor:pointer;box-shadow:0 6px 18px rgba(8,22,40,.3)}
-.dex:hover{background:#eef2f7}
+/* FH170 item 4: "Full screen" used to float over the iframe (position:
+   absolute;right:14px;bottom:14px), which collides with the embedded demo's
+   OWN bottom-right controls (its prev/next pill and "Concept mockup"
+   footnote) -- that content is externally hosted (Intelligent_Business_
+   Process_Hub/Demo/<Industry>/) and reflows at its own vh-based breakpoints,
+   so no fixed on-page position could be proven safe at every width. Moved
+   out of the overlay entirely into the normal top controls row (with Start
+   from/Try the demo/See all ten demos), where it can never overlap anything
+   inside the iframe at any width. Markup moved per-page (next/<Industry>/
+   index.html); this rule now styles it as a normal inline chip. */
+.dex{background:transparent;color:#fff;border:1px solid #475569;border-radius:999px;font:inherit;font-size:13px;font-weight:700;padding:8px 16px;cursor:pointer}
+.dex:hover{background:rgba(255,255,255,.08)}
 .dch{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:8px}
 .dch button{font:inherit;font-size:12px;line-height:1.3;text-align:center;border-radius:10px;border:1px solid #334155;background:#0d1f3a;color:#e2e8f0;padding:8px 4px;cursor:pointer}
 .dch button.on{background:#ecfeff;color:#0e7490;border-color:#0e7490;font-weight:700}
 @media (max-width:900px){.dch{grid-template-columns:repeat(5,minmax(0,1fr))}}
-@media (max-width:620px){.dch{display:flex;overflow-x:auto;gap:8px;padding-bottom:4px}.dch button{flex:none;min-width:84px}.dex{display:none}}
+@media (max-width:620px){.dch{display:flex;overflow-x:auto;gap:8px;padding-bottom:4px}.dch button{flex:none;min-width:84px}}
 
 .mc{position:relative;padding-top:24px}
 .mc .dt{position:absolute;left:50%;top:0;margin-left:-8px;width:16px;height:16px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff,var(--c));box-shadow:0 0 0 3px #fff,0 0 0 5px var(--c)}
