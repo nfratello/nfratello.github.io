@@ -46,7 +46,7 @@ PAGES = {
     'FinancialServices': ('financialservices-outcome1-card.jpg', 'financialservices-story-thumb.jpg'),
     'Retail': ('retail-outcome1-card.jpg', 'retail-story-thumb.jpg'),
     'Energy': ('energy-persona-hero.jpg', 'energy-story-thumb.jpg'),
-    'ProfessionalServices': ('professionalservices-persona-hero.jpg', 'professionalservices-story-thumb.jpg'),
+    'ProfessionalServices': ('professionalservices-persona-hero.jpg', 'professionalservices-story-thumb-v2.jpg'),
     'Education': ('education-outcome1-card.jpg', 'education-story-thumb.jpg'),
 }
 

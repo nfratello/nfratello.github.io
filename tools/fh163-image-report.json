@@ -90,13 +90,13 @@
  },
  "ProfessionalServices": {
   "banner": "professionalservices-persona-hero.jpg",
-  "poster": "professionalservices-story-thumb.jpg",
-  "wholeImagePercentDifferent": 50.8,
+  "poster": "professionalservices-story-thumb-v2.jpg",
+  "wholeImagePercentDifferent": 48.0,
   "bannerReuseFail": false,
   "personaCloseup": false,
   "personaConfirmed": null,
   "personaNote": "FH167: two-person story-moment thumbnail (Hospitality model), not a persona closeup -- neither figure captioned or implied as Ingrid Halvorsen",
-  "faceRegionPercentDifferent": 51.2,
+  "faceRegionPercentDifferent": 56.2,
   "bannerFacePositionMatchFail": false
  },
  "Education": {

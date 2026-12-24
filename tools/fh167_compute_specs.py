@@ -34,7 +34,7 @@ HERO_THUMBS = {
     'financialservices-story-thumb.jpg': {'source': 'generated, approved by Nick Dec 22 2026', 'page': 'FinancialServices'},
     'retail-story-thumb.jpg': {'source': 'generated, approved by Nick Dec 22 2026', 'page': 'Retail'},
     'energy-story-thumb.jpg': {'source': 'generated, approved by Nick Dec 22 2026', 'page': 'Energy'},
-    'professionalservices-story-thumb.jpg': {'source': 'generated, approved by Nick Dec 22 2026', 'page': 'ProfessionalServices'},
+    'professionalservices-story-thumb-v2.jpg': {'source': 'generated, approved by Nick Dec 22 2026; v2 zoomed-out crop, FH169 (lost FH168 item 1 rebuild)', 'page': 'ProfessionalServices'},
     'education-story-thumb.jpg': {'source': 'generated, approved by Nick Dec 22 2026', 'page': 'Education'},
 }
 HERO_BANNERS = {
@@ -143,7 +143,7 @@ def main():
             'faces': [[round(v, 4) for v in f] for f in face_fracs],
             'face': [round(v, 4) for v in largest],
             'head': [round(v, 4) for v in head_union],
-            'objectPosition': '55.0% 40.0%' if is_thumb else ('50% 47%' if 'energy' in name else '50% 26%'),
+            'objectPosition': ('45.0% 40.0%' if name == 'professionalservices-story-thumb-v2.jpg' else '55.0% 40.0%') if is_thumb else ('50% 47%' if 'energy' in name else '50% 26%'),
         }
         print(name, out[name])
 

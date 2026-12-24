@@ -102,7 +102,10 @@ def check_image(path, ratios):
             if score > TEXT_SCORE_FAIL:
                 fp_reason = KNOWN_TEXT_FALSE_POSITIVES.get((os.path.basename(path), edge))
                 if fp_reason:
-                    print(f'  PASS (intent) {os.path.basename(path)} @{tag} {edge} edge: score {score:.2f} -- {fp_reason}')
+                    # FH169 item 7 / rule 29: no "PASS(intent)" label -- this is a
+                    # documented, investigated false positive (see KNOWN_TEXT_
+                    # FALSE_POSITIVES above), printed every run, not a free pass.
+                    print(f'  KNOWN FALSE POSITIVE (documented) {os.path.basename(path)} @{tag} {edge} edge: score {score:.2f} -- {fp_reason}')
                 else:
                     fails.append(f'{os.path.basename(path)} @{tag}: possible partial logo/text at {edge} edge (score {score:.2f})')
     return fails

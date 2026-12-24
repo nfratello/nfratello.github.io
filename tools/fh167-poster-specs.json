@@ -251,8 +251,8 @@
   ],
   "objectPosition": "55.0% 40.0%"
  },
- "professionalservices-story-thumb.jpg": {
-  "source": "generated, approved by Nick Dec 22 2026",
+ "professionalservices-story-thumb-v2.jpg": {
+  "source": "generated, approved by Nick Dec 22 2026; v2 zoomed-out crop, FH169 (lost FH168 item 1 rebuild)",
   "page": "ProfessionalServices",
   "slot": "hero-thumb",
   "naturalSize": [
@@ -261,31 +261,31 @@
   ],
   "faces": [
    [
-    0.2274,
-    0.107,
-    0.3768,
-    0.3729
+    0.3042,
+    0.2256,
+    0.4012,
+    0.3983
    ],
    [
-    0.6857,
-    0.179,
-    0.8131,
-    0.4057
+    0.6327,
+    0.2818,
+    0.7155,
+    0.429
    ]
   ],
   "face": [
-   0.2274,
-   0.107,
-   0.3768,
-   0.3729
+   0.3042,
+   0.2256,
+   0.4012,
+   0.3983
   ],
   "head": [
-   0.2124,
-   0.0272,
-   0.8258,
-   0.4329
+   0.2945,
+   0.1738,
+   0.7238,
+   0.4467
   ],
-  "objectPosition": "55.0% 40.0%"
+  "objectPosition": "45.0% 40.0%"
  },
  "education-story-thumb.jpg": {
   "source": "generated, approved by Nick Dec 22 2026",

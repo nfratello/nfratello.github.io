@@ -34,7 +34,7 @@ POSTERS = {
     'energy-story-thumb.jpg': (55.0, 40.0),
     'financialservices-story-thumb.jpg': (55.0, 40.0),
     'retail-story-thumb.jpg': (55.0, 40.0),
-    'professionalservices-story-thumb.jpg': (55.0, 40.0),
+    'professionalservices-story-thumb-v2.jpg': (45.0, 40.0),
     'education-story-thumb.jpg': (55.0, 40.0),
     'manufacturing-story-thumb.jpg': (55.0, 40.0),
     'herounified-6b3c2b6ee5ea1eda.jpg': (50.0, 0.0),  # Hospitality
@@ -109,10 +109,11 @@ TEXT_HEURISTIC_FALSE_POSITIVES = {
         "score 1.00 -- triggered by the substation's transformer radiator "
         "fins and the lattice tower structure in the background, not "
         "text; visually reviewed, no caption/UI text anywhere in frame.",
-    'professionalservices-story-thumb.jpg':
-        "score 0.42 -- triggered by the conference-room window mullion "
-        "grid against the sunset skyline, not text; visually reviewed, no "
-        "caption/UI text anywhere in frame.",
+    'professionalservices-story-thumb-v2.jpg':
+        "score 0.92 -- triggered by the conference-room window mullion "
+        "grid against the sunset skyline (more visible in this v2 zoomed-"
+        "out crop than the original), not text; visually reviewed, no "
+        "caption/UI text anywhere in frame (FH169).",
     'education-story-thumb.jpg':
         "score 0.92 -- triggered by the lab shelving/bottle-rack grid and "
         "the gothic window tracery of the building visible through the "
