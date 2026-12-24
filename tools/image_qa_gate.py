@@ -53,8 +53,15 @@ def box_for_width(slot_box, width):
         if width <= 860:
             return (width if width < 380 else 380, (380 if width >= 380 else width) * 9 / 16, True)
         return (380, 260, True)
-    # card (.ss-dim): fixed 190x150, hidden at <=1366px
-    return (190, 150, width > 1366)
+    # card (.ss-dim): hidden <=620px and 1200-1366px; FH169 re-showed it for
+    # 621-1199px (hub.css) at the SAME fixed 190x150 box used above 1366px
+    # (kept identical, not stretched to card width, specifically so every
+    # already-verified focal box/crop stays correct -- a full-width version
+    # was tried first and genuinely failed rule4/rule5 on 6 images at the
+    # wider aspect; this fixed-box version reuses the exact same geometry).
+    if width > 1366 or (621 <= width <= 1199):
+        return (190, 150, True)
+    return (190, 150, False)
 
 
 def cover_crop_box(src_w, src_h, ratio, px, py):

@@ -262,6 +262,18 @@ tr:hover .oname{color:#1e40af}
   .ss-dim{display:none}
   .ss-dt .ss-chip{position:static;display:inline-flex;align-items:center;margin-bottom:10px}
 }
+/* FH169 (rebuild of lost FH168 item 6): the success-story card photo was
+   hidden across the entire <=1366px range, so it only ever showed at
+   1440/1735px even though there's plenty of room for it well below that
+   (the card itself is full-width in the 1-column layout here). Re-show it
+   for 621-1199px, the same breakpoint band already used elsewhere on this
+   page (hub.css .hthumb object-position override) -- below 621px the
+   layout is tight enough on a phone that the photo stays hidden, same as
+   before. Centered, full-card-width, fixed 150px height, same object-fit
+   and the image's own existing focal object-position (no new crop). */
+@media (min-width:621px) and (max-width:1199px){
+  .ss-dim{display:block;width:190px;height:150px;margin:0 0 14px}
+}
 @media (max-width:860px){
   .ss-hero{grid-template-columns:1fr;padding:22px}
   .ss-him{aspect-ratio:16/9}
