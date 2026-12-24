@@ -1955,6 +1955,64 @@
       "retrieved_date": "2026-12-21",
       "last_checked": "2026-12-21",
       "added_note": "FH157b replacement/addition (Dynamics 365 customer story with its own on-page logo). Education-technology software company (High Tech). Education-technology software company (High Tech)."
+    },
+    {
+      "name": "TMF Group",
+      "industry": "Professional Services",
+      "story_url": "https://www.microsoft.com/en/customers/story/27055-tmf-services-india-dynamics-365-finance",
+      "story_title": "TMF Group Creates a Unified Global Finance Platform with Microsoft Dynamics 365",
+      "story_date": null,
+      "products": [
+        "Dynamics 365 Finance"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": "tmf-group.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27055_TMF%20Services%20India%20Logo (fetched directly from the live story page)",
+      "format": "png",
+      "width": 400,
+      "height": 400,
+      "retrieved_date": "2026-12-24",
+      "last_checked": "2026-12-24",
+      "logo_note": "FH169 (rebuild of lost FH168b item 2). Full-bleed brand-colour lockup (red square, white wordmark) -- no padding to trim, artwork = full 400x400 canvas, class lg-s."
+    },
+    {
+      "name": "COSMO CONSULT",
+      "industry": "Professional Services",
+      "story_url": "https://www.microsoft.com/en/customers/story/27037-cosmo-consult-microsoft-copilot-studio",
+      "story_title": "COSMO CONSULT quadruples sales pipeline with Dynamics 365 and Copilot Studio",
+      "story_date": null,
+      "products": [
+        "Dynamics 365",
+        "Copilot Studio"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": "cosmo-consult.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27037_COSMO%20CONSULT%20Logo (fetched directly from the live story page)",
+      "format": "png",
+      "width": 400,
+      "height": 400,
+      "retrieved_date": "2026-12-24",
+      "last_checked": "2026-12-24",
+      "logo_note": "FH169 (rebuild of lost FH168b item 2). Triangular brand mark only (no wordmark on this asset) -- the story page's own logo image, class lg-s."
+    },
+    {
+      "name": "Fellowmind",
+      "industry": "Professional Services",
+      "story_url": "https://www.microsoft.com/en/customers/story/23623-fellowmind-microsoft-fabric",
+      "story_title": "Fellowmind drives growth and efficiency with integrated Dynamics 365 solution",
+      "story_date": null,
+      "products": [
+        "Dynamics 365"
+      ],
+      "switched_from_salesforce": false,
+      "logo_file": "fellowmind.png",
+      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/23623_Fellowmind%20Logo (fetched directly from the live story page)",
+      "format": "png",
+      "width": 400,
+      "height": 400,
+      "retrieved_date": "2026-12-24",
+      "last_checked": "2026-12-24",
+      "logo_note": "FH169 (rebuild of lost FH168b item 2). Wordmark, class lg-w."
     }
   ]
 }

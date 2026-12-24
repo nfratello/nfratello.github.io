@@ -60,6 +60,8 @@ const CHECKS = [
   ['activate-links (FH166b)', 'activate-links-check.js'],
   ['image-qa-gate (FH166d)', 'image-qa-check.js'],
   ['peer-pills (FH166d)', 'fh166d-peer-pills-check.js'],
+  ['peer-highlights (FH169)', 'fh169-peer-highlights-check.js'],
+  ['demo-poster (FH169)', 'fh169-demo-poster-check.js'],
 ];
 
 // How many check scripts run at once. Each may itself open several browser
