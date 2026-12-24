@@ -24,22 +24,34 @@ def trimmed_bbox(path):
     im = Image.open(path).convert('RGBA')
     arr = np.array(im)
     alpha = arr[:, :, 3]
-    if alpha.min() < 250:
-        mask = alpha > 10
-    else:
-        # no meaningful transparency -- trim near-white/near-background border.
-        # Sample the background colour from the median of the outer 2px ring
-        # (a single corner pixel is noisy/anti-aliased on some exports).
-        rgb = arr[:, :, :3].astype(int)
-        ring = np.concatenate([rgb[:2, :].reshape(-1, 3), rgb[-2:, :].reshape(-1, 3),
-                                rgb[:, :2].reshape(-1, 3), rgb[:, -2:].reshape(-1, 3)])
-        bg = np.median(ring, axis=0)
-        dist = np.abs(rgb - bg).sum(axis=2)
-        mask = dist > 24
-        if mask.sum() < 0.02 * mask.size:
-            # solid full-bleed lockup (background fills the whole canvas, e.g.
-            # a brand-colour square tile) -- nothing to trim, artwork = full canvas
-            return (0, 0, arr.shape[1], arr.shape[0])
+    h, w = alpha.shape
+    # FH170 fix (two bugs found auditing real logos):
+    #  1. A few % of anti-aliased edge pixels with alpha 150-249 (never
+    #     genuinely transparent) used to be misread as "this file has a
+    #     transparent background"; alpha>10 then matched almost the WHOLE
+    #     opaque canvas, producing a bogus full-image "trim" (peter-hahn.png,
+    #     waterbedrijf-groningen.png, caledonian-sleeper.png).
+    #  2. Files that use alpha only to pad a transparent MARGIN around an
+    #     otherwise fully-opaque white interior (vera-bradley.png) passed
+    #     the transparency check correctly, but the alpha-only mask then
+    #     stopped at the margin and never found the real ink *inside* that
+    #     opaque interior (alpha doesn't vary there at all).
+    # Fix: always flatten onto white using alpha first (so a transparent
+    # margin reads exactly like the common white-canvas case), THEN do the
+    # SAME real-ink-vs-background colour trim on the flattened image --
+    # one unified method instead of two separate, individually-fragile paths.
+    rgb = arr[:, :, :3].astype(float)
+    a = (alpha.astype(float) / 255.0)[:, :, None]
+    flat = (rgb * a + 255.0 * (1 - a)).astype(int)
+    ring = np.concatenate([flat[:2, :].reshape(-1, 3), flat[-2:, :].reshape(-1, 3),
+                            flat[:, :2].reshape(-1, 3), flat[:, -2:].reshape(-1, 3)])
+    bg = np.median(ring, axis=0)
+    dist = np.abs(flat - bg).sum(axis=2)
+    mask = dist > 24
+    if mask.sum() < 0.02 * mask.size:
+        # solid full-bleed lockup (background fills the whole canvas, e.g.
+        # a brand-colour square tile) -- nothing to trim, artwork = full canvas
+        return (0, 0, w, h)
     ys, xs = np.where(mask)
     return (int(xs.min()), int(ys.min()), int(xs.max()) + 1, int(ys.max()) + 1)
 

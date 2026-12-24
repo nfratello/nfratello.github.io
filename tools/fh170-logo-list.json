@@ -1,0 +1,882 @@
+[
+ {
+  "class": "lg lg-m",
+  "ar": 2.5914,
+  "file": "frp-advisory.png",
+  "alt": "FRP Advisory logo",
+  "w": 132.7801,
+  "h": 344.086,
+  "l": -16.805,
+  "t": -117.2043
+ },
+ {
+  "class": "lg lg-w",
+  "ar": 4.5676,
+  "file": "barona.png",
+  "alt": "Barona logo",
+  "w": 126.2327,
+  "h": 576.5766,
+  "l": -13.215,
+  "t": -238.7387
+ },
+ {
+  "class": "lg lg-m",
+  "ar": 2.1993,
+  "file": "eide-bailly.png",
+  "alt": "Eide Bailly logo",
+  "w": 100.0,
+  "h": 219.9313,
+  "l": 0.0,
+  "t": -60.1375
+ },
+ {
+  "class": "lg lg-s",
+  "ar": 1.0,
+  "file": "rwdi.png",
+  "alt": "RWDI logo",
+  "w": 231.0469,
+  "h": 162.4549,
+  "l": -65.704,
+  "t": -32.852
+ },
+ {
+  "class": "lg lg-s",
+  "ar": 1.2451,
+  "file": "union-financiere-de-france.png",
+  "alt": "Union Financi\u00e8re de France logo",
+  "w": 125.9843,
+  "h": 156.8627,
+  "l": -12.9921,
+  "t": -24.5098
+ },
+ {
+  "class": "lg lg-w",
+  "ar": 4.8387,
+  "file": "lexmark.png",
+  "alt": "Lexmark logo",
+  "w": 106.6667,
+  "h": 483.871,
+  "l": -3.3333,
+  "t": -191.9355
+ },
+ {
+  "class": "lg lg-m",
+  "ar": 2.3803,
+  "file": "elior-group.png",
+  "alt": "Elior Group logo",
+  "w": 114.9013,
+  "h": 273.5043,
+  "l": -7.3609,
+  "t": -86.7521
+ },
+ {
+  "class": "lg lg-w",
+  "ar": 3.8723,
+  "file": "apollo.png",
+  "alt": "Apollo logo",
+  "w": 100.0,
+  "h": 100.0,
+  "l": 0.0,
+  "t": 0.0
+ },
+ {
+  "class": "lg lg-w",
+  "ar": 5.6545,
+  "file": "sony-europe.png",
+  "alt": "Sony Europe logo",
+  "w": 102.8939,
+  "h": 581.8182,
+  "l": -1.4469,
+  "t": -240.9091
+ },
+ {
+  "class": "lg lg-s",
+  "ar": 1.0,
+  "file": "gardens-alive.png",
+  "alt": "Gardens Alive logo",
+  "w": 100.0,
+  "h": 100.0,
+  "l": 0.0,
+  "t": 0.0
+ },
+ {
+  "class": "lg lg-m",
+  "ar": 2.5296,
+  "file": "comcast.png",
+  "alt": "Comcast logo",
+  "w": 100.0,
+  "h": 100.0,
+  "l": 0.0,
+  "t": 0.0
+ },
+ {
+  "class": "lg lg-m",
+  "ar": 1.5884,
+  "file": "ziwi-pets.png",
+  "alt": "Ziwi Pets logo",
+  "w": 100.0,
+  "h": 100.0,
+  "l": 0.0,
+  "t": 0.0
+ },
+ {
+  "class": "lg lg-m",
+  "ar": 1.5992,
+  "file": "sno-hotels.png",
+  "alt": "Sn\u00f6 Hotels logo",
+  "w": 155.7178,
+  "h": 199.2218,
+  "l": -27.9805,
+  "t": -49.8054
+ },
+ {
+  "class": "lg lg-w",
+  "ar": 3.7625,
+  "file": "globus.png",
+  "alt": "Globus logo",
+  "w": 106.3123,
+  "h": 400.0,
+  "l": -3.1561,
+  "t": -130.0
+ },
+ {
+  "class": "lg lg-w",
+  "ar": 3.6228,
+  "file": "azerbaijan-airlines.png",
+  "alt": "Azerbaijan Airlines logo",
+  "w": 105.7851,
+  "h": 383.2335,
+  "l": -1.6529,
+  "t": -107.7844
+ },
+ {
+  "class": "lg lg-s",
+  "ar": 1.0627,
+  "file": "caledonian-sleeper.png",
+  "alt": "Caledonian Sleeper logo",
+  "w": 104.918,
+  "h": 111.4983,
+  "l": -2.2951,
+  "t": -5.7491
+ },
+ {
+  "class": "lg lg-w",
+  "ar": 3.6914,
+  "file": "gvb.png",
+  "alt": "GVB logo",
+  "w": 107.0234,
+  "h": 395.0617,
+  "l": -3.5117,
+  "t": -147.5309
+ },
+ {
+  "class": "lg lg-m",
+  "ar": 2.249,
+  "file": "maxim-s.png",
+  "alt": "Maxim&#x27;s logo",
+  "w": 114.2857,
+  "h": 257.0281,
+  "l": -7.1429,
+  "t": -76.3052
+ },
+ {
+  "class": "lg lg-s",
+  "ar": 1.1328,
+  "file": "domino-s.png",
+  "alt": "Domino&#x27;s logo",
+  "w": 104.2345,
+  "h": 118.0812,
+  "l": -1.9544,
+  "t": -10.1476
+ },
+ {
+  "class": "lg lg-w",
+  "ar": 4.1579,
+  "file": "lifetime-products.png",
+  "alt": "Lifetime Products logo",
+  "w": 135.0211,
+  "h": 482.4561,
+  "l": -17.5105,
+  "t": -191.2281
+ },
+ {
+  "class": "lg lg-s",
+  "ar": 1.254,
+  "file": "pamarco.png",
+  "alt": "Pamarco logo",
+  "w": 135.0211,
+  "h": 169.3122,
+  "l": -17.7215,
+  "t": -34.6561
+ },
+ {
+  "class": "lg lg-w",
+  "ar": 5.2054,
+  "file": "poloplast.png",
+  "alt": "Poloplast logo",
+  "w": 109.777,
+  "h": 571.4286,
+  "l": -4.6312,
+  "t": -235.7143
+ },
+ {
+  "class": "lg lg-m",
+  "ar": 1.6188,
+  "file": "weetabix.png",
+  "alt": "Weetabix logo",
+  "w": 100.0,
+  "h": 100.0,
+  "l": 0.0,
+  "t": 0.0
+ },
+ {
+  "class": "lg lg-w",
+  "ar": 6.2857,
+  "file": "siemens-smart-infrastructure.png",
+  "alt": "Siemens Smart Infrastructure logo",
+  "w": 103.8961,
+  "h": 653.0612,
+  "l": -1.9481,
+  "t": -281.6327
+ },
+ {
+  "class": "lg lg-w",
+  "ar": 4.381,
+  "file": "belgotex.png",
+  "alt": "Belgotex logo",
+  "w": 173.913,
+  "h": 476.1905,
+  "l": -36.9565,
+  "t": -188.0952
+ },
+ {
+  "class": "lg lg-w",
+  "ar": 3.1,
+  "file": "camfil.png",
+  "alt": "Camfil logo",
+  "w": 129.0323,
+  "h": 320.0,
+  "l": -12.9032,
+  "t": -108.125
+ },
+ {
+  "class": "lg lg-w",
+  "ar": 4.4444,
+  "file": "lantmannen-unibake.png",
+  "alt": "Lantmannen Unibake logo",
+  "w": 100.0,
+  "h": 444.4444,
+  "l": 0.0,
+  "t": -161.1111
+ },
+ {
+  "class": "lg lg-m",
+  "ar": 2.9793,
+  "file": "lenovo.png",
+  "alt": "Lenovo logo",
+  "w": 148.1481,
+  "h": 353.1034,
+  "l": -24.0741,
+  "t": -126.8966
+ },
+ {
+  "class": "lg lg-w",
+  "ar": 3.0577,
+  "file": "long-view.png",
+  "alt": "Long View logo",
+  "w": 100.6289,
+  "h": 307.6923,
+  "l": -0.3145,
+  "t": -103.3654
+ },
+ {
+  "class": "lg lg-w",
+  "ar": 4.6154,
+  "file": "onventis.png",
+  "alt": "Onventis logo",
+  "w": 152.381,
+  "h": 549.4505,
+  "l": -25.9524,
+  "t": -224.1758
+ },
+ {
+  "class": "lg lg-m",
+  "ar": 2.2583,
+  "file": "maxlinear.png",
+  "alt": "MaxLinear logo",
+  "w": 118.0812,
+  "h": 266.6667,
+  "l": -9.0406,
+  "t": -83.75
+ },
+ {
+  "class": "lg lg-w",
+  "ar": 5.8072,
+  "file": "kurt-j-lesker.png",
+  "alt": "Kurt J. Lesker Company logo",
+  "w": 132.7801,
+  "h": 616.8675,
+  "l": -16.39,
+  "t": -239.759
+ },
+ {
+  "class": "lg lg-m",
+  "ar": 2.7692,
+  "file": "zones.png",
+  "alt": "Zones logo",
+  "w": 104.5752,
+  "h": 289.5928,
+  "l": -3.9216,
+  "t": -95.0226
+ },
+ {
+  "class": "lg lg-w",
+  "ar": 4.2857,
+  "file": "anthology.png",
+  "alt": "Anthology logo",
+  "w": 133.3333,
+  "h": 571.4286,
+  "l": -16.6667,
+  "t": -235.7143
+ },
+ {
+  "class": "lg lg-w",
+  "ar": 7.4722,
+  "file": "mobilezone.png",
+  "alt": "mobilezone logo",
+  "w": 118.9591,
+  "h": 888.8889,
+  "l": -9.1078,
+  "t": -386.1111
+ },
+ {
+  "class": "lg lg-w",
+  "ar": 3.4261,
+  "file": "pldt.png",
+  "alt": "PLDT logo",
+  "w": 162.4365,
+  "h": 445.2174,
+  "l": -31.2183,
+  "t": -173.0435
+ },
+ {
+  "class": "lg lg-w",
+  "ar": 5.1333,
+  "file": "ooredoo.png",
+  "alt": "Ooredoo Qatar logo",
+  "w": 100.0,
+  "h": 100.0,
+  "l": 0.0,
+  "t": 0.0
+ },
+ {
+  "class": "lg lg-m",
+  "ar": 2.0402,
+  "file": "talktalk.png",
+  "alt": "TalkTalk Group logo",
+  "w": 180.2817,
+  "h": 367.8161,
+  "l": -40.2817,
+  "t": -141.3793
+ },
+ {
+  "class": "lg lg-m",
+  "ar": 2.3333,
+  "file": "apra-amcos.png",
+  "alt": "APRA AMCOS logo",
+  "w": 101.5873,
+  "h": 237.037,
+  "l": -0.7937,
+  "t": -60.7407
+ },
+ {
+  "class": "lg lg-m",
+  "ar": 2.6067,
+  "file": "kpn.png",
+  "alt": "KPN logo",
+  "w": 137.931,
+  "h": 359.5506,
+  "l": -18.9655,
+  "t": -130.8989
+ },
+ {
+  "class": "lg lg-w",
+  "ar": 4.3051,
+  "file": "vend-marketplaces.png",
+  "alt": "Vend Marketplaces logo",
+  "w": 125.9843,
+  "h": 542.3729,
+  "l": -13.5827,
+  "t": -219.4915
+ },
+ {
+  "class": "lg lg-w",
+  "ar": 4.1062,
+  "file": "community-health-network.png",
+  "alt": "Community Health Network logo",
+  "w": 137.931,
+  "h": 453.0973,
+  "l": -19.3966,
+  "t": -164.6018
+ },
+ {
+  "class": "lg lg-m",
+  "ar": 2.1456,
+  "file": "mvp-health-care.png",
+  "alt": "MVP Health Care logo",
+  "w": 144.7964,
+  "h": 248.5437,
+  "l": -22.3982,
+  "t": -74.2718
+ },
+ {
+  "class": "lg lg-m",
+  "ar": 1.816,
+  "file": "carle-health.png",
+  "alt": "Carle Health logo",
+  "w": 108.1081,
+  "h": 196.319,
+  "l": -4.0541,
+  "t": -48.1595
+ },
+ {
+  "class": "lg lg-w",
+  "ar": 3.7349,
+  "file": "caresource.png",
+  "alt": "CareSource logo",
+  "w": 103.2258,
+  "h": 383.1325,
+  "l": -1.6129,
+  "t": -142.7711
+ },
+ {
+  "class": "lg lg-w",
+  "ar": 5.1163,
+  "file": "sciensus.png",
+  "alt": "Sciensus logo",
+  "w": 145.4545,
+  "h": 744.186,
+  "l": -22.7273,
+  "t": -322.093
+ },
+ {
+  "class": "lg lg-w",
+  "ar": 5.3093,
+  "file": "navigate-biopharma.png",
+  "alt": "Navigate BioPharma logo",
+  "w": 124.2718,
+  "h": 659.7938,
+  "l": -20.0,
+  "t": -272.1649
+ },
+ {
+  "class": "lg lg-m",
+  "ar": 1.9343,
+  "file": "rohto-pharmaceutical.png",
+  "alt": "Rohto Pharmaceutical logo",
+  "w": 120.7547,
+  "h": 233.5766,
+  "l": -10.3774,
+  "t": -66.7883
+ },
+ {
+  "class": "lg lg-w",
+  "ar": 3.1988,
+  "file": "vaxxinova.png",
+  "alt": "Vaxxinova logo",
+  "w": 117.0018,
+  "h": 374.269,
+  "l": -10.0548,
+  "t": -138.5965
+ },
+ {
+  "class": "lg lg-m",
+  "ar": 2.1037,
+  "file": "banco-pan.png",
+  "alt": "Banco PAN logo",
+  "w": 112.6761,
+  "h": 237.037,
+  "l": -6.162,
+  "t": -68.1481
+ },
+ {
+  "class": "lg lg-m",
+  "ar": 1.8897,
+  "file": "banco-hipotecario.png",
+  "alt": "Banco Hipotecario logo",
+  "w": 124.5136,
+  "h": 235.2941,
+  "l": -12.2568,
+  "t": -67.6471
+ },
+ {
+  "class": "lg lg-m",
+  "ar": 2.4732,
+  "file": "trustone-financial.png",
+  "alt": "TruStone Financial logo",
+  "w": 126.2327,
+  "h": 312.1951,
+  "l": -13.215,
+  "t": -104.878
+ },
+ {
+  "class": "lg lg-m",
+  "ar": 2.5965,
+  "file": "emperor-group.png",
+  "alt": "Emperor Financial Services Group logo",
+  "w": 144.1441,
+  "h": 374.269,
+  "l": -22.0721,
+  "t": -137.4269
+ },
+ {
+  "class": "lg lg-w",
+  "ar": 6.0693,
+  "file": "innovation-federal-credit-union.png",
+  "alt": "Innovation Federal Credit Union logo",
+  "w": 104.4046,
+  "h": 633.6634,
+  "l": -2.2838,
+  "t": -255.4455
+ },
+ {
+  "class": "lg lg-m",
+  "ar": 2.7468,
+  "file": "aia-group.png",
+  "alt": "AIA Group logo",
+  "w": 100.0,
+  "h": 274.6781,
+  "l": 0.0,
+  "t": -87.1245
+ },
+ {
+  "class": "lg lg-s",
+  "ar": 0.9066,
+  "file": "nfu-mutual.png",
+  "alt": "NFU Mutual logo",
+  "w": 129.2929,
+  "h": 117.2161,
+  "l": -13.7374,
+  "t": -8.2418
+ },
+ {
+  "class": "lg lg-m",
+  "ar": 2.6026,
+  "file": "coca-cola-hbc.png",
+  "alt": "Coca-Cola HBC logo",
+  "w": 105.0903,
+  "h": 273.5043,
+  "l": -2.7915,
+  "t": -88.4615
+ },
+ {
+  "class": "lg lg-m",
+  "ar": 1.8558,
+  "file": "kmd-brands.png",
+  "alt": "KMD Brands logo",
+  "w": 108.1081,
+  "h": 188.0878,
+  "l": -4.0541,
+  "t": -44.2006
+ },
+ {
+  "class": "lg lg-w",
+  "ar": 9.0746,
+  "file": "peter-hahn.png",
+  "alt": "PETER HAHN logo",
+  "w": 105.2632,
+  "h": 955.2239,
+  "l": -2.6316,
+  "t": -428.3582
+ },
+ {
+  "class": "lg lg-m",
+  "ar": 2.25,
+  "file": "mountain-equipment-company.png",
+  "alt": "Mountain Equipment Company logo",
+  "w": 101.5873,
+  "h": 228.5714,
+  "l": -0.7937,
+  "t": -59.2857
+ },
+ {
+  "class": "lg lg-w",
+  "ar": 4.5714,
+  "file": "tiendas-cuadra.png",
+  "alt": "Tiendas Cuadra logo",
+  "w": 100.0,
+  "h": 457.1429,
+  "l": 0.0,
+  "t": -183.5714
+ },
+ {
+  "class": "lg lg-w",
+  "ar": 3.3944,
+  "file": "threads.png",
+  "alt": "Threads logo",
+  "w": 104.7463,
+  "h": 355.5556,
+  "l": -2.455,
+  "t": -127.7778
+ },
+ {
+  "class": "lg lg-m",
+  "ar": 2.5505,
+  "file": "bestseller-only.png",
+  "alt": "BESTSELLER (ONLY) logo",
+  "w": 115.1079,
+  "h": 293.578,
+  "l": -7.554,
+  "t": -96.789
+ },
+ {
+  "class": "lg lg-w",
+  "ar": 6.6812,
+  "file": "vera-bradley.png",
+  "alt": "Vera Bradley logo",
+  "w": 138.8286,
+  "h": 724.6377,
+  "l": -19.5228,
+  "t": -311.5942
+ },
+ {
+  "class": "lg lg-w",
+  "ar": 3.3673,
+  "file": "e-on-uk.png",
+  "alt": "E.ON UK logo",
+  "w": 129.2929,
+  "h": 435.3741,
+  "l": -14.5455,
+  "t": -157.8231
+ },
+ {
+  "class": "lg lg-w",
+  "ar": 8.2535,
+  "file": "enerjisa-uretim.png",
+  "alt": "Enerjisa \u00dcretim logo",
+  "w": 109.215,
+  "h": 901.4085,
+  "l": -4.6075,
+  "t": -404.2254
+ },
+ {
+  "class": "lg lg-m",
+  "ar": 1.614,
+  "file": "vychodoslovenska-energetika.png",
+  "alt": "V\u00fdchodoslovensk\u00e1 energetika logo",
+  "w": 173.913,
+  "h": 175.4386,
+  "l": -36.9565,
+  "t": -37.7193
+ },
+ {
+  "class": "lg lg-w",
+  "ar": 4.0,
+  "file": "sapphire-gas-solutions.png",
+  "alt": "Sapphire Gas Solutions logo",
+  "w": 101.9108,
+  "h": 407.6433,
+  "l": -0.9554,
+  "t": -153.5032
+ },
+ {
+  "class": "lg lg-w",
+  "ar": 3.6369,
+  "file": "ausgrid.png",
+  "alt": "Ausgrid logo",
+  "w": 104.7463,
+  "h": 380.9524,
+  "l": -2.2913,
+  "t": -134.5238
+ },
+ {
+  "class": "lg lg-w",
+  "ar": 6.2143,
+  "file": "npc-ukrenergo.png",
+  "alt": "NPC Ukrenergo logo",
+  "w": 122.6054,
+  "h": 761.9048,
+  "l": -11.3027,
+  "t": -330.9524
+ },
+ {
+  "class": "lg lg-w",
+  "ar": 3.7239,
+  "file": "dunea.png",
+  "alt": "Dunea logo",
+  "w": 128.2565,
+  "h": 477.6119,
+  "l": -13.4269,
+  "t": -175.3731
+ },
+ {
+  "class": "lg lg-s",
+  "ar": 0.9974,
+  "file": "waterbedrijf-groningen.png",
+  "alt": "Waterbedrijf Groningen logo",
+  "w": 166.2338,
+  "h": 165.8031,
+  "l": -32.987,
+  "t": -32.9016
+ },
+ {
+  "class": "lg lg-s",
+  "ar": 0.8659,
+  "file": "ey.png",
+  "alt": "EY logo",
+  "w": 100.0,
+  "h": 100.0,
+  "l": 0.0,
+  "t": 0.0
+ },
+ {
+  "class": "lg lg-m",
+  "ar": 2.4745,
+  "file": "kpmg-us.png",
+  "alt": "KPMG US logo",
+  "w": 101.4263,
+  "h": 250.9804,
+  "l": -0.6339,
+  "t": -76.0784
+ },
+ {
+  "class": "lg lg-w",
+  "ar": 3.5538,
+  "file": "unitedlex.png",
+  "alt": "UnitedLex logo",
+  "w": 138.5281,
+  "h": 492.3077,
+  "l": -19.2641,
+  "t": -196.1538
+ },
+ {
+  "class": "lg lg-s",
+  "ar": 0.9245,
+  "file": "american-engineering-testing.png",
+  "alt": "American Engineering Testing logo",
+  "w": 158.4158,
+  "h": 117.1625,
+  "l": -29.2079,
+  "t": -8.6957
+ },
+ {
+  "class": "lg lg-m",
+  "ar": 2.1135,
+  "file": "adecco-group.png",
+  "alt": "Adecco Group logo",
+  "w": 107.3826,
+  "h": 226.9504,
+  "l": -3.6913,
+  "t": -63.4752
+ },
+ {
+  "class": "lg lg-s",
+  "ar": 1.0,
+  "file": "tmf-group.png",
+  "alt": "TMF Group logo",
+  "w": 100.0,
+  "h": 100.0,
+  "l": 0.0,
+  "t": 0.0
+ },
+ {
+  "class": "lg lg-s",
+  "ar": 1.2899,
+  "file": "cosmo-consult.png",
+  "alt": "COSMO CONSULT logo",
+  "w": 101.0101,
+  "h": 130.2932,
+  "l": -0.7576,
+  "t": -14.658
+ },
+ {
+  "class": "lg lg-w",
+  "ar": 5.5634,
+  "file": "fellowmind.png",
+  "alt": "Fellowmind logo",
+  "w": 101.2658,
+  "h": 563.3803,
+  "l": -0.5063,
+  "t": -226.7606
+ },
+ {
+  "class": "lg lg-m",
+  "ar": 2.1309,
+  "file": "california-state-university-san-marcos.png",
+  "alt": "California State University San Marcos logo",
+  "w": 100.7874,
+  "h": 214.7651,
+  "l": -0.315,
+  "t": -59.0604
+ },
+ {
+  "class": "lg lg-w",
+  "ar": 3.6087,
+  "file": "somerset-council.png",
+  "alt": "Somerset Council logo",
+  "w": 128.5141,
+  "h": 371.0145,
+  "l": -14.257,
+  "t": -135.5072
+ },
+ {
+  "class": "lg lg-s",
+  "ar": 0.7409,
+  "file": "city-of-redmond.png",
+  "alt": "City of Redmond logo",
+  "w": 137.3391,
+  "h": 101.9078,
+  "l": -18.6695,
+  "t": -0.7949
+ },
+ {
+  "class": "lg lg-w",
+  "ar": 3.4605,
+  "file": "siag.png",
+  "alt": "SIAG logo",
+  "w": 121.673,
+  "h": 394.7368,
+  "l": -10.8365,
+  "t": -147.3684
+ },
+ {
+  "class": "lg lg-s",
+  "ar": 0.866,
+  "file": "smart-zambia-institute.png",
+  "alt": "Smart Zambia Institute logo",
+  "w": 230.2158,
+  "h": 159.5016,
+  "l": -65.1079,
+  "t": -29.595
+ },
+ {
+  "class": "lg lg-s",
+  "ar": 0.9356,
+  "file": "xavier-college.png",
+  "alt": "Xavier College logo",
+  "w": 142.2222,
+  "h": 106.4449,
+  "l": -21.1111,
+  "t": -3.1185
+ },
+ {
+  "class": "lg lg-m",
+  "ar": 1.5053,
+  "file": "brisbane-grammar-school.png",
+  "alt": "Brisbane Grammar School logo",
+  "w": 111.8881,
+  "h": 157.8947,
+  "l": -6.2937,
+  "t": -27.3684
+ },
+ {
+  "class": "lg lg-s",
+  "ar": 0.9222,
+  "file": "us-small-business-administration.png",
+  "alt": "US Small Business Administration logo",
+  "w": 192.7711,
+  "h": 102.7778,
+  "l": -45.7831,
+  "t": -1.3889
+ }
+]

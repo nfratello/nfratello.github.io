@@ -1,0 +1,1850 @@
+{
+ "frp-advisory.png": {
+  "file": "frp-advisory.png",
+  "naturalSize": [
+   640,
+   640
+  ],
+  "artworkBox": [
+   81,
+   218,
+   563,
+   404
+  ],
+  "ratio": 2.5914,
+  "box_w": 112.68,
+  "box_h": 43.48,
+  "expected_sqrt_area": 70.0,
+  "width_pct": 132.7801,
+  "height_pct": 344.086,
+  "left_pct": -16.805,
+  "top_pct": -117.2043
+ },
+ "barona.png": {
+  "file": "barona.png",
+  "naturalSize": [
+   640,
+   640
+  ],
+  "artworkBox": [
+   66,
+   265,
+   574,
+   376
+  ],
+  "ratio": 4.5766,
+  "box_w": 149.75,
+  "box_h": 32.72,
+  "expected_sqrt_area": 70.0,
+  "width_pct": 125.9843,
+  "height_pct": 576.5766,
+  "left_pct": -12.9921,
+  "top_pct": -238.7387
+ },
+ "eide-bailly.png": {
+  "file": "eide-bailly.png",
+  "naturalSize": [
+   640,
+   640
+  ],
+  "artworkBox": [
+   0,
+   175,
+   640,
+   467
+  ],
+  "ratio": 2.1918,
+  "box_w": 103.63,
+  "box_h": 47.28,
+  "expected_sqrt_area": 70.0,
+  "width_pct": 100.0,
+  "height_pct": 219.1781,
+  "left_pct": 0.0,
+  "top_pct": -59.9315
+ },
+ "rwdi.png": {
+  "file": "rwdi.png",
+  "naturalSize": [
+   640,
+   450
+  ],
+  "artworkBox": [
+   181,
+   91,
+   459,
+   368
+  ],
+  "ratio": 1.0036,
+  "box_w": 52.19,
+  "box_h": 52.0,
+  "expected_sqrt_area": 52.09,
+  "width_pct": 230.2158,
+  "height_pct": 162.4549,
+  "left_pct": -65.1079,
+  "top_pct": -32.852
+ },
+ "union-financiere-de-france.png": {
+  "file": "union-financiere-de-france.png",
+  "naturalSize": [
+   640,
+   640
+  ],
+  "artworkBox": [
+   66,
+   99,
+   574,
+   508
+  ],
+  "ratio": 1.2421,
+  "box_w": 64.59,
+  "box_h": 52.0,
+  "expected_sqrt_area": 57.95,
+  "width_pct": 125.9843,
+  "height_pct": 156.4792,
+  "left_pct": -12.9921,
+  "top_pct": -24.2054
+ },
+ "lexmark.png": {
+  "file": "lexmark.png",
+  "naturalSize": [
+   640,
+   600
+  ],
+  "artworkBox": [
+   20,
+   238,
+   620,
+   362
+  ],
+  "ratio": 4.8387,
+  "box_w": 153.98,
+  "box_h": 31.82,
+  "expected_sqrt_area": 70.0,
+  "width_pct": 106.6667,
+  "height_pct": 483.871,
+  "left_pct": -3.3333,
+  "top_pct": -191.9355
+ },
+ "elior-group.png": {
+  "file": "elior-group.png",
+  "naturalSize": [
+   640,
+   640
+  ],
+  "artworkBox": [
+   41,
+   203,
+   599,
+   437
+  ],
+  "ratio": 2.3846,
+  "box_w": 108.1,
+  "box_h": 45.33,
+  "expected_sqrt_area": 70.0,
+  "width_pct": 114.6953,
+  "height_pct": 273.5043,
+  "left_pct": -7.3477,
+  "top_pct": -86.7521
+ },
+ "apollo.png": {
+  "file": "apollo.png",
+  "naturalSize": [
+   364,
+   94
+  ],
+  "artworkBox": [
+   0,
+   0,
+   364,
+   94
+  ],
+  "ratio": 3.8723,
+  "box_w": 137.75,
+  "box_h": 35.57,
+  "expected_sqrt_area": 70.0,
+  "width_pct": 100.0,
+  "height_pct": 100.0,
+  "left_pct": 0.0,
+  "top_pct": 0.0
+ },
+ "sony-europe.png": {
+  "file": "sony-europe.png",
+  "naturalSize": [
+   640,
+   640
+  ],
+  "artworkBox": [
+   9,
+   265,
+   631,
+   375
+  ],
+  "ratio": 5.6545,
+  "box_w": 166.46,
+  "box_h": 29.44,
+  "expected_sqrt_area": 70.0,
+  "width_pct": 102.8939,
+  "height_pct": 581.8182,
+  "left_pct": -1.4469,
+  "top_pct": -240.9091
+ },
+ "gardens-alive.png": {
+  "file": "gardens-alive.png",
+  "naturalSize": [
+   400,
+   400
+  ],
+  "artworkBox": [
+   0,
+   0,
+   400,
+   400
+  ],
+  "ratio": 1.0,
+  "box_w": 52.0,
+  "box_h": 52.0,
+  "expected_sqrt_area": 52.0,
+  "width_pct": 100.0,
+  "height_pct": 100.0,
+  "left_pct": 0.0,
+  "top_pct": 0.0
+ },
+ "comcast.png": {
+  "file": "comcast.png",
+  "naturalSize": [
+   3200,
+   1265
+  ],
+  "artworkBox": [
+   0,
+   0,
+   3200,
+   1265
+  ],
+  "ratio": 2.5296,
+  "box_w": 111.33,
+  "box_h": 44.01,
+  "expected_sqrt_area": 70.0,
+  "width_pct": 100.0,
+  "height_pct": 100.0,
+  "left_pct": 0.0,
+  "top_pct": 0.0
+ },
+ "ziwi-pets.png": {
+  "file": "ziwi-pets.png",
+  "naturalSize": [
+   1528,
+   962
+  ],
+  "artworkBox": [
+   0,
+   0,
+   1528,
+   962
+  ],
+  "ratio": 1.5884,
+  "box_w": 82.59,
+  "box_h": 52.0,
+  "expected_sqrt_area": 65.54,
+  "width_pct": 100.0,
+  "height_pct": 100.0,
+  "left_pct": 0.0,
+  "top_pct": 0.0
+ },
+ "sno-hotels.png": {
+  "file": "sno-hotels.png",
+  "naturalSize": [
+   640,
+   512
+  ],
+  "artworkBox": [
+   115,
+   127,
+   526,
+   386
+  ],
+  "ratio": 1.5869,
+  "box_w": 82.52,
+  "box_h": 52.0,
+  "expected_sqrt_area": 65.5,
+  "width_pct": 155.7178,
+  "height_pct": 197.6834,
+  "left_pct": -27.9805,
+  "top_pct": -49.0347
+ },
+ "globus.png": {
+  "file": "globus.png",
+  "naturalSize": [
+   640,
+   640
+  ],
+  "artworkBox": [
+   19,
+   208,
+   621,
+   368
+  ],
+  "ratio": 3.7625,
+  "box_w": 135.78,
+  "box_h": 36.09,
+  "expected_sqrt_area": 70.0,
+  "width_pct": 106.3123,
+  "height_pct": 400.0,
+  "left_pct": -3.1561,
+  "top_pct": -130.0
+ },
+ "azerbaijan-airlines.png": {
+  "file": "azerbaijan-airlines.png",
+  "naturalSize": [
+   640,
+   640
+  ],
+  "artworkBox": [
+   0,
+   180,
+   640,
+   640
+  ],
+  "ratio": 1.3913,
+  "box_w": 72.35,
+  "box_h": 52.0,
+  "expected_sqrt_area": 61.34,
+  "width_pct": 100.0,
+  "height_pct": 139.1304,
+  "left_pct": 0.0,
+  "top_pct": -39.1304
+ },
+ "caledonian-sleeper.png": {
+  "file": "caledonian-sleeper.png",
+  "naturalSize": [
+   640,
+   640
+  ],
+  "artworkBox": [
+   14,
+   32,
+   624,
+   607
+  ],
+  "ratio": 1.0609,
+  "box_w": 55.17,
+  "box_h": 52.0,
+  "expected_sqrt_area": 53.56,
+  "width_pct": 104.918,
+  "height_pct": 111.3043,
+  "left_pct": -2.2951,
+  "top_pct": -5.5652
+ },
+ "gvb.png": {
+  "file": "gvb.png",
+  "naturalSize": [
+   640,
+   640
+  ],
+  "artworkBox": [
+   21,
+   239,
+   619,
+   401
+  ],
+  "ratio": 3.6914,
+  "box_w": 134.49,
+  "box_h": 36.43,
+  "expected_sqrt_area": 70.0,
+  "width_pct": 107.0234,
+  "height_pct": 395.0617,
+  "left_pct": -3.5117,
+  "top_pct": -147.5309
+ },
+ "maxim-s.png": {
+  "file": "maxim-s.png",
+  "naturalSize": [
+   640,
+   640
+  ],
+  "artworkBox": [
+   39,
+   190,
+   601,
+   439
+  ],
+  "ratio": 2.257,
+  "box_w": 105.16,
+  "box_h": 46.59,
+  "expected_sqrt_area": 70.0,
+  "width_pct": 113.879,
+  "height_pct": 257.0281,
+  "left_pct": -6.9395,
+  "top_pct": -76.3052
+ },
+ "domino-s.png": {
+  "file": "domino-s.png",
+  "naturalSize": [
+   640,
+   640
+  ],
+  "artworkBox": [
+   12,
+   55,
+   626,
+   597
+  ],
+  "ratio": 1.1328,
+  "box_w": 58.91,
+  "box_h": 52.0,
+  "expected_sqrt_area": 55.35,
+  "width_pct": 104.2345,
+  "height_pct": 118.0812,
+  "left_pct": -1.9544,
+  "top_pct": -10.1476
+ },
+ "lifetime-products.png": {
+  "file": "lifetime-products.png",
+  "naturalSize": [
+   640,
+   550
+  ],
+  "artworkBox": [
+   83,
+   218,
+   557,
+   332
+  ],
+  "ratio": 4.1579,
+  "box_w": 142.74,
+  "box_h": 34.33,
+  "expected_sqrt_area": 70.0,
+  "width_pct": 135.0211,
+  "height_pct": 482.4561,
+  "left_pct": -17.5105,
+  "top_pct": -191.2281
+ },
+ "pamarco.png": {
+  "file": "pamarco.png",
+  "naturalSize": [
+   640,
+   640
+  ],
+  "artworkBox": [
+   82,
+   0,
+   558,
+   509
+  ],
+  "ratio": 0.9352,
+  "box_w": 48.63,
+  "box_h": 52.0,
+  "expected_sqrt_area": 50.29,
+  "width_pct": 134.4538,
+  "height_pct": 125.7367,
+  "left_pct": -17.2269,
+  "top_pct": 0.0
+ },
+ "poloplast.png": {
+  "file": "poloplast.png",
+  "naturalSize": [
+   640,
+   640
+  ],
+  "artworkBox": [
+   27,
+   263,
+   610,
+   376
+  ],
+  "ratio": 5.1593,
+  "box_w": 159.0,
+  "box_h": 30.82,
+  "expected_sqrt_area": 70.0,
+  "width_pct": 109.777,
+  "height_pct": 566.3717,
+  "left_pct": -4.6312,
+  "top_pct": -232.7434
+ },
+ "weetabix.png": {
+  "file": "weetabix.png",
+  "naturalSize": [
+   327,
+   202
+  ],
+  "artworkBox": [
+   0,
+   2,
+   327,
+   200
+  ],
+  "ratio": 1.6515,
+  "box_w": 85.88,
+  "box_h": 52.0,
+  "expected_sqrt_area": 66.83,
+  "width_pct": 100.0,
+  "height_pct": 102.0202,
+  "left_pct": 0.0,
+  "top_pct": -1.0101
+ },
+ "siemens-smart-infrastructure.png": {
+  "file": "siemens-smart-infrastructure.png",
+  "naturalSize": [
+   640,
+   640
+  ],
+  "artworkBox": [
+   12,
+   276,
+   628,
+   375
+  ],
+  "ratio": 6.2222,
+  "box_w": 170.0,
+  "box_h": 27.32,
+  "expected_sqrt_area": 68.15,
+  "width_pct": 103.8961,
+  "height_pct": 646.4646,
+  "left_pct": -1.9481,
+  "top_pct": -278.7879
+ },
+ "belgotex.png": {
+  "file": "belgotex.png",
+  "naturalSize": [
+   640,
+   400
+  ],
+  "artworkBox": [
+   136,
+   158,
+   504,
+   242
+  ],
+  "ratio": 4.381,
+  "box_w": 146.52,
+  "box_h": 33.44,
+  "expected_sqrt_area": 70.0,
+  "width_pct": 173.913,
+  "height_pct": 476.1905,
+  "left_pct": -36.9565,
+  "top_pct": -188.0952
+ },
+ "camfil.png": {
+  "file": "camfil.png",
+  "naturalSize": [
+   640,
+   512
+  ],
+  "artworkBox": [
+   64,
+   173,
+   560,
+   333
+  ],
+  "ratio": 3.1,
+  "box_w": 123.25,
+  "box_h": 39.76,
+  "expected_sqrt_area": 70.0,
+  "width_pct": 129.0323,
+  "height_pct": 320.0,
+  "left_pct": -12.9032,
+  "top_pct": -108.125
+ },
+ "lantmannen-unibake.png": {
+  "file": "lantmannen-unibake.png",
+  "naturalSize": [
+   640,
+   640
+  ],
+  "artworkBox": [
+   0,
+   232,
+   640,
+   377
+  ],
+  "ratio": 4.4138,
+  "box_w": 147.06,
+  "box_h": 33.32,
+  "expected_sqrt_area": 70.0,
+  "width_pct": 100.0,
+  "height_pct": 441.3793,
+  "left_pct": 0.0,
+  "top_pct": -160.0
+ },
+ "lenovo.png": {
+  "file": "lenovo.png",
+  "naturalSize": [
+   640,
+   512
+  ],
+  "artworkBox": [
+   104,
+   184,
+   537,
+   329
+  ],
+  "ratio": 2.9862,
+  "box_w": 120.96,
+  "box_h": 40.51,
+  "expected_sqrt_area": 70.0,
+  "width_pct": 147.806,
+  "height_pct": 353.1034,
+  "left_pct": -24.0185,
+  "top_pct": -126.8966
+ },
+ "long-view.png": {
+  "file": "long-view.png",
+  "naturalSize": [
+   640,
+   640
+  ],
+  "artworkBox": [
+   1,
+   214,
+   639,
+   423
+  ],
+  "ratio": 3.0526,
+  "box_w": 122.3,
+  "box_h": 40.06,
+  "expected_sqrt_area": 70.0,
+  "width_pct": 100.3135,
+  "height_pct": 306.2201,
+  "left_pct": -0.1567,
+  "top_pct": -102.3923
+ },
+ "onventis.png": {
+  "file": "onventis.png",
+  "naturalSize": [
+   640,
+   500
+  ],
+  "artworkBox": [
+   109,
+   204,
+   529,
+   295
+  ],
+  "ratio": 4.6154,
+  "box_w": 150.38,
+  "box_h": 32.58,
+  "expected_sqrt_area": 70.0,
+  "width_pct": 152.381,
+  "height_pct": 549.4505,
+  "left_pct": -25.9524,
+  "top_pct": -224.1758
+ },
+ "maxlinear.png": {
+  "file": "maxlinear.png",
+  "naturalSize": [
+   640,
+   640
+  ],
+  "artworkBox": [
+   49,
+   201,
+   591,
+   441
+  ],
+  "ratio": 2.2583,
+  "box_w": 105.19,
+  "box_h": 46.58,
+  "expected_sqrt_area": 70.0,
+  "width_pct": 118.0812,
+  "height_pct": 266.6667,
+  "left_pct": -9.0406,
+  "top_pct": -83.75
+ },
+ "kurt-j-lesker.png": {
+  "file": "kurt-j-lesker.png",
+  "naturalSize": [
+   640,
+   512
+  ],
+  "artworkBox": [
+   79,
+   199,
+   561,
+   282
+  ],
+  "ratio": 5.8072,
+  "box_w": 168.69,
+  "box_h": 29.05,
+  "expected_sqrt_area": 70.0,
+  "width_pct": 132.7801,
+  "height_pct": 616.8675,
+  "left_pct": -16.39,
+  "top_pct": -239.759
+ },
+ "zones.png": {
+  "file": "zones.png",
+  "naturalSize": [
+   640,
+   640
+  ],
+  "artworkBox": [
+   24,
+   209,
+   636,
+   431
+  ],
+  "ratio": 2.7568,
+  "box_w": 116.22,
+  "box_h": 42.16,
+  "expected_sqrt_area": 70.0,
+  "width_pct": 104.5752,
+  "height_pct": 288.2883,
+  "left_pct": -3.9216,
+  "top_pct": -94.1441
+ },
+ "anthology.png": {
+  "file": "anthology.png",
+  "naturalSize": [
+   640,
+   640
+  ],
+  "artworkBox": [
+   79,
+   263,
+   560,
+   377
+  ],
+  "ratio": 4.2193,
+  "box_w": 143.79,
+  "box_h": 34.08,
+  "expected_sqrt_area": 70.0,
+  "width_pct": 133.0561,
+  "height_pct": 561.4035,
+  "left_pct": -16.4241,
+  "top_pct": -230.7018
+ },
+ "mobilezone.png": {
+  "file": "mobilezone.png",
+  "naturalSize": [
+   640,
+   640
+  ],
+  "artworkBox": [
+   49,
+   278,
+   587,
+   350
+  ],
+  "ratio": 7.4722,
+  "box_w": 170.0,
+  "box_h": 22.75,
+  "expected_sqrt_area": 62.19,
+  "width_pct": 118.9591,
+  "height_pct": 888.8889,
+  "left_pct": -9.1078,
+  "top_pct": -386.1111
+ },
+ "pldt.png": {
+  "file": "pldt.png",
+  "naturalSize": [
+   640,
+   512
+  ],
+  "artworkBox": [
+   123,
+   199,
+   517,
+   314
+  ],
+  "ratio": 3.4261,
+  "box_w": 129.57,
+  "box_h": 37.82,
+  "expected_sqrt_area": 70.0,
+  "width_pct": 162.4365,
+  "height_pct": 445.2174,
+  "left_pct": -31.2183,
+  "top_pct": -173.0435
+ },
+ "ooredoo.png": {
+  "file": "ooredoo.png",
+  "naturalSize": [
+   616,
+   120
+  ],
+  "artworkBox": [
+   0,
+   0,
+   616,
+   120
+  ],
+  "ratio": 5.1333,
+  "box_w": 158.6,
+  "box_h": 30.9,
+  "expected_sqrt_area": 70.0,
+  "width_pct": 100.0,
+  "height_pct": 100.0,
+  "left_pct": 0.0,
+  "top_pct": 0.0
+ },
+ "talktalk.png": {
+  "file": "talktalk.png",
+  "naturalSize": [
+   640,
+   640
+  ],
+  "artworkBox": [
+   143,
+   246,
+   499,
+   420
+  ],
+  "ratio": 2.046,
+  "box_w": 100.13,
+  "box_h": 48.94,
+  "expected_sqrt_area": 70.0,
+  "width_pct": 179.7753,
+  "height_pct": 367.8161,
+  "left_pct": -40.1685,
+  "top_pct": -141.3793
+ },
+ "apra-amcos.png": {
+  "file": "apra-amcos.png",
+  "naturalSize": [
+   640,
+   640
+  ],
+  "artworkBox": [
+   4,
+   163,
+   635,
+   434
+  ],
+  "ratio": 2.3284,
+  "box_w": 106.81,
+  "box_h": 45.87,
+  "expected_sqrt_area": 70.0,
+  "width_pct": 101.4263,
+  "height_pct": 236.1624,
+  "left_pct": -0.6339,
+  "top_pct": -60.1476
+ },
+ "kpn.png": {
+  "file": "kpn.png",
+  "naturalSize": [
+   640,
+   640
+  ],
+  "artworkBox": [
+   88,
+   233,
+   553,
+   411
+  ],
+  "ratio": 2.6124,
+  "box_w": 113.14,
+  "box_h": 43.31,
+  "expected_sqrt_area": 70.0,
+  "width_pct": 137.6344,
+  "height_pct": 359.5506,
+  "left_pct": -18.9247,
+  "top_pct": -130.8989
+ },
+ "vend-marketplaces.png": {
+  "file": "vend-marketplaces.png",
+  "naturalSize": [
+   640,
+   640
+  ],
+  "artworkBox": [
+   68,
+   259,
+   578,
+   377
+  ],
+  "ratio": 4.322,
+  "box_w": 145.53,
+  "box_h": 33.67,
+  "expected_sqrt_area": 70.0,
+  "width_pct": 125.4902,
+  "height_pct": 542.3729,
+  "left_pct": -13.3333,
+  "top_pct": -219.4915
+ },
+ "community-health-network.png": {
+  "file": "community-health-network.png",
+  "naturalSize": [
+   640,
+   512
+  ],
+  "artworkBox": [
+   90,
+   186,
+   554,
+   299
+  ],
+  "ratio": 4.1062,
+  "box_w": 141.85,
+  "box_h": 34.54,
+  "expected_sqrt_area": 70.0,
+  "width_pct": 137.931,
+  "height_pct": 453.0973,
+  "left_pct": -19.3966,
+  "top_pct": -164.6018
+ },
+ "mvp-health-care.png": {
+  "file": "mvp-health-care.png",
+  "naturalSize": [
+   640,
+   512
+  ],
+  "artworkBox": [
+   99,
+   153,
+   541,
+   359
+  ],
+  "ratio": 2.1456,
+  "box_w": 102.54,
+  "box_h": 47.79,
+  "expected_sqrt_area": 70.0,
+  "width_pct": 144.7964,
+  "height_pct": 248.5437,
+  "left_pct": -22.3982,
+  "top_pct": -74.2718
+ },
+ "carle-health.png": {
+  "file": "carle-health.png",
+  "naturalSize": [
+   640,
+   640
+  ],
+  "artworkBox": [
+   24,
+   157,
+   616,
+   483
+  ],
+  "ratio": 1.816,
+  "box_w": 94.33,
+  "box_h": 51.95,
+  "expected_sqrt_area": 70.0,
+  "width_pct": 108.1081,
+  "height_pct": 196.319,
+  "left_pct": -4.0541,
+  "top_pct": -48.1595
+ },
+ "caresource.png": {
+  "file": "caresource.png",
+  "naturalSize": [
+   640,
+   636
+  ],
+  "artworkBox": [
+   10,
+   237,
+   630,
+   403
+  ],
+  "ratio": 3.7349,
+  "box_w": 135.28,
+  "box_h": 36.22,
+  "expected_sqrt_area": 70.0,
+  "width_pct": 103.2258,
+  "height_pct": 383.1325,
+  "left_pct": -1.6129,
+  "top_pct": -142.7711
+ },
+ "sciensus.png": {
+  "file": "sciensus.png",
+  "naturalSize": [
+   640,
+   640
+  ],
+  "artworkBox": [
+   100,
+   277,
+   540,
+   363
+  ],
+  "ratio": 5.1163,
+  "box_w": 158.33,
+  "box_h": 30.95,
+  "expected_sqrt_area": 70.0,
+  "width_pct": 145.4545,
+  "height_pct": 744.186,
+  "left_pct": -22.7273,
+  "top_pct": -322.093
+ },
+ "navigate-biopharma.png": {
+  "file": "navigate-biopharma.png",
+  "naturalSize": [
+   640,
+   640
+  ],
+  "artworkBox": [
+   102,
+   264,
+   619,
+   362
+  ],
+  "ratio": 5.2755,
+  "box_w": 160.78,
+  "box_h": 30.48,
+  "expected_sqrt_area": 70.0,
+  "width_pct": 123.7911,
+  "height_pct": 653.0612,
+  "left_pct": -19.7292,
+  "top_pct": -269.3878
+ },
+ "rohto-pharmaceutical.png": {
+  "file": "rohto-pharmaceutical.png",
+  "naturalSize": [
+   640,
+   640
+  ],
+  "artworkBox": [
+   55,
+   183,
+   585,
+   458
+  ],
+  "ratio": 1.9273,
+  "box_w": 97.18,
+  "box_h": 50.42,
+  "expected_sqrt_area": 70.0,
+  "width_pct": 120.7547,
+  "height_pct": 232.7273,
+  "left_pct": -10.3774,
+  "top_pct": -66.5455
+ },
+ "vaxxinova.png": {
+  "file": "vaxxinova.png",
+  "naturalSize": [
+   640,
+   640
+  ],
+  "artworkBox": [
+   55,
+   237,
+   603,
+   408
+  ],
+  "ratio": 3.2047,
+  "box_w": 125.31,
+  "box_h": 39.1,
+  "expected_sqrt_area": 70.0,
+  "width_pct": 116.7883,
+  "height_pct": 374.269,
+  "left_pct": -10.0365,
+  "top_pct": -138.5965
+ },
+ "banco-pan.png": {
+  "file": "banco-pan.png",
+  "naturalSize": [
+   640,
+   640
+  ],
+  "artworkBox": [
+   35,
+   184,
+   603,
+   454
+  ],
+  "ratio": 2.1037,
+  "box_w": 101.53,
+  "box_h": 48.26,
+  "expected_sqrt_area": 70.0,
+  "width_pct": 112.6761,
+  "height_pct": 237.037,
+  "left_pct": -6.162,
+  "top_pct": -68.1481
+ },
+ "banco-hipotecario.png": {
+  "file": "banco-hipotecario.png",
+  "naturalSize": [
+   640,
+   640
+  ],
+  "artworkBox": [
+   63,
+   184,
+   577,
+   456
+  ],
+  "ratio": 1.8897,
+  "box_w": 96.23,
+  "box_h": 50.92,
+  "expected_sqrt_area": 70.0,
+  "width_pct": 124.5136,
+  "height_pct": 235.2941,
+  "left_pct": -12.2568,
+  "top_pct": -67.6471
+ },
+ "trustone-financial.png": {
+  "file": "trustone-financial.png",
+  "naturalSize": [
+   640,
+   640
+  ],
+  "artworkBox": [
+   67,
+   215,
+   574,
+   420
+  ],
+  "ratio": 2.4732,
+  "box_w": 110.08,
+  "box_h": 44.51,
+  "expected_sqrt_area": 70.0,
+  "width_pct": 126.2327,
+  "height_pct": 312.1951,
+  "left_pct": -13.215,
+  "top_pct": -104.878
+ },
+ "emperor-group.png": {
+  "file": "emperor-group.png",
+  "naturalSize": [
+   640,
+   640
+  ],
+  "artworkBox": [
+   98,
+   234,
+   542,
+   406
+  ],
+  "ratio": 2.5814,
+  "box_w": 112.47,
+  "box_h": 43.57,
+  "expected_sqrt_area": 70.0,
+  "width_pct": 144.1441,
+  "height_pct": 372.093,
+  "left_pct": -22.0721,
+  "top_pct": -136.0465
+ },
+ "innovation-federal-credit-union.png": {
+  "file": "innovation-federal-credit-union.png",
+  "naturalSize": [
+   640,
+   640
+  ],
+  "artworkBox": [
+   14,
+   258,
+   627,
+   360
+  ],
+  "ratio": 6.0098,
+  "box_w": 170.0,
+  "box_h": 28.29,
+  "expected_sqrt_area": 69.35,
+  "width_pct": 104.4046,
+  "height_pct": 627.451,
+  "left_pct": -2.2838,
+  "top_pct": -252.9412
+ },
+ "aia-group.png": {
+  "file": "aia-group.png",
+  "naturalSize": [
+   640,
+   640
+  ],
+  "artworkBox": [
+   0,
+   203,
+   640,
+   436
+  ],
+  "ratio": 2.7468,
+  "box_w": 116.01,
+  "box_h": 42.24,
+  "expected_sqrt_area": 70.0,
+  "width_pct": 100.0,
+  "height_pct": 274.6781,
+  "left_pct": 0.0,
+  "top_pct": -87.1245
+ },
+ "nfu-mutual.png": {
+  "file": "nfu-mutual.png",
+  "naturalSize": [
+   640,
+   640
+  ],
+  "artworkBox": [
+   68,
+   45,
+   564,
+   591
+  ],
+  "ratio": 0.9084,
+  "box_w": 47.24,
+  "box_h": 52.0,
+  "expected_sqrt_area": 49.56,
+  "width_pct": 129.0323,
+  "height_pct": 117.2161,
+  "left_pct": -13.7097,
+  "top_pct": -8.2418
+ },
+ "coca-cola-hbc.png": {
+  "file": "coca-cola-hbc.png",
+  "naturalSize": [
+   640,
+   640
+  ],
+  "artworkBox": [
+   17,
+   207,
+   626,
+   442
+  ],
+  "ratio": 2.5915,
+  "box_w": 112.69,
+  "box_h": 43.48,
+  "expected_sqrt_area": 70.0,
+  "width_pct": 105.0903,
+  "height_pct": 272.3404,
+  "left_pct": -2.7915,
+  "top_pct": -88.0851
+ },
+ "kmd-brands.png": {
+  "file": "kmd-brands.png",
+  "naturalSize": [
+   640,
+   600
+  ],
+  "artworkBox": [
+   24,
+   141,
+   616,
+   460
+  ],
+  "ratio": 1.8558,
+  "box_w": 95.36,
+  "box_h": 51.38,
+  "expected_sqrt_area": 70.0,
+  "width_pct": 108.1081,
+  "height_pct": 188.0878,
+  "left_pct": -4.0541,
+  "top_pct": -44.2006
+ },
+ "peter-hahn.png": {
+  "file": "peter-hahn.png",
+  "naturalSize": [
+   640,
+   640
+  ],
+  "artworkBox": [
+   16,
+   287,
+   624,
+   354
+  ],
+  "ratio": 9.0746,
+  "box_w": 170.0,
+  "box_h": 18.73,
+  "expected_sqrt_area": 56.43,
+  "width_pct": 105.2632,
+  "height_pct": 955.2239,
+  "left_pct": -2.6316,
+  "top_pct": -428.3582
+ },
+ "mountain-equipment-company.png": {
+  "file": "mountain-equipment-company.png",
+  "naturalSize": [
+   640,
+   640
+  ],
+  "artworkBox": [
+   5,
+   166,
+   636,
+   446
+  ],
+  "ratio": 2.2536,
+  "box_w": 105.08,
+  "box_h": 46.63,
+  "expected_sqrt_area": 70.0,
+  "width_pct": 101.4263,
+  "height_pct": 228.5714,
+  "left_pct": -0.7924,
+  "top_pct": -59.2857
+ },
+ "tiendas-cuadra.png": {
+  "file": "tiendas-cuadra.png",
+  "naturalSize": [
+   640,
+   640
+  ],
+  "artworkBox": [
+   0,
+   257,
+   640,
+   397
+  ],
+  "ratio": 4.5714,
+  "box_w": 149.67,
+  "box_h": 32.74,
+  "expected_sqrt_area": 70.0,
+  "width_pct": 100.0,
+  "height_pct": 457.1429,
+  "left_pct": 0.0,
+  "top_pct": -183.5714
+ },
+ "threads.png": {
+  "file": "threads.png",
+  "naturalSize": [
+   640,
+   640
+  ],
+  "artworkBox": [
+   15,
+   230,
+   627,
+   410
+  ],
+  "ratio": 3.4,
+  "box_w": 129.07,
+  "box_h": 37.96,
+  "expected_sqrt_area": 70.0,
+  "width_pct": 104.5752,
+  "height_pct": 355.5556,
+  "left_pct": -2.451,
+  "top_pct": -127.7778
+ },
+ "bestseller-only.png": {
+  "file": "bestseller-only.png",
+  "naturalSize": [
+   640,
+   640
+  ],
+  "artworkBox": [
+   42,
+   211,
+   598,
+   429
+  ],
+  "ratio": 2.5505,
+  "box_w": 111.79,
+  "box_h": 43.83,
+  "expected_sqrt_area": 70.0,
+  "width_pct": 115.1079,
+  "height_pct": 293.578,
+  "left_pct": -7.554,
+  "top_pct": -96.789
+ },
+ "vera-bradley.png": {
+  "file": "vera-bradley.png",
+  "naturalSize": [
+   640,
+   500
+  ],
+  "artworkBox": [
+   90,
+   215,
+   552,
+   285
+  ],
+  "ratio": 6.6,
+  "box_w": 170.0,
+  "box_h": 25.76,
+  "expected_sqrt_area": 66.17,
+  "width_pct": 138.5281,
+  "height_pct": 714.2857,
+  "left_pct": -19.4805,
+  "top_pct": -307.1429
+ },
+ "e-on-uk.png": {
+  "file": "e-on-uk.png",
+  "naturalSize": [
+   640,
+   640
+  ],
+  "artworkBox": [
+   71,
+   232,
+   568,
+   379
+  ],
+  "ratio": 3.381,
+  "box_w": 128.71,
+  "box_h": 38.07,
+  "expected_sqrt_area": 70.0,
+  "width_pct": 128.7726,
+  "height_pct": 435.3741,
+  "left_pct": -14.2857,
+  "top_pct": -157.8231
+ },
+ "enerjisa-uretim.png": {
+  "file": "enerjisa-uretim.png",
+  "naturalSize": [
+   640,
+   640
+  ],
+  "artworkBox": [
+   27,
+   286,
+   613,
+   358
+  ],
+  "ratio": 8.1389,
+  "box_w": 170.0,
+  "box_h": 20.89,
+  "expected_sqrt_area": 59.59,
+  "width_pct": 109.215,
+  "height_pct": 888.8889,
+  "left_pct": -4.6075,
+  "top_pct": -397.2222
+ },
+ "vychodoslovenska-energetika.png": {
+  "file": "vychodoslovenska-energetika.png",
+  "naturalSize": [
+   640,
+   400
+  ],
+  "artworkBox": [
+   136,
+   86,
+   504,
+   314
+  ],
+  "ratio": 1.614,
+  "box_w": 83.93,
+  "box_h": 52.0,
+  "expected_sqrt_area": 66.06,
+  "width_pct": 173.913,
+  "height_pct": 175.4386,
+  "left_pct": -36.9565,
+  "top_pct": -37.7193
+ },
+ "sapphire-gas-solutions.png": {
+  "file": "sapphire-gas-solutions.png",
+  "naturalSize": [
+   640,
+   640
+  ],
+  "artworkBox": [
+   5,
+   241,
+   634,
+   399
+  ],
+  "ratio": 3.981,
+  "box_w": 139.67,
+  "box_h": 35.08,
+  "expected_sqrt_area": 70.0,
+  "width_pct": 101.7488,
+  "height_pct": 405.0633,
+  "left_pct": -0.7949,
+  "top_pct": -152.5316
+ },
+ "ausgrid.png": {
+  "file": "ausgrid.png",
+  "naturalSize": [
+   640,
+   640
+  ],
+  "artworkBox": [
+   14,
+   225,
+   625,
+   394
+  ],
+  "ratio": 3.6154,
+  "box_w": 133.1,
+  "box_h": 36.81,
+  "expected_sqrt_area": 70.0,
+  "width_pct": 104.7463,
+  "height_pct": 378.6982,
+  "left_pct": -2.2913,
+  "top_pct": -133.1361
+ },
+ "npc-ukrenergo.png": {
+  "file": "npc-ukrenergo.png",
+  "naturalSize": [
+   640,
+   640
+  ],
+  "artworkBox": [
+   59,
+   277,
+   581,
+   363
+  ],
+  "ratio": 6.0698,
+  "box_w": 170.0,
+  "box_h": 28.01,
+  "expected_sqrt_area": 69.0,
+  "width_pct": 122.6054,
+  "height_pct": 744.186,
+  "left_pct": -11.3027,
+  "top_pct": -322.093
+ },
+ "dunea.png": {
+  "file": "dunea.png",
+  "naturalSize": [
+   640,
+   640
+  ],
+  "artworkBox": [
+   66,
+   235,
+   567,
+   369
+  ],
+  "ratio": 3.7388,
+  "box_w": 135.35,
+  "box_h": 36.2,
+  "expected_sqrt_area": 70.0,
+  "width_pct": 127.7445,
+  "height_pct": 477.6119,
+  "left_pct": -13.1737,
+  "top_pct": -175.3731
+ },
+ "waterbedrijf-groningen.png": {
+  "file": "waterbedrijf-groningen.png",
+  "naturalSize": [
+   640,
+   640
+  ],
+  "artworkBox": [
+   127,
+   126,
+   513,
+   514
+  ],
+  "ratio": 0.9948,
+  "box_w": 51.73,
+  "box_h": 52.0,
+  "expected_sqrt_area": 51.87,
+  "width_pct": 165.8031,
+  "height_pct": 164.9485,
+  "left_pct": -32.9016,
+  "top_pct": -32.4742
+ },
+ "ey.png": {
+  "file": "ey.png",
+  "naturalSize": [
+   1912,
+   2208
+  ],
+  "artworkBox": [
+   0,
+   0,
+   1912,
+   2208
+  ],
+  "ratio": 0.8659,
+  "box_w": 45.03,
+  "box_h": 52.0,
+  "expected_sqrt_area": 48.39,
+  "width_pct": 100.0,
+  "height_pct": 100.0,
+  "left_pct": 0.0,
+  "top_pct": 0.0
+ },
+ "kpmg-us.png": {
+  "file": "kpmg-us.png",
+  "naturalSize": [
+   640,
+   640
+  ],
+  "artworkBox": [
+   4,
+   194,
+   635,
+   449
+  ],
+  "ratio": 2.4745,
+  "box_w": 110.11,
+  "box_h": 44.5,
+  "expected_sqrt_area": 70.0,
+  "width_pct": 101.4263,
+  "height_pct": 250.9804,
+  "left_pct": -0.6339,
+  "top_pct": -76.0784
+ },
+ "unitedlex.png": {
+  "file": "unitedlex.png",
+  "naturalSize": [
+   640,
+   640
+  ],
+  "artworkBox": [
+   89,
+   255,
+   552,
+   385
+  ],
+  "ratio": 3.5615,
+  "box_w": 132.1,
+  "box_h": 37.09,
+  "expected_sqrt_area": 70.0,
+  "width_pct": 138.2289,
+  "height_pct": 492.3077,
+  "left_pct": -19.2225,
+  "top_pct": -196.1538
+ },
+ "american-engineering-testing.png": {
+  "file": "american-engineering-testing.png",
+  "naturalSize": [
+   640,
+   512
+  ],
+  "artworkBox": [
+   117,
+   37,
+   523,
+   475
+  ],
+  "ratio": 0.9269,
+  "box_w": 48.2,
+  "box_h": 52.0,
+  "expected_sqrt_area": 50.06,
+  "width_pct": 157.6355,
+  "height_pct": 116.895,
+  "left_pct": -28.8177,
+  "top_pct": -8.4475
+ },
+ "adecco-group.png": {
+  "file": "adecco-group.png",
+  "naturalSize": [
+   640,
+   640
+  ],
+  "artworkBox": [
+   22,
+   179,
+   618,
+   462
+  ],
+  "ratio": 2.106,
+  "box_w": 101.58,
+  "box_h": 48.24,
+  "expected_sqrt_area": 70.0,
+  "width_pct": 107.3826,
+  "height_pct": 226.1484,
+  "left_pct": -3.6913,
+  "top_pct": -63.2509
+ },
+ "tmf-group.png": {
+  "file": "tmf-group.png",
+  "naturalSize": [
+   400,
+   400
+  ],
+  "artworkBox": [
+   0,
+   0,
+   400,
+   400
+  ],
+  "ratio": 1.0,
+  "box_w": 52.0,
+  "box_h": 52.0,
+  "expected_sqrt_area": 52.0,
+  "width_pct": 100.0,
+  "height_pct": 100.0,
+  "left_pct": 0.0,
+  "top_pct": 0.0
+ },
+ "fellowmind.png": {
+  "file": "fellowmind.png",
+  "naturalSize": [
+   400,
+   400
+  ],
+  "artworkBox": [
+   2,
+   161,
+   397,
+   232
+  ],
+  "ratio": 5.5634,
+  "box_w": 165.11,
+  "box_h": 29.68,
+  "expected_sqrt_area": 70.0,
+  "width_pct": 101.2658,
+  "height_pct": 563.3803,
+  "left_pct": -0.5063,
+  "top_pct": -226.7606
+ },
+ "california-state-university-san-marcos.png": {
+  "file": "california-state-university-san-marcos.png",
+  "naturalSize": [
+   640,
+   640
+  ],
+  "artworkBox": [
+   2,
+   175,
+   638,
+   474
+  ],
+  "ratio": 2.1271,
+  "box_w": 102.09,
+  "box_h": 48.0,
+  "expected_sqrt_area": 70.0,
+  "width_pct": 100.6289,
+  "height_pct": 214.0468,
+  "left_pct": -0.3145,
+  "top_pct": -58.5284
+ },
+ "somerset-council.png": {
+  "file": "somerset-council.png",
+  "naturalSize": [
+   640,
+   512
+  ],
+  "artworkBox": [
+   71,
+   187,
+   569,
+   325
+  ],
+  "ratio": 3.6087,
+  "box_w": 132.98,
+  "box_h": 36.85,
+  "expected_sqrt_area": 70.0,
+  "width_pct": 128.5141,
+  "height_pct": 371.0145,
+  "left_pct": -14.257,
+  "top_pct": -135.5072
+ },
+ "city-of-redmond.png": {
+  "file": "city-of-redmond.png",
+  "naturalSize": [
+   640,
+   641
+  ],
+  "artworkBox": [
+   87,
+   4,
+   554,
+   634
+  ],
+  "ratio": 0.7413,
+  "box_w": 38.55,
+  "box_h": 52.0,
+  "expected_sqrt_area": 44.77,
+  "width_pct": 137.045,
+  "height_pct": 101.746,
+  "left_pct": -18.6296,
+  "top_pct": -0.6349
+ },
+ "siag.png": {
+  "file": "siag.png",
+  "naturalSize": [
+   640,
+   600
+  ],
+  "artworkBox": [
+   57,
+   224,
+   583,
+   376
+  ],
+  "ratio": 3.4605,
+  "box_w": 130.22,
+  "box_h": 37.63,
+  "expected_sqrt_area": 70.0,
+  "width_pct": 121.673,
+  "height_pct": 394.7368,
+  "left_pct": -10.8365,
+  "top_pct": -147.3684
+ },
+ "smart-zambia-institute.png": {
+  "file": "smart-zambia-institute.png",
+  "naturalSize": [
+   640,
+   512
+  ],
+  "artworkBox": [
+   181,
+   95,
+   459,
+   416
+  ],
+  "ratio": 0.866,
+  "box_w": 45.03,
+  "box_h": 52.0,
+  "expected_sqrt_area": 48.39,
+  "width_pct": 230.2158,
+  "height_pct": 159.5016,
+  "left_pct": -65.1079,
+  "top_pct": -29.595
+ },
+ "xavier-college.png": {
+  "file": "xavier-college.png",
+  "naturalSize": [
+   640,
+   512
+  ],
+  "artworkBox": [
+   95,
+   15,
+   545,
+   496
+  ],
+  "ratio": 0.9356,
+  "box_w": 48.65,
+  "box_h": 52.0,
+  "expected_sqrt_area": 50.3,
+  "width_pct": 142.2222,
+  "height_pct": 106.4449,
+  "left_pct": -21.1111,
+  "top_pct": -3.1185
+ },
+ "brisbane-grammar-school.png": {
+  "file": "brisbane-grammar-school.png",
+  "naturalSize": [
+   640,
+   600
+  ],
+  "artworkBox": [
+   35,
+   104,
+   608,
+   485
+  ],
+  "ratio": 1.5039,
+  "box_w": 78.2,
+  "box_h": 52.0,
+  "expected_sqrt_area": 63.77,
+  "width_pct": 111.6928,
+  "height_pct": 157.4803,
+  "left_pct": -6.1082,
+  "top_pct": -27.2966
+ },
+ "us-small-business-administration.png": {
+  "file": "us-small-business-administration.png",
+  "naturalSize": [
+   640,
+   370
+  ],
+  "artworkBox": [
+   152,
+   3,
+   484,
+   365
+  ],
+  "ratio": 0.9171,
+  "box_w": 47.69,
+  "box_h": 52.0,
+  "expected_sqrt_area": 49.8,
+  "width_pct": 192.7711,
+  "height_pct": 102.2099,
+  "left_pct": -45.7831,
+  "top_pct": -0.8287
+ },
+ "cosmo-consult-wordmark.png": {
+  "file": "cosmo-consult-wordmark.png",
+  "naturalSize": [
+   1140,
+   160
+  ],
+  "artworkBox": [
+   0,
+   0,
+   1139,
+   160
+  ],
+  "ratio": 7.1188,
+  "box_w": 170.0,
+  "box_h": 23.88,
+  "expected_sqrt_area": 63.71,
+  "width_pct": 100.0878,
+  "height_pct": 100.0,
+  "left_pct": 0.0,
+  "top_pct": 0.0
+ }
+}

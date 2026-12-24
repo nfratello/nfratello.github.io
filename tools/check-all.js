@@ -55,13 +55,21 @@ const CHECKS = [
   ['logo-official (FH156)', 'logo-official-check.js'],
   ['hero-face-overlay (FH160)', 'fh160-hero-check.js'],
   ['salesforce-activate-pages (FH158)', 'fh158-pages-check.js'],
-  ['logo-sizing (FH161)', 'fh161-logo-check.js', { report: true }],
+  // logo-sizing (FH161) is RETIRED by FH170: it enforced an "identical
+  // width/height within a size class" rule (lg-w/lg-m/lg-s) that is now
+  // the opposite of correct -- FH170 replaced per-class box sizing with
+  // true per-logo optical-weight sizing (sqrt(ink area) matched across
+  // ALL logos, capped at 170x52), which deliberately gives logos
+  // different box widths/heights. See tools/logo-weight-check.js, its
+  // full replacement, and Scout_Report_FH170.md for why.
   ['activate-logo (FH166)', 'activate-logo-check.js'],
   ['activate-links (FH166b)', 'activate-links-check.js'],
   ['image-qa-gate (FH166d)', 'image-qa-check.js'],
   ['peer-pills (FH166d)', 'fh166d-peer-pills-check.js'],
   ['peer-highlights (FH169)', 'fh169-peer-highlights-check.js'],
   ['demo-poster (FH169)', 'fh169-demo-poster-check.js'],
+  ['logo-weight (FH170)', 'logo-weight-check.js'],
+  ['logo-weight (FH170)', 'logo-weight-check.js'],
 ];
 
 // How many check scripts run at once. Each may itself open several browser

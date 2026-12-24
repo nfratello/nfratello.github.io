@@ -1,5 +1,15 @@
 #!/usr/bin/env node
-/* tools/fh161-logo-check.js — FH161 permanent check + measurement report for the
+/* tools/fh161-logo-check.js — RETIRED by FH170 (no longer run from
+ * check-all.js, kept only for history). Enforced an "identical width or
+ * height within a size class" rule that FH170 replaced with true
+ * per-logo optical-weight sizing (sqrt(visible-ink area) matched across
+ * ALL logos, not just within a class) -- see tools/logo-weight-check.js
+ * and Scout_Report_FH170.md. This file's own rules are now the opposite
+ * of correct (its safe-box height cap of 44.8px is smaller than FH170's
+ * intentional 52px cap, and its "0px spread within a class" assertion is
+ * contradicted by design), so do not re-add it to check-all.js.
+ *
+ * FH161 permanent check + measurement report for the
  * customer logo wall and the Activate switch cards (next/Activate/index.html).
  * Rendered with Playwright at 1024, 1440 and 390 px, for every logo tile:
  *   1. safe box: the visible artwork is at most 70% of the tile width and 56%

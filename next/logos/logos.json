@@ -1986,14 +1986,14 @@
         "Copilot Studio"
       ],
       "switched_from_salesforce": false,
-      "logo_file": "cosmo-consult.png",
-      "logo_source_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27037_COSMO%20CONSULT%20Logo (fetched directly from the live story page)",
+      "logo_file": "cosmo-consult-wordmark.png",
+      "logo_source_url": "https://www.cosmoconsult.com/images/COSMO_Logo_Horizontal.svg (official horizontal lockup, fetched directly from the company's own site; rendered to PNG via tools/fh170_svg_to_png.js, never redrawn)",
       "format": "png",
-      "width": 400,
-      "height": 400,
+      "width": 1140,
+      "height": 160,
       "retrieved_date": "2026-12-24",
       "last_checked": "2026-12-24",
-      "logo_note": "FH169 (rebuild of lost FH168b item 2). Triangular brand mark only (no wordmark on this asset) -- the story page's own logo image, class lg-s."
+      "logo_note": "FH170 item 2: the Microsoft story page's own asset (cosmo-consult.png, kept in the repo for history) is the mark only, with no readable company name -- replaced on the Activate tile with COSMO CONSULT's own official horizontal wordmark+mark lockup from cosmoconsult.com, class lg-w."
     },
     {
       "name": "Fellowmind",
