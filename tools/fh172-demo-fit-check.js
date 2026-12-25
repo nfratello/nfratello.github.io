@@ -62,7 +62,10 @@ async function embedCheck(browser, ind, w, h, shots) {
       const info = fr ? await fr.evaluate(() => {
         const vis = (el) => { if (!el) return null; const b = el.getBoundingClientRect(); const cs = getComputedStyle(el); return cs.display !== 'none' && cs.visibility !== 'hidden' ? [b.width, b.height] : [0, 0]; };
         const scr = document.getElementById('scr') || document.querySelector('.main');
-        return { mini: document.body.classList.contains('mini'), dl: vis(document.querySelector('.dl')), scr: vis(scr), scrText: scr ? scr.innerText.trim().length : 0, text: document.body.innerText.trim().length };
+        const cap = document.getElementById('cap');
+        const cb = cap ? cap.getBoundingClientRect() : null;
+        const capInfo = cap ? { len: cap.innerText.trim().length, l: cb.left, t: cb.top, r: cb.right, b: cb.bottom, clipped: cap.scrollHeight > cap.clientHeight + 1 || cap.scrollWidth > cap.clientWidth + 1, vw: window.innerWidth, vh: window.innerHeight } : null;
+        return { cap: capInfo, mini: document.body.classList.contains('mini'), dl: vis(document.querySelector('.dl')), scr: vis(scr), scrText: scr ? scr.innerText.trim().length : 0, text: document.body.innerText.trim().length };
       }).catch((e) => ({ err: e.message })) : { err: 'no frame document' };
       const fb = await fe.boundingBox();
       if (info.err) issues.push('embedded preview unreadable: ' + info.err);
@@ -72,6 +75,16 @@ async function embedCheck(browser, ind, w, h, shots) {
         if (!info.dl || info.dl[0] < 100 || info.dl[1] < 100) issues.push('embedded preview app pane (.dl) has zero size');
         if (!info.scr || info.scr[1] < 50) issues.push('embedded preview screen (#scr) has zero height');
         if (info.text < 200 || info.scrText < 20) issues.push('embedded preview has no visible text (page ' + info.text + ' chars, screen ' + info.scrText + ')');
+      }
+      if (!info.err) {
+        const pvb = await (await page.$('#dPv')).boundingBox();
+        const c = info.cap;
+        if (!c || c.len < 1) issues.push('embedded preview caption (#cap) is missing or empty');
+        else if (fb && pvb) {
+          const sx = fb.width / (info.vw || 1600), sy = fb.height / (info.vh || 900);
+          const cl = fb.x + c.l * sx, cr = fb.x + c.r * sx, ct = fb.y + c.t * sy, cbm = fb.y + c.b * sy;
+          if (c.clipped || cl < pvb.x - 1 || cr > pvb.x + pvb.width + 1 || ct < pvb.y - 1 || cbm > pvb.y + pvb.height + 1 || c.b > c.vh + 1 || c.r > c.vw + 1) issues.push('embedded preview caption is cropped at ' + w + 'x' + h);
+        }
       }
       if (shots) await (await page.$('#dPv')).screenshot({ path: path.join(shots, `embed_${ind}_${w}x${h}.png`) }).catch(() => {});
     }
