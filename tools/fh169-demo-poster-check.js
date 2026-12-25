@@ -77,6 +77,31 @@ async function main() {
         } else if (dexResult.overlapsFrame) {
           fails.push(`${ind} @${width}px: "Full screen" button overlaps the preview frame`);
         }
+
+        // FH171 item 5: the demo page's own internal "Concept mockup ·
+        // illustrative data" footnote (.lbl, absolutely positioned bottom-
+        // right of the whole demo document) collided with the demo's own
+        // back/next arrows once the embed loaded WITHOUT ?mini=1 -- 8 of
+        // the 9 click-to-open pages were missing it (Hospitality already
+        // had it). Fixed by adding ?mini=1 to each embed's iframe src,
+        // which the demo page's own CSS already uses to hide .lbl and the
+        // redundant .ctl .pill. Confirms both are actually hidden inside
+        // the live embedded iframe document, at every width, on every
+        // demo-enabled page -- not just that #dEx itself clears the frame.
+        if (result.frameOpen) {
+          const footnoteResult = await page.evaluate(() => {
+            const frame = document.querySelector('#dPv iframe, .dpv iframe');
+            if (!frame || !frame.contentDocument) return { checked: false };
+            const doc = frame.contentDocument;
+            const lbl = doc.querySelector('.lbl');
+            const pill = doc.querySelector('.ctl .pill');
+            const visible = (el) => !!el && !!(el.offsetWidth || el.offsetHeight) && doc.defaultView.getComputedStyle(el).display !== 'none';
+            return { checked: true, lblVisible: visible(lbl), pillVisible: visible(pill) };
+          });
+          if (footnoteResult.checked && (footnoteResult.lblVisible || footnoteResult.pillVisible)) {
+            fails.push(`${ind} @${width}px: embedded demo's own footnote/pill controls still render inside the preview (missing ?mini=1), risking the back/next-arrow overlap`);
+          }
+        }
         await page.close();
       }
     }
