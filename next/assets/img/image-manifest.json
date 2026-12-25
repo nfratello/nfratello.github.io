@@ -60,7 +60,7 @@
    "faceBoxes": [],
    "source": "Microsoft customer story: Whitbread / Premier Inn",
    "notes": "hotel room, no face",
-   "objectPosition": "50% 50%",
+   "objectPosition": "12% 50%",
    "focalBoxSource": "computed-fh169 (tools/fh169_compute_focalboxes.py: intersection of the real cover-crop at every rendered width, inset 4% with no detected face, matching this entry's own notes); verified >=90% visible at all 4 widths via image_qa_gate.py's own rule4 function before being written.",
    "approvedBy": null
   },
@@ -72,17 +72,18 @@
    "slot": "story-card",
    "box": "hero",
    "focalBox": [
-    0.3054,
-    0.04,
-    0.3892,
-    0.92
+    0.2395,
+    0.489,
+    0.3916,
+    0.327
    ],
    "faceBoxes": [],
    "source": "Microsoft customer story: Lifetime Products (consumer products)",
    "notes": "two kayakers, backs to camera, faces not frontal/cut",
-   "objectPosition": "50% 50%",
+   "objectPosition": "40.15% 50%",
    "focalBoxSource": "computed-fh169 (tools/fh169_compute_focalboxes.py: intersection of the real cover-crop at every rendered width, inset 4% with no detected face, matching this entry's own notes); verified >=90% visible at all 4 widths via image_qa_gate.py's own rule4 function before being written.",
-   "approvedBy": null
+   "approvedBy": null,
+   "objectPositionNarrow": "47.5% 50%"
   },
   {
    "file": "manufacturing-ss-card1-photo.webp",
@@ -92,17 +93,37 @@
    "slot": "story-card",
    "box": "card",
    "focalBox": [
-    0.3313,
-    0.04,
-    0.3373,
-    0.92
+    0.1679,
+    0.349,
+    0.2932,
+    0.1855
    ],
    "faceBoxes": [],
    "source": "Microsoft customer story: Pamarco (manufacturing)",
    "notes": "logo/product collage, no face",
-   "objectPosition": "50% 50%",
+   "objectPosition": "23.62% 50%",
    "focalBoxSource": "computed-fh169 (tools/fh169_compute_focalboxes.py: intersection of the real cover-crop at every rendered width, inset 4% with no detected face, matching this entry's own notes); verified >=90% visible at all 4 widths via image_qa_gate.py's own rule4 function before being written.",
-   "approvedBy": null
+   "approvedBy": null,
+   "logoBoxes": [
+    [
+     0.07105,
+     0.2818,
+     0.0779,
+     0.2764
+    ],
+    [
+     0.51684,
+     0.2727,
+     0.12474,
+     0.0909
+    ],
+    [
+     0.51684,
+     0.4364,
+     0.12474,
+     0.1273
+    ]
+   ]
   },
   {
    "file": "manufacturing-ss-card2-photo.webp",
@@ -131,12 +152,12 @@
    ],
    "slot": "story-card",
    "box": "hero",
-   "objectPosition": "56% 50%",
+   "objectPosition": "80.5% 50%",
    "focalBox": [
-    0.32,
-    0,
-    0.4,
-    1
+    0.4813,
+    0.04,
+    0.3892,
+    0.92
    ],
    "faceBoxes": [
     [
@@ -154,8 +175,9 @@
    ],
    "source": "Microsoft customer story: Microsoft Devices",
    "notes": "FH166d: object-position shifted from 50% to 56% to clear the right-hand technician's head (was ~4px from the edge)",
-   "focalBoxSource": "measured-fh166d",
-   "approvedBy": null
+   "focalBoxSource": "recomputed-fh174 (intersection of real crops at all rendered widths, inset 4%, after person/text-safe repositioning)",
+   "approvedBy": null,
+   "objectPositionNarrow": "92.5% 50%"
   },
   {
    "file": "hightech-ss-card1-photo.webp",
@@ -165,15 +187,15 @@
    "slot": "story-card",
    "box": "card",
    "focalBox": [
-    0.3313,
+    0.6037,
     0.04,
     0.3373,
     0.92
    ],
    "faceBoxes": [],
    "source": "Microsoft customer story: Lenovo (devices)",
-   "objectPosition": "50% 50%",
-   "focalBoxSource": "computed-fh169 (tools/fh169_compute_focalboxes.py: intersection of the real cover-crop at every rendered width, inset 4% with no detected face, matching this entry's own notes); verified >=90% visible at all 4 widths via image_qa_gate.py's own rule4 function before being written.",
+   "objectPosition": "93% 50%",
+   "focalBoxSource": "recomputed-fh174 (intersection of real crops at all rendered widths, inset 4%, after person/text-safe repositioning)",
    "approvedBy": null
   },
   {
@@ -270,7 +292,7 @@
     ]
    ],
    "source": "Microsoft customer story: Vodafone (legal department)",
-   "objectPosition": "50% 50%",
+   "objectPosition": "58% 50%",
    "focalBoxSource": "computed-fh169 (tools/fh169_compute_focalboxes.py: intersection of the real cover-crop at every rendered width, Haar face union clamped to it); verified >=90% visible at all 4 widths via image_qa_gate.py's own rule4 function before being written.",
    "approvedBy": null
   },
@@ -321,7 +343,7 @@
    "slot": "story-card",
    "box": "card",
    "focalBox": [
-    0.3313,
+    0.5087,
     0.04,
     0.3373,
     0.92
@@ -329,8 +351,8 @@
    "faceBoxes": [],
    "source": "Microsoft customer story: Brown University Health / Rhode Island Hospital",
    "notes": "building sign, whole",
-   "objectPosition": "50% 50%",
-   "focalBoxSource": "computed-fh169 (tools/fh169_compute_focalboxes.py: intersection of the real cover-crop at every rendered width, inset 4% with no detected face, matching this entry's own notes); verified >=90% visible at all 4 widths via image_qa_gate.py's own rule4 function before being written.",
+   "objectPosition": "78% 50%",
+   "focalBoxSource": "recomputed-fh174 (intersection of real crops at all rendered widths, inset 4%, after person/text-safe repositioning)",
    "approvedBy": null
   },
   {
@@ -376,9 +398,10 @@
    ],
    "source": "Microsoft customer story: Generali France",
    "notes": "reference \"good crop\" per FH166d's own prompt -- untouched",
-   "objectPosition": "50% 50%",
+   "objectPosition": "16% 50%",
    "focalBoxSource": "computed-fh169 (tools/fh169_compute_focalboxes.py: intersection of the real cover-crop at every rendered width, Haar face union clamped to it); verified >=90% visible at all 4 widths via image_qa_gate.py's own rule4 function before being written.",
-   "approvedBy": null
+   "approvedBy": null,
+   "objectPositionNarrow": "2% 50%"
   },
   {
    "file": "financialservices-ss-card1-photo.webp",
@@ -442,17 +465,18 @@
    "slot": "story-card",
    "box": "hero",
    "focalBox": [
-    0.2,
-    0.22,
-    0.4,
-    0.7
+    0.3986,
+    0.04,
+    0.5084,
+    0.92
    ],
    "faceBoxes": [],
    "source": "Microsoft customer story: Tiendas Cuadra",
    "notes": "FH166d: trimmed 457px off the left of the source so the CUADRA wall wordmark is fully outside the file -- bag whole and centred, boots partially cropped on the right (not required whole)",
-   "objectPosition": "50% 50%",
-   "focalBoxSource": "measured-fh166d",
-   "approvedBy": null
+   "objectPosition": "85% 50%",
+   "focalBoxSource": "recomputed-fh174 (intersection of real crops at all rendered widths, inset 4%, after person/text-safe repositioning)",
+   "approvedBy": null,
+   "objectPositionNarrow": "78% 50%"
   },
   {
    "file": "retail-ss-card1-photo.webp",
@@ -562,7 +586,7 @@
    "slot": "story-card",
    "box": "hero",
    "focalBox": [
-    0.1323,
+    0.0169,
     0.04,
     0.3892,
     0.92
@@ -570,9 +594,10 @@
    "faceBoxes": [],
    "source": "Microsoft customer story: COSMO CONSULT",
    "notes": "FH170 item 5: objectPosition shifted 50%->20% (x) so the crop's own left edge falls outside the crowd's diagonal boundary instead of slicing through people -- the FH169 auto-computed focalBox/50%-centered crop cut several faces at the left edge of the visible crop at every width. Crowd photo + world map + logo lockup, whole.",
-   "objectPosition": "20% 50%",
-   "focalBoxSource": "computed-fh170 (tools/fh170_recompute_cosmo_focalbox.py: same method as fh169_compute_focalboxes.py -- intersection of the real cover-crop at every rendered width under the new objectPosition, Haar face union clamped to it if any detected, else inset 4%); verified >=90% visible at all 4 widths via image_qa_gate.py's own rule4 function before being written.",
-   "approvedBy": null
+   "objectPosition": "0% 50%",
+   "focalBoxSource": "recomputed-fh174 (intersection of real crops at all rendered widths, inset 4%, after person/text-safe repositioning)",
+   "approvedBy": null,
+   "objectPositionNarrow": "0% 50%"
   },
   {
    "file": "professionalservices-ss-card1-photo.webp",
@@ -641,16 +666,17 @@
    "slot": "story-card",
    "box": "hero",
    "focalBox": [
-    0.3054,
+    0.029,
     0.04,
-    0.3892,
+    0.3887,
     0.92
    ],
    "faceBoxes": [],
    "source": "Microsoft customer story: University of South Carolina",
-   "objectPosition": "50% 50%",
-   "focalBoxSource": "computed-fh169 (tools/fh169_compute_focalboxes.py: intersection of the real cover-crop at every rendered width, inset 4% with no detected face, matching this entry's own notes); verified >=90% visible at all 4 widths via image_qa_gate.py's own rule4 function before being written.",
-   "approvedBy": null
+   "objectPosition": "2% 50%",
+   "focalBoxSource": "recomputed-fh174 (intersection of real crops at all rendered widths, inset 4%, after person/text-safe repositioning)",
+   "approvedBy": null,
+   "objectPositionNarrow": "2.5% 50%"
   },
   {
    "file": "education-ss-card1-photo.webp",
@@ -686,7 +712,7 @@
    ],
    "faceBoxes": [],
    "source": "Microsoft customer story: University of Leicester",
-   "objectPosition": "50% 50%",
+   "objectPosition": "46.5% 50%",
    "focalBoxSource": "computed-fh169 (tools/fh169_compute_focalboxes.py: intersection of the real cover-crop at every rendered width, inset 4% with no detected face, matching this entry's own notes); verified >=90% visible at all 4 widths via image_qa_gate.py's own rule4 function before being written.",
    "approvedBy": null
   },

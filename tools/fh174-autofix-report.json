@@ -1,0 +1,162 @@
+{
+ "fixed": [
+  {
+   "file": "hospitality-ss-card2-photo.jpg",
+   "from": "50% 50%",
+   "fromNarrow": null,
+   "objectPosition": "12% 50%"
+  },
+  {
+   "file": "hightech-ss-hero-photo.webp",
+   "from": "56% 50%",
+   "fromNarrow": null,
+   "objectPosition": "80.5% 50%",
+   "objectPositionNarrow": "92.5% 50%",
+   "focalBox": [
+    0.4813,
+    0.04,
+    0.3892,
+    0.92
+   ],
+   "focalBoxSource": "recomputed-fh174 (intersection of real crops at all rendered widths, inset 4%, after person/text-safe repositioning)"
+  },
+  {
+   "file": "hightech-ss-card1-photo.webp",
+   "from": "50% 50%",
+   "fromNarrow": null,
+   "objectPosition": "93% 50%",
+   "focalBox": [
+    0.6037,
+    0.04,
+    0.3373,
+    0.92
+   ],
+   "focalBoxSource": "recomputed-fh174 (intersection of real crops at all rendered widths, inset 4%, after person/text-safe repositioning)"
+  },
+  {
+   "file": "telecom-ss-card2-photo.webp",
+   "from": "50% 50%",
+   "fromNarrow": null,
+   "objectPosition": "58% 50%"
+  },
+  {
+   "file": "health-ss-card1-photo.webp",
+   "from": "50% 50%",
+   "fromNarrow": null,
+   "objectPosition": "78% 50%",
+   "focalBox": [
+    0.5087,
+    0.04,
+    0.3373,
+    0.92
+   ],
+   "focalBoxSource": "recomputed-fh174 (intersection of real crops at all rendered widths, inset 4%, after person/text-safe repositioning)"
+  },
+  {
+   "file": "financialservices-ss-hero-photo.webp",
+   "from": "50% 50%",
+   "fromNarrow": null,
+   "objectPosition": "16% 50%",
+   "objectPositionNarrow": "2% 50%"
+  },
+  {
+   "file": "retail-ss-hero-photo.webp",
+   "from": "50% 50%",
+   "fromNarrow": null,
+   "objectPosition": "85% 50%",
+   "objectPositionNarrow": "78% 50%",
+   "focalBox": [
+    0.3986,
+    0.04,
+    0.5084,
+    0.92
+   ],
+   "focalBoxSource": "recomputed-fh174 (intersection of real crops at all rendered widths, inset 4%, after person/text-safe repositioning)"
+  },
+  {
+   "file": "professionalservices-ss-hero-photo.webp",
+   "from": "20% 50%",
+   "fromNarrow": null,
+   "objectPosition": "0% 50%",
+   "objectPositionNarrow": "0% 50%",
+   "focalBox": [
+    0.0169,
+    0.04,
+    0.3892,
+    0.92
+   ],
+   "focalBoxSource": "recomputed-fh174 (intersection of real crops at all rendered widths, inset 4%, after person/text-safe repositioning)"
+  },
+  {
+   "file": "education-ss-hero-photo.webp",
+   "from": "50% 50%",
+   "fromNarrow": null,
+   "objectPosition": "2% 50%",
+   "objectPositionNarrow": "2.5% 50%",
+   "focalBox": [
+    0.029,
+    0.04,
+    0.3887,
+    0.92
+   ],
+   "focalBoxSource": "recomputed-fh174 (intersection of real crops at all rendered widths, inset 4%, after person/text-safe repositioning)"
+  },
+  {
+   "file": "education-ss-card2-photo.webp",
+   "from": "50% 50%",
+   "fromNarrow": null,
+   "objectPosition": "46.5% 50%"
+  }
+ ],
+ "needsNick": [
+  {
+   "file": "telecom-ss-hero-photo.webp",
+   "stuck": [
+    "wide (>=621px)",
+    "narrow (<=860px)"
+   ]
+  },
+  {
+   "file": "health-ss-hero-photo.webp",
+   "stuck": [
+    "wide (>=621px)",
+    "narrow (<=860px)"
+   ]
+  },
+  {
+   "file": "health-ss-card2-photo.webp",
+   "stuck": [
+    "wide (>=621px)"
+   ]
+  },
+  {
+   "file": "professionalservices-ss-card2-photo.webp",
+   "stuck": [
+    "wide (>=621px)"
+   ]
+  },
+  {
+   "file": "education-ss-card1-photo.webp",
+   "stuck": [
+    "wide (>=621px)"
+   ]
+  }
+ ],
+ "ok": [
+  "hospitality-ss-hero-photo.jpg",
+  "hospitality-ss-card1-photo.webp",
+  "manufacturing-ss-hero-photo.webp",
+  "manufacturing-ss-card1-photo.webp",
+  "manufacturing-ss-card2-photo.webp",
+  "hightech-ss-card2-photo.webp",
+  "telecom-ss-card1-photo.webp",
+  "financialservices-ss-card1-photo.webp",
+  "financialservices-ss-card2-photo.webp",
+  "retail-ss-card1-photo.webp",
+  "retail-ss-card2-photo.webp",
+  "energy-ss-hero-photo.webp",
+  "energy-ss-card1-photo.webp",
+  "energy-ss-card2-photo.webp",
+  "professionalservices-ss-card1-photo.webp"
+ ]
+}
