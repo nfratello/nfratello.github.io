@@ -602,14 +602,15 @@
    "slot": "story-card",
    "box": "card",
    "focalBox": [
-    0.3313,
+    0.1223,
     0.04,
     0.3373,
     0.92
    ],
    "faceBoxes": [],
-   "source": "Microsoft customer story: BDO USA",
-   "objectPosition": "50% 50%",
+   "source": "Microsoft customer story: BDO USA, re-cropped FH171 item 4 (object-position was 50% 50%, which cut the background wall-sign text mid-word at every width -- the sign and the handshake/both women's faces occupy almost the same horizontal band in the source photo, so no position shows the full handshake group AND the complete sign text without a mid-letter cut; re-cropped to the man's complete, uncut smiling face with zero sign text visible instead, per this prompt's own 'or crop the text out entirely' fallback)",
+   "notes": "re-cropped FH171 item 4: text-free crop, man's face only (handshake/second colleague out of frame)",
+   "objectPosition": "17% 50%",
    "focalBoxSource": "computed-fh169 (tools/fh169_compute_focalboxes.py: intersection of the real cover-crop at every rendered width, inset 4% with no detected face, matching this entry's own notes); verified >=90% visible at all 4 widths via image_qa_gate.py's own rule4 function before being written.",
    "approvedBy": null
   },
