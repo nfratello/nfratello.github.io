@@ -12,16 +12,75 @@
  *   3. top moment tabs (#chaps button) show no cut-off label: every tab is
  *      fully visible, or the strip is a horizontal scroller (overflow-x
  *      auto/scroll) and the ACTIVE tab is fully visible.
- * ?mini=1 is not touched by this check (it only loads the full page).
+ * ?mini=1 is not touched by the demo-page part of this check (it only loads the full page).
+ * FH172b adds: the embedded ?mini=1 preview on each of the 9 /next/<Industry>/ demo
+ * sections must not be blank (iframe created, .dl/#scr have size, visible text).
  * Usage: node tools/fh172-demo-fit-check.js [Industry ...] [--shots=<dir>] */
 'use strict';
 const path = require('path');
 const fs = require('fs');
-const { startStaticServer, launchBrowser } = require('./lib');
+const { startStaticServer, launchBrowser, REPO_ROOT } = require('./lib');
 
 const INDUSTRIES = ['AEC', 'Energy', 'FinancialServices', 'Health', 'HighTech',
   'Hospitality', 'Manufacturing', 'ProfessionalServices', 'Retail', 'Telecom'];
 const SIZES = [[1024, 768], [1366, 768], [1440, 900], [390, 844]];
+const EMBED_INDUSTRIES = ['Energy', 'FinancialServices', 'Health', 'HighTech',
+  'Hospitality', 'Manufacturing', 'ProfessionalServices', 'Retail', 'Telecom'];
+const EMBED_SIZES = [[1024, 768], [1440, 900]];
+const MIME = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json',
+  '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.webp': 'image/webp',
+  '.mp4': 'video/mp4', '.woff2': 'font/woff2', '.woff': 'font/woff', '.ico': 'image/x-icon' };
+
+// FH172b: the embedded ?mini=1 preview on /next/<Industry>/ must not be blank.
+// The page is served under https://nfratello.github.io from the local checkout (route),
+// so the absolute demo URLs the click-to-open pages use stay same-origin and local.
+async function embedCheck(browser, ind, w, h, shots) {
+  const issues = [];
+  const ctx = await browser.newContext({ viewport: { width: w, height: h } });
+  await ctx.route('https://nfratello.github.io/**', (route) => {
+    let p = decodeURIComponent(new URL(route.request().url()).pathname);
+    let f = path.join(REPO_ROOT, p);
+    try { if (fs.statSync(f).isDirectory()) f = path.join(f, 'index.html'); } catch (e) { /* 404 below */ }
+    if (!fs.existsSync(f)) return route.fulfill({ status: 404, body: 'not found' });
+    return route.fulfill({ status: 200, contentType: MIME[path.extname(f).toLowerCase()] || 'application/octet-stream', body: fs.readFileSync(f) });
+  });
+  const page = await ctx.newPage();
+  const errs = [];
+  page.on('pageerror', (e) => errs.push(e.message));
+  try {
+    await page.goto(`https://nfratello.github.io/next/${ind}/?cb=${Date.now()}`, { waitUntil: 'load', timeout: 30000 });
+    await page.evaluate(() => { const s = document.getElementById('demo'); if (s) s.scrollIntoView(); });
+    await page.waitForTimeout(800);
+    if (!(await page.$('#dPv iframe'))) await page.click('#dPosterBtn', { timeout: 3000 }).catch(() => {});
+    await page.waitForSelector('#dPv iframe', { timeout: 8000 }).catch(() => {});
+    const fe = await page.$('#dPv iframe');
+    if (!fe) {
+      issues.push('embedded preview iframe never created' + (errs.length ? ' (page error: ' + errs[0] + ')' : ''));
+    } else {
+      await page.waitForTimeout(2500);
+      const fr = await fe.contentFrame();
+      const info = fr ? await fr.evaluate(() => {
+        const vis = (el) => { if (!el) return null; const b = el.getBoundingClientRect(); const cs = getComputedStyle(el); return cs.display !== 'none' && cs.visibility !== 'hidden' ? [b.width, b.height] : [0, 0]; };
+        const scr = document.getElementById('scr') || document.querySelector('.main');
+        return { mini: document.body.classList.contains('mini'), dl: vis(document.querySelector('.dl')), scr: vis(scr), scrText: scr ? scr.innerText.trim().length : 0, text: document.body.innerText.trim().length };
+      }).catch((e) => ({ err: e.message })) : { err: 'no frame document' };
+      const fb = await fe.boundingBox();
+      if (info.err) issues.push('embedded preview unreadable: ' + info.err);
+      else {
+        if (!fb || fb.width < 100 || fb.height < 100) issues.push('embedded preview iframe has no size');
+        if (!info.mini) issues.push('embedded preview is not in mini mode');
+        if (!info.dl || info.dl[0] < 100 || info.dl[1] < 100) issues.push('embedded preview app pane (.dl) has zero size');
+        if (!info.scr || info.scr[1] < 50) issues.push('embedded preview screen (#scr) has zero height');
+        if (info.text < 200 || info.scrText < 20) issues.push('embedded preview has no visible text (page ' + info.text + ' chars, screen ' + info.scrText + ')');
+      }
+      if (shots) await (await page.$('#dPv')).screenshot({ path: path.join(shots, `embed_${ind}_${w}x${h}.png`) }).catch(() => {});
+    }
+  } catch (e) {
+    issues.push('could not load /next/' + ind + '/ (' + e.message.split('\n')[0] + ')');
+  }
+  await ctx.close().catch(() => {});
+  return issues;
+}
 
 function pageCheck() {
   const out = [];
@@ -166,6 +225,13 @@ async function run({ industries = INDUSTRIES, shots = null, quiet = false } = {}
       await page.close().catch(() => {});
     }
   }
+  for (const ind of EMBED_INDUSTRIES) {
+    if (!industries.includes(ind)) continue;
+    for (const [w, h] of EMBED_SIZES) {
+      combos++;
+      for (const i of await embedCheck(browser, ind, w, h, shots)) failures.push(`${ind} /next/ embed @${w}x${h}: ${i}`);
+    }
+  }
   await browser.close().catch(() => {});
   server.close();
   return { failures, combos };
@@ -180,7 +246,7 @@ if (require.main === module) {
   const shots = shotsArg ? shotsArg.slice(8) : null;
   if (shots) fs.mkdirSync(shots, { recursive: true });
   run({ industries: inds.length ? inds : INDUSTRIES, shots }).then(({ failures, combos }) => {
-    if (!failures.length) { console.log(`PASS: ${combos} demo/size combinations (footnote overlap, clipped moment text/Hub link, clipped tab label).`); process.exit(0); }
+    if (!failures.length) { console.log(`PASS: ${combos} demo/size combinations (footnote overlap, clipped moment text/Hub link, clipped tab label, blank embedded preview).`); process.exit(0); }
     console.log(`FAIL: ${failures.length} issue(s) across ${combos} demo/size combinations:`);
     for (const f of failures) console.log('  ' + f);
     process.exit(1);

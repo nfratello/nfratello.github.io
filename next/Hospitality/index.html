@@ -141,7 +141,7 @@
     frame.title = 'A day in the life, live preview';
     frame.src = DEMO_BASE + '?mini=1&from=' + FROM + '#' + current;
     poster.style.display = 'none';
-    pv.insertBefore(frame, exBtn);
+    pv.appendChild(frame);
     fit();
   }
 
