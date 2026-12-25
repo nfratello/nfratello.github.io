@@ -23,6 +23,37 @@
   .body,.main,.blade,.view,.top,.bot{min-width:0}
 }
 
+/* ---------- 1b) FH172: desktop/tablet full-screen fit (all widths >700px) ----------
+ * Scoped to the full page only: ?mini=1 (body.mini) and the phone layouts
+ * (body.story-phone / body.story-landscape) are not touched.
+ *  - the page may scroll (.dl overflow-y:auto) instead of clipping the moment card;
+ *  - the "Concept mockup" footnote is its own row under the controls, no longer
+ *    absolutely positioned on top of the counter / dots / arrows;
+ *  - the top bar shrinks: the moment tabs become a horizontal scroller with fade
+ *    edges (JS keeps the active tab in view), so no tab label is cut off and
+ *    the All moments / Close buttons stay inside the viewport at every width. */
+@media (min-width:701px){
+  body:not(.mini):not(.story-phone):not(.story-landscape) .dl{overflow-y:auto;overflow-x:hidden;grid-template-columns:minmax(0,1fr);grid-template-rows:64px minmax(min-content,1fr) auto}
+  body:not(.mini):not(.story-phone):not(.story-landscape) .dl::after{position:fixed;z-index:4}
+  body:not(.mini):not(.story-phone):not(.story-landscape) .dl>.top{position:sticky;top:0;z-index:3;background:#081628}
+  body:not(.mini):not(.story-phone):not(.story-landscape) .body,
+  body:not(.mini):not(.story-phone):not(.story-landscape) .main,
+  body:not(.mini):not(.story-phone):not(.story-landscape) .blade,
+  body:not(.mini):not(.story-phone):not(.story-landscape) .view,
+  body:not(.mini):not(.story-phone):not(.story-landscape) .top,
+  body:not(.mini):not(.story-phone):not(.story-landscape) .bot{min-width:0}
+  body:not(.mini):not(.story-phone):not(.story-landscape) .main{grid-template-rows:minmax(260px,1fr) auto}
+  body:not(.mini):not(.story-phone):not(.story-landscape) .cap{height:auto;min-height:118px}
+  body:not(.mini):not(.story-phone):not(.story-landscape) .dl>.lbl{position:static;padding:0 28px 12px;text-align:right;line-height:1.3}
+  body:not(.mini):not(.story-phone):not(.story-landscape) .top>*{flex:none}
+  body:not(.mini):not(.story-phone):not(.story-landscape) .top>.crumb{flex:0 1 auto;min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+  body:not(.mini):not(.story-phone):not(.story-landscape) .top>.chaps{flex:0 1 auto;min-width:120px;overflow-x:auto;overflow-y:hidden;scrollbar-width:none}
+  body:not(.mini):not(.story-phone):not(.story-landscape) .top>.chaps::-webkit-scrollbar{display:none}
+  body:not(.mini):not(.story-phone):not(.story-landscape) .top.fade-r>.chaps{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 30px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 30px),transparent)}
+  body:not(.mini):not(.story-phone):not(.story-landscape) .top.fade-l>.chaps{-webkit-mask-image:linear-gradient(90deg,transparent,#000 30px);mask-image:linear-gradient(90deg,transparent,#000 30px)}
+  body:not(.mini):not(.story-phone):not(.story-landscape) .top.fade-l.fade-r>.chaps{-webkit-mask-image:linear-gradient(90deg,transparent,#000 30px,#000 calc(100% - 30px),transparent);mask-image:linear-gradient(90deg,transparent,#000 30px,#000 calc(100% - 30px),transparent)}
+}
+
 /* ================= Phone story mode (<=700px, portrait) ================= */
 body.story-phone{overflow:hidden}
 body.story-phone .dl{display:block;position:fixed;inset:0;overflow:hidden;background:#081628}
@@ -153,7 +184,7 @@ body.story-phone .dpi{min-height:44px}
 .ps-dp-list li .ps-now{font-size:14px;font-weight:700;color:#081628;background:#67e8f9;border-radius:999px;padding:2px 8px;flex:none}
 .ps-dp-list li.on{background:rgba(103,232,249,.08);border-radius:10px}
 
-/* ---- FH122 (2nd use): "Explore <Industry> on The Hub" button at the foot of the persona panel ---- */
+/* ---- FH122 (2nd use): "See <Industry> on The Hub" button at the foot of the persona panel ---- */
 .ps-dp-hub{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:44px;margin-top:14px;padding:0 14px;border-radius:12px;background:#0ea5e9;color:#081628;font:600 14px "Segoe UI",sans-serif;text-decoration:none;box-sizing:border-box}
 
 /* ---- FH122 (2nd use): desktop/tablet caption-area text link to the industry page ---- */

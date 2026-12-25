@@ -70,6 +70,7 @@ const CHECKS = [
   ['demo-poster (FH169)', 'fh169-demo-poster-check.js'],
   ['logo-weight (FH170)', 'logo-weight-check.js'],
   ['logo-weight (FH170)', 'logo-weight-check.js'],
+  ['demo-fit 4 sizes x 10 (FH172)', 'fh172-demo-fit-check.js'],
 ];
 
 // How many check scripts run at once. Each may itself open several browser

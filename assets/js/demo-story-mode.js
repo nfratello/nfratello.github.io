@@ -272,7 +272,7 @@
     $('ps-count').textContent = (idx + 1) + ' of ' + total + (chapLabel ? (' \u00b7 ' + chapLabel) : '');
     var cap = $('cap');
     $('ps-caption').innerHTML = cap ? cap.innerHTML : '';
-    // The desktop/tablet caption area grows its own "Explore ... on The Hub"
+    // The desktop/tablet caption area grows its own "See ... on The Hub"
     // link (ensureCaptionHubLink, part 2) which must not leak into the
     // phone caption clone — the phone has its own Hub entry points already
     // (top bar + persona panel + moment 8 Next).
@@ -296,7 +296,7 @@
         '<span class="ps-p-day">The day &#9654;</span>';
     }
     $('ps-back').disabled = idx <= 0;
-    $('ps-next').textContent = (idx >= total - 1) ? ('Explore ' + industryLabel() + ' on The Hub') : 'Next \u2192';
+    $('ps-next').textContent = (idx >= total - 1) ? ('See ' + industryLabel() + ' on The Hub') : 'Next \u2192';
     buildFocusPane();
     if (state.dayPanelOpen) renderDayPanel();
   }
@@ -411,7 +411,7 @@
     video.currentTime = 0;
     var primary = $('ps-vision-end-primary');
     primary.href = hubUrl();
-    primary.textContent = 'Explore ' + industryLabel() + ' on The Hub';
+    primary.textContent = 'See ' + industryLabel() + ' on The Hub';
     $('ps-vision').classList.add('on');
     state.visionOpen = true;
     document.body.style.overflow = 'hidden';
@@ -486,7 +486,7 @@
       });
     });
     var hub = $('ps-dp-hub');
-    if (hub) { hub.href = hubUrl(); hub.textContent = 'Explore ' + industryLabel() + ' on The Hub'; }
+    if (hub) { hub.href = hubUrl(); hub.textContent = 'See ' + industryLabel() + ' on The Hub'; }
   }
 
   function trapFocus(container) {
@@ -609,7 +609,7 @@
     if (!cap) return;
     var link = cap.querySelector('#ps-cap-hub');
     var href = hubUrl();
-    var text = 'Explore ' + industryLabel() + ' on The Hub \u2192';
+    var text = 'See ' + industryLabel() + ' on The Hub \u2192';
     if (link) {
       // Guard against the MutationObserver feedback loop (FH136): this
       // function is itself invoked BY a MutationObserver watching #cap
@@ -683,6 +683,34 @@
       if (el) mo.observe(el, { childList: true, subtree: true, characterData: true });
     });
     applyLayout();
+    initTabScroller();
+  }
+
+  // FH172: keep the active moment tab in view and show fade edges when the tab strip scrolls.
+  function initTabScroller() {
+    var chaps = $('chaps');
+    if (!chaps || !chaps.parentNode) return;
+    var top = chaps.parentNode;
+    function update() {
+      var max = chaps.scrollWidth - chaps.clientWidth;
+      var l = max > 2 && chaps.scrollLeft > 2;
+      var r = max > 2 && chaps.scrollLeft < max - 2;
+      if (top.classList.contains('fade-l') !== l) top.classList.toggle('fade-l', l);
+      if (top.classList.contains('fade-r') !== r) top.classList.toggle('fade-r', r);
+    }
+    function reveal() {
+      var on = chaps.querySelector('button.on');
+      if (on && chaps.scrollWidth > chaps.clientWidth) {
+        var cr = chaps.getBoundingClientRect(), br = on.getBoundingClientRect();
+        var target = chaps.scrollLeft + (br.left - cr.left) - (chaps.clientWidth - br.width) / 2;
+        chaps.scrollLeft = Math.max(0, target);
+      }
+      update();
+    }
+    chaps.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', reveal);
+    new MutationObserver(reveal).observe(chaps, { childList: true, subtree: true, attributes: true, attributeFilter: ['class'] });
+    reveal();
   }
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
