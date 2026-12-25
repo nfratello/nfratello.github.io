@@ -4,10 +4,12 @@
  *   1. no sideways scroll from 360 to 2560 (document scrollWidth vs innerWidth)
  *   2. every <img> loads (lazy images are forced eager first)
  *   3. every internal link resolves (file exists under the repo / #id exists)
- *   4. every customer-logo tile (.lt) is the same size within its grid, the
- *      logo's VISIBLE artwork (alpha/non-white scan of the rendered pixels,
- *      not the CSS box) is the same height within 2px across all tiles,
- *      vertically centred in its tile within 2px, never upscaled
+ *   4. every customer-logo tile (.lt) is the same size within its grid,
+ *      vertically centred in its tile within 2px, never upscaled (logo
+ *      sizing itself -- FH170's visible-ink optical-weight model -- is
+ *      checked separately by tools/logo-weight-check.js, since FH170
+ *      deliberately varies width/height per logo within the old FH161
+ *      size classes)
  *   5. Activate: the industry filter chips work (visible card count == chip
  *      count) and ?industry=<slug> applies on load
  * Usage: node tools/fh158-pages-check.js [--shots]   (--shots also writes
@@ -96,14 +98,17 @@ async function main() {
       });
       if (tiles.length) {
         const logos = tiles.filter((t) => !t.text);
-        // FH161: optical sizing by class replaces FH158's single-height rule. Within a class the controlled dimension
-        // (wide: width; medium and square: height) must match within 4px (the full class report is tools/fh161-logo-check.js).
-        for (const [k, dim] of [['w', 'artW'], ['m', 'artH'], ['s', 'artH']]) {
-          const vs = logos.filter((t) => t.cls === k).map((t) => t[dim]);
-          if (!vs.length) continue;
-          const spread = Math.max(...vs) - Math.min(...vs);
-          log(spread <= 4, `${p}: ${vs.length} ${k === 'w' ? 'wide' : k === 'm' ? 'medium' : 'square'} logos, ${dim === 'artW' ? 'width' : 'height'} ${Math.min(...vs).toFixed(0)}-${Math.max(...vs).toFixed(0)}px (spread ${spread.toFixed(1)}px, limit 4)`);
-        }
+        // FH161's "within a class, the controlled dimension matches within
+        // 4px" rule is retired as of FH170: logos are now deliberately
+        // sized by visible-ink optical weight (sqrt(w*h) of the trimmed
+        // artwork hits a shared target, capped at max width/height), so a
+        // 170px-wide wordmark and a 122px-wide wordmark in the same "wide"
+        // class are BOTH correct -- a wide aspect ratio needs less width
+        // to carry the same weight as a wider one. The authoritative
+        // per-logo check is tools/logo-weight-check.js (each logo's own
+        // expected optical-weight target, +/-12%), run separately in
+        // check-all.js. Centering and no-upscale remain valid regardless
+        // of the box-sizing model and stay enforced here.
         const off = logos.filter((t) => Math.abs(t.centerOff) > 2);
         log(off.length === 0, `${p}: logos vertically centred within 2px (${off.length} off: ${off.map((o) => o.alt + ' ' + o.centerOff.toFixed(1)).join(', ')})`);
         log(!logos.some((t) => t.upscaled), `${p}: no logo upscaled beyond its natural pixels`);

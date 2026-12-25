@@ -156,14 +156,14 @@
    0,
    0,
    364,
-   94
+   92
   ],
-  "ratio": 3.8723,
-  "box_w": 137.75,
-  "box_h": 35.57,
+  "ratio": 3.9565,
+  "box_w": 139.24,
+  "box_h": 35.19,
   "expected_sqrt_area": 70.0,
   "width_pct": 100.0,
-  "height_pct": 100.0,
+  "height_pct": 102.1739,
   "left_pct": 0.0,
   "top_pct": 0.0
  },
@@ -300,19 +300,19 @@
    640
   ],
   "artworkBox": [
-   0,
+   10,
    180,
-   640,
-   640
+   615,
+   347
   ],
-  "ratio": 1.3913,
-  "box_w": 72.35,
-  "box_h": 52.0,
-  "expected_sqrt_area": 61.34,
-  "width_pct": 100.0,
-  "height_pct": 139.1304,
-  "left_pct": 0.0,
-  "top_pct": -39.1304
+  "ratio": 3.6228,
+  "box_w": 133.23,
+  "box_h": 36.78,
+  "expected_sqrt_area": 70.0,
+  "width_pct": 105.7851,
+  "height_pct": 383.2335,
+  "left_pct": -1.6529,
+  "top_pct": -107.7844
  },
  "caledonian-sleeper.png": {
   "file": "caledonian-sleeper.png",
@@ -427,18 +427,18 @@
   ],
   "artworkBox": [
    82,
-   0,
+   131,
    558,
    509
   ],
-  "ratio": 0.9352,
-  "box_w": 48.63,
+  "ratio": 1.2593,
+  "box_w": 65.48,
   "box_h": 52.0,
-  "expected_sqrt_area": 50.29,
+  "expected_sqrt_area": 58.35,
   "width_pct": 134.4538,
-  "height_pct": 125.7367,
+  "height_pct": 169.3122,
   "left_pct": -17.2269,
-  "top_pct": 0.0
+  "top_pct": -34.6561
  },
  "poloplast.png": {
   "file": "poloplast.png",
@@ -1142,14 +1142,14 @@
   "artworkBox": [
    0,
    203,
-   640,
+   631,
    436
   ],
-  "ratio": 2.7468,
-  "box_w": 116.01,
-  "box_h": 42.24,
+  "ratio": 2.7082,
+  "box_w": 115.2,
+  "box_h": 42.54,
   "expected_sqrt_area": 70.0,
-  "width_pct": 100.0,
+  "width_pct": 101.4263,
   "height_pct": 274.6781,
   "left_pct": 0.0,
   "top_pct": -87.1245
@@ -1637,6 +1637,27 @@
   "left_pct": 0.0,
   "top_pct": 0.0
  },
+ "cosmo-consult.png": {
+  "file": "cosmo-consult.png",
+  "naturalSize": [
+   400,
+   400
+  ],
+  "artworkBox": [
+   3,
+   45,
+   399,
+   352
+  ],
+  "ratio": 1.2899,
+  "box_w": 67.07,
+  "box_h": 52.0,
+  "expected_sqrt_area": 59.06,
+  "width_pct": 101.0101,
+  "height_pct": 130.2932,
+  "left_pct": -0.7576,
+  "top_pct": -14.658
+ },
  "fellowmind.png": {
   "file": "fellowmind.png",
   "naturalSize": [
@@ -1841,7 +1862,7 @@
   "ratio": 7.1188,
   "box_w": 170.0,
   "box_h": 23.88,
-  "expected_sqrt_area": 63.71,
+  "expected_sqrt_area": 63.72,
   "width_pct": 100.0878,
   "height_pct": 100.0,
   "left_pct": 0.0,

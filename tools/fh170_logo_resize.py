@@ -76,8 +76,15 @@ def main():
         computed[fname] = c
         print(f"{fname:45s} box={c['box_w']:6.2f}x{c['box_h']:6.2f}  sqrtArea={c['expected_sqrt_area']:6.2f}  ratio={c['ratio']:6.3f}")
 
-    json.dump(computed, open(os.path.join(os.path.dirname(__file__), 'fh170-logo-sizes.json'), 'w'), indent=1)
-    print(f'\n{len(computed)} logos computed. Written to tools/fh170-logo-sizes.json')
+    # merge, don't overwrite: fh170-logo-sizes.json also carries a manual
+    # entry (cosmo-consult-wordmark.png -- item 2's swapped-in logo isn't
+    # in fh170-logo-list.json's original extraction) that a blind
+    # overwrite would silently drop every time this script re-runs.
+    sizes_path = os.path.join(os.path.dirname(__file__), 'fh170-logo-sizes.json')
+    existing = json.load(open(sizes_path)) if os.path.exists(sizes_path) else {}
+    existing.update(computed)
+    json.dump(existing, open(sizes_path, 'w'), indent=1)
+    print(f'\n{len(computed)} logos computed. Written to tools/fh170-logo-sizes.json ({len(existing)} total entries)')
 
     if write:
         html = open(HTML_PATH, encoding='utf-8').read()

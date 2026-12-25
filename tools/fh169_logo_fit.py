@@ -16,8 +16,26 @@ Usage: python tools/fh169_logo_fit.py <file.png> [--verify W H L T AR]"""
 import sys, os
 import numpy as np
 from PIL import Image
+from scipy import ndimage
 
 IMG_DIR = os.path.join(os.path.dirname(__file__), '..', 'next', 'logos')
+
+
+def _is_edge_strip(bbox, w, h):
+    """A component flush against a canvas edge that is either a thin,
+    near-full-width/height scan-line (e.g. azerbaijan-airlines.png has a
+    ~4px-tall near-full-width line along its very bottom edge) or a tiny
+    isolated speck (e.g. pamarco.png has a single stray pixel touching the
+    top edge) is a compression/border artifact, not real ink -- exclude it
+    so it can't drag the bbox out to the canvas edge."""
+    x0, y0, x1, y1 = bbox
+    bw, bh = x1 - x0, y1 - y0
+    touches_edge = x0 <= 1 or y0 <= 1 or x1 >= w - 1 or y1 >= h - 1
+    if not touches_edge:
+        return False
+    thin_strip = min(bw, bh) <= 6 and max(bw, bh) >= 0.5 * max(w, h)
+    tiny_speck = (bw * bh) < max(20, 0.0005 * w * h)
+    return thin_strip or tiny_speck
 
 
 def trimmed_bbox(path):
@@ -52,7 +70,30 @@ def trimmed_bbox(path):
         # solid full-bleed lockup (background fills the whole canvas, e.g.
         # a brand-colour square tile) -- nothing to trim, artwork = full canvas
         return (0, 0, w, h)
-    ys, xs = np.where(mask)
+    # FH170 fix (3rd bug found auditing real logos): a thin scan-line/
+    # border artifact flush against one edge of the canvas (e.g. a ~4px
+    # near-full-width line along the very bottom of azerbaijan-airlines.png)
+    # can sit far from the real ink and still get swept into a single
+    # global min/max bbox, inflating the "trim" to include a huge blank
+    # margin and pushing the real logo off-centre once that bbox is
+    # scaled to fill the on-page box. Label connected components and drop
+    # any that look like an edge strip (touches a canvas edge, thin, spans
+    # most of that edge) before taking the union bbox of what's left.
+    labeled, n = ndimage.label(mask, structure=np.ones((3, 3)))
+    keep = np.zeros_like(mask)
+    for i in range(1, n + 1):
+        comp = labeled == i
+        ys_i, xs_i = np.where(comp)
+        bbox_i = (int(xs_i.min()), int(ys_i.min()), int(xs_i.max()) + 1, int(ys_i.max()) + 1)
+        if _is_edge_strip(bbox_i, w, h):
+            continue
+        keep |= comp
+    if keep.sum() == 0:
+        # every component looked like an edge artifact (shouldn't happen in
+        # practice) -- fall back to the unfiltered mask rather than return
+        # an empty box
+        keep = mask
+    ys, xs = np.where(keep)
     return (int(xs.min()), int(ys.min()), int(xs.max()) + 1, int(ys.max()) + 1)
 
 
