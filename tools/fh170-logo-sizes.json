@@ -426,18 +426,18 @@
    640
   ],
   "artworkBox": [
-   82,
+   84,
    131,
    558,
    509
   ],
-  "ratio": 1.2593,
-  "box_w": 65.48,
+  "ratio": 1.254,
+  "box_w": 65.21,
   "box_h": 52.0,
-  "expected_sqrt_area": 58.35,
-  "width_pct": 134.4538,
+  "expected_sqrt_area": 58.23,
+  "width_pct": 135.0211,
   "height_pct": 169.3122,
-  "left_pct": -17.2269,
+  "left_pct": -17.7215,
   "top_pct": -34.6561
  },
  "poloplast.png": {
@@ -1818,9 +1818,9 @@
    485
   ],
   "ratio": 1.5039,
-  "box_w": 78.2,
-  "box_h": 52.0,
-  "expected_sqrt_area": 63.77,
+  "box_w": 85.84,
+  "box_h": 57.08,
+  "expected_sqrt_area": 70.0,
   "width_pct": 111.6928,
   "height_pct": 157.4803,
   "left_pct": -6.1082,

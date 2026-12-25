@@ -37,13 +37,21 @@ MAX_H_TALL = 64.0  # FH171 item 3: taller-than-wide (near-square-or-taller)
 # still hit MAX_W long before MAX_H.
 TALL_RATIO_MAX = 1.1
 
+# FH172 item 4: per-logo max-height overrides. Brisbane Grammar School is a
+# crest + wordmark lockup (ratio 1.50): the shared 52px cap shrank it to
+# 78x52 (sqrt 63.8, 9% under the 70 target) so the crest and the thin text
+# read small and faint beside the rest of the row. 58px lets it reach the
+# 70 target uncapped (85.7x57.1).
+MAX_H_OVERRIDE = {'brisbane-grammar-school.png': 58.0}
 
-def expected_box(ratio):
+
+def expected_box(ratio, fname=None):
     """Given artwork aspect ratio (w/h), return the box (w,h) in px that
     hits sqrt(w*h)==TARGET, capped at MAX_W width always, and MAX_H height
     normally -- or MAX_H_TALL when the mark is taller than wide (or close
     to square), per TALL_RATIO_MAX (uniform shrink preserving ratio)."""
     max_h = MAX_H_TALL if ratio <= TALL_RATIO_MAX else MAX_H
+    max_h = MAX_H_OVERRIDE.get(fname, max_h)
     w = TARGET * math.sqrt(ratio)
     h = TARGET / math.sqrt(ratio)
     if w > MAX_W:
@@ -64,7 +72,7 @@ def compute_for_file(fname):
     x0, y0, x1, y1 = trimmed_bbox(path)
     aw, ah = x1 - x0, y1 - y0
     ratio = aw / ah
-    box_w, box_h = expected_box(ratio)
+    box_w, box_h = expected_box(ratio, fname)
     width_pct = im_w / aw * 100
     height_pct = im_h / ah * 100
     left_pct = -x0 / aw * 100
