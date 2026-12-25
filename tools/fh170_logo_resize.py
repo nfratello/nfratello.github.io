@@ -3,7 +3,8 @@
 logo by VISIBLE INK AREA, not box size. For each logo: trim the
 transparent/white margin to find the real artwork box (aw x ah, in file
 px), then size its on-page box so sqrt(box_w * box_h) hits a single
-shared target (70px), capped at max width 170px and max height 52px
+shared target (70px), capped at max width 170px and max height 52px, or
+64px for marks taller than wide / near-square (ratio<=1.1, FH171 item 3)
 (applied as a uniform shrink preserving aspect ratio once either cap is
 hit -- a capped logo's own expected value becomes whatever the cap
 leaves, not the original 70; tools/logo-weight-check.js re-derives the
@@ -24,18 +25,32 @@ HTML_PATH = os.path.join(REPO, 'next', 'Activate', 'index.html')
 TARGET = 70.0
 MAX_W = 170.0
 MAX_H = 52.0
+MAX_H_TALL = 64.0  # FH171 item 3: taller-than-wide (near-square-or-taller)
+# marks hit the plain 52px height cap even at ratio~1 (a perfectly square
+# mark needs h=70 to hit the shared 70px sqrt-area target, so ANY ratio
+# <=~1.35 is height-bound, not just genuinely elongated portrait marks),
+# which under-sizes them next to the width-capped wordmarks in the same
+# row (Caledonian Sleeper ratio 1.06, Waterbedrijf Groningen ratio 0.99 --
+# both still looked small at 1024 after FH170). Raise the height cap to
+# 64px for ratio<=TALL_RATIO_MAX so their visual weight matches the row;
+# true wordmarks (ratio >=~1.13 in this logo set) are unaffected, they
+# still hit MAX_W long before MAX_H.
+TALL_RATIO_MAX = 1.1
 
 
 def expected_box(ratio):
     """Given artwork aspect ratio (w/h), return the box (w,h) in px that
-    hits sqrt(w*h)==TARGET, capped at MAX_W/MAX_H (uniform shrink)."""
+    hits sqrt(w*h)==TARGET, capped at MAX_W width always, and MAX_H height
+    normally -- or MAX_H_TALL when the mark is taller than wide (or close
+    to square), per TALL_RATIO_MAX (uniform shrink preserving ratio)."""
+    max_h = MAX_H_TALL if ratio <= TALL_RATIO_MAX else MAX_H
     w = TARGET * math.sqrt(ratio)
     h = TARGET / math.sqrt(ratio)
     if w > MAX_W:
         s = MAX_W / w
         w, h = w * s, h * s
-    if h > MAX_H:
-        s = MAX_H / h
+    if h > max_h:
+        s = max_h / h
         w, h = w * s, h * s
     return w, h
 
@@ -89,8 +104,15 @@ def main():
     if write:
         html = open(HTML_PATH, encoding='utf-8').read()
 
+        pat = re.compile(
+            r'<span class="(lg lg-[wms])" style="--ar:[\d.]+;width:[\d.]+px;height:[\d.]+px">'
+            r'<img src="\.\./logos/([^"]+)" alt="([^"]*)" loading="lazy" '
+            r'style="width:([\d.]+)%;height:([\d.]+)%;left:(-?[\d.]+)%;top:(-?[\d.]+)%">'
+            r'</span>'
+        )
+
         def repl(m):
-            cls, ar, fname, alt, w, h, l, t = m.groups()
+            cls, fname, alt, w, h, l, t = m.groups()
             c = computed.get(fname)
             if not c:
                 return m.group(0)
@@ -100,12 +122,6 @@ def main():
                     f'<img src="../logos/{fname}" alt="{alt}" loading="lazy" style="{new_img_style}">'
                     f'</span>')
 
-        pat = re.compile(
-            r'<span class="(lg lg-[wms])" style="--ar:([\d.]+)">'
-            r'<img src="\.\./logos/([^"]+)" alt="([^"]*)" loading="lazy" '
-            r'style="width:([\d.]+)%;height:([\d.]+)%;left:(-?[\d.]+)%;top:(-?[\d.]+)%">'
-            r'</span>'
-        )
         new_html, n = pat.subn(repl, html)
         with open(HTML_PATH, 'w', encoding='utf-8') as f:
             f.write(new_html)

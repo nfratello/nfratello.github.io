@@ -8,10 +8,10 @@
  * tools/fh169_logo_audit.py's discovery that drove this rebuild). Compares
  * the live rendered box against each logo's own expected value from
  * tools/fh170-logo-sizes.json (the sqrt(70px) target, capped at max width
- * 170px / max height 52px and uniformly shrunk when a cap is hit -- a
- * capped logo's own post-cap value IS its expected value, not the flat
- * 70), at +/-12% tolerance, so a genuinely-capped square/crest mark is
- * correctly expected to be smaller than a wordmark, not flagged.
+ * 170px / max height 52px -- or 64px for marks taller than wide / near-
+ * square, ratio<=1.1, FH171 item 3 -- and uniformly shrunk when a cap is
+ * hit, so a genuinely-capped square/crest mark is correctly expected to
+ * be smaller than a wordmark, not flagged), at +/-12% tolerance.
  * Usage: node tools/logo-weight-check.js [--quiet] */
 'use strict';
 const fs = require('fs');
