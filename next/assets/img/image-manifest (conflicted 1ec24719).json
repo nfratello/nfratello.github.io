@@ -1,0 +1,3651 @@
+{
+ "$schema": "Handoff/Image_QA_Gate.md",
+ "version": "FH166d",
+ "generatedBy": "tools/fh166d_build_manifest.js",
+ "note": "Story-card entries (slot:\"story-card\") are full detail, reviewed by eye this run (FH166d). Other slots are lighter, inherited entries -- see each entry's focalBoxSource/notes.",
+ "images": [
+  {
+   "file": "hospitality-ss-hero-photo.jpg",
+   "pages": [
+    "Hospitality"
+   ],
+   "slot": "story-card",
+   "box": "hero",
+   "focalBox": [
+    0.0402,
+    0.1217,
+    0.9196,
+    0.7567
+   ],
+   "faceBoxes": [],
+   "source": "Microsoft customer story: Air India (travel)",
+   "notes": "wide aircraft shot, no face",
+   "objectPosition": "50% 50%",
+   "focalBoxSource": "computed-fh169 (tools/fh169_compute_focalboxes.py: intersection of the real cover-crop at every rendered width, inset 4% with no detected face, matching this entry's own notes); verified >=90% visible at all 4 widths via image_qa_gate.py's own rule4 function before being written.",
+   "approvedBy": null
+  },
+  {
+   "file": "hospitality-ss-card1-photo.webp",
+   "pages": [
+    "Hospitality"
+   ],
+   "slot": "story-card",
+   "box": "card",
+   "focalBox": [
+    0.3313,
+    0.04,
+    0.3373,
+    0.92
+   ],
+   "faceBoxes": [],
+   "source": "Microsoft customer story: SNO Hotels (Spain)",
+   "notes": "mountain-village establishing shot, no face",
+   "objectPosition": "50% 50%",
+   "focalBoxSource": "computed-fh169 (tools/fh169_compute_focalboxes.py: intersection of the real cover-crop at every rendered width, inset 4% with no detected face, matching this entry's own notes); verified >=90% visible at all 4 widths via image_qa_gate.py's own rule4 function before being written.",
+   "approvedBy": null
+  },
+  {
+   "file": "hospitality-ss-card2-photo.jpg",
+   "pages": [
+    "Hospitality"
+   ],
+   "slot": "story-card",
+   "box": "card",
+   "focalBox": [
+    0.1114,
+    0.04,
+    0.7773,
+    0.92
+   ],
+   "faceBoxes": [],
+   "source": "Microsoft customer story: Whitbread / Premier Inn",
+   "notes": "hotel room, no face",
+   "objectPosition": "50% 50%",
+   "focalBoxSource": "computed-fh169 (tools/fh169_compute_focalboxes.py: intersection of the real cover-crop at every rendered width, inset 4% with no detected face, matching this entry's own notes); verified >=90% visible at all 4 widths via image_qa_gate.py's own rule4 function before being written.",
+   "approvedBy": null
+  },
+  {
+   "file": "manufacturing-ss-hero-photo.webp",
+   "pages": [
+    "Manufacturing"
+   ],
+   "slot": "story-card",
+   "box": "hero",
+   "focalBox": [
+    0.3054,
+    0.04,
+    0.3892,
+    0.92
+   ],
+   "faceBoxes": [],
+   "source": "Microsoft customer story: Lifetime Products (consumer products)",
+   "notes": "two kayakers, backs to camera, faces not frontal/cut",
+   "objectPosition": "50% 50%",
+   "focalBoxSource": "computed-fh169 (tools/fh169_compute_focalboxes.py: intersection of the real cover-crop at every rendered width, inset 4% with no detected face, matching this entry's own notes); verified >=90% visible at all 4 widths via image_qa_gate.py's own rule4 function before being written.",
+   "approvedBy": null
+  },
+  {
+   "file": "manufacturing-ss-card1-photo.webp",
+   "pages": [
+    "Manufacturing"
+   ],
+   "slot": "story-card",
+   "box": "card",
+   "focalBox": [
+    0.3313,
+    0.04,
+    0.3373,
+    0.92
+   ],
+   "faceBoxes": [],
+   "source": "Microsoft customer story: Pamarco (manufacturing)",
+   "notes": "logo/product collage, no face",
+   "objectPosition": "50% 50%",
+   "focalBoxSource": "computed-fh169 (tools/fh169_compute_focalboxes.py: intersection of the real cover-crop at every rendered width, inset 4% with no detected face, matching this entry's own notes); verified >=90% visible at all 4 widths via image_qa_gate.py's own rule4 function before being written.",
+   "approvedBy": null
+  },
+  {
+   "file": "manufacturing-ss-card2-photo.webp",
+   "pages": [
+    "Manufacturing"
+   ],
+   "slot": "story-card",
+   "box": "card",
+   "focalBox": [
+    0.3313,
+    0.04,
+    0.3373,
+    0.92
+   ],
+   "faceBoxes": [],
+   "source": "Microsoft customer story: Siemens Smart Infrastructure",
+   "notes": "aerial building shot, no face",
+   "objectPosition": "50% 50%",
+   "focalBoxSource": "computed-fh169 (tools/fh169_compute_focalboxes.py: intersection of the real cover-crop at every rendered width, inset 4% with no detected face, matching this entry's own notes); verified >=90% visible at all 4 widths via image_qa_gate.py's own rule4 function before being written.",
+   "approvedBy": null
+  },
+  {
+   "file": "hightech-ss-hero-photo.webp",
+   "pages": [
+    "HighTech"
+   ],
+   "slot": "story-card",
+   "box": "hero",
+   "objectPosition": "56% 50%",
+   "focalBox": [
+    0.32,
+    0,
+    0.4,
+    1
+   ],
+   "faceBoxes": [
+    [
+     0.33,
+     0.1,
+     0.1,
+     0.3
+    ],
+    [
+     0.63,
+     0.05,
+     0.1,
+     0.32
+    ]
+   ],
+   "source": "Microsoft customer story: Microsoft Devices",
+   "notes": "FH166d: object-position shifted from 50% to 56% to clear the right-hand technician's head (was ~4px from the edge)",
+   "focalBoxSource": "measured-fh166d",
+   "approvedBy": null
+  },
+  {
+   "file": "hightech-ss-card1-photo.webp",
+   "pages": [
+    "HighTech"
+   ],
+   "slot": "story-card",
+   "box": "card",
+   "focalBox": [
+    0.3313,
+    0.04,
+    0.3373,
+    0.92
+   ],
+   "faceBoxes": [],
+   "source": "Microsoft customer story: Lenovo (devices)",
+   "objectPosition": "50% 50%",
+   "focalBoxSource": "computed-fh169 (tools/fh169_compute_focalboxes.py: intersection of the real cover-crop at every rendered width, inset 4% with no detected face, matching this entry's own notes); verified >=90% visible at all 4 widths via image_qa_gate.py's own rule4 function before being written.",
+   "approvedBy": null
+  },
+  {
+   "file": "hightech-ss-card2-photo.webp",
+   "pages": [
+    "HighTech"
+   ],
+   "slot": "story-card",
+   "box": "card",
+   "focalBox": [
+    0.3313,
+    0.04,
+    0.3373,
+    0.92
+   ],
+   "faceBoxes": [],
+   "source": "Microsoft customer story: LTM (technology consulting)",
+   "notes": "abstract brand graphic, no face/logo at edge",
+   "objectPosition": "50% 50%",
+   "focalBoxSource": "computed-fh169 (tools/fh169_compute_focalboxes.py: intersection of the real cover-crop at every rendered width, inset 4% with no detected face, matching this entry's own notes); verified >=90% visible at all 4 widths via image_qa_gate.py's own rule4 function before being written.",
+   "approvedBy": null
+  },
+  {
+   "file": "telecom-ss-hero-photo.webp",
+   "pages": [
+    "Telecom"
+   ],
+   "slot": "story-card",
+   "box": "hero",
+   "focalBox": [
+    0.4948,
+    0.1967,
+    0.1566,
+    0.5411
+   ],
+   "faceBoxes": [
+    [
+     0.5126,
+     0.3291,
+     0.0884,
+     0.3055
+    ],
+    [
+     0.51,
+     0.2491,
+     0.1263,
+     0.4364
+    ]
+   ],
+   "source": "Microsoft customer story: Telekom Srbija",
+   "objectPosition": "50% 50%",
+   "focalBoxSource": "computed-fh169 (tools/fh169_compute_focalboxes.py: intersection of the real cover-crop at every rendered width, Haar face union clamped to it); verified >=90% visible at all 4 widths via image_qa_gate.py's own rule4 function before being written.",
+   "approvedBy": null
+  },
+  {
+   "file": "telecom-ss-card1-photo.webp",
+   "pages": [
+    "Telecom"
+   ],
+   "slot": "story-card",
+   "box": "card",
+   "focalBox": [
+    0.3313,
+    0.04,
+    0.3373,
+    0.92
+   ],
+   "faceBoxes": [],
+   "source": "Microsoft customer story: mobilezone (telecom retail)",
+   "notes": "building + mobilezone wordmark, whole",
+   "objectPosition": "50% 50%",
+   "focalBoxSource": "computed-fh169 (tools/fh169_compute_focalboxes.py: intersection of the real cover-crop at every rendered width, inset 4% with no detected face, matching this entry's own notes); verified >=90% visible at all 4 widths via image_qa_gate.py's own rule4 function before being written.",
+   "approvedBy": null
+  },
+  {
+   "file": "telecom-ss-card2-photo.webp",
+   "pages": [
+    "Telecom"
+   ],
+   "slot": "story-card",
+   "box": "card",
+   "focalBox": [
+    0.4904,
+    0.0,
+    0.1318,
+    0.4368
+   ],
+   "faceBoxes": [
+    [
+     0.5032,
+     0.0255,
+     0.1063,
+     0.3673
+    ]
+   ],
+   "source": "Microsoft customer story: Vodafone (legal department)",
+   "objectPosition": "50% 50%",
+   "focalBoxSource": "computed-fh169 (tools/fh169_compute_focalboxes.py: intersection of the real cover-crop at every rendered width, Haar face union clamped to it); verified >=90% visible at all 4 widths via image_qa_gate.py's own rule4 function before being written.",
+   "approvedBy": null
+  },
+  {
+   "file": "health-ss-hero-photo.webp",
+   "pages": [
+    "Health"
+   ],
+   "slot": "story-card",
+   "box": "hero",
+   "focalBox": [
+    0.3051,
+    0.009,
+    0.3609,
+    0.991
+   ],
+   "faceBoxes": [
+    [
+     0.3421,
+     0.5418,
+     0.0895,
+     0.3091
+    ],
+    [
+     0.4989,
+     0.1055,
+     0.1321,
+     0.4564
+    ],
+    [
+     0.34,
+     0.4709,
+     0.1268,
+     0.4382
+    ]
+   ],
+   "source": "Microsoft customer story: HealthEquity",
+   "notes": "family of 4, every head whole with headroom",
+   "objectPosition": "50% 50%",
+   "focalBoxSource": "computed-fh169 (tools/fh169_compute_focalboxes.py: intersection of the real cover-crop at every rendered width, Haar face union clamped to it); verified >=90% visible at all 4 widths via image_qa_gate.py's own rule4 function before being written.",
+   "approvedBy": null
+  },
+  {
+   "file": "health-ss-card1-photo.webp",
+   "pages": [
+    "Health"
+   ],
+   "slot": "story-card",
+   "box": "card",
+   "focalBox": [
+    0.3313,
+    0.04,
+    0.3373,
+    0.92
+   ],
+   "faceBoxes": [],
+   "source": "Microsoft customer story: Brown University Health / Rhode Island Hospital",
+   "notes": "building sign, whole",
+   "objectPosition": "50% 50%",
+   "focalBoxSource": "computed-fh169 (tools/fh169_compute_focalboxes.py: intersection of the real cover-crop at every rendered width, inset 4% with no detected face, matching this entry's own notes); verified >=90% visible at all 4 widths via image_qa_gate.py's own rule4 function before being written.",
+   "approvedBy": null
+  },
+  {
+   "file": "health-ss-card2-photo.webp",
+   "pages": [
+    "Health"
+   ],
+   "slot": "story-card",
+   "box": "card",
+   "focalBox": [
+    0.3313,
+    0.04,
+    0.3373,
+    0.92
+   ],
+   "faceBoxes": [],
+   "source": "Microsoft customer story: Bristol Myers Squibb",
+   "notes": "flag/logo, whole",
+   "objectPosition": "50% 50%",
+   "focalBoxSource": "computed-fh169 (tools/fh169_compute_focalboxes.py: intersection of the real cover-crop at every rendered width, inset 4% with no detected face, matching this entry's own notes); verified >=90% visible at all 4 widths via image_qa_gate.py's own rule4 function before being written.",
+   "approvedBy": null
+  },
+  {
+   "file": "financialservices-ss-hero-photo.webp",
+   "pages": [
+    "FinancialServices"
+   ],
+   "slot": "story-card",
+   "box": "hero",
+   "focalBox": [
+    0.2928,
+    0.2204,
+    0.1129,
+    0.39
+   ],
+   "faceBoxes": [
+    [
+     0.3037,
+     0.2582,
+     0.0911,
+     0.3145
+    ]
+   ],
+   "source": "Microsoft customer story: Generali France",
+   "notes": "reference \"good crop\" per FH166d's own prompt -- untouched",
+   "objectPosition": "50% 50%",
+   "focalBoxSource": "computed-fh169 (tools/fh169_compute_focalboxes.py: intersection of the real cover-crop at every rendered width, Haar face union clamped to it); verified >=90% visible at all 4 widths via image_qa_gate.py's own rule4 function before being written.",
+   "approvedBy": null
+  },
+  {
+   "file": "financialservices-ss-card1-photo.webp",
+   "pages": [
+    "FinancialServices"
+   ],
+   "slot": "story-card",
+   "box": "card",
+   "focalBox": [
+    0.05,
+    0,
+    0.9,
+    1
+   ],
+   "faceBoxes": [
+    [
+     0.35,
+     0.08,
+     0.18,
+     0.35
+    ]
+   ],
+   "source": "Microsoft customer story: Zurich Insurance Group (zoom.microsoft.com/.../23452)",
+   "notes": "FH166d: re-sourced the story page's own full (813-tall) header image and baked a center crop -- restores ~40px headroom above the man's head",
+   "objectPosition": "50% 50%",
+   "focalBoxSource": "measured-fh166d",
+   "approvedBy": null
+  },
+  {
+   "file": "financialservices-ss-card2-photo.webp",
+   "pages": [
+    "FinancialServices"
+   ],
+   "slot": "story-card",
+   "box": "card",
+   "focalBox": [
+    0.28,
+    0.05,
+    0.65,
+    0.85
+   ],
+   "faceBoxes": [
+    [
+     0.55,
+     0.1,
+     0.25,
+     0.4
+    ]
+   ],
+   "source": "Microsoft customer story: Virgin Money",
+   "notes": "FH166d: re-sourced the story page's own full (901-tall) header image, baked a right-anchored crop on her face",
+   "objectPosition": "50% 50%",
+   "focalBoxSource": "measured-fh166d",
+   "approvedBy": null
+  },
+  {
+   "file": "retail-ss-hero-photo.webp",
+   "pages": [
+    "Retail"
+   ],
+   "slot": "story-card",
+   "box": "hero",
+   "focalBox": [
+    0.2,
+    0.22,
+    0.4,
+    0.7
+   ],
+   "faceBoxes": [],
+   "source": "Microsoft customer story: Tiendas Cuadra",
+   "notes": "FH166d: trimmed 457px off the left of the source so the CUADRA wall wordmark is fully outside the file -- bag whole and centred, boots partially cropped on the right (not required whole)",
+   "objectPosition": "50% 50%",
+   "focalBoxSource": "measured-fh166d",
+   "approvedBy": null
+  },
+  {
+   "file": "retail-ss-card1-photo.webp",
+   "pages": [
+    "Retail"
+   ],
+   "slot": "story-card",
+   "box": "card",
+   "focalBox": [
+    0.3313,
+    0.04,
+    0.3373,
+    0.92
+   ],
+   "faceBoxes": [],
+   "source": "Microsoft customer story: Vera Bradley",
+   "notes": "quilted-backpack product wall (Vera Bradley); top/bottom edge text-heuristic flags are the shelf's own repeating pattern, visually confirmed not text -- documented in fh166d_story_card_sweep.py KNOWN_TEXT_FALSE_POSITIVES, not a PASS(intent) label (rule 29/FH169 item 7)",
+   "objectPosition": "50% 50%",
+   "focalBoxSource": "computed-fh169 (tools/fh169_compute_focalboxes.py: intersection of the real cover-crop at every rendered width, inset 4% with no detected face, matching this entry's own notes); verified >=90% visible at all 4 widths via image_qa_gate.py's own rule4 function before being written.",
+   "approvedBy": null
+  },
+  {
+   "file": "retail-ss-card2-photo.webp",
+   "pages": [
+    "Retail"
+   ],
+   "slot": "story-card",
+   "box": "card",
+   "focalBox": [
+    0,
+    0.05,
+    1,
+    0.9
+   ],
+   "faceBoxes": [],
+   "source": "Microsoft customer story: LC Waikiki",
+   "notes": "FH166d: re-sourced the story page's own full (813-tall) header image, baked a center crop -- restores headroom above every model's head",
+   "objectPosition": "50% 50%",
+   "focalBoxSource": "measured-fh166d",
+   "approvedBy": null
+  },
+  {
+   "file": "energy-ss-hero-photo.webp",
+   "pages": [
+    "Energy"
+   ],
+   "slot": "story-card",
+   "box": "hero",
+   "focalBox": [
+    0.33,
+    0,
+    0.33,
+    1
+   ],
+   "faceBoxes": [],
+   "source": "Microsoft customer story: ADNOC",
+   "notes": "FH166d: re-sourced the story page's own full (813-tall) header image -- default center crop now keeps the ADNOC wall sign, both foreground women and the two background walkers in frame at every width",
+   "objectPosition": "50% 50%",
+   "focalBoxSource": "measured-fh166d",
+   "approvedBy": null
+  },
+  {
+   "file": "energy-ss-card1-photo.webp",
+   "pages": [
+    "Energy"
+   ],
+   "slot": "story-card",
+   "box": "card",
+   "focalBox": [
+    0.05,
+    0.05,
+    0.9,
+    0.9
+   ],
+   "faceBoxes": [],
+   "source": "Microsoft customer story: Regional Water Authority",
+   "notes": "FH166d: re-sourced full (813-tall) header image, default center crop -- tap and glass of water both whole and centred",
+   "objectPosition": "50% 50%",
+   "focalBoxSource": "measured-fh166d",
+   "approvedBy": null
+  },
+  {
+   "file": "energy-ss-card2-photo.webp",
+   "pages": [
+    "Energy"
+   ],
+   "slot": "story-card",
+   "box": "card",
+   "focalBox": [
+    0.05,
+    0,
+    0.9,
+    1
+   ],
+   "faceBoxes": [],
+   "source": "Microsoft customer story: E.ON UK",
+   "notes": "FH166d: re-sourced full (813-tall) header image, baked right-anchored crop on the car's charging port/mirror (the real subject)",
+   "objectPosition": "50% 50%",
+   "focalBoxSource": "measured-fh166d",
+   "approvedBy": null
+  },
+  {
+   "file": "professionalservices-ss-hero-photo.webp",
+   "pages": [
+    "ProfessionalServices"
+   ],
+   "slot": "story-card",
+   "box": "hero",
+   "focalBox": [
+    0.1323,
+    0.04,
+    0.3892,
+    0.92
+   ],
+   "faceBoxes": [],
+   "source": "Microsoft customer story: COSMO CONSULT",
+   "notes": "FH170 item 5: objectPosition shifted 50%->20% (x) so the crop's own left edge falls outside the crowd's diagonal boundary instead of slicing through people -- the FH169 auto-computed focalBox/50%-centered crop cut several faces at the left edge of the visible crop at every width. Crowd photo + world map + logo lockup, whole.",
+   "objectPosition": "20% 50%",
+   "focalBoxSource": "computed-fh169 (tools/fh169_compute_focalboxes.py: intersection of the real cover-crop at every rendered width, inset 4% with no detected face, matching this entry's own notes); verified >=90% visible at all 4 widths via image_qa_gate.py's own rule4 function before being written.",
+   "approvedBy": null
+  },
+  {
+   "file": "professionalservices-ss-card1-photo.webp",
+   "pages": [
+    "ProfessionalServices"
+   ],
+   "slot": "story-card",
+   "box": "card",
+   "focalBox": [
+    0.3313,
+    0.04,
+    0.3373,
+    0.92
+   ],
+   "faceBoxes": [],
+   "source": "Microsoft customer story: Marlabs",
+   "notes": "lobby sign, whole",
+   "objectPosition": "50% 50%",
+   "focalBoxSource": "computed-fh169 (tools/fh169_compute_focalboxes.py: intersection of the real cover-crop at every rendered width, inset 4% with no detected face, matching this entry's own notes); verified >=90% visible at all 4 widths via image_qa_gate.py's own rule4 function before being written.",
+   "approvedBy": null
+  },
+  {
+   "file": "professionalservices-ss-card2-photo.webp",
+   "pages": [
+    "ProfessionalServices"
+   ],
+   "slot": "story-card",
+   "box": "card",
+   "focalBox": [
+    0.1223,
+    0.04,
+    0.3373,
+    0.92
+   ],
+   "faceBoxes": [],
+   "source": "Microsoft customer story: BDO USA, re-cropped FH171 item 4 (object-position was 50% 50%, which cut the background wall-sign text mid-word at every width -- the sign and the handshake/both women's faces occupy almost the same horizontal band in the source photo, so no position shows the full handshake group AND the complete sign text without a mid-letter cut; re-cropped to the man's complete, uncut smiling face with zero sign text visible instead, per this prompt's own 'or crop the text out entirely' fallback)",
+   "notes": "re-cropped FH171 item 4: text-free crop, man's face only (handshake/second colleague out of frame)",
+   "objectPosition": "17% 50%",
+   "focalBoxSource": "computed-fh169 (tools/fh169_compute_focalboxes.py: intersection of the real cover-crop at every rendered width, inset 4% with no detected face, matching this entry's own notes); verified >=90% visible at all 4 widths via image_qa_gate.py's own rule4 function before being written.",
+   "approvedBy": null
+  },
+  {
+   "file": "education-ss-hero-photo.webp",
+   "pages": [
+    "Education"
+   ],
+   "slot": "story-card",
+   "box": "hero",
+   "focalBox": [
+    0.3054,
+    0.04,
+    0.3892,
+    0.92
+   ],
+   "faceBoxes": [],
+   "source": "Microsoft customer story: University of South Carolina",
+   "objectPosition": "50% 50%",
+   "focalBoxSource": "computed-fh169 (tools/fh169_compute_focalboxes.py: intersection of the real cover-crop at every rendered width, inset 4% with no detected face, matching this entry's own notes); verified >=90% visible at all 4 widths via image_qa_gate.py's own rule4 function before being written.",
+   "approvedBy": null
+  },
+  {
+   "file": "education-ss-card1-photo.webp",
+   "pages": [
+    "Education"
+   ],
+   "slot": "story-card",
+   "box": "card",
+   "focalBox": [
+    0.3313,
+    0.04,
+    0.3373,
+    0.92
+   ],
+   "faceBoxes": [],
+   "source": "Microsoft customer story: California State University San Marcos",
+   "objectPosition": "50% 50%",
+   "focalBoxSource": "computed-fh169 (tools/fh169_compute_focalboxes.py: intersection of the real cover-crop at every rendered width, inset 4% with no detected face, matching this entry's own notes); verified >=90% visible at all 4 widths via image_qa_gate.py's own rule4 function before being written.",
+   "approvedBy": null
+  },
+  {
+   "file": "education-ss-card2-photo.webp",
+   "pages": [
+    "Education"
+   ],
+   "slot": "story-card",
+   "box": "card",
+   "focalBox": [
+    0.3313,
+    0.04,
+    0.3373,
+    0.92
+   ],
+   "faceBoxes": [],
+   "source": "Microsoft customer story: University of Leicester",
+   "objectPosition": "50% 50%",
+   "focalBoxSource": "computed-fh169 (tools/fh169_compute_focalboxes.py: intersection of the real cover-crop at every rendered width, inset 4% with no detected face, matching this entry's own notes); verified >=90% visible at all 4 widths via image_qa_gate.py's own rule4 function before being written.",
+   "approvedBy": null
+  },
+  {
+   "file": "herounified-6b3c2b6ee5ea1eda.jpg",
+   "pages": [
+    "Hospitality"
+   ],
+   "slot": "hero-thumb",
+   "objectPosition": "50% 0%",
+   "focalBox": [
+    0.435,
+    0.13,
+    0.39,
+    0.2
+   ],
+   "faceBoxes": [
+    [
+     0.435,
+     0.13,
+     0.39,
+     0.2
+    ]
+   ],
+   "focalBoxSource": "inherited-fh163-poster-specs",
+   "approvedBy": null,
+   "notes": "project reference poster, byte-identical since FH159"
+  },
+  {
+   "file": "education-campus-facilities-work-orders-moment1.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "education-campus-facilities-work-orders-moment2.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "education-campus-facilities-work-orders-moment3.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "education-campus-facilities-work-orders-moment4.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "education-campus-facilities-work-orders-moment5.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "education-research-grant-to-spend-moment1.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "education-research-grant-to-spend-moment2.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "education-research-grant-to-spend-moment3.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "education-research-grant-to-spend-moment4.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "education-research-grant-to-spend-moment5.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "education-student-services-case-to-resolution-moment1.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "education-student-services-case-to-resolution-moment2.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "education-student-services-case-to-resolution-moment3.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "education-student-services-case-to-resolution-moment4.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "education-student-services-case-to-resolution-moment5.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "energy-field-materials-procure-to-pay-moment1.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "energy-field-materials-procure-to-pay-moment2.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "energy-field-materials-procure-to-pay-moment3.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "energy-field-materials-procure-to-pay-moment4.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "energy-field-materials-procure-to-pay-moment5.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "energy-storm-response-and-restoration-moment1.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "energy-storm-response-and-restoration-moment2.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "energy-storm-response-and-restoration-moment3.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "energy-storm-response-and-restoration-moment4.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "energy-storm-response-and-restoration-moment5.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "energy-work-order-to-asset-maintenance-moment1.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "energy-work-order-to-asset-maintenance-moment2.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "energy-work-order-to-asset-maintenance-moment3.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "energy-work-order-to-asset-maintenance-moment4.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "energy-work-order-to-asset-maintenance-moment5.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "financialservices-client-onboarding-moment1.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "financialservices-client-onboarding-moment2.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "financialservices-client-onboarding-moment3.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "financialservices-client-onboarding-moment4.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "financialservices-client-onboarding-moment5.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "financialservices-commercial-lending-moment1.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "financialservices-commercial-lending-moment2.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "financialservices-commercial-lending-moment3.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "financialservices-commercial-lending-moment4.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "financialservices-commercial-lending-moment5.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "financialservices-insurance-claims-moment1.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "financialservices-insurance-claims-moment2.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "financialservices-insurance-claims-moment3.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "financialservices-insurance-claims-moment4.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "financialservices-insurance-claims-moment5.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "health-clinical-trial-billing-moment1.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "health-clinical-trial-billing-moment2.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "health-clinical-trial-billing-moment3.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "health-clinical-trial-billing-moment4.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "health-clinical-trial-billing-moment5.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "health-medical-supply-recall-moment1.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "health-medical-supply-recall-moment2.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "health-medical-supply-recall-moment3.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "health-medical-supply-recall-moment4.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "health-medical-supply-recall-moment5.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "health-referral-to-appointment-moment1.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "health-referral-to-appointment-moment2.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "health-referral-to-appointment-moment3.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "health-referral-to-appointment-moment4.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "health-referral-to-appointment-moment5.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "hightech-partner-deal-to-order-moment1.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "hightech-partner-deal-to-order-moment2.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "hightech-partner-deal-to-order-moment3.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "hightech-partner-deal-to-order-moment4.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "hightech-partner-deal-to-order-moment5.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "hightech-quote-to-cash-subscriptions-moment1.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "hightech-quote-to-cash-subscriptions-moment2.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "hightech-quote-to-cash-subscriptions-moment3.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "hightech-quote-to-cash-subscriptions-moment4.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "hightech-quote-to-cash-subscriptions-moment5.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "hightech-returns-and-repairs-moment1.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "hightech-returns-and-repairs-moment2.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "hightech-returns-and-repairs-moment3.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "hightech-returns-and-repairs-moment4.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "hightech-returns-and-repairs-moment5.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "hospitality-outcome2-moment2.jpg",
+   "pages": [
+    "Hospitality"
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "hospitality-outcome3-moment3.jpg",
+   "pages": [
+    "Hospitality"
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "manufacturing-installed-equipment-service-moment1.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "manufacturing-installed-equipment-service-moment2.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "manufacturing-installed-equipment-service-moment3.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "manufacturing-installed-equipment-service-moment4.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "manufacturing-installed-equipment-service-moment5.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "manufacturing-order-to-cash-promise-dates-moment1.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "manufacturing-order-to-cash-promise-dates-moment2.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "manufacturing-order-to-cash-promise-dates-moment3.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "manufacturing-order-to-cash-promise-dates-moment4.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "manufacturing-order-to-cash-promise-dates-moment5.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "manufacturing-order-to-delivery-exceptions-moment1.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "manufacturing-order-to-delivery-exceptions-moment2.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "manufacturing-order-to-delivery-exceptions-moment3.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "manufacturing-order-to-delivery-exceptions-moment4.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "manufacturing-order-to-delivery-exceptions-moment5.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "manufacturing-predictive-maintenance-moment1.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "manufacturing-predictive-maintenance-moment2.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "manufacturing-predictive-maintenance-moment3.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "manufacturing-predictive-maintenance-moment4.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "manufacturing-predictive-maintenance-moment5.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "manufacturing-quality-to-supplier-corrective-action-moment1.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "manufacturing-quality-to-supplier-corrective-action-moment2.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "manufacturing-quality-to-supplier-corrective-action-moment3.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "manufacturing-quality-to-supplier-corrective-action-moment4.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "manufacturing-quality-to-supplier-corrective-action-moment5.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "professionalservices-opportunity-to-project-setup-moment1.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "professionalservices-opportunity-to-project-setup-moment2.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "professionalservices-opportunity-to-project-setup-moment3.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "professionalservices-opportunity-to-project-setup-moment4.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "professionalservices-opportunity-to-project-setup-moment5.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "professionalservices-resource-planning-and-staffing-moment1.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "professionalservices-resource-planning-and-staffing-moment2.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "professionalservices-resource-planning-and-staffing-moment3.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "professionalservices-resource-planning-and-staffing-moment4.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "professionalservices-resource-planning-and-staffing-moment5.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "professionalservices-time-and-expense-to-invoice-moment1.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "professionalservices-time-and-expense-to-invoice-moment2.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "professionalservices-time-and-expense-to-invoice-moment3.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "professionalservices-time-and-expense-to-invoice-moment4.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "professionalservices-time-and-expense-to-invoice-moment5.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "retail-deductions-to-cash-moment1.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "retail-deductions-to-cash-moment2.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "retail-deductions-to-cash-moment3.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "retail-deductions-to-cash-moment4.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "retail-deductions-to-cash-moment5.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "retail-order-issue-to-resolution-moment1.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "retail-order-issue-to-resolution-moment2.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "retail-order-issue-to-resolution-moment3.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "retail-order-issue-to-resolution-moment4.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "retail-order-issue-to-resolution-moment5.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "retail-stockout-to-shelf-moment1.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "retail-stockout-to-shelf-moment2.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "retail-stockout-to-shelf-moment3.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "retail-stockout-to-shelf-moment4.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "retail-stockout-to-shelf-moment5.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "telecom-bill-shock-to-resolution-moment1.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "telecom-bill-shock-to-resolution-moment2.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "telecom-bill-shock-to-resolution-moment3.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "telecom-bill-shock-to-resolution-moment4.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "telecom-bill-shock-to-resolution-moment5.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "telecom-business-quote-to-order-moment1.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "telecom-business-quote-to-order-moment2.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "telecom-business-quote-to-order-moment3.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "telecom-business-quote-to-order-moment4.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "telecom-business-quote-to-order-moment5.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "telecom-failed-payment-to-kept-subscriber-moment1.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "telecom-failed-payment-to-kept-subscriber-moment2.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "telecom-failed-payment-to-kept-subscriber-moment3.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "telecom-failed-payment-to-kept-subscriber-moment4.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "telecom-failed-payment-to-kept-subscriber-moment5.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "telecom-order-fallout-to-activation-moment1.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "telecom-order-fallout-to-activation-moment2.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "telecom-order-fallout-to-activation-moment3.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "telecom-order-fallout-to-activation-moment4.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "telecom-order-fallout-to-activation-moment5.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "telecom-outage-to-proactive-credit-moment1.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "telecom-outage-to-proactive-credit-moment2.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "telecom-outage-to-proactive-credit-moment3.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "telecom-outage-to-proactive-credit-moment4.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "telecom-outage-to-proactive-credit-moment5.jpg",
+   "pages": [
+    null
+   ],
+   "slot": "moment",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; scope is story-card images. Run tools/fh163_moment_facecut_audit.py for the existing face-cut candidate scan."
+  },
+  {
+   "file": "education-outcome1-persona.png",
+   "pages": [
+    "Education"
+   ],
+   "slot": "avatar",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run"
+  },
+  {
+   "file": "education-outcome2-persona.png",
+   "pages": [
+    "Education"
+   ],
+   "slot": "avatar",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run"
+  },
+  {
+   "file": "education-outcome3-persona.png",
+   "pages": [
+    "Education"
+   ],
+   "slot": "avatar",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run"
+  },
+  {
+   "file": "energy-outcome1-persona.png",
+   "pages": [
+    "Energy"
+   ],
+   "slot": "avatar",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run"
+  },
+  {
+   "file": "energy-outcome2-persona.png",
+   "pages": [
+    "Energy"
+   ],
+   "slot": "avatar",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run"
+  },
+  {
+   "file": "energy-outcome3-persona.png",
+   "pages": [
+    "Energy"
+   ],
+   "slot": "avatar",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run"
+  },
+  {
+   "file": "financialservices-outcome1-persona.png",
+   "pages": [
+    "FinancialServices"
+   ],
+   "slot": "avatar",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run"
+  },
+  {
+   "file": "financialservices-outcome2-persona.png",
+   "pages": [
+    "FinancialServices"
+   ],
+   "slot": "avatar",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run"
+  },
+  {
+   "file": "financialservices-outcome3-persona.png",
+   "pages": [
+    "FinancialServices"
+   ],
+   "slot": "avatar",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run"
+  },
+  {
+   "file": "health-outcome1-persona.png",
+   "pages": [
+    "Health"
+   ],
+   "slot": "avatar",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run"
+  },
+  {
+   "file": "health-outcome2-persona.png",
+   "pages": [
+    "Health"
+   ],
+   "slot": "avatar",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run"
+  },
+  {
+   "file": "health-outcome3-persona.png",
+   "pages": [
+    "Health"
+   ],
+   "slot": "avatar",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run"
+  },
+  {
+   "file": "hightech-outcome1-persona.png",
+   "pages": [
+    "HighTech"
+   ],
+   "slot": "avatar",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run"
+  },
+  {
+   "file": "hightech-outcome2-persona.png",
+   "pages": [
+    "HighTech"
+   ],
+   "slot": "avatar",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run"
+  },
+  {
+   "file": "hightech-outcome3-persona.png",
+   "pages": [
+    "HighTech"
+   ],
+   "slot": "avatar",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run"
+  },
+  {
+   "file": "manufacturing-outcome1-persona.png",
+   "pages": [
+    "Manufacturing"
+   ],
+   "slot": "avatar",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run"
+  },
+  {
+   "file": "manufacturing-outcome2-persona.png",
+   "pages": [
+    "Manufacturing"
+   ],
+   "slot": "avatar",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run"
+  },
+  {
+   "file": "manufacturing-outcome3-persona.png",
+   "pages": [
+    "Manufacturing"
+   ],
+   "slot": "avatar",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run"
+  },
+  {
+   "file": "manufacturing-outcome4-persona.png",
+   "pages": [
+    "Manufacturing"
+   ],
+   "slot": "avatar",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run"
+  },
+  {
+   "file": "manufacturing-outcome5-persona.png",
+   "pages": [
+    "Manufacturing"
+   ],
+   "slot": "avatar",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run"
+  },
+  {
+   "file": "professionalservices-outcome1-persona.png",
+   "pages": [
+    "ProfessionalServices"
+   ],
+   "slot": "avatar",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run"
+  },
+  {
+   "file": "professionalservices-outcome2-persona.png",
+   "pages": [
+    "ProfessionalServices"
+   ],
+   "slot": "avatar",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run"
+  },
+  {
+   "file": "professionalservices-outcome3-persona.png",
+   "pages": [
+    "ProfessionalServices"
+   ],
+   "slot": "avatar",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run"
+  },
+  {
+   "file": "retail-outcome1-persona.png",
+   "pages": [
+    "Retail"
+   ],
+   "slot": "avatar",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run"
+  },
+  {
+   "file": "retail-outcome2-persona.png",
+   "pages": [
+    "Retail"
+   ],
+   "slot": "avatar",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run"
+  },
+  {
+   "file": "retail-outcome3-persona.png",
+   "pages": [
+    "Retail"
+   ],
+   "slot": "avatar",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run"
+  },
+  {
+   "file": "telecom-outcome1-persona.png",
+   "pages": [
+    "Telecom"
+   ],
+   "slot": "avatar",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run"
+  },
+  {
+   "file": "telecom-outcome2-persona.png",
+   "pages": [
+    "Telecom"
+   ],
+   "slot": "avatar",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run"
+  },
+  {
+   "file": "telecom-outcome3-persona.png",
+   "pages": [
+    "Telecom"
+   ],
+   "slot": "avatar",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run"
+  },
+  {
+   "file": "telecom-outcome4-persona.png",
+   "pages": [
+    "Telecom"
+   ],
+   "slot": "avatar",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run"
+  },
+  {
+   "file": "telecom-outcome5-persona.png",
+   "pages": [
+    "Telecom"
+   ],
+   "slot": "avatar",
+   "objectPosition": "50% 50%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run"
+  },
+  {
+   "file": "education-hero-wide.png",
+   "pages": [
+    "Education"
+   ],
+   "slot": "hero-banner",
+   "objectPosition": "50% 0%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; Copilot is preparing two new persona banners for Nick's review (FH167) -- failures reported, not fixed, this run."
+  },
+  {
+   "file": "education-hero.png",
+   "pages": [
+    "Education"
+   ],
+   "slot": "hero-banner",
+   "objectPosition": "50% 0%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; Copilot is preparing two new persona banners for Nick's review (FH167) -- failures reported, not fixed, this run."
+  },
+  {
+   "file": "financialservices-hero-wide.png",
+   "pages": [
+    "FinancialServices"
+   ],
+   "slot": "hero-banner",
+   "objectPosition": "50% 0%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; Copilot is preparing two new persona banners for Nick's review (FH167) -- failures reported, not fixed, this run."
+  },
+  {
+   "file": "financialservices-hero.png",
+   "pages": [
+    "FinancialServices"
+   ],
+   "slot": "hero-banner",
+   "objectPosition": "50% 0%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; Copilot is preparing two new persona banners for Nick's review (FH167) -- failures reported, not fixed, this run."
+  },
+  {
+   "file": "health-hero-wide.png",
+   "pages": [
+    "Health"
+   ],
+   "slot": "hero-banner",
+   "objectPosition": "50% 0%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; Copilot is preparing two new persona banners for Nick's review (FH167) -- failures reported, not fixed, this run."
+  },
+  {
+   "file": "health-hero.png",
+   "pages": [
+    "Health"
+   ],
+   "slot": "hero-banner",
+   "objectPosition": "50% 0%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; Copilot is preparing two new persona banners for Nick's review (FH167) -- failures reported, not fixed, this run."
+  },
+  {
+   "file": "hightech-hero-wide.png",
+   "pages": [
+    "HighTech"
+   ],
+   "slot": "hero-banner",
+   "objectPosition": "50% 0%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; Copilot is preparing two new persona banners for Nick's review (FH167) -- failures reported, not fixed, this run."
+  },
+  {
+   "file": "hightech-hero.png",
+   "pages": [
+    "HighTech"
+   ],
+   "slot": "hero-banner",
+   "objectPosition": "50% 0%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; Copilot is preparing two new persona banners for Nick's review (FH167) -- failures reported, not fixed, this run."
+  },
+  {
+   "file": "manufacturing-hero-wide.png",
+   "pages": [
+    "Manufacturing"
+   ],
+   "slot": "hero-banner",
+   "objectPosition": "50% 0%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; Copilot is preparing two new persona banners for Nick's review (FH167) -- failures reported, not fixed, this run."
+  },
+  {
+   "file": "retail-hero-wide.png",
+   "pages": [
+    "Retail"
+   ],
+   "slot": "hero-banner",
+   "objectPosition": "50% 0%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; Copilot is preparing two new persona banners for Nick's review (FH167) -- failures reported, not fixed, this run."
+  },
+  {
+   "file": "retail-hero.png",
+   "pages": [
+    "Retail"
+   ],
+   "slot": "hero-banner",
+   "objectPosition": "50% 0%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; Copilot is preparing two new persona banners for Nick's review (FH167) -- failures reported, not fixed, this run."
+  },
+  {
+   "file": "telecom-hero.png",
+   "pages": [
+    "Telecom"
+   ],
+   "slot": "hero-banner",
+   "objectPosition": "50% 0%",
+   "focalBox": null,
+   "faceBoxes": [],
+   "focalBoxSource": "not-reaudited-fh166d",
+   "approvedBy": null,
+   "notes": "not touched this run; Copilot is preparing two new persona banners for Nick's review (FH167) -- failures reported, not fixed, this run."
+  },
+  {
+   "file": "manufacturing-story-thumb.jpg",
+   "pages": [
+    "Manufacturing"
+   ],
+   "slot": "hero-thumb",
+   "objectPosition": "55.0% 40.0%",
+   "focalBox": [
+    0.7173,
+    0.1896,
+    0.8268,
+    0.3845
+   ],
+   "faceBoxes": [
+    [
+     0.7173,
+     0.1896,
+     0.8268,
+     0.3845
+    ],
+    [
+     0.2649,
+     0.1472,
+     0.3607,
+     0.3178
+    ]
+   ],
+   "focalBoxSource": "fh167-poster-specs.json (tools/fh167_compute_specs.py: Haar face detection + manual curation, visually verified via tools/fh167_contact_sheet.py)",
+   "source": "generated, approved by Nick Dec 22 2026",
+   "approvedBy": "Nick, Dec 22 2026",
+   "sha256": "8bb18f2ee2e0e907222eb2646ca43e1b107d38519fba60724828246f68bbf3cf",
+   "notes": "FH167: Hospitality-model two-person story-moment hero video thumbnail, replaces the old single-persona-closeup/wide-establishing-shot poster"
+  },
+  {
+   "file": "hightech-story-thumb.jpg",
+   "pages": [
+    "HighTech"
+   ],
+   "slot": "hero-thumb",
+   "objectPosition": "55.0% 40.0%",
+   "focalBox": [
+    0.7006,
+    0.196,
+    0.797,
+    0.3676
+   ],
+   "faceBoxes": [
+    [
+     0.7006,
+     0.196,
+     0.797,
+     0.3676
+    ],
+    [
+     0.3506,
+     0.1102,
+     0.4113,
+     0.2182
+    ]
+   ],
+   "focalBoxSource": "fh167-poster-specs.json (tools/fh167_compute_specs.py: Haar face detection + manual curation, visually verified via tools/fh167_contact_sheet.py)",
+   "source": "generated, approved by Nick Dec 22 2026",
+   "approvedBy": "Nick, Dec 22 2026",
+   "sha256": "96db707c610c442dcdd15ecef9d94339bd1a592ed1191d99c36d47d19dc6e7ba",
+   "notes": "FH167: Hospitality-model two-person story-moment hero video thumbnail, replaces the old single-persona-closeup/wide-establishing-shot poster"
+  },
+  {
+   "file": "telecom-story-thumb.jpg",
+   "pages": [
+    "Telecom"
+   ],
+   "slot": "hero-thumb",
+   "objectPosition": "55.0% 40.0%",
+   "focalBox": [
+    0.18,
+    0.09,
+    0.335,
+    0.34
+   ],
+   "faceBoxes": [
+    [
+     0.18,
+     0.09,
+     0.335,
+     0.34
+    ],
+    [
+     0.705,
+     0.135,
+     0.845,
+     0.355
+    ]
+   ],
+   "focalBoxSource": "fh167-poster-specs.json (tools/fh167_compute_specs.py: Haar face detection + manual curation, visually verified via tools/fh167_contact_sheet.py)",
+   "source": "generated, approved by Nick Dec 22 2026",
+   "approvedBy": "Nick, Dec 22 2026",
+   "sha256": "d162263a98e86e5fd75070b38c74f54c50cc75a2fed7125d1212fe18a72e5bbb",
+   "notes": "FH167: Hospitality-model two-person story-moment hero video thumbnail, replaces the old single-persona-closeup/wide-establishing-shot poster"
+  },
+  {
+   "file": "health-story-thumb.jpg",
+   "pages": [
+    "Health"
+   ],
+   "slot": "hero-thumb",
+   "objectPosition": "55.0% 40.0%",
+   "focalBox": [
+    0.672,
+    0.1494,
+    0.7935,
+    0.3655
+   ],
+   "faceBoxes": [
+    [
+     0.672,
+     0.1494,
+     0.7935,
+     0.3655
+    ],
+    [
+     0.2226,
+     0.1578,
+     0.319,
+     0.3294
+    ]
+   ],
+   "focalBoxSource": "fh167-poster-specs.json (tools/fh167_compute_specs.py: Haar face detection + manual curation, visually verified via tools/fh167_contact_sheet.py)",
+   "source": "generated, approved by Nick Dec 22 2026",
+   "approvedBy": "Nick, Dec 22 2026",
+   "sha256": "e5779d921f02bcf65b9c82917358bceead21e8187a102eae9eaed27eef8011cb",
+   "notes": "FH167: Hospitality-model two-person story-moment hero video thumbnail, replaces the old single-persona-closeup/wide-establishing-shot poster"
+  },
+  {
+   "file": "financialservices-story-thumb.jpg",
+   "pages": [
+    "FinancialServices"
+   ],
+   "slot": "hero-thumb",
+   "objectPosition": "55.0% 40.0%",
+   "focalBox": [
+    0.6821,
+    0.1239,
+    0.8179,
+    0.3655
+   ],
+   "faceBoxes": [
+    [
+     0.6821,
+     0.1239,
+     0.8179,
+     0.3655
+    ],
+    [
+     0.2762,
+     0.1758,
+     0.3905,
+     0.3792
+    ]
+   ],
+   "focalBoxSource": "fh167-poster-specs.json (tools/fh167_compute_specs.py: Haar face detection + manual curation, visually verified via tools/fh167_contact_sheet.py)",
+   "source": "generated, approved by Nick Dec 22 2026",
+   "approvedBy": "Nick, Dec 22 2026",
+   "sha256": "27ab334324483686861c24a842213845085dc5e96dfb4306bfdcb2f4ee5a40cf",
+   "notes": "FH167: Hospitality-model two-person story-moment hero video thumbnail, replaces the old single-persona-closeup/wide-establishing-shot poster"
+  },
+  {
+   "file": "retail-story-thumb.jpg",
+   "pages": [
+    "Retail"
+   ],
+   "slot": "hero-thumb",
+   "objectPosition": "55.0% 40.0%",
+   "focalBox": [
+    0.2262,
+    0.1335,
+    0.3179,
+    0.2966
+   ],
+   "faceBoxes": [
+    [
+     0.2262,
+     0.1335,
+     0.3179,
+     0.2966
+    ],
+    [
+     0.7036,
+     0.1917,
+     0.769,
+     0.3083
+    ]
+   ],
+   "focalBoxSource": "fh167-poster-specs.json (tools/fh167_compute_specs.py: Haar face detection + manual curation, visually verified via tools/fh167_contact_sheet.py)",
+   "source": "generated, approved by Nick Dec 22 2026",
+   "approvedBy": "Nick, Dec 22 2026",
+   "sha256": "4f996d0ba1076124fa62d08dc0faac01e787c2278a5f37c2861fb10ac0934646",
+   "notes": "FH167: Hospitality-model two-person story-moment hero video thumbnail, replaces the old single-persona-closeup/wide-establishing-shot poster"
+  },
+  {
+   "file": "energy-story-thumb.jpg",
+   "pages": [
+    "Energy"
+   ],
+   "slot": "hero-thumb",
+   "objectPosition": "55.0% 40.0%",
+   "focalBox": [
+    0.731,
+    0.2945,
+    0.8268,
+    0.465
+   ],
+   "faceBoxes": [
+    [
+     0.731,
+     0.2945,
+     0.8268,
+     0.465
+    ],
+    [
+     0.2768,
+     0.2013,
+     0.3381,
+     0.3104
+    ]
+   ],
+   "focalBoxSource": "fh167-poster-specs.json (tools/fh167_compute_specs.py: Haar face detection + manual curation, visually verified via tools/fh167_contact_sheet.py)",
+   "source": "generated, approved by Nick Dec 22 2026",
+   "approvedBy": "Nick, Dec 22 2026",
+   "sha256": "9379707ce8be85d31a4a759860ba6b4b2e385d86cc186542b4a56a09f2a77cb6",
+   "notes": "FH167: Hospitality-model two-person story-moment hero video thumbnail, replaces the old single-persona-closeup/wide-establishing-shot poster"
+  },
+  {
+   "file": "professionalservices-story-thumb-v2.jpg",
+   "pages": [
+    "ProfessionalServices"
+   ],
+   "slot": "hero-thumb",
+   "objectPosition": "45.0% 40.0%",
+   "focalBox": [
+    0.3042,
+    0.2256,
+    0.4012,
+    0.3983
+   ],
+   "faceBoxes": [
+    [
+     0.3042,
+     0.2256,
+     0.4012,
+     0.3983
+    ],
+    [
+     0.6327,
+     0.2818,
+     0.7155,
+     0.429
+    ]
+   ],
+   "focalBoxSource": "fh167-poster-specs.json (tools/fh167_compute_specs.py: Haar face detection + manual curation, verified via tools/fh169_validate_poster.py against the real blocking composition rule at all 4 widths before being wired in)",
+   "source": "generated, approved by Nick Dec 22 2026; v2 zoomed-out crop (FH167_assets/professionalservices-story-thumb-v2.jpg, SHA256 d87ff33f...), FH169 (rebuild of lost FH168 item 1 -- FH167's single blocking failure: largest face 32.4% of frame at 1024px, >30% limit)",
+   "approvedBy": "Nick, Dec 22 2026",
+   "sha256": "d87ff33f9754fe1e8b53c70edade1ecb5a42011a5983e303f71ba1993b73225c",
+   "notes": "FH169: replaces professionalservices-story-thumb.jpg (deleted) with the approved v2 zoomed-out crop; base object-position moved from 55.0% to 45.0% horizontally (measured, tools/fh169_validate_poster.py) so the centre play-button keep-out circle clears the right-hand woman's raised hand at 390px -- the 1024px breakpoint keeps hub.css's existing shared 55%/5% override, unchanged and still passing (face 19.6%, headroom 143.4px)."
+  },
+  {
+   "file": "education-story-thumb.jpg",
+   "pages": [
+    "Education"
+   ],
+   "slot": "hero-thumb",
+   "objectPosition": "55.0% 40.0%",
+   "focalBox": [
+    0.2518,
+    0.1504,
+    0.3601,
+    0.3432
+   ],
+   "faceBoxes": [
+    [
+     0.2518,
+     0.1504,
+     0.3601,
+     0.3432
+    ],
+    [
+     0.6923,
+     0.1462,
+     0.7946,
+     0.3284
+    ]
+   ],
+   "focalBoxSource": "fh167-poster-specs.json (tools/fh167_compute_specs.py: Haar face detection + manual curation, visually verified via tools/fh167_contact_sheet.py)",
+   "source": "generated, approved by Nick Dec 22 2026",
+   "approvedBy": "Nick, Dec 22 2026",
+   "sha256": "29a55a2a9249a8f71ce079f2fbd54c3a887d78cc866f8893db5738f70e26a3f8",
+   "notes": "FH167: Hospitality-model two-person story-moment hero video thumbnail, replaces the old single-persona-closeup/wide-establishing-shot poster"
+  },
+  {
+   "file": "energy-persona-hero.jpg",
+   "pages": [
+    "Energy"
+   ],
+   "slot": "hero-banner",
+   "objectPosition": "50% 47%",
+   "focalBox": [
+    0.601,
+    0.233,
+    0.768,
+    0.36
+   ],
+   "faceBoxes": [
+    [
+     0.601,
+     0.233,
+     0.768,
+     0.36
+    ]
+   ],
+   "focalBoxSource": "fh167-poster-specs.json (tools/fh167_compute_specs.py: Haar face detection + manual curation, visually verified via tools/fh167_contact_sheet.py)",
+   "source": "generated, approved by Nick Dec 22 2026",
+   "approvedBy": "Nick, Dec 22 2026",
+   "sha256": "fe5835338d991a1dd3794b97ec3fdb58cb7af6c96b076159857ac524d858b106",
+   "notes": "FH167: new Hospitality-model generated persona hero background photo, replaces the pre-FH167 banner photo"
+  },
+  {
+   "file": "professionalservices-persona-hero.jpg",
+   "pages": [
+    "ProfessionalServices"
+   ],
+   "slot": "hero-banner",
+   "objectPosition": "50% 26%",
+   "focalBox": [
+    0.6458,
+    0.2108,
+    0.7768,
+    0.4439
+   ],
+   "faceBoxes": [
+    [
+     0.6458,
+     0.2108,
+     0.7768,
+     0.4439
+    ]
+   ],
+   "focalBoxSource": "fh167-poster-specs.json (tools/fh167_compute_specs.py: Haar face detection + manual curation, visually verified via tools/fh167_contact_sheet.py)",
+   "source": "generated, approved by Nick Dec 22 2026",
+   "approvedBy": "Nick, Dec 22 2026",
+   "sha256": "f328e09c1029b2283122ad925c93b09d16d8f0884b74de20abd50f43546e9005",
+   "notes": "FH167: new Hospitality-model generated persona hero background photo, replaces the pre-FH167 banner photo"
+  }
+ ]
+}
