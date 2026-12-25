@@ -602,17 +602,36 @@
    "slot": "story-card",
    "box": "card",
    "focalBox": [
-    0.1223,
+    0.4136,
     0.04,
-    0.3373,
+    0.3374,
     0.92
    ],
-   "faceBoxes": [],
-   "source": "Microsoft customer story: BDO USA, re-cropped FH171 item 4 (object-position was 50% 50%, which cut the background wall-sign text mid-word at every width -- the sign and the handshake/both women's faces occupy almost the same horizontal band in the source photo, so no position shows the full handshake group AND the complete sign text without a mid-letter cut; re-cropped to the man's complete, uncut smiling face with zero sign text visible instead, per this prompt's own 'or crop the text out entirely' fallback)",
-   "notes": "re-cropped FH171 item 4: text-free crop, man's face only (handshake/second colleague out of frame)",
-   "objectPosition": "17% 50%",
-   "focalBoxSource": "computed-fh169 (tools/fh169_compute_focalboxes.py: intersection of the real cover-crop at every rendered width, inset 4% with no detected face, matching this entry's own notes); verified >=90% visible at all 4 widths via image_qa_gate.py's own rule4 function before being written.",
-   "approvedBy": null
+   "faceBoxes": [
+    [
+     0.4258,
+     0.1,
+     0.0505,
+     0.25
+    ],
+    [
+     0.64,
+     0.18,
+     0.0216,
+     0.19
+    ],
+    [
+     0.7195,
+     0.17,
+     0.029,
+     0.2
+    ]
+   ],
+   "source": "Microsoft customer story: BDO USA, re-cropped FH172 item 1 (Nick approved option C, Handoff/To Scout/FH172_BDO_card_options_Copilot.png): object-position 63% 50% = source window x 758-1455 at the 190x150 box, all three faces whole + handshake; the 'Together, We Thrive' sign is only hidden by the woman's head in the photo itself.",
+   "notes": "FH172 item 1: option C, three whole faces + handshake; face boxes eye-estimated from the 2x render sheet (FH172_item1_bdo_after.jpg), card photo hidden <=620px so 390 is N/A",
+   "objectPosition": "63% 50%",
+   "focalBoxSource": "computed-fh172 (tools/fh172_item1_bdo.py window x 758-1455 identical at 1024/1440/1735, inset 4%); verified >=90% visible at every width where the card shows.",
+   "approvedBy": "Nick 2026-12-25 (option C)"
   },
   {
    "file": "education-ss-hero-photo.webp",
