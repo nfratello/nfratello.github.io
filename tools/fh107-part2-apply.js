@@ -178,7 +178,7 @@ function buildPhPanel(dir, data, demoLede, outcomesLede, h1) {
   if (DEMO_INDUSTRIES.has(dir)) {
     const company = data.company || dir;
     const blurb = demoLede || 'See the moment-by-moment walk-through in the live demo.';
-    return `<a class="phpanel" href="../Demo/${dir}/"><img src="${photoSrc}" alt=""><div class="ov"><span class="pill">DEMO &middot; A DAY IN THE LIFE</span><h4>See it run at ${company}</h4><p>${blurb}</p><span class="go2">Open the demo &rarr;</span></div></a>`;
+    return `<a class="phpanel" href="../Demo/${dir}/"><img src="${photoSrc}" alt=""><div class="ov"><span class="pill">DEMO &middot; A DAY IN THE LIFE</span><h4>See it run at ${company}</h4><p>${blurb}</p><span class="go2">Try the demo &rarr;</span></div></a>`;
   }
   const industryName = h1 || dir;
   const blurb = outcomesLede || 'See the outcomes end to end on this page.';
