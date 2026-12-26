@@ -331,7 +331,7 @@
    ],
    "source": "Microsoft customer story: HealthEquity",
    "notes": "family of 4, every head whole with headroom",
-   "objectPosition": "50% 50%",
+   "objectPosition": "50% 0%",
    "focalBoxSource": "computed-fh169 (tools/fh169_compute_focalboxes.py: intersection of the real cover-crop at every rendered width, Haar face union clamped to it); verified >=90% visible at all 4 widths via image_qa_gate.py's own rule4 function before being written.",
    "approvedBy": null
   },
@@ -371,7 +371,7 @@
    "faceBoxes": [],
    "source": "Microsoft customer story: Bristol Myers Squibb",
    "notes": "flag/logo, whole",
-   "objectPosition": "50% 50%",
+   "objectPosition": "52% 50%",
    "focalBoxSource": "computed-fh169 (tools/fh169_compute_focalboxes.py: intersection of the real cover-crop at every rendered width, inset 4% with no detected face, matching this entry's own notes); verified >=90% visible at all 4 widths via image_qa_gate.py's own rule4 function before being written.",
    "approvedBy": null
   },
@@ -686,15 +686,15 @@
    "slot": "story-card",
    "box": "card",
    "focalBox": [
-    0.3313,
+    0.49,
     0.04,
-    0.3373,
+    0.33,
     0.92
    ],
    "faceBoxes": [],
    "source": "Microsoft customer story: California State University San Marcos",
-   "objectPosition": "50% 50%",
-   "focalBoxSource": "computed-fh169 (tools/fh169_compute_focalboxes.py: intersection of the real cover-crop at every rendered width, inset 4% with no detected face, matching this entry's own notes); verified >=90% visible at all 4 widths via image_qa_gate.py's own rule4 function before being written.",
+   "objectPosition": "75% 50%",
+   "focalBoxSource": "FH175: set to the face and torso at Nick's chosen x=75% (Dec 26 2026)",
    "approvedBy": null
   },
   {

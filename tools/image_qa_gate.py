@@ -161,6 +161,42 @@ def region_edge_problem(region, crop_box, src_size=None):
     return '/'.join(cut) if cut else None
 
 
+def head_zone(body):
+    """FH175: a body/shoulder/arm crossing the frame edge is normal framing.
+    Only the head is protected: top 20% of a person box, central 50% wide."""
+    x0, y0, x1, y1 = body
+    w, h = x1 - x0, y1 - y0
+    return (x0 + 0.25 * w, y0, x1 - 0.25 * w, y0 + 0.20 * h)
+
+
+EXCEPTIONS_PATH = r'C:\Users\nifra\OneDrive - Microsoft\Documents\Cowork\Frontier Hub\Handoff\Image_QA_Approved_Exceptions.md'
+
+
+def load_exceptions(path=EXCEPTIONS_PATH):
+    """Lines: - image | widths (all or 390,1024) | gate flag text | reason | Approved by Nick, <date>.
+    Only lines carrying 'Approved by Nick' count."""
+    out = []
+    if not os.path.exists(path):
+        return out
+    for line in open(path, encoding='utf-8'):
+        line = line.strip()
+        if not line.startswith('- ') or 'Approved by Nick' not in line:
+            continue
+        parts = [p.strip() for p in line[2:].split('|')]
+        if len(parts) < 5:
+            continue
+        widths = None if parts[1].lower() == 'all' else {int(x) for x in parts[1].split(',')}
+        out.append({'file': parts[0], 'widths': widths, 'flag': parts[2], 'reason': parts[3]})
+    return out
+
+
+def approved_for(exceptions, fname, width, detail_item):
+    for ex in exceptions:
+        if ex['file'] == fname and (ex['widths'] is None or width in ex['widths']) and ex['flag'] in detail_item:
+            return ex
+    return None
+
+
 def norm_to_src(b, sw, sh):
     return (b[0] * sw, b[1] * sh, (b[0] + b[2]) * sw, (b[1] + b[3]) * sh)
 
@@ -171,9 +207,10 @@ def partial_person_and_text(path_, arr, entry, crop_box, sw, sh):
     people = [b for b in person_boxes(path_, arr)]
     people += [norm_to_src(b, sw, sh) + ('registered',) for b in entry.get('personBoxes', [])]
     for b in people:
-        prob = region_edge_problem(b[:4], crop_box, (sw, sh))
+        region = b[:4] if b[4] == 'face' else head_zone(b[:4])
+        prob = region_edge_problem(region, crop_box, (sw, sh))
         if prob:
-            detail.append(f'rule-person {b[4]} region cut/crowded at {prob}')
+            detail.append(f'rule-person {"face" if b[4] == "face" else "head"} region cut/crowded at {prob}')
     texts = [b for b in ocr_boxes(path_, arr)]
     texts += [norm_to_src(b, sw, sh) + ('registered',) for b in entry.get('logoBoxes', [])]
     for b in texts:
@@ -283,6 +320,8 @@ def main():
     manifest = json.load(open(MANIFEST, encoding='utf-8'))
     rows = []
     failures = []
+    exceptions = load_exceptions()
+    n_approved = 0
     for entry in manifest['images']:
         if entry.get('slot') != 'story-card':
             continue
@@ -303,16 +342,21 @@ def main():
             posstr = entry.get('objectPositionNarrow') if (width <= 860 and entry.get('objectPositionNarrow')) else entry.get('objectPosition', '50% 50%')
             px, py = parse_pos(posstr)
             detail = check_crop(fname, path_, arr, sw, sh, entry, bw, bh, px, py, width)
+            approved = [d for d in detail if approved_for(exceptions, fname, width, d)]
+            detail = [d for d in detail if d not in approved]
             ok = not detail
             if not ok:
                 failures.append(f'{fname} @{width}px: ' + '; '.join(detail))
-            rows.append((fname, width, '; '.join(detail) if detail else 'PASS', ok))
+            if approved:
+                n_approved += 1
+                print(f' APPROVED {fname} @{width}px: ' + '; '.join(approved) + ' (Approved by Nick, Dec 26 2026)')
+            rows.append((fname, width, '; '.join(detail) if detail else ('APPROVED' if approved else 'PASS'), ok))
 
     print(f'=== Image QA gate: story-card slot, {len(set(r[0] for r in rows))} images x {len(WIDTHS)} widths ===')
     for fname, width, detail, ok in rows:
         if not ok:
             print(f' FAIL {fname} @{width}px: {detail}')
-    print(f'\n{len(failures)} genuine story-card failure(s).')
+    print(f'\n{len(failures)} genuine story-card failure(s). {n_approved} APPROVED exception width(s) (not PASS).')
     return 1 if failures else 0
 
 
