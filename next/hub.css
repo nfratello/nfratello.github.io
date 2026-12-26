@@ -567,3 +567,22 @@ tr:hover .oname{color:#1e40af}
 @media (min-width:621px) and (max-width:1199px){
   .vcard .vi>img.hthumb{object-position:55% 5%!important}
 }
+/* FH177: shared site footer (markup from the live pages, /next/ type scale and .wrap grid) */
+.sitefoot{background:#081628;color:#94a3b8;font-size:13px;line-height:1.5;padding:32px 0 40px}
+.sitefoot .flinks{display:flex;gap:16px;flex-wrap:wrap;margin-block-end:10px}
+.sitefoot .flinks a{color:#e2e8f0}.sitefoot .flinks a:hover{text-decoration:underline}
+.sitefoot .fdisc{margin:0}
+.sitefoot .clarity-note{margin:10px 0 0;font-size:12px;color:#8a8f98}
+.sitefoot .clarity-note a{color:#cbd5e1;text-decoration:underline}
+.sitefoot a:focus-visible,.sitefoot button:focus-visible{outline:2px solid #50e6ff;outline-offset:2px}
+.sitefoot .fw-bar{display:flex;align-items:center;gap:8px;margin-block-start:14px;font-size:13px;color:#94a3b8;line-height:1}
+.sitefoot .fw-bar .fwdiv{display:inline-block;width:1px;align-self:stretch;min-height:16px;background:#475569}
+.sitefoot .fw-bar .fwt{display:inline-flex;align-items:center;gap:5px}
+.sitefoot .fw-bar .fwt img{width:14px;height:14px;display:block}
+.sitefoot .fw-bar .fwt a{color:#e2e8f0;text-decoration:underline}
+.sitefoot .fw-bar button.aka{display:inline-flex;align-items:center;gap:5px;background:none;border:0;padding:0;margin:0;font:inherit;color:#94a3b8;cursor:pointer}
+.sitefoot .fw-bar button.aka svg.akl-i{width:14px;height:14px;flex:none}
+.sitefoot .fw-bar button.aka:hover,.sitefoot .fw-bar button.aka:focus-visible{color:#50e6ff;text-decoration:underline}
+.sitefoot .fw-bar button.aka.done{color:#6ee7a8;text-decoration:none}
+@media (max-width:600px){.sitefoot .fw-bar{flex-wrap:wrap;white-space:normal;row-gap:6px}}
+@media print{.sitefoot .fw-bar{display:none}}
