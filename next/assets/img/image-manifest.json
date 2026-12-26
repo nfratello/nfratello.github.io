@@ -356,22 +356,22 @@
    "approvedBy": null
   },
   {
-   "file": "health-ss-card2-photo.webp",
+   "file": "health-ss-card2-photo-lab.webp",
    "pages": [
     "Health"
    ],
    "slot": "story-card",
    "box": "card",
    "focalBox": [
-    0.3313,
-    0.04,
-    0.3373,
-    0.92
+    0.5,
+    0.05,
+    0.42,
+    0.9
    ],
    "faceBoxes": [],
-   "source": "Microsoft customer story: Bristol Myers Squibb",
-   "notes": "flag/logo, whole",
-   "objectPosition": "52% 50%",
+   "source": "Microsoft customer story: Bristol Myers Squibb (story video poster, https://www.microsoft.com/en/customers/story/27424-bristol-myers-squibb-microsoft-365-copilot)",
+   "notes": "scientist at microscope, whole head",
+   "objectPosition": "85% 50%",
    "focalBoxSource": "computed-fh169 (tools/fh169_compute_focalboxes.py: intersection of the real cover-crop at every rendered width, inset 4% with no detected face, matching this entry's own notes); verified >=90% visible at all 4 widths via image_qa_gate.py's own rule4 function before being written.",
    "approvedBy": null
   },
