@@ -70,6 +70,7 @@ async function main() {
         return Array.from(p.children).map((c) => ({ text: c.textContent, bold: getComputedStyle(c).fontWeight >= '700' }));
       });
       await page.mouse.move(0, 0);
+      await page.waitForTimeout(400); // FH179: pop-up closes after a 250 ms delay
       if (!popText) { fails.push(`live check: hover card did not render for "${t.title}"`); continue; }
       if (popText.length < 2 || popText[0].text !== t.title || !popText[0].bold) {
         fails.push(`live check: "${t.title}" hover card's first line is not the bold company name (got: ${JSON.stringify(popText[0])})`);

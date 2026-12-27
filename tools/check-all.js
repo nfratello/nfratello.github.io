@@ -67,6 +67,7 @@ const CHECKS = [
   ['image-qa-gate (FH166d)', 'image-qa-check.js'],
   ['peer-pills (FH166d)', 'fh166d-peer-pills-check.js'],
   ['peer-highlights (FH169)', 'fh169-peer-highlights-check.js'],
+  ['peer-popup (FH179)', 'fh179-peer-popup-check.js'],
   ['demo-poster (FH169)', 'fh169-demo-poster-check.js'],
   ['logo-weight (FH170)', 'logo-weight-check.js'],
   ['logo-weight (FH170)', 'logo-weight-check.js'],
