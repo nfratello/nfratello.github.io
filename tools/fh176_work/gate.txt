@@ -1,0 +1,13 @@
+ APPROVED telecom-ss-hero-photo.webp @390px: rule-person head region cut/crowded at right (Approved by Nick, Dec 26 2026)
+ APPROVED health-ss-hero-photo.webp @390px: rule-person head region cut/crowded at right; rule-person head region cut/crowded at right (Approved by Nick, Dec 26 2026)
+ APPROVED health-ss-hero-photo.webp @1024px: rule-person head region cut/crowded at right (Approved by Nick, Dec 26 2026)
+ APPROVED health-ss-hero-photo.webp @1440px: rule-person head region cut/crowded at right (Approved by Nick, Dec 26 2026)
+ APPROVED health-ss-hero-photo.webp @1735px: rule-person head region cut/crowded at right (Approved by Nick, Dec 26 2026)
+ APPROVED health-ss-hero-photo.webp @1920px: rule-person head region cut/crowded at right (Approved by Nick, Dec 26 2026)
+ APPROVED professionalservices-ss-card2-photo.webp @1024px: rule-person head region cut/crowded at right (Approved by Nick, Dec 26 2026)
+ APPROVED professionalservices-ss-card2-photo.webp @1440px: rule-person head region cut/crowded at right (Approved by Nick, Dec 26 2026)
+ APPROVED professionalservices-ss-card2-photo.webp @1735px: rule-person head region cut/crowded at right (Approved by Nick, Dec 26 2026)
+ APPROVED professionalservices-ss-card2-photo.webp @1920px: rule-person head region cut/crowded at right (Approved by Nick, Dec 26 2026)
+=== Image QA gate: story-card slot, 29 images x 5 widths ===
+
+1 genuine story-card failure(s). 10 APPROVED exception width(s) (not PASS).

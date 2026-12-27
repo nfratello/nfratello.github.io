@@ -91,7 +91,7 @@ function main() {
       const src = srcM ? srcM[1] : '';
       const alt = altM ? altM[1] : '';
       if (LOGO_RE.test(src) || (LOGO_RE.test(alt) && /logo/i.test(src))) {
-        if (src && !/assets\/logos\//i.test(src)) refs.add(src);
+        if (src && !/assets\/logos\//i.test(src) && !/-ss-(?:hero|card\d)-logo\./i.test(src)) refs.add(src);
       }
     }
     let bgM;
