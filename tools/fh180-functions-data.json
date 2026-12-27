@@ -1,0 +1,89 @@
+{
+ "functions": {
+  "sales": {
+   "app": "Sales",
+   "count": 11,
+   "outcomes": [
+    "Hospitality/group-events-sales",
+    "FinancialServices/client-onboarding",
+    "FinancialServices/commercial-lending",
+    "HighTech/quote-to-cash-subscriptions",
+    "HighTech/partner-deal-to-order",
+    "Manufacturing/order-to-delivery-exceptions",
+    "Manufacturing/order-to-cash-promise-dates",
+    "Manufacturing/installed-equipment-service",
+    "ProfessionalServices/opportunity-to-project-setup",
+    "Retail/deductions-to-cash",
+    "Telecom/business-quote-to-order"
+   ]
+  },
+  "customer-service": {
+   "app": "Customer Service",
+   "count": 10,
+   "outcomes": [
+    "Hospitality/disruption-recovery",
+    "FinancialServices/client-onboarding",
+    "FinancialServices/commercial-lending",
+    "Health/referral-to-appointment",
+    "HighTech/returns-and-repairs",
+    "Manufacturing/quality-to-supplier-corrective-action",
+    "Telecom/outage-to-proactive-credit",
+    "Telecom/bill-shock-to-resolution",
+    "Telecom/order-fallout-to-activation",
+    "Telecom/failed-payment-to-kept-subscriber"
+   ]
+  },
+  "field-service": {
+   "app": "Field Service",
+   "count": 7,
+   "outcomes": [
+    "Education/campus-facilities-work-orders",
+    "Energy/work-order-to-asset-maintenance",
+    "Manufacturing/predictive-maintenance",
+    "Manufacturing/installed-equipment-service",
+    "Telecom/outage-to-proactive-credit",
+    "Telecom/business-quote-to-order",
+    "Telecom/order-fallout-to-activation"
+   ]
+  },
+  "finance": {
+   "app": "Finance",
+   "count": 9,
+   "outcomes": [
+    "Hospitality/procure-to-pay",
+    "Education/research-grant-to-spend",
+    "Energy/field-materials-procure-to-pay",
+    "FinancialServices/insurance-claims",
+    "Health/clinical-trial-billing",
+    "HighTech/quote-to-cash-subscriptions",
+    "Manufacturing/quality-to-supplier-corrective-action",
+    "ProfessionalServices/time-and-expense-to-invoice",
+    "Retail/deductions-to-cash"
+   ]
+  },
+  "supply-chain-and-operations": {
+   "app": "Supply Chain Management",
+   "count": 9,
+   "outcomes": [
+    "Hospitality/procure-to-pay",
+    "Energy/work-order-to-asset-maintenance",
+    "Energy/field-materials-procure-to-pay",
+    "Health/medical-supply-recall",
+    "HighTech/partner-deal-to-order",
+    "HighTech/returns-and-repairs",
+    "Manufacturing/order-to-delivery-exceptions",
+    "Manufacturing/order-to-cash-promise-dates",
+    "Retail/stockout-to-shelf"
+   ]
+  },
+  "projects": {
+   "app": "Project Operations",
+   "count": 3,
+   "outcomes": [
+    "Health/clinical-trial-billing",
+    "ProfessionalServices/time-and-expense-to-invoice",
+    "ProfessionalServices/resource-planning-and-staffing"
+   ]
+  }
+ }
+}
