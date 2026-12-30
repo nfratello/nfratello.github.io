@@ -21,7 +21,7 @@ ROW_DR = (
     '<td><span class="ul" style="--c:#c026d3;font-weight:600;font-size:17px">Disruption recovery</span>'
     '<div style="color:#475569;font-size:14px;margin-top:6px">212 stranded guests rehoused in minutes, not hours</div></td>'
     '<td><div style="display:flex;gap:4px"><div class="prod"><span>Cowork</span></div>'
-    '<div class="prod"><span>Agents</span></div><div class="prod"><span>Service</span></div></div></td>'
+    '<div class="prod"><span>Agents</span></div><div class="prod"><span>Customer Service</span></div></div></td>'
     '<td><span class="chip" style="border:2px solid transparent;background:linear-gradient(#fff,#fff) padding-box,'
     'linear-gradient(90deg,#e879f9,#8b5cf6,#3b82f6) border-box;font-weight:600">1:00</span></td></tr>'
 )

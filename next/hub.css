@@ -35,6 +35,9 @@ h2{font-size:32px;line-height:1.2;font-weight:600}
 .lock{display:inline-flex;align-items:center;gap:8px;border:1px solid #e2e8f0;border-radius:999px;padding:5px 12px;font-weight:600;font-size:14px;color:#0f172a;margin-top:12px}
 .lock img{width:18px;height:18px}.lock .p{color:#94a3b8;font-weight:400}
 .card{background:#fff;border:1px solid #e2e8f0;border-radius:16px}
+/* FH181: Copilot gradient top edge on hero stat cards; clipped by the card's own rounded corners, overlays the padding so size is unchanged */
+.kpi{position:relative;overflow:hidden}
+.kpi::before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,#e879f9,#8b5cf6,#3b82f6);pointer-events:none}
 /* industry tile hover */
 .tile{position:relative;background:#fff;border-radius:16px;border:1px solid #e2e8f0;padding:12px;display:flex;gap:14px;align-items:center;transition:transform .25s ease,box-shadow .25s ease;cursor:pointer}
 .tile:before{content:"";position:absolute;inset:-1px;border-radius:17px;padding:2px;background:linear-gradient(90deg,#e879f9,#8b5cf6,#3b82f6);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:0;transition:opacity .25s}

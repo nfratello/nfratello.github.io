@@ -53,7 +53,7 @@ function footerHtml(rel) {
   const short = url.replace('https://', '');
   const svg = '<svg aria-hidden="true" class="akl-i" fill="none" focusable="false" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="14"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg>';
   return '<!--fh177-footer--><footer class="sitefoot"><div class="wrap">' +
-    '<div class="flinks"><a href="https://nfratello.github.io/Frontier_Home.html">Frontier with Microsoft</a><a href="https://nfratello.github.io/design-standards.md">Design standards</a></div>' +
+    '<div class="flinks"><a href="https://nfratello.github.io/Frontier_Home.html">Frontier with Microsoft</a><a href="https://aka.ms/FrontierDesignStandards">Design standards</a></div>' +
     '<p class="fdisc">' + esc(disclaimer(info.company, info.kind)) + '</p>' +
     '<p class="clarity-note">This site uses Microsoft Clarity to understand how pages are used. <a href="https://privacy.microsoft.com/privacystatement" rel="noopener" target="_blank">Privacy statement</a>.</p>' +
     '<span class="fw-bar"><span aria-hidden="true" class="fwdiv"></span><span class="fwt">Built with Copilot <img alt="" height="14" src="' + icon + '" width="14"></span><span aria-hidden="true">|</span>' +

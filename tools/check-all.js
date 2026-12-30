@@ -74,6 +74,7 @@ const CHECKS = [
   ['demo-fit 4 sizes x 10 (FH172)', 'fh172-demo-fit-check.js'],
   ['site-footer (FH177)', 'footer-check.js'],
   ['next-parity (FH178)', 'parity-check.js'],
+  ['next-dead-control (FH181)', 'fh181-dead-control-check.js'],
   ['function-counts (FH180)', 'fh180-function-count-check.js'],
 ];
 

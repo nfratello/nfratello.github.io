@@ -136,7 +136,7 @@ module.exports = {
       subtitle: 'A failed edge gateway replaced the same day, and the cause sent to engineering',
       role: 'Customer Care Lead', roleGroup: 'Customer support',
       accent: accentFor.h2, cardImg: 'hightech-outcome2-card.jpg', faceImg: 'hightech-outcome2-face.jpg', filmLen: '1:15',
-      runsOn: [{ key: 'cowork', label: 'Cowork' }, { key: 'service', label: 'Service' }, { key: 'supplychain', label: 'Supply chain' }],
+      runsOn: [{ key: 'cowork', label: 'Cowork' }, { key: 'service', label: 'Customer Service' }, { key: 'supplychain', label: 'Supply chain' }],
       hgroup1: 'Returns and', hgroup2: 'repairs',
       problem: 'Cases are typed by hand during the call. Warranty is checked serial by serial, replacements wait for the return, and failure patterns are found months later.',
       kpiHeadline: '6.5 hours from failure to a running lift gate', kpiSub: 'Also moves: replacement shipped before the return, 23 cases traced to one power module lot',
