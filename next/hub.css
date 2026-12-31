@@ -27,8 +27,7 @@ h2{font-size:32px;line-height:1.2;font-weight:600}
 .phero .ph:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#081628 0%,rgba(8,22,40,.92) 22%,rgba(8,22,40,.45) 55%,rgba(8,22,40,.1) 100%)}
 .phero .in{position:relative;z-index:1}
 .rail{display:flex;gap:14px}.rail .ln{width:3px;border-radius:3px;background:linear-gradient(180deg,#e879f9,#8b5cf6,#3b82f6)}
-.searchbox{background:#fff;color:#0f172a;border-radius:18px;padding:14px 18px;box-shadow:0 16px 40px rgba(2,8,23,.35);position:relative;overflow:hidden}
-.searchbox:before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:linear-gradient(90deg,#e879f9,#8b5cf6,#3b82f6)}
+.searchbox{background:#fff;color:#0f172a;border-radius:18px;padding:10px 18px 14px;box-shadow:0 16px 40px rgba(2,8,23,.35);position:relative;overflow:hidden}
 .sin{display:flex;align-items:center;gap:10px;color:#64748b;font-size:16px;padding:6px 4px 12px;border-bottom:1px solid #e2e8f0}
 .tabs{display:inline-flex;background:#f1f5f9;border-radius:999px;padding:4px;margin-top:12px;gap:2px}
 .tabs span{padding:6px 16px;border-radius:999px;font-size:14px;color:#334155}.tabs .on{background:#fff;font-weight:600;color:#0f172a;box-shadow:0 1px 3px rgba(0,0,0,.12)}
@@ -37,7 +36,8 @@ h2{font-size:32px;line-height:1.2;font-weight:600}
 .card{background:#fff;border:1px solid #e2e8f0;border-radius:16px}
 /* FH181: Copilot gradient top edge on hero stat cards; clipped by the card's own rounded corners, overlays the padding so size is unchanged */
 /* FH182b: gradient top edge as a real border so it follows the 16px corner radius, like the Copilot/Agents/D365 cards */
-.kpi{border-top:4px solid transparent;background:linear-gradient(#fff,#fff) padding-box,linear-gradient(90deg,#e879f9,#8b5cf6,#3b82f6) border-box}
+/* FH183: curled gradient top edge (same method as .kpi, FH182b) */
+.gedge,.kpi,.searchbox{border-top:4px solid transparent;background:linear-gradient(#fff,#fff) padding-box,var(--layer-line) border-box}
 /* industry tile hover */
 .tile{position:relative;background:#fff;border-radius:16px;border:1px solid #e2e8f0;padding:12px;display:flex;gap:14px;align-items:center;transition:transform .25s ease,box-shadow .25s ease;cursor:pointer}
 .tile:before{content:"";position:absolute;inset:-1px;border-radius:17px;padding:2px;background:linear-gradient(90deg,#e879f9,#8b5cf6,#3b82f6);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:0;transition:opacity .25s}
@@ -142,8 +142,7 @@ h2{font-size:32px;line-height:1.2;font-weight:600}
 .sd{color:#475569;margin:0 0 18px 44px}.sec.dk .sd{color:#94a3b8}
 .body{margin-left:44px}
 /* lanes */
-.lane{border-radius:16px;padding:16px 18px;background:#0d1f3a;border:1px solid #23395c;position:relative;overflow:hidden;transition:transform .25s,box-shadow .25s,border-color .25s;cursor:default}
-.lane:before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:var(--c)}
+.lane{border-radius:16px;padding:14px 18px 16px;background:#0d1f3a;border:1px solid #23395c;border-top:3px solid var(--c);position:relative;overflow:hidden;transition:transform .25s,box-shadow .25s,border-color .25s;cursor:default}
 .lane:hover,.lane.hov{transform:translateY(-4px);border-color:var(--c);box-shadow:0 0 0 1px var(--c),0 14px 34px color-mix(in srgb,var(--c) 35%,transparent)}
 .lane .st{display:flex;gap:10px;align-items:center;padding:5px 0;color:#e2e8f0}
 /* FH163 item 7 (and FH164 fix): a flex item's default min-width:auto lets
@@ -162,8 +161,7 @@ h2{font-size:32px;line-height:1.2;font-weight:600}
 .lane .st{min-width:0;font-size:13px}
 .lane .ck{width:20px;height:20px;border-radius:50%;background:var(--c);color:#fff;display:inline-flex;align-items:center;justify-content:center;flex:none}.lane .ck svg{width:12px;height:12px}
 .ev{border-bottom:1px dotted currentColor;cursor:help}
-.pop{position:absolute;z-index:30;background:#fff;color:#0f172a;border-radius:12px;padding:12px 14px;box-shadow:0 14px 34px rgba(2,8,23,.25);font-size:13px;width:270px;border:1px solid #e2e8f0}
-.pop:before{content:"";position:absolute;left:0;right:0;top:0;height:3px;border-radius:12px 12px 0 0;background:linear-gradient(90deg,#e879f9,#8b5cf6,#3b82f6)}
+.pop{position:absolute;z-index:30;background:#fff;color:#0f172a;border-radius:12px;padding:9px 14px 12px;box-shadow:0 14px 34px rgba(2,8,23,.25);font-size:13px;width:270px;border:1px solid #e2e8f0;border-top:4px solid transparent;background:linear-gradient(#fff,#fff) padding-box,var(--layer-line) border-box}
 .prow{display:flex;align-items:flex-start;gap:0;margin-top:20px;position:relative;max-width:640px}
 .prow:before{content:"";position:absolute;left:16%;right:16%;top:22px;height:3px;border-radius:3px;background:linear-gradient(90deg,#e879f9,#8b5cf6,#3b82f6);opacity:.9}
 .pi{flex:1;display:flex;flex-direction:column;align-items:center;text-align:center;position:relative}
