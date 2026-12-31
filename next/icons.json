@@ -4,7 +4,7 @@
   "icons": [
     { "file": "industry-e7142a45c8c4332e.png", "label": "Cowork", "context": ".prodrow .prod .pslot", "boxPx": 32, "botPadPx": 4, "appliedClass": "ao4" },
     { "file": "hubhome-7d7988f5d29d3d3b.svg", "label": "Agents", "context": ".prodrow .prod .pslot", "boxPx": 24, "botPadPx": 0, "appliedClass": null },
-    { "file": "hubhome-0027a7a3ae702f49.svg", "label": "Service", "context": ".prodrow .prod .pslot", "boxPx": 24, "botPadPx": 1, "appliedClass": "ao1" },
+    { "file": "hubhome-0027a7a3ae702f49.svg", "label": "Customer Service", "context": ".prodrow .prod .pslot", "boxPx": 24, "botPadPx": 1, "appliedClass": "ao1" },
     { "file": "hubhome-62b95f9c2cc91b32.svg", "label": "Sales", "context": ".prodrow .prod .pslot", "boxPx": 24, "botPadPx": 0, "appliedClass": null },
     { "file": "hubhome-a727ac0f1cd8c599.svg", "label": "Supply chain", "context": ".prodrow .prod .pslot", "boxPx": 24, "botPadPx": 1, "appliedClass": "ao1" },
     { "file": "hubhome-9baf17ae04e9e642.svg", "label": "Finance", "context": ".prodrow .prod .pslot", "boxPx": 27, "botPadPx": 2, "appliedClass": "ao2" },

@@ -178,6 +178,9 @@ h2{font-size:32px;line-height:1.2;font-weight:600}
 .lchips{display:flex;gap:6px;flex-wrap:wrap;min-width:0}
 .nd{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:5px 10px;font-size:13px;white-space:nowrap;background:rgba(255,255,255,.05);border:1px solid color-mix(in srgb,var(--c) 55%,transparent);color:#e2e8f0}
 .nd img{width:16px;height:16px}
+/* FH182: four-chip rows (Customer Service wording is longer) stay on one line in the narrow Why Microsoft column */
+.lchips:has(.nd:nth-child(4)){gap:4px}
+.lchips:has(.nd:nth-child(4)) .nd{padding:5px 7px;gap:4px;font-size:12px}
 .orbrow{display:flex;align-items:center;gap:16px;padding:8px 0 8px 20px}
 .orb{width:92px;height:92px;position:relative;flex:none;display:flex;align-items:center;justify-content:center;margin-left:-6px}
 .orb .ring{position:absolute;border-radius:50%;inset:0;background:conic-gradient(from 0deg,#e879f9,#8b5cf6,#3b82f6,#e879f9);-webkit-mask:radial-gradient(circle,transparent 62%,#000 63%,#000 67%,transparent 68%);mask:radial-gradient(circle,transparent 62%,#000 63%,#000 67%,transparent 68%);animation:spin 18s linear infinite}
@@ -514,7 +517,7 @@ tr:hover .oname{color:#1e40af}
   .tablewrap{overflow-x:auto}
   .tablewrap table{min-width:640px}
   .indgrid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
-  .fngrid{grid-template-columns:minmax(0,1fr)!important}
+  .fngrid,.moregrid{grid-template-columns:minmax(0,1fr)!important}
   /* catch-all: this preview's markup is almost entirely inline-styled
      (no classes to target every nested flex row individually); any
      inline "display:flex" row still forcing its un-shrinkable

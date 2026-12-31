@@ -262,7 +262,7 @@ def build_salesforce():
         (L_CHECK, 'Seller confirms', 'Every write back to Salesforce waits for approval'),
     ])
     p2 = pts([
-        (L_LAYERS, '57+ CRM and 39+ ERP skills', 'Sales, Service and finance in one Copilot'),
+        (L_LAYERS, '57+ CRM and 39+ ERP skills', 'Sales, Customer&nbsp;Service and finance in one Copilot'),
         (L_USERS, 'Built into Work IQ', 'Dynamics 365 data is native context'),
         (L_SHIELD, 'One governance model', 'CRM, documents and agents, with Agent 365'),
         (L_REFRESH, 'Moved with Activate', 'Assess, map, migrate and reconcile'),

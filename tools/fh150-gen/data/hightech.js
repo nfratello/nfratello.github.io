@@ -92,7 +92,7 @@ module.exports = {
     { color: '#6d28d9', color2: '#c4b5fd', title: 'Agents across quote, case and partner deal', body: 'Self-service and exception agents on top of the CRM and ERP you already run.', link: 'See Copilot\u00a0Studio and Agent\u00a0365' },
     { color: '#002050', color2: '#93c5fd', title: 'Customer and partner data you can trust', body: 'Know which agents can reach quote, case and partner data, and control it.', link: 'See Dynamics\u00a0365 and Microsoft Security' },
   ],
-  runsOnFooter: 'Runs on: Cowork in Copilot plans the work. Agents are built in Copilot\u00a0Studio. Sales, Finance, Supply chain and Service are Dynamics\u00a0365 apps.',
+  runsOnFooter: 'Runs on: Cowork in Copilot plans the work. Agents are built in Copilot\u00a0Studio. Sales, Finance, Supply chain and Customer\u00a0Service are Dynamics\u00a0365 apps.',
 
   outcomes: [
     outcome({

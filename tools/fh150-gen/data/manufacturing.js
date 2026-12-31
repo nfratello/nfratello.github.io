@@ -98,7 +98,7 @@ module.exports = {
     { color: '#6d28d9', color2: '#c4b5fd', title: 'Agents across order-to-cash and quality', body: 'Self-service and exception agents on top of the ERP and MES you already run.', link: 'See Copilot\u00a0Studio and Agent\u00a0365' },
     { color: '#002050', color2: '#93c5fd', title: 'Plant data you can trust', body: 'Know which agents can reach order, asset and supplier data, and control it.', link: 'See Dynamics\u00a0365 and Microsoft Security' },
   ],
-  runsOnFooter: 'Runs on: Cowork in Copilot plans the work. Agents are built in Copilot\u00a0Studio. Supply chain, Field\u00a0Service, Service and Finance are Dynamics\u00a0365 apps.',
+  runsOnFooter: 'Runs on: Cowork in Copilot plans the work. Agents are built in Copilot\u00a0Studio. Supply chain, Field\u00a0Service, Customer\u00a0Service and Finance are Dynamics\u00a0365 apps.',
 
   outcomes: [
     outcome({
