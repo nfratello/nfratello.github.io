@@ -657,3 +657,16 @@ td:has(> .sh2) > .sh2{width:32px;margin:0 0 0 8px;border:2px solid #cbd5e1;backg
 .mc:nth-child(5) .dt{--b1:#6366f1;--b2:#3b82f6}
 .mc:hover .dt,.mc.hov .dt,.mc:focus-within .dt{transform:scale(1.2)}
 @media (prefers-reduced-motion:reduce){.mc:hover .dt,.mc.hov .dt,.mc:focus-within .dt{transform:none}.mc .dt{transition:none}}
+
+/* FH183d: Before and after rows with icons, plus the lockup in the "With Copilot and Dynamics 365" box */
+.ba-list{list-style:none;margin:8px 0 0;padding:0;line-height:1.9}
+.ba-list li{position:relative;padding-left:28px}
+.ba-list li:before{content:"";position:absolute;left:0;top:0;width:18px;height:18px;box-sizing:border-box;border-radius:50%;margin-top:calc((1.9em - 18px)/2)}
+.ba-no li:before{border:1.5px solid #94a3b8;background:linear-gradient(#94a3b8,#94a3b8) center/8px 2px no-repeat}
+.ba-yes li:before{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M5 9.4l2.6 2.6L13 6.6' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/18px no-repeat,var(--layer-line)}
+.ba-after{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:center}
+.ba-after .ba-list{margin-top:8px}
+.ba-logo{width:220px;height:auto;display:block;box-shadow:none}
+@media (max-width:1299px){.ba-logo{width:170px}}
+@media (max-width:759px){.ba-after{grid-template-columns:minmax(0,1fr);gap:12px}.ba-logo{order:-1;width:180px;justify-self:start}}
+@media (max-width:759px){.body:has(> .card .ba-list){grid-template-columns:minmax(0,1fr)!important}}
