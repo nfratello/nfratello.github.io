@@ -647,3 +647,13 @@ td:has(> .sh2) > .chip,td:has(> .sh2) > .sh2{box-sizing:border-box;height:32px;v
 td:has(> .sh2) > .chip{display:inline-flex;align-items:center;justify-content:center;padding:0 12px;border-width:2px}
 td:has(> .sh2) > .sh2{width:32px;margin:0 0 0 8px;border:2px solid #cbd5e1;background:#fff}
 
+
+/* FH183c: solid gradient moment balls sampled from --layer-line, no white highlight */
+.mc .dt{width:20px;height:20px;margin-left:-10px;top:-1.5px;background:linear-gradient(135deg,var(--b1),var(--b2));box-shadow:0 0 0 2px #fff,0 0 10px color-mix(in srgb,var(--b2) 45%,transparent);transition:transform .2s ease}
+.mc:nth-child(1) .dt{--b1:#e879f9;--b2:#c084fc}
+.mc:nth-child(2) .dt{--b1:#d06cf5;--b2:#a78bfa}
+.mc:nth-child(3) .dt{--b1:#a78bfa;--b2:#8b5cf6}
+.mc:nth-child(4) .dt{--b1:#8b5cf6;--b2:#6366f1}
+.mc:nth-child(5) .dt{--b1:#6366f1;--b2:#3b82f6}
+.mc:hover .dt,.mc.hov .dt,.mc:focus-within .dt{transform:scale(1.2)}
+@media (prefers-reduced-motion:reduce){.mc:hover .dt,.mc.hov .dt,.mc:focus-within .dt{transform:none}.mc .dt{transition:none}}
