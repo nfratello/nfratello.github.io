@@ -342,7 +342,7 @@ tr:hover .oname{color:#1e40af}
 .irow .sep:last-of-type{background:linear-gradient(90deg,#8b5cf6,#3b82f6)}
 .pn{background:rgba(8,22,40,.75);border-radius:999px;padding:4px 14px}
 .oh{position:relative;overflow:hidden;background:#081628;color:#fff}
-.oh .ph{position:absolute;right:0;top:0;bottom:0;width:50%;background-size:cover;background-position:50% 20%}
+.oh .ph{position:absolute;right:0;top:0;bottom:0;width:50%;background-size:cover;background-position:var(--bpd,50% 18%)}
 /* FH162: removed the hardcoded Hospitality duty-manager photo that this rule
    used to bake into every outcome page (all ~33 pages on every industry
    showed her regardless of that page's own persona). Each outcome page now
@@ -352,6 +352,8 @@ tr:hover .oname{color:#1e40af}
    asks-avatar persona already on that page. */
 .oh .ph:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#081628 0%,rgba(8,22,40,.9) 30%,rgba(8,22,40,.35) 65%,rgba(8,22,40,.05) 100%)}
 .oh .in{position:relative;z-index:1}
+/* FH183e: below 1200 the hero photo is a stacked band above the text (whole face, headroom); --bpd desktop / --bpn band focal point per page */
+@media (max-width:1199px){.oh{--phh:clamp(240px,40vw,360px)}.oh .ph{position:relative;right:auto;top:auto;bottom:auto;width:100%;height:var(--phh);background-position:var(--bpn,50% 18%)}.oh .ph:after{background:linear-gradient(180deg,rgba(8,22,40,0) 72%,#081628 100%)}.oh>div[style*='right:28px']{top:calc(var(--phh) - 46px);bottom:auto!important;right:16px!important}}
 .crumb{display:flex;align-items:center;gap:8px;font-size:14px;color:#94a3b8}.crumb a{color:#7dd3fc;text-decoration:none}.crumb b{color:#fff;font-weight:600}
 .pn{margin-left:auto;display:flex;gap:14px;align-items:center;font-size:14px;color:#cbd5e1}.pn a{color:#7dd3fc;text-decoration:none}
 .pill{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:700;background:#fff;border:1.5px solid var(--c);color:var(--c);border-radius:999px;padding:3px 10px 3px 6px}.pill img{width:16px;height:16px}

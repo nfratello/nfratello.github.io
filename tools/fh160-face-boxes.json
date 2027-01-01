@@ -1,24 +1,228 @@
 {
   "_readme": "FH160: one face box per hero photo, as a fraction [x0,y0,x1,y1] (0-1) of the SOURCE image's own natural pixel dimensions (not the rendered box). Picks the persona-pill-matching or clearest face when a photo has more than one person. Values calibrated against actual rendered crops (tools/fh160_probe*.js + visual screenshot review), not eyeballed from the raw source image alone, since object-fit:cover's visible window depends on render-box aspect ratio. Used by tools/fh160-hero-check.js to verify the face stays fully inside the visible (object-fit:cover-cropped) photo area, with clearance, at every required width, and that no text/strip/button box ever intersects it.",
-  "hightech-outcome1-card.jpg": { "box": [0.69, 0.13, 0.86, 0.46], "note": "High Tech - Lucia Ferreira (FH159: approved vcard/row photo)" },
-  "retail-outcome1-card.jpg": { "box": [0.58, 0.07, 0.75, 0.44], "note": "Retail - Maya Thompson (FH159)" },
-  "financialservices-outcome1-card.jpg": { "box": [0.65, 0.09, 0.82, 0.45], "note": "Financial Services - James Whitfield (FH159)" },
-  "health-outcome1-card.jpg": { "box": [0.62, 0.10, 0.81, 0.43], "note": "Health - Angela Ruiz (FH159)" },
-  "manufacturing-outcome3-card.jpg": { "box": [0.58, 0.06, 0.73, 0.43], "note": "Manufacturing - Marcus Bell (FH159)" },
-  "telecom-outcome1-card.jpg": { "box": [0.4, 0.12, 0.57, 0.42], "note": "Telecom - Rhea Banerjee (FH159)" },
-  "education-outcome1-card.jpg": { "box": [0.62, 0.13, 0.83, 0.5], "note": "Education - Sunita Raghavan (FH159)" },
-  "energy-hero-isaac.jpg": { "box": [0.33, 0.3, 0.64, 0.66], "note": "Energy - Isaac Adeyemi, film frame crop (FH159, superseded by energy-persona-hero.jpg at FH167, kept for history)" },
-  "energy-persona-hero.jpg": { "box": [0.5843, 0.1759, 0.7847, 0.3752], "note": "Energy - Isaac Adeyemi, new Hospitality-model generated persona banner (FH167, approved by Nick Dec 22 2026); box from tools/fh167-poster-specs.json face detection" },
-  "professionalservices-hero-ingrid.jpg": { "box": [0.30, 0.18, 0.60, 0.56], "note": "Professional Services - Ingrid Halvorsen, film frame crop (FH159, superseded by professionalservices-persona-hero.jpg at FH167, kept for history)" },
-  "professionalservices-persona-hero.jpg": { "box": [0.6327, 0.1059, 0.7899, 0.4718], "note": "Professional Services - Ingrid Halvorsen, new Hospitality-model generated persona banner (FH167, approved by Nick Dec 22 2026); box from tools/fh167-poster-specs.json face detection" },
-  "hubhome-80d3b09a3c121fa4.jpg": { "box": [0.62, 0.10, 0.78, 0.50], "note": "Hospitality duty manager" },
-  "manufacturing-hero-wide.png": { "box": [0.42, 0.15, 0.66, 0.62], "note": "Manufacturing - woman, foreground" },
-  "hightech-hero-wide.png": { "box": [0.65, 0.36, 0.97, 0.95], "note": "High Tech - Lucia Ferreira" },
-  "telecom-hero.png": { "box": [0.46, 0.17, 0.63, 0.40], "note": "Telecom - headset woman (Rhea Banerjee persona)" },
-  "health-hero-wide.png": { "box": [0.41, 0.16, 0.75, 0.89], "note": "Health - close-up, single face" },
-  "financialservices-hero-wide.png": { "box": [0.72, 0.28, 0.91, 0.61], "note": "Financial Services - woman, clearer face" },
-  "retail-hero-wide.png": { "box": [0.58, 0.14, 0.80, 0.52], "note": "Retail - man, clearer face" },
-  "education-hero-wide.png": { "box": [0.60, 0.19, 0.84, 0.52], "note": "Education - man with glasses, clearer face" },
-  "energy-hero-wide.png": { "box": [0.72, 0.19, 0.92, 0.56], "note": "Energy - woman in profile" },
-  "professionalservices-hero-wide.png": { "box": [0.66, 0.14, 0.89, 0.50], "note": "Professional Services - man, clearer face" }
+  "hightech-outcome1-card.jpg": {
+    "box": [
+      0.69,
+      0.13,
+      0.86,
+      0.46
+    ],
+    "note": "High Tech - Lucia Ferreira (FH159: approved vcard/row photo)"
+  },
+  "retail-outcome1-card.jpg": {
+    "box": [
+      0.58,
+      0.07,
+      0.75,
+      0.44
+    ],
+    "note": "Retail - Maya Thompson (FH159)"
+  },
+  "financialservices-outcome1-card.jpg": {
+    "box": [
+      0.65,
+      0.09,
+      0.82,
+      0.45
+    ],
+    "note": "Financial Services - James Whitfield (FH159)"
+  },
+  "health-outcome1-card.jpg": {
+    "box": [
+      0.62,
+      0.1,
+      0.81,
+      0.43
+    ],
+    "note": "Health - Angela Ruiz (FH159)"
+  },
+  "manufacturing-outcome3-card.jpg": {
+    "box": [
+      0.58,
+      0.06,
+      0.73,
+      0.43
+    ],
+    "note": "Manufacturing - Marcus Bell (FH159)"
+  },
+  "telecom-outcome1-card.jpg": {
+    "box": [
+      0.4,
+      0.12,
+      0.57,
+      0.42
+    ],
+    "note": "Telecom - Rhea Banerjee (FH159)"
+  },
+  "education-outcome1-card.jpg": {
+    "box": [
+      0.62,
+      0.13,
+      0.83,
+      0.5
+    ],
+    "note": "Education - Sunita Raghavan (FH159)"
+  },
+  "energy-hero-isaac.jpg": {
+    "box": [
+      0.33,
+      0.3,
+      0.64,
+      0.66
+    ],
+    "note": "Energy - Isaac Adeyemi, film frame crop (FH159, superseded by energy-persona-hero.jpg at FH167, kept for history)"
+  },
+  "energy-persona-hero.jpg": {
+    "box": [
+      0.5843,
+      0.1759,
+      0.7847,
+      0.3752
+    ],
+    "note": "Energy - Isaac Adeyemi, new Hospitality-model generated persona banner (FH167, approved by Nick Dec 22 2026); box from tools/fh167-poster-specs.json face detection"
+  },
+  "professionalservices-hero-ingrid.jpg": {
+    "box": [
+      0.3,
+      0.18,
+      0.6,
+      0.56
+    ],
+    "note": "Professional Services - Ingrid Halvorsen, film frame crop (FH159, superseded by professionalservices-persona-hero.jpg at FH167, kept for history)"
+  },
+  "professionalservices-persona-hero.jpg": {
+    "box": [
+      0.6327,
+      0.1059,
+      0.7899,
+      0.4718
+    ],
+    "note": "Professional Services - Ingrid Halvorsen, new Hospitality-model generated persona banner (FH167, approved by Nick Dec 22 2026); box from tools/fh167-poster-specs.json face detection"
+  },
+  "hubhome-80d3b09a3c121fa4.jpg": {
+    "box": [
+      0.62,
+      0.1,
+      0.78,
+      0.5
+    ],
+    "note": "Hospitality duty manager"
+  },
+  "manufacturing-hero-wide.png": {
+    "box": [
+      0.42,
+      0.15,
+      0.66,
+      0.62
+    ],
+    "note": "Manufacturing - woman, foreground"
+  },
+  "hightech-hero-wide.png": {
+    "box": [
+      0.65,
+      0.36,
+      0.97,
+      0.95
+    ],
+    "note": "High Tech - Lucia Ferreira"
+  },
+  "telecom-hero.png": {
+    "box": [
+      0.46,
+      0.17,
+      0.63,
+      0.4
+    ],
+    "note": "Telecom - headset woman (Rhea Banerjee persona)"
+  },
+  "health-hero-wide.png": {
+    "box": [
+      0.41,
+      0.16,
+      0.75,
+      0.89
+    ],
+    "note": "Health - close-up, single face"
+  },
+  "financialservices-hero-wide.png": {
+    "box": [
+      0.72,
+      0.28,
+      0.91,
+      0.61
+    ],
+    "note": "Financial Services - woman, clearer face"
+  },
+  "retail-hero-wide.png": {
+    "box": [
+      0.58,
+      0.14,
+      0.8,
+      0.52
+    ],
+    "note": "Retail - man, clearer face"
+  },
+  "education-hero-wide.png": {
+    "box": [
+      0.6,
+      0.19,
+      0.84,
+      0.52
+    ],
+    "note": "Education - man with glasses, clearer face"
+  },
+  "energy-hero-wide.png": {
+    "box": [
+      0.72,
+      0.19,
+      0.92,
+      0.56
+    ],
+    "note": "Energy - woman in profile"
+  },
+  "professionalservices-hero-wide.png": {
+    "box": [
+      0.66,
+      0.14,
+      0.89,
+      0.5
+    ],
+    "note": "Professional Services - man, clearer face"
+  },
+  "financialservices-hero-bg.jpg": {
+    "box": [
+      0.638,
+      0.18566706586826345,
+      0.7982,
+      0.5473916167664671
+    ],
+    "note": "Financial Services - James Whitfield (FH159)"
+  },
+  "manufacturing-hero-bg.jpg": {
+    "box": [
+      0.58,
+      0.18946107784431138,
+      0.73,
+      0.5085029940119761
+    ],
+    "note": "Manufacturing - Marcus Bell (FH159)"
+  },
+  "retail-hero-bg.jpg": {
+    "box": [
+      0.5634,
+      0.203688622754491,
+      0.7274,
+      0.5744670658682635
+    ],
+    "note": "Retail - Maya Thompson (FH159)"
+  },
+  "telecom-hero-bg.jpg": {
+    "box": [
+      0.4859821795750514,
+      0.1069,
+      0.6208252227553118,
+      0.4917
+    ],
+    "note": "Telecom - Rhea Banerjee (FH159)"
+  }
 }

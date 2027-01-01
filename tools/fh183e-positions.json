@@ -1,0 +1,198 @@
+{
+ "work-order-to-asset-maintenance": {
+  "bpd": "34% 18%",
+  "bpn": "80% 18%"
+ },
+ "group-events-sales": {
+  "bpd": "80% 18%",
+  "bpn": "80% 18%"
+ },
+ "procure-to-pay": {
+  "bpd": "80% 18%",
+  "bpn": "80% 18%"
+ },
+ "order-to-cash-promise-dates": {
+  "bpd": "40% 18%",
+  "bpn": "80% 18%"
+ },
+ "campus-facilities-work-orders": {
+  "img": "education-campus-facilities-work-orders-hero-bg.jpg",
+  "orig": "education-outcome2-card.jpg",
+  "bpd": "98% 18%",
+  "bpn": "80% 18%"
+ },
+ "research-grant-to-spend": {
+  "img": "education-research-grant-to-spend-hero-bg.jpg",
+  "orig": "education-outcome1-card.jpg",
+  "bpd": "98% 18%",
+  "bpn": "80% 18%"
+ },
+ "student-services-case-to-resolution": {
+  "img": "education-student-services-case-to-resolution-hero-bg.jpg",
+  "orig": "education-outcome3-card.jpg",
+  "bpd": "98% 18%",
+  "bpn": "80% 18%"
+ },
+ "field-materials-procure-to-pay": {
+  "img": "energy-field-materials-procure-to-pay-hero-bg.jpg",
+  "orig": "energy-outcome3-card.jpg",
+  "bpd": "98% 18%",
+  "bpn": "80% 18%"
+ },
+ "storm-response-and-restoration": {
+  "img": "energy-storm-response-and-restoration-hero-bg.jpg",
+  "orig": "energy-outcome2-card.jpg",
+  "bpd": "98% 18%",
+  "bpn": "80% 18%"
+ },
+ "client-onboarding": {
+  "img": "financialservices-client-onboarding-hero-bg.jpg",
+  "orig": "financialservices-outcome3-card.jpg",
+  "bpd": "98% 18%",
+  "bpn": "80% 18%"
+ },
+ "commercial-lending": {
+  "img": "financialservices-commercial-lending-hero-bg.jpg",
+  "orig": "financialservices-outcome1-card.jpg",
+  "bpd": "98% 18%",
+  "bpn": "80% 18%"
+ },
+ "insurance-claims": {
+  "img": "financialservices-insurance-claims-hero-bg.jpg",
+  "orig": "financialservices-outcome2-card.jpg",
+  "bpd": "98% 18%",
+  "bpn": "80% 18%"
+ },
+ "clinical-trial-billing": {
+  "img": "health-clinical-trial-billing-hero-bg.jpg",
+  "orig": "health-outcome3-card.jpg",
+  "bpd": "98% 18%",
+  "bpn": "80% 18%"
+ },
+ "medical-supply-recall": {
+  "img": "health-medical-supply-recall-hero-bg.jpg",
+  "orig": "health-outcome1-card.jpg",
+  "bpd": "98% 18%",
+  "bpn": "80% 18%"
+ },
+ "referral-to-appointment": {
+  "img": "health-referral-to-appointment-hero-bg.jpg",
+  "orig": "health-outcome2-card.jpg",
+  "bpd": "98% 18%",
+  "bpn": "80% 18%"
+ },
+ "partner-deal-to-order": {
+  "img": "hightech-partner-deal-to-order-hero-bg.jpg",
+  "orig": "hightech-outcome3-card.jpg",
+  "bpd": "98% 18%",
+  "bpn": "80% 18%"
+ },
+ "quote-to-cash-subscriptions": {
+  "img": "hightech-quote-to-cash-subscriptions-hero-bg.jpg",
+  "orig": "hightech-outcome1-card.jpg",
+  "bpd": "98% 18%",
+  "bpn": "80% 18%"
+ },
+ "returns-and-repairs": {
+  "img": "hightech-returns-and-repairs-hero-bg.jpg",
+  "orig": "hightech-outcome2-card.jpg",
+  "bpd": "98% 18%",
+  "bpn": "80% 18%"
+ },
+ "disruption-recovery": {
+  "img": "hospitality-disruption-recovery-hero-bg.jpg",
+  "orig": "outcome1-6bc9e224a43ffbf9.jpg",
+  "bpd": "98% 18%",
+  "bpn": "80% 18%"
+ },
+ "installed-equipment-service": {
+  "img": "manufacturing-installed-equipment-service-hero-bg.jpg",
+  "orig": "manufacturing-outcome5-card.jpg",
+  "bpd": "98% 18%",
+  "bpn": "80% 18%"
+ },
+ "order-to-delivery-exceptions": {
+  "img": "manufacturing-order-to-delivery-exceptions-hero-bg.jpg",
+  "orig": "manufacturing-outcome2-card.jpg",
+  "bpd": "98% 18%",
+  "bpn": "80% 18%"
+ },
+ "predictive-maintenance": {
+  "img": "manufacturing-predictive-maintenance-hero-bg.jpg",
+  "orig": "manufacturing-outcome3-banner.jpg",
+  "bpd": "98% 18%",
+  "bpn": "80% 18%"
+ },
+ "quality-to-supplier-corrective-action": {
+  "img": "manufacturing-quality-to-supplier-corrective-action-hero-bg.jpg",
+  "orig": "manufacturing-outcome4-card.jpg",
+  "bpd": "98% 18%",
+  "bpn": "80% 18%"
+ },
+ "opportunity-to-project-setup": {
+  "img": "professionalservices-opportunity-to-project-setup-hero-bg.jpg",
+  "orig": "professionalservices-outcome1-card.jpg",
+  "bpd": "98% 18%",
+  "bpn": "80% 26%"
+ },
+ "resource-planning-and-staffing": {
+  "img": "professionalservices-resource-planning-and-staffing-hero-bg.jpg",
+  "orig": "professionalservices-outcome3-card.jpg",
+  "bpd": "98% 18%",
+  "bpn": "80% 18%"
+ },
+ "time-and-expense-to-invoice": {
+  "img": "professionalservices-time-and-expense-to-invoice-hero-bg.jpg",
+  "orig": "professionalservices-outcome2-card.jpg",
+  "bpd": "98% 18%",
+  "bpn": "80% 18%"
+ },
+ "deductions-to-cash": {
+  "img": "retail-deductions-to-cash-hero-bg.jpg",
+  "orig": "retail-outcome2-card.jpg",
+  "bpd": "98% 18%",
+  "bpn": "80% 18%"
+ },
+ "order-issue-to-resolution": {
+  "img": "retail-order-issue-to-resolution-hero-bg.jpg",
+  "orig": "retail-outcome3-card.jpg",
+  "bpd": "98% 18%",
+  "bpn": "80% 18%"
+ },
+ "stockout-to-shelf": {
+  "img": "retail-stockout-to-shelf-hero-bg.jpg",
+  "orig": "retail-outcome1-card.jpg",
+  "bpd": "98% 18%",
+  "bpn": "80% 18%"
+ },
+ "bill-shock-to-resolution": {
+  "img": "telecom-bill-shock-to-resolution-hero-bg.jpg",
+  "orig": "telecom-outcome2-card.jpg",
+  "bpd": "98% 18%",
+  "bpn": "80% 18%"
+ },
+ "business-quote-to-order": {
+  "img": "telecom-business-quote-to-order-hero-bg.jpg",
+  "orig": "telecom-outcome4-card.jpg",
+  "bpd": "98% 18%",
+  "bpn": "80% 18%"
+ },
+ "failed-payment-to-kept-subscriber": {
+  "img": "telecom-failed-payment-to-kept-subscriber-hero-bg.jpg",
+  "orig": "telecom-outcome5-card.jpg",
+  "bpd": "98% 18%",
+  "bpn": "80% 18%"
+ },
+ "order-fallout-to-activation": {
+  "img": "telecom-order-fallout-to-activation-hero-bg.jpg",
+  "orig": "telecom-outcome1-card.jpg",
+  "bpd": "98% 18%",
+  "bpn": "80% 18%"
+ },
+ "outage-to-proactive-credit": {
+  "img": "telecom-outage-to-proactive-credit-hero-bg.jpg",
+  "orig": "telecom-outcome3-card.jpg",
+  "bpd": "98% 18%",
+  "bpn": "80% 18%"
+ }
+}

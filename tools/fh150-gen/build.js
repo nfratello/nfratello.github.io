@@ -173,6 +173,8 @@ ${d.demoScript}
 }
 
 // ================= OUTCOME PAGE =================
+/* FH183e: per-page hero focal points (desktop bpd / stacked band bpn) and optional re-cropped hero-bg image, solved by tools/fh183e-solve.js */
+const HERO_POS = (() => { try { return JSON.parse(require('fs').readFileSync(require('path').join(__dirname, '..', 'fh183e-positions.json'), 'utf8')); } catch (e) { return {}; } })();
 function renderOutcome(o, idx) {
   const n = idx + 1;
   const total = data.outcomes.length;
@@ -192,7 +194,7 @@ function renderOutcome(o, idx) {
 <title>${esc(o.title)} (preview) | ${esc(data.displayName)} | The Hub</title>
 <link rel="stylesheet" href="../../../hub.css">
 </head><body><div class="top"><div class="brand"><span class="ms"><i style="background:#f25022"></i><i style="background:#7fba00"></i><i style="background:#00a4ef"></i><i style="background:#ffb900"></i></span><b>Microsoft</b>Becoming Frontier</div>
-<div class="nav"><span>The Brief</span><span class="on">The Hub</span><span>Demos</span><span>The Coach</span></div></div><div class="msbar"></div><div class="oh"><div class="ph" style="background-image:url(../../../assets/img/${o.cardImg});background-position:${esc(o.bannerPos || '50% 18%')}"></div><div class="wrap in" style="padding:20px 32px 40px">
+<div class="nav"><span>The Brief</span><span class="on">The Hub</span><span>Demos</span><span>The Coach</span></div></div><div class="msbar"></div><div class="oh"><div class="ph" style="background-image:url(../../../assets/img/${(HERO_POS[o.slug] && HERO_POS[o.slug].img) || o.cardImg});--bpd:${(HERO_POS[o.slug] && HERO_POS[o.slug].bpd) || '50% 18%'};--bpn:${(HERO_POS[o.slug] && HERO_POS[o.slug].bpn) || '50% 18%'}"></div><div class="wrap in" style="padding:20px 32px 40px">
 <div class="crumb"><a href="../../../">The Hub</a><span>/</span><a href="../../">${esc(data.displayName)}</a><span>/</span><b>${esc(o.title)}</b>
 <div class="pn"><span>Outcome ${n} of ${total}</span>${prev ? `<a href="${prev.href}">Previous</a>` : ''}${next ? `<a href="../${next.slug}/">Next: ${esc(next.title)}</a>` : ''}</div></div>
 <div class="ohgrid" style="display:grid;grid-template-columns:minmax(0,1fr) 440px;gap:40px;align-items:center;margin-top:26px;max-width:1010px">

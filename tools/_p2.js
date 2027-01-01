@@ -1,0 +1,5 @@
+const {startStaticServer,launchBrowser,REPO_ROOT}=require('./lib');
+(async()=>{const {server,port}=await startStaticServer(REPO_ROOT);const b=await launchBrowser();
+for(const ind of process.argv.slice(2))for(const w of [1200,1440,1735,1024]){const pg=await (await b.newContext({viewport:{width:w,height:900}})).newPage();await pg.goto(`http://localhost:${port}/next/${ind}/index.html`);
+const r=await pg.evaluate(()=>{const R=e=>{if(!e)return null;const r=e.getBoundingClientRect();return [r.left,r.top+scrollY,r.right,r.bottom+scrollY].map(Math.round)};const h=document.querySelector('.herophoto');return {src:h.getAttribute('src'),hp:R(h),card:R(document.querySelector('.vcard')),pill:R(document.querySelector('.heropill')),pos:getComputedStyle(h).objectPosition,nat:[h.naturalWidth,h.naturalHeight]}});console.log(ind,w,JSON.stringify(r));}
+await b.close();server.close();})()
