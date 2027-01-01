@@ -640,3 +640,10 @@ button.akh.done{color:#4ade80}
 #brief .jn b{color:#0f172a}
 @media (max-width:620px){#brief .jn{margin-left:0}}
 /*/fh178*/
+
+/* FH183b: film pill and share button as one matched pair in the outcomes table Film column */
+td:has(> .sh2){white-space:nowrap;text-align:right}
+td:has(> .sh2) > .chip,td:has(> .sh2) > .sh2{box-sizing:border-box;height:32px;vertical-align:middle}
+td:has(> .sh2) > .chip{display:inline-flex;align-items:center;justify-content:center;padding:0 12px;border-width:2px}
+td:has(> .sh2) > .sh2{width:32px;margin:0 0 0 8px;border:2px solid #cbd5e1;background:#fff}
+
