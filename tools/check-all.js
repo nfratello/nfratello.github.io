@@ -79,6 +79,7 @@ const CHECKS = [
   ['service-label-and-hash-shim (FH182)', 'fh182-check.js'],
   ['curled-top-edge (FH183)', 'fh183-edge-check.js'],
   ['hero-faces-clear (FH183e)', 'fh183e-hero-face-check.js'],
+  ['thumb-image-kind (FH183f)', 'fh183f-thumb-check.js'],
 ];
 
 // How many check scripts run at once. Each may itself open several browser
